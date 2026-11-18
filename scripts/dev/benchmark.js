@@ -1,133 +1,245 @@
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const { performance } = require('perf_hooks');
+const { execFileSync } = require('child_process');
 
-const repoRoot = path.resolve(__dirname, '../../');
+const repoRoot = path.resolve(__dirname, '../..');
 const skillsDir = path.join(repoRoot, 'skills');
-const graphPath = path.join(repoRoot, 'registry/graph.json');
+const reportsDir = path.join(repoRoot, 'reports');
 
-console.log('--- Awesome API Skills Benchmark Suite ---');
-console.log('Running verified, measured performance benchmarks across repository assets...\n');
-
-// 1. Skill Metadata Parsing Benchmark
-const t0 = performance.now();
-const skillFolders = fs.readdirSync(skillsDir).filter((name) => {
-  return fs.statSync(path.join(skillsDir, name)).isDirectory();
-});
-
-const loadedSkills = [];
-let totalBytes = 0;
-
-for (const id of skillFolders) {
-  const metaPath = path.join(skillsDir, id, 'metadata.json');
-  const skillMdPath = path.join(skillsDir, id, 'SKILL.md');
-  if (fs.existsSync(metaPath)) {
-    const raw = fs.readFileSync(metaPath, 'utf8');
-    totalBytes += raw.length;
-    loadedSkills.push({ id, meta: JSON.parse(raw) });
-  }
-  if (fs.existsSync(skillMdPath)) {
-    const mdRaw = fs.readFileSync(skillMdPath, 'utf8');
-    totalBytes += mdRaw.length;
-  }
-}
-const t1 = performance.now();
-const parseTimeMs = t1 - t0;
-const parseThroughput = (loadedSkills.length / (parseTimeMs / 1000)).toFixed(1);
-
-console.log(`[1/4] Skill Metadata & SKILL.md Loading:`);
-console.log(`  - Total Skills Loaded: ${loadedSkills.length}`);
-console.log(`  - Total Data Processed: ${(totalBytes / 1024).toFixed(1)} KB`);
-console.log(`  - Elapsed Time: ${parseTimeMs.toFixed(2)} ms (${parseThroughput} skills/sec)\n`);
-
-// 2. Schema and Structural Validation Benchmark
-const t2 = performance.now();
-let validCount = 0;
-let warningCount = 0;
-
-for (const skill of loadedSkills) {
-  const m = skill.meta;
-  const hasRequired = m.name && m.version && m.description && Array.isArray(m.categories);
-  const hasAgents = Array.isArray(m.supportedAgents) && m.supportedAgents.length > 0;
-  const hasVerified = Boolean(m.lastVerified);
-
-  if (hasRequired && hasAgents) {
-    validCount++;
-  }
-  if (!hasVerified) {
-    warningCount++;
-  }
-}
-const t3 = performance.now();
-const validationTimeMs = t3 - t2;
-
-console.log(`[2/4] Schema & Structural Rules Validation:`);
-console.log(`  - Validated: ${validCount} / ${loadedSkills.length} skills`);
-console.log(`  - Validation Warnings: ${warningCount}`);
-console.log(`  - Elapsed Time: ${validationTimeMs.toFixed(2)} ms\n`);
-
-// 3. Knowledge Graph Traversal Benchmark
-const t4 = performance.now();
-let nodeCount = 0;
-let edgeCount = 0;
-let connectedNodes = new Set();
-
-if (fs.existsSync(graphPath)) {
-  const graph = JSON.parse(fs.readFileSync(graphPath, 'utf8'));
-  nodeCount = graph.nodes ? graph.nodes.length : 0;
-  edgeCount = graph.edges ? graph.edges.length : 0;
-  for (const edge of graph.edges || []) {
-    connectedNodes.add(edge.source);
-    connectedNodes.add(edge.target);
-  }
-}
-const t5 = performance.now();
-const graphTimeMs = t5 - t4;
-
-console.log(`[3/4] Knowledge Graph Traversal & Topology:`);
-console.log(`  - Graph Nodes: ${nodeCount}`);
-console.log(`  - Relationship Edges: ${edgeCount}`);
-console.log(`  - Connected Graph Coverage: ${connectedNodes.size} / ${nodeCount} skills`);
-console.log(`  - Elapsed Time: ${graphTimeMs.toFixed(2)} ms\n`);
-
-// 4. In-Memory Search Indexing & Query Benchmark
-const t6 = performance.now();
-const searchIndex = [];
-for (const skill of loadedSkills) {
-  const tokens = [
-    skill.id,
-    skill.meta.name,
-    ...(skill.meta.categories || []),
-    ...(skill.meta.languages || []),
-    ...(skill.meta.supportedAgents || []),
-  ]
-    .filter(Boolean)
-    .map((s) => s.toLowerCase());
-
-  searchIndex.push({ id: skill.id, tokens, meta: skill.meta });
+function statsFromSamples(samples) {
+  const sorted = [...samples].sort((a, b) => a - b);
+  const sum = sorted.reduce((a, b) => a + b, 0);
+  const p = (pct) => sorted[Math.min(sorted.length - 1, Math.floor((sorted.length - 1) * pct))];
+  return {
+    iterations: sorted.length,
+    minMs: Number(sorted[0].toFixed(3)),
+    medianMs: Number(p(0.5).toFixed(3)),
+    meanMs: Number((sum / sorted.length).toFixed(3)),
+    p95Ms: Number(p(0.95).toFixed(3)),
+    maxMs: Number(sorted[sorted.length - 1].toFixed(3)),
+  };
 }
 
-// Execute test search queries
-const testQueries = ['stripe', 'postgres', 'auth', 'email', 'cache', 'ai', 'redis', 'database'];
-let totalMatches = 0;
-
-for (const q of testQueries) {
-  const matches = searchIndex.filter((entry) =>
-    entry.tokens.some((token) => token.includes(q) || q.includes(token)),
+async function runBenchmarks() {
+  const { RegistryCache, SearchIndex } = require(
+    path.join(repoRoot, 'packages/registry/dist/index.js'),
   );
-  totalMatches += matches.length;
+  const {
+    ValidatorEngine,
+    MetadataPresenceRule,
+    SkillMarkdownPresenceRule,
+    LastVerifiedMetadataRule,
+    MetadataSchemaValidationRule,
+    SkillMarkdownStructureRule,
+    SkillReferenceIntegrityRule,
+    SecurityHygieneRule,
+  } = require(path.join(repoRoot, 'packages/validator/dist/index.js'));
+
+  const skillIds = fs
+    .readdirSync(skillsDir)
+    .filter((f) => fs.statSync(path.join(skillsDir, f)).isDirectory())
+    .sort();
+  const allSkillIds = new Set(skillIds.map((id) => id.toLowerCase()));
+
+  // 1. Cold-start workspace parse (first read from filesystem)
+  const coldStart = performance.now();
+  const parsedSkills = skillIds.map((id) => {
+    const dir = path.join(skillsDir, id);
+    const meta = JSON.parse(fs.readFileSync(path.join(dir, 'metadata.json'), 'utf8'));
+    const md = fs.readFileSync(path.join(dir, 'SKILL.md'), 'utf8');
+    return { id, dir, meta, md };
+  });
+  const coldParseMs = Number((performance.now() - coldStart).toFixed(3));
+
+  // 2. Warm workspace parse (25 iterations)
+  const warmParseSamples = [];
+  for (let i = 0; i < 25; i++) {
+    const t0 = performance.now();
+    for (const id of skillIds) {
+      const dir = path.join(skillsDir, id);
+      JSON.parse(fs.readFileSync(path.join(dir, 'metadata.json'), 'utf8'));
+      fs.readFileSync(path.join(dir, 'SKILL.md'), 'utf8');
+    }
+    warmParseSamples.push(performance.now() - t0);
+  }
+
+  // 3. Registry load + real inverted index build (25 iterations)
+  const registryLoadSamples = [];
+  let sharedSearchIndex = null;
+  for (let i = 0; i < 25; i++) {
+    const t0 = performance.now();
+    const cache = new RegistryCache(true);
+    for (const item of parsedSkills) {
+      cache.set(item.meta, 'local');
+    }
+    const idx = new SearchIndex(cache);
+    idx.rebuildIndex();
+    registryLoadSamples.push(performance.now() - t0);
+    sharedSearchIndex = idx;
+  }
+
+  // 4. Inverted-index search latency & accuracy (200 queries across 8 realistic terms)
+  const queries = [
+    { term: 'stripe', expectId: 'stripe' },
+    { term: 'embeddings vector rag', expectId: 'qdrant' },
+    { term: 'razorpay webhooks', expectId: 'razorpay' },
+    { term: 'aws bedrock converse', expectId: 'aws-bedrock' },
+    { term: 'google maps fieldmask', expectId: 'google-maps-platform' },
+    { term: 'oauth2 authkit sso', expectId: 'workos' },
+    { term: 'cloudflare r2 presigned', expectId: 'cloudflare-r2' },
+    { term: 'whatsapp webhook hmac', expectId: 'whatsapp-cloud-api' },
+  ];
+
+  const searchSamples = [];
+  const accuracyChecks = [];
+  for (const q of queries) {
+    const res = sharedSearchIndex.search({ term: q.term });
+    const topIds = res.slice(0, 5).map((s) => s.id);
+    accuracyChecks.push({
+      query: q.term,
+      expectedInTop5: q.expectId,
+      matched: topIds.includes(q.expectId),
+      resultCount: res.length,
+      top5: topIds,
+    });
+  }
+  for (let i = 0; i < 200; i++) {
+    const q = queries[i % queries.length];
+    const t0 = performance.now();
+    sharedSearchIndex.search({ term: q.term });
+    searchSamples.push(performance.now() - t0);
+  }
+
+  // 5. Full strict validation (V-001 through V-007, 15 iterations)
+  const engine = new ValidatorEngine();
+  engine.registerRule(new MetadataPresenceRule());
+  engine.registerRule(new SkillMarkdownPresenceRule());
+  engine.registerRule(new LastVerifiedMetadataRule());
+  engine.registerRule(new MetadataSchemaValidationRule());
+  engine.registerRule(new SkillMarkdownStructureRule());
+  engine.registerRule(new SkillReferenceIntegrityRule());
+  engine.registerRule(new SecurityHygieneRule());
+
+  const contexts = parsedSkills.map((s) => ({
+    skillPath: s.dir,
+    metadata: s.meta,
+    skillContent: s.md,
+    contentHash: 'present',
+    allSkillIds,
+  }));
+
+  const validationSamples = [];
+  let lastValErrors = 0;
+  for (let i = 0; i < 15; i++) {
+    const t0 = performance.now();
+    const res = await engine.validateAll(contexts);
+    validationSamples.push(performance.now() - t0);
+    lastValErrors = res.filter((r) => !r.isValid).length;
+  }
+
+  // 6. CLI startup & execution latency (5 runs of `cli version --json`)
+  const cliBin = path.join(repoRoot, 'packages/cli/dist/bin.js');
+  const cliStartupSamples = [];
+  for (let i = 0; i < 5; i++) {
+    const t0 = performance.now();
+    execFileSync(process.execPath, [cliBin, 'version', '--json'], {
+      cwd: repoRoot,
+      stdio: 'pipe',
+    });
+    cliStartupSamples.push(performance.now() - t0);
+  }
+
+  // 7. Synthetic 1,000-skill scalability (registry load + inverted index + search)
+  const synthCache = new RegistryCache(true);
+  const tSynthLoad = performance.now();
+  for (let i = 0; i < 1000; i++) {
+    synthCache.set(
+      {
+        id: `synthetic-api-${i}`,
+        name: `Synthetic API ${i}`,
+        description: `Scalability test API ${i} supporting webhooks, embeddings, and vector search.`,
+        version: '1.0.0',
+        license: 'MIT',
+        categories: [i % 2 === 0 ? 'AI' : 'Payments'],
+        tags: ['synthetic', i % 5 === 0 ? 'vector' : 'rest', `group-${i % 20}`],
+        sdkLanguages: ['typescript'],
+        authType: 'api_key',
+        supportedAgents: ['claude-code'],
+      },
+      'local',
+    );
+  }
+  const synthIdx = new SearchIndex(synthCache);
+  synthIdx.rebuildIndex();
+  const synthIndexBuildMs = Number((performance.now() - tSynthLoad).toFixed(3));
+
+  const synthSearchSamples = [];
+  for (let i = 0; i < 100; i++) {
+    const t0 = performance.now();
+    synthIdx.search({ term: 'vector webhooks' });
+    synthSearchSamples.push(performance.now() - t0);
+  }
+
+  const mem = process.memoryUsage();
+  const report = {
+    timestamp: new Date().toISOString(),
+    environment: {
+      nodeVersion: process.version,
+      platform: `${os.platform()} ${os.arch()} (${os.release()})`,
+      cpuModel: os.cpus()[0]?.model || 'unknown',
+      cpuCores: os.cpus().length,
+      totalMemoryGiB: Number((os.totalmem() / 1024 ** 3).toFixed(2)),
+    },
+    catalog: {
+      totalSkills: parsedSkills.length,
+      invertedIndexTerms: sharedSearchIndex.getTermCount(),
+      strictValidationFailures: lastValErrors,
+    },
+    benchmarks: {
+      coldWorkspaceParseMs: coldParseMs,
+      warmWorkspaceParse: statsFromSamples(warmParseSamples),
+      registryLoadAndIndexBuild: statsFromSamples(registryLoadSamples),
+      invertedIndexSearch: statsFromSamples(searchSamples),
+      strictCatalogValidation: statsFromSamples(validationSamples),
+      cliStartupVersionCmd: statsFromSamples(cliStartupSamples),
+      synthetic1000IndexBuildMs: synthIndexBuildMs,
+      synthetic1000Search: statsFromSamples(synthSearchSamples),
+    },
+    searchAccuracy: {
+      passed: accuracyChecks.filter((c) => c.matched).length,
+      total: accuracyChecks.length,
+      details: accuracyChecks,
+    },
+    memoryUsageMB: {
+      rss: Number((mem.rss / 1024 ** 2).toFixed(2)),
+      heapUsed: Number((mem.heapUsed / 1024 ** 2).toFixed(2)),
+      heapTotal: Number((mem.heapTotal / 1024 ** 2).toFixed(2)),
+    },
+  };
+
+  fs.mkdirSync(reportsDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(reportsDir, 'benchmark-results.json'),
+    JSON.stringify(report, null, 2) + '\n',
+  );
+
+  console.log('=== REPRODUCIBLE BENCHMARK SUITE RESULTS ===');
+  console.log(`Environment: Node ${report.environment.nodeVersion} | ${report.environment.platform} | ${report.environment.cpuCores} vCPU | ${report.environment.totalMemoryGiB} GiB RAM`);
+  console.log(`Catalog: ${report.catalog.totalSkills} skills | ${report.catalog.invertedIndexTerms} indexed tokens | ${report.catalog.strictValidationFailures} validation failures`);
+  console.log(`Cold workspace parse:     ${report.benchmarks.coldWorkspaceParseMs} ms`);
+  console.log(`Warm workspace parse:     median ${report.benchmarks.warmWorkspaceParse.medianMs} ms | p95 ${report.benchmarks.warmWorkspaceParse.p95Ms} ms`);
+  console.log(`Registry + Index build:   median ${report.benchmarks.registryLoadAndIndexBuild.medianMs} ms | p95 ${report.benchmarks.registryLoadAndIndexBuild.p95Ms} ms`);
+  console.log(`Inverted-index search:    median ${report.benchmarks.invertedIndexSearch.medianMs} ms | p95 ${report.benchmarks.invertedIndexSearch.p95Ms} ms`);
+  console.log(`Strict validation (all):  median ${report.benchmarks.strictCatalogValidation.medianMs} ms | p95 ${report.benchmarks.strictCatalogValidation.p95Ms} ms`);
+  console.log(`CLI cold startup:         median ${report.benchmarks.cliStartupVersionCmd.medianMs} ms | p95 ${report.benchmarks.cliStartupVersionCmd.p95Ms} ms`);
+  console.log(`1,000-skill index build:  ${report.benchmarks.synthetic1000IndexBuildMs} ms | search median ${report.benchmarks.synthetic1000Search.medianMs} ms`);
+  console.log(`Search accuracy:          ${report.searchAccuracy.passed}/${report.searchAccuracy.total} top-5 expected hits`);
+  console.log(`Memory RSS / HeapUsed:    ${report.memoryUsageMB.rss} MB / ${report.memoryUsageMB.heapUsed} MB`);
 }
-const t7 = performance.now();
-const searchTimeMs = t7 - t6;
 
-console.log(`[4/4] In-Memory Search Index & Queries:`);
-console.log(`  - Index Size: ${searchIndex.length} documents indexed`);
-console.log(`  - Queries Executed: ${testQueries.length} (${testQueries.join(', ')})`);
-console.log(`  - Total Matches Found: ${totalMatches}`);
-console.log(`  - Elapsed Index & Query Time: ${searchTimeMs.toFixed(2)} ms\n`);
-
-const totalElapsedMs = t7 - t0;
-console.log('-------------------------------------------');
-console.log(`Total Benchmark Suite Time: ${totalElapsedMs.toFixed(2)} ms`);
-console.log('Result: ALL BENCHMARK CHECKS PASSED (measured real-time)\n');
-
+runBenchmarks().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

@@ -37,5 +37,21 @@
     "POSTMARK_SERVER_API_TOKEN configured in backend environment",
     "From address matches verified domain with DKIM/SPF passing",
     "Batch emails use sendEmailBatch for bulk delivery"
+  ],
+  "id": "postmark",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "basic",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "postmark",
+    "email",
+    "communications",
+    "webhooks",
+    "auth"
   ]
 }

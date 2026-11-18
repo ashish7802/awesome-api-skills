@@ -37,5 +37,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "aws-s3",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "aws-s3",
+    "aws",
+    "cloud",
+    "storage",
+    "streaming",
+    "queues",
+    "observability",
+    "auth"
+  ]
 }

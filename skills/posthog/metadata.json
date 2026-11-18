@@ -16,7 +16,7 @@
     "PostHog Node SDK": "https://posthog.com/docs/libraries/node"
   },
   "relatedSkills": [
-    "Mixpanel"
+    "mixpanel"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -30,5 +30,22 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "posthog",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "posthog",
+    "analytics",
+    "queues",
+    "observability",
+    "serverless"
+  ]
 }

@@ -49,5 +49,22 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "deno-deploy",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "deno-deploy",
+    "deno",
+    "deploy",
+    "cloud",
+    "developer-tools",
+    "observability",
+    "serverless"
+  ]
 }

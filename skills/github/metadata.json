@@ -27,5 +27,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "github",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "github",
+    "devops",
+    "developer-tools",
+    "graphql",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
 }

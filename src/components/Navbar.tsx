@@ -35,18 +35,18 @@ export const Navbar: React.FC<NavbarProps> = ({
                 v1.0.0
               </span>
             </div>
-            <p className="text-[11px] text-slate-400 font-mono hidden md:block">
-              {skillCount} verified SKILL.md specs for AI coding agents
+            <p className="text-[11px] text-slate-400 font-mono hidden lg:block whitespace-nowrap">
+              {skillCount} schema-validated SKILL.md specs
             </p>
           </div>
         </div>
 
         {/* Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 text-sm font-medium">
+        <nav className="hidden md:flex items-center gap-1 text-sm font-medium whitespace-nowrap">
           <button
             type="button"
             onClick={() => setActiveTab('home')}
-            className={`px-3 py-1.5 rounded-md transition-colors ${
+            className={`px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'home'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
@@ -57,61 +57,61 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={() => setActiveTab('catalog')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'catalog'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
             }`}
           >
-            <Compass className="w-4 h-4" />
+            <Compass className="w-4 h-4 shrink-0" />
             Skills Catalog
           </button>
           <button
             type="button"
             onClick={() => setActiveTab('playground')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'playground'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
             }`}
           >
-            <Sparkles className="w-4 h-4 text-sky-400" />
+            <Sparkles className="w-4 h-4 text-sky-400 shrink-0" />
             Skill Studio
           </button>
           <button
             type="button"
             onClick={() => setActiveTab('graph')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'graph'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
             }`}
           >
-            <Network className="w-4 h-4" />
+            <Network className="w-4 h-4 shrink-0" />
             Knowledge Graph
           </button>
           <button
             type="button"
             onClick={() => setActiveTab('terminal')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'terminal'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
             }`}
           >
-            <Terminal className="w-4 h-4" />
+            <Terminal className="w-4 h-4 shrink-0" />
             CLI Terminal
           </button>
           <button
             type="button"
             onClick={() => setActiveTab('docs')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'docs'
                 ? 'text-sky-400 bg-sky-500/10 font-semibold'
                 : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
             }`}
           >
-            <BookOpen className="w-4 h-4" />
+            <BookOpen className="w-4 h-4 shrink-0" />
             Documentation
           </button>
         </nav>
@@ -132,7 +132,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </button>
 
           <a
-            href="https://github.com/Ghost7802/awesome-api-skills"
+            href="https://github.com/ashish7802/awesome-api-skills"
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 text-slate-400 hover:text-white hover:bg-[#1e293b]/60 rounded-lg transition-colors border border-transparent hover:border-[#1e293b]"

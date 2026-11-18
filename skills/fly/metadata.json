@@ -17,8 +17,8 @@
     "Machines API Docs": "https://fly.io/docs/machines/api/"
   },
   "relatedSkills": [
-    "Turso",
-    "Render"
+    "turso",
+    "render"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "fly",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "fly",
+    "cloud",
+    "devops",
+    "sql",
+    "queues",
+    "observability"
+  ]
 }

@@ -38,5 +38,22 @@
     "API handler exposed at /api/inngest with serve({ client: inngest, functions: [...] })",
     "All side-effects and external API calls wrapped in step.run()",
     "INNGEST_SIGNING_KEY and INNGEST_EVENT_KEY set in production"
+  ],
+  "id": "inngest",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "inngest",
+    "developer-tools",
+    "serverless",
+    "workflows",
+    "email",
+    "queues"
   ]
 }

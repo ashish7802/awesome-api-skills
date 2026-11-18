@@ -1,0 +1,65 @@
+{
+  "id": "workos",
+  "name": "WorkOS",
+  "description": "Enterprise authentication, AuthKit user management, SAML/OIDC SSO, SCIM Directory Sync, and Audit Logs via @workos-inc/node.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://workos.com/docs/user-management",
+  "documentationSource": "https://workos.com/docs/user-management",
+  "categories": [
+    "Authentication"
+  ],
+  "tags": [
+    "workos",
+    "authkit",
+    "sso",
+    "saml",
+    "scim",
+    "auth",
+    "oauth2",
+    "webhooks"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "oauth2",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "clerk",
+    "auth0",
+    "nextjs"
+  ],
+  "relationships": [
+    {
+      "target": "clerk",
+      "type": "alternative_to",
+      "reason": "Authentication and user management alternative"
+    },
+    {
+      "target": "auth0",
+      "type": "alternative_to",
+      "reason": "Enterprise SSO/IAM alternative"
+    },
+    {
+      "target": "nextjs",
+      "type": "integrates_with",
+      "reason": "AuthKit middleware integration for Next.js"
+    }
+  ]
+}

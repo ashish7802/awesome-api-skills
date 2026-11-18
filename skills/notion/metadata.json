@@ -1,0 +1,64 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "description": "Official Notion REST API via @notionhq/client for querying databases, managing pages/blocks, cursor pagination, and rate-limit handling.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://developers.notion.com/reference/intro",
+  "documentationSource": "https://developers.notion.com/reference/intro",
+  "categories": [
+    "CMS",
+    "Productivity"
+  ],
+  "tags": [
+    "notion",
+    "cms",
+    "knowledge-base",
+    "databases",
+    "pagination",
+    "productivity"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "linear",
+    "slack",
+    "github"
+  ],
+  "relationships": [
+    {
+      "target": "linear",
+      "type": "works_well_with",
+      "reason": "Syncs engineering specs and issue tracking"
+    },
+    {
+      "target": "slack",
+      "type": "works_well_with",
+      "reason": "Workspace notifications on page updates"
+    },
+    {
+      "target": "github",
+      "type": "works_well_with",
+      "reason": "Links product documentation to pull requests and releases"
+    }
+  ]
+}

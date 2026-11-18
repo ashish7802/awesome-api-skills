@@ -50,5 +50,18 @@
     "Untrusted inputs validated via schema.safeParse(data)",
     "Static TypeScript types derived via z.infer<typeof Schema>",
     "Query/URL string parameters coerced using z.coerce.number() or z.coerce.boolean()"
+  ],
+  "id": "zod",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "zod",
+    "developer-tools",
+    "security"
   ]
 }

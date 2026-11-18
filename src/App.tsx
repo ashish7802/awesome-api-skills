@@ -58,7 +58,11 @@ export function App() {
             onNavigate={setActiveTab}
             skillCount={skills.length}
             edgeCount={graphEdges.length}
-            measuredSearchMs={(stats as any)?.measuredSearchMs || 0.27}
+            measuredSearchMs={
+              typeof (stats as Record<string, unknown>)?.measuredSearchMs === 'number'
+                ? ((stats as Record<string, unknown>).measuredSearchMs as number)
+                : 0.27
+            }
           />
         )}
 
@@ -103,7 +107,7 @@ export function App() {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2 font-mono">
             <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>Awesome API Skills — {skills.length} Verified SKILL.md Specifications</span>
+            <span>Awesome API Skills — {skills.length} Schema-Validated SKILL.md Specifications</span>
           </div>
           <div className="flex items-center gap-4">
             <button onClick={() => setActiveTab('catalog')} className="hover:text-sky-400 transition-colors">

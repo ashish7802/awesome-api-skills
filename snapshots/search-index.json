@@ -2,6 +2,14 @@
   {
     "id": "algolia",
     "name": "algolia",
+    "tags": [
+      "algolia",
+      "search",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Search"
     ]
@@ -9,6 +17,15 @@
   {
     "id": "anthropic",
     "name": "anthropic",
+    "tags": [
+      "anthropic",
+      "ai",
+      "embeddings",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "AI"
     ]
@@ -16,6 +33,14 @@
   {
     "id": "anthropic-mcp",
     "name": "anthropic-mcp",
+    "tags": [
+      "anthropic-mcp",
+      "anthropic",
+      "mcp",
+      "ai",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
@@ -24,6 +49,14 @@
   {
     "id": "argo-cd",
     "name": "argo-cd",
+    "tags": [
+      "argo-cd",
+      "argo",
+      "ci-cd",
+      "infrastructure",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "CI/CD",
       "Infrastructure"
@@ -32,22 +65,85 @@
   {
     "id": "auth0",
     "name": "auth0",
+    "tags": [
+      "auth0",
+      "authentication",
+      "security",
+      "oauth2",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Security"
     ]
   },
   {
+    "id": "aws-bedrock",
+    "name": "AWS Bedrock Runtime",
+    "tags": [
+      "aws",
+      "bedrock",
+      "converse",
+      "iam",
+      "sigv4",
+      "llm",
+      "streaming",
+      "cloud"
+    ],
+    "categories": [
+      "AI",
+      "Cloud"
+    ]
+  },
+  {
     "id": "aws-dynamodb",
     "name": "aws-dynamodb",
+    "tags": [
+      "aws-dynamodb",
+      "aws",
+      "dynamodb",
+      "databases",
+      "cloud",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Databases",
       "Cloud"
     ]
   },
   {
+    "id": "aws-lambda",
+    "name": "AWS Lambda",
+    "tags": [
+      "aws",
+      "lambda",
+      "serverless",
+      "sqs",
+      "batch-failures",
+      "cloud"
+    ],
+    "categories": [
+      "Cloud",
+      "Serverless"
+    ]
+  },
+  {
     "id": "aws-s3",
     "name": "aws-s3",
+    "tags": [
+      "aws-s3",
+      "aws",
+      "cloud",
+      "storage",
+      "streaming",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Cloud",
       "Storage"
@@ -56,6 +152,16 @@
   {
     "id": "azure-blob-storage",
     "name": "azure-blob-storage",
+    "tags": [
+      "azure-blob-storage",
+      "azure",
+      "blob",
+      "storage",
+      "cloud",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Cloud",
       "Storage"
@@ -64,6 +170,17 @@
   {
     "id": "azure-openai",
     "name": "azure-openai",
+    "tags": [
+      "azure-openai",
+      "azure",
+      "openai",
+      "ai",
+      "enterprise",
+      "embeddings",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Enterprise"
@@ -72,6 +189,17 @@
   {
     "id": "better-auth",
     "name": "better-auth",
+    "tags": [
+      "better-auth",
+      "better",
+      "auth",
+      "authentication",
+      "oauth2",
+      "email",
+      "queues",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Authentication"
     ]
@@ -79,6 +207,13 @@
   {
     "id": "better-sqlite3",
     "name": "better-sqlite3",
+    "tags": [
+      "better-sqlite3",
+      "better",
+      "sqlite3",
+      "databases",
+      "sql"
+    ],
     "categories": [
       "Databases"
     ]
@@ -86,6 +221,12 @@
   {
     "id": "biome",
     "name": "biome",
+    "tags": [
+      "biome",
+      "developer-tools",
+      "vector",
+      "observability"
+    ],
     "categories": [
       "Developer Tools"
     ]
@@ -93,6 +234,13 @@
   {
     "id": "braintree",
     "name": "braintree",
+    "tags": [
+      "braintree",
+      "payments",
+      "commerce",
+      "webhooks",
+      "auth"
+    ],
     "categories": [
       "Payments",
       "Commerce"
@@ -101,6 +249,15 @@
   {
     "id": "bullmq",
     "name": "bullmq",
+    "tags": [
+      "bullmq",
+      "messaging",
+      "developer-tools",
+      "email",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging",
       "Developer Tools"
@@ -109,14 +266,47 @@
   {
     "id": "caddy",
     "name": "caddy",
+    "tags": [
+      "caddy",
+      "infrastructure",
+      "security",
+      "observability"
+    ],
     "categories": [
       "Infrastructure",
       "Security"
     ]
   },
   {
+    "id": "chromadb",
+    "name": "ChromaDB",
+    "tags": [
+      "chromadb",
+      "chroma",
+      "vector",
+      "embeddings",
+      "rag",
+      "search",
+      "databases"
+    ],
+    "categories": [
+      "AI",
+      "Databases"
+    ]
+  },
+  {
     "id": "clerk",
     "name": "clerk",
+    "tags": [
+      "clerk",
+      "authentication",
+      "security",
+      "webhooks",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Security"
@@ -125,6 +315,15 @@
   {
     "id": "cloudflare",
     "name": "cloudflare",
+    "tags": [
+      "cloudflare",
+      "cloud",
+      "security",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Cloud",
       "Security"
@@ -133,6 +332,14 @@
   {
     "id": "cloudflare-d1",
     "name": "cloudflare-d1",
+    "tags": [
+      "cloudflare-d1",
+      "cloudflare",
+      "databases",
+      "cloud",
+      "serverless",
+      "sql"
+    ],
     "categories": [
       "Databases",
       "Cloud",
@@ -140,16 +347,73 @@
     ]
   },
   {
+    "id": "cloudflare-r2",
+    "name": "Cloudflare R2",
+    "tags": [
+      "cloudflare-r2",
+      "r2",
+      "s3",
+      "storage",
+      "presigned-urls",
+      "cloudflare",
+      "cloud"
+    ],
+    "categories": [
+      "Storage",
+      "Cloud"
+    ]
+  },
+  {
     "id": "cloudflare-workers",
     "name": "cloudflare-workers",
+    "tags": [
+      "cloudflare-workers",
+      "cloudflare",
+      "workers",
+      "cloud",
+      "developer-tools",
+      "email",
+      "queues",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Cloud",
       "Developer Tools"
     ]
   },
   {
+    "id": "cloudinary",
+    "name": "Cloudinary",
+    "tags": [
+      "cloudinary",
+      "images",
+      "video",
+      "media",
+      "cdn",
+      "uploads",
+      "storage"
+    ],
+    "categories": [
+      "Storage",
+      "Media"
+    ]
+  },
+  {
     "id": "cohere",
     "name": "cohere",
+    "tags": [
+      "cohere",
+      "ai",
+      "search",
+      "machine-learning",
+      "embeddings",
+      "vector",
+      "rag",
+      "sql",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Search",
@@ -159,6 +423,13 @@
   {
     "id": "convex",
     "name": "convex",
+    "tags": [
+      "convex",
+      "databases",
+      "cloud",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Databases",
       "Cloud"
@@ -167,14 +438,49 @@
   {
     "id": "datadog",
     "name": "datadog",
+    "tags": [
+      "datadog",
+      "monitoring",
+      "devops",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Monitoring",
       "DevOps"
     ]
   },
   {
+    "id": "deepgram",
+    "name": "Deepgram",
+    "tags": [
+      "deepgram",
+      "speech-to-text",
+      "asr",
+      "transcription",
+      "nova-3",
+      "websocket",
+      "audio",
+      "ai"
+    ],
+    "categories": [
+      "AI",
+      "Audio"
+    ]
+  },
+  {
     "id": "deepseek",
     "name": "deepseek",
+    "tags": [
+      "deepseek",
+      "ai",
+      "machine-learning",
+      "sql",
+      "streaming",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Machine Learning"
@@ -183,6 +489,15 @@
   {
     "id": "deno-deploy",
     "name": "deno-deploy",
+    "tags": [
+      "deno-deploy",
+      "deno",
+      "deploy",
+      "cloud",
+      "developer-tools",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Cloud",
       "Developer Tools"
@@ -191,6 +506,13 @@
   {
     "id": "digitalocean",
     "name": "digitalocean",
+    "tags": [
+      "digitalocean",
+      "cloud",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Cloud"
     ]
@@ -198,6 +520,14 @@
   {
     "id": "discord",
     "name": "discord",
+    "tags": [
+      "discord",
+      "messaging",
+      "webhooks",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging"
     ]
@@ -205,6 +535,12 @@
   {
     "id": "docker",
     "name": "docker",
+    "tags": [
+      "docker",
+      "developer-tools",
+      "infrastructure",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
@@ -213,6 +549,13 @@
   {
     "id": "drizzle",
     "name": "drizzle",
+    "tags": [
+      "drizzle",
+      "databases",
+      "developer-tools",
+      "sql",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Developer Tools"
@@ -221,6 +564,15 @@
   {
     "id": "elevenlabs",
     "name": "elevenlabs",
+    "tags": [
+      "elevenlabs",
+      "ai",
+      "audio",
+      "media",
+      "streaming",
+      "payments",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Audio",
@@ -230,6 +582,11 @@
   {
     "id": "eslint",
     "name": "eslint",
+    "tags": [
+      "eslint",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Developer Tools"
     ]
@@ -237,6 +594,11 @@
   {
     "id": "express",
     "name": "express",
+    "tags": [
+      "express",
+      "backend-frameworks",
+      "observability"
+    ],
     "categories": [
       "Backend Frameworks"
     ]
@@ -244,6 +606,14 @@
   {
     "id": "fastapi",
     "name": "fastapi",
+    "tags": [
+      "fastapi",
+      "backend-frameworks",
+      "oauth2",
+      "sql",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Backend Frameworks"
     ]
@@ -251,6 +621,14 @@
   {
     "id": "firebase",
     "name": "firebase",
+    "tags": [
+      "firebase",
+      "cloud",
+      "databases",
+      "queues",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Cloud",
       "Databases"
@@ -259,6 +637,14 @@
   {
     "id": "fly",
     "name": "fly",
+    "tags": [
+      "fly",
+      "cloud",
+      "devops",
+      "sql",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "Cloud",
       "DevOps"
@@ -267,6 +653,13 @@
   {
     "id": "gemini",
     "name": "gemini",
+    "tags": [
+      "gemini",
+      "ai",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "AI"
     ]
@@ -274,6 +667,11 @@
   {
     "id": "git",
     "name": "git",
+    "tags": [
+      "git",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Developer Tools"
     ]
@@ -281,6 +679,16 @@
   {
     "id": "github",
     "name": "github",
+    "tags": [
+      "github",
+      "devops",
+      "developer-tools",
+      "graphql",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "DevOps",
       "Developer Tools"
@@ -289,22 +697,79 @@
   {
     "id": "github-actions",
     "name": "github-actions",
+    "tags": [
+      "github-actions",
+      "github",
+      "actions",
+      "ci-cd",
+      "developer-tools",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "CI/CD",
       "Developer Tools"
     ]
   },
   {
+    "id": "google-cloud-run",
+    "name": "Google Cloud Run",
+    "tags": [
+      "google-cloud-run",
+      "gcp",
+      "cloud-run",
+      "oidc",
+      "containers",
+      "serverless",
+      "cloud"
+    ],
+    "categories": [
+      "Cloud",
+      "Serverless"
+    ]
+  },
+  {
     "id": "google-cloud-storage",
     "name": "google-cloud-storage",
+    "tags": [
+      "google-cloud-storage",
+      "google",
+      "cloud",
+      "storage",
+      "streaming",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "Cloud",
       "Storage"
     ]
   },
   {
+    "id": "google-maps-platform",
+    "name": "Google Maps Platform",
+    "tags": [
+      "google-maps",
+      "places-api",
+      "routes-api",
+      "geospatial",
+      "maps",
+      "fieldmask"
+    ],
+    "categories": [
+      "Maps",
+      "Geospatial"
+    ]
+  },
+  {
     "id": "grafana",
     "name": "grafana",
+    "tags": [
+      "grafana",
+      "observability",
+      "sql",
+      "auth"
+    ],
     "categories": [
       "Observability"
     ]
@@ -312,6 +777,16 @@
   {
     "id": "groq",
     "name": "groq",
+    "tags": [
+      "groq",
+      "ai",
+      "performance",
+      "machine-learning",
+      "sql",
+      "streaming",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Performance",
@@ -321,6 +796,12 @@
   {
     "id": "helm",
     "name": "helm",
+    "tags": [
+      "helm",
+      "developer-tools",
+      "infrastructure",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
@@ -329,6 +810,13 @@
   {
     "id": "hono",
     "name": "hono",
+    "tags": [
+      "hono",
+      "backend-frameworks",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Backend Frameworks"
     ]
@@ -336,6 +824,14 @@
   {
     "id": "inngest",
     "name": "inngest",
+    "tags": [
+      "inngest",
+      "developer-tools",
+      "serverless",
+      "workflows",
+      "email",
+      "queues"
+    ],
     "categories": [
       "Developer Tools",
       "Serverless",
@@ -345,6 +841,12 @@
   {
     "id": "jaeger",
     "name": "jaeger",
+    "tags": [
+      "jaeger",
+      "observability",
+      "oauth2",
+      "auth"
+    ],
     "categories": [
       "Observability"
     ]
@@ -352,6 +854,14 @@
   {
     "id": "jwt",
     "name": "jwt",
+    "tags": [
+      "jwt",
+      "authentication",
+      "security",
+      "oauth2",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Security"
@@ -360,6 +870,15 @@
   {
     "id": "kafka",
     "name": "kafka",
+    "tags": [
+      "kafka",
+      "messaging",
+      "enterprise",
+      "streaming",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging",
       "Enterprise"
@@ -368,6 +887,14 @@
   {
     "id": "kubernetes",
     "name": "kubernetes",
+    "tags": [
+      "kubernetes",
+      "developer-tools",
+      "infrastructure",
+      "sql",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
@@ -376,14 +903,52 @@
   {
     "id": "langchain",
     "name": "langchain",
+    "tags": [
+      "langchain",
+      "ai",
+      "developer-tools",
+      "embeddings",
+      "vector",
+      "rag",
+      "sql",
+      "streaming",
+      "observability"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
     ]
   },
   {
+    "id": "langfuse",
+    "name": "Langfuse",
+    "tags": [
+      "langfuse",
+      "observability",
+      "tracing",
+      "opentelemetry",
+      "evals",
+      "llm",
+      "ai"
+    ],
+    "categories": [
+      "AI",
+      "Observability"
+    ]
+  },
+  {
     "id": "langgraph",
     "name": "langgraph",
+    "tags": [
+      "langgraph",
+      "ai",
+      "workflows",
+      "developer-tools",
+      "sql",
+      "streaming",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "AI",
       "Workflows",
@@ -393,14 +958,48 @@
   {
     "id": "lemon-squeezy",
     "name": "lemon-squeezy",
+    "tags": [
+      "lemon-squeezy",
+      "lemon",
+      "squeezy",
+      "payments",
+      "finance",
+      "webhooks",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Payments",
       "Finance"
     ]
   },
   {
+    "id": "linear",
+    "name": "Linear",
+    "tags": [
+      "linear",
+      "graphql",
+      "issues",
+      "webhooks",
+      "hmac",
+      "devops",
+      "productivity"
+    ],
+    "categories": [
+      "DevOps",
+      "Productivity"
+    ]
+  },
+  {
     "id": "linux",
     "name": "linux",
+    "tags": [
+      "linux",
+      "infrastructure",
+      "enterprise",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Infrastructure",
       "Enterprise"
@@ -409,6 +1008,16 @@
   {
     "id": "llamaindex",
     "name": "llamaindex",
+    "tags": [
+      "llamaindex",
+      "ai",
+      "developer-tools",
+      "embeddings",
+      "vector",
+      "rag",
+      "sql",
+      "observability"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
@@ -417,6 +1026,10 @@
   {
     "id": "loki",
     "name": "loki",
+    "tags": [
+      "loki",
+      "observability"
+    ],
     "categories": [
       "Observability"
     ]
@@ -424,6 +1037,14 @@
   {
     "id": "mapbox",
     "name": "mapbox",
+    "tags": [
+      "mapbox",
+      "maps",
+      "developer-tools",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Maps",
       "Developer Tools"
@@ -432,6 +1053,12 @@
   {
     "id": "meilisearch",
     "name": "meilisearch",
+    "tags": [
+      "meilisearch",
+      "search",
+      "databases",
+      "queues"
+    ],
     "categories": [
       "Search",
       "Databases"
@@ -440,6 +1067,13 @@
   {
     "id": "mistral",
     "name": "mistral",
+    "tags": [
+      "mistral",
+      "ai",
+      "developer-tools",
+      "embeddings",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
@@ -448,6 +1082,13 @@
   {
     "id": "mixpanel",
     "name": "mixpanel",
+    "tags": [
+      "mixpanel",
+      "analytics",
+      "payments",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "Analytics"
     ]
@@ -455,6 +1096,15 @@
   {
     "id": "mongodb-atlas",
     "name": "mongodb-atlas",
+    "tags": [
+      "mongodb-atlas",
+      "mongodb",
+      "atlas",
+      "databases",
+      "cloud",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Databases",
       "Cloud"
@@ -463,6 +1113,11 @@
   {
     "id": "mysql",
     "name": "mysql",
+    "tags": [
+      "mysql",
+      "databases",
+      "sql"
+    ],
     "categories": [
       "Databases"
     ]
@@ -470,6 +1125,16 @@
   {
     "id": "nats",
     "name": "nats",
+    "tags": [
+      "nats",
+      "messaging",
+      "devops",
+      "streaming",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Messaging",
       "DevOps"
@@ -478,6 +1143,14 @@
   {
     "id": "neon",
     "name": "neon",
+    "tags": [
+      "neon",
+      "databases",
+      "cloud",
+      "sql",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Cloud"
@@ -486,6 +1159,12 @@
   {
     "id": "nestjs",
     "name": "nestjs",
+    "tags": [
+      "nestjs",
+      "backend-frameworks",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Backend Frameworks"
     ]
@@ -493,6 +1172,13 @@
   {
     "id": "nextjs",
     "name": "nextjs",
+    "tags": [
+      "nextjs",
+      "frontend-frameworks",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Frontend Frameworks"
     ]
@@ -500,14 +1186,44 @@
   {
     "id": "nginx",
     "name": "nginx",
+    "tags": [
+      "nginx",
+      "developer-tools",
+      "infrastructure",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
     ]
   },
   {
+    "id": "notion",
+    "name": "Notion",
+    "tags": [
+      "notion",
+      "cms",
+      "knowledge-base",
+      "databases",
+      "pagination",
+      "productivity"
+    ],
+    "categories": [
+      "CMS",
+      "Productivity"
+    ]
+  },
+  {
     "id": "novu",
     "name": "novu",
+    "tags": [
+      "novu",
+      "communications",
+      "developer-tools",
+      "email",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Communications",
       "Developer Tools"
@@ -516,6 +1232,11 @@
   {
     "id": "nuxt",
     "name": "nuxt",
+    "tags": [
+      "nuxt",
+      "frontend-frameworks",
+      "observability"
+    ],
     "categories": [
       "Frontend Frameworks"
     ]
@@ -523,6 +1244,13 @@
   {
     "id": "oauth2",
     "name": "oauth2",
+    "tags": [
+      "oauth2",
+      "authentication",
+      "security",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Security"
@@ -531,6 +1259,15 @@
   {
     "id": "okta",
     "name": "okta",
+    "tags": [
+      "okta",
+      "authentication",
+      "enterprise",
+      "oauth2",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Enterprise"
@@ -539,6 +1276,14 @@
   {
     "id": "ollama",
     "name": "ollama",
+    "tags": [
+      "ollama",
+      "ai",
+      "developer-tools",
+      "embeddings",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
@@ -547,22 +1292,83 @@
   {
     "id": "openai",
     "name": "openai",
+    "tags": [
+      "openai",
+      "ai",
+      "developer-tools",
+      "embeddings",
+      "streaming",
+      "payments",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Developer Tools"
     ]
   },
   {
+    "id": "openai-responses",
+    "name": "OpenAI Responses API",
+    "tags": [
+      "openai",
+      "responses-api",
+      "llm",
+      "structured-outputs",
+      "tools",
+      "mcp",
+      "streaming",
+      "ai"
+    ],
+    "categories": [
+      "AI"
+    ]
+  },
+  {
     "id": "openid-connect",
     "name": "openid-connect",
+    "tags": [
+      "openid-connect",
+      "openid",
+      "connect",
+      "authentication",
+      "security",
+      "oauth2",
+      "email",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Security"
     ]
   },
   {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "tags": [
+      "openrouter",
+      "llm",
+      "routing",
+      "fallback",
+      "openai-compatible",
+      "ai"
+    ],
+    "categories": [
+      "AI"
+    ]
+  },
+  {
     "id": "opentelemetry",
     "name": "opentelemetry",
+    "tags": [
+      "opentelemetry",
+      "observability",
+      "sql",
+      "auth"
+    ],
     "categories": [
       "Observability"
     ]
@@ -570,6 +1376,14 @@
   {
     "id": "paddle",
     "name": "paddle",
+    "tags": [
+      "paddle",
+      "payments",
+      "finance",
+      "webhooks",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Payments",
       "Finance"
@@ -578,6 +1392,16 @@
   {
     "id": "pinecone",
     "name": "pinecone",
+    "tags": [
+      "pinecone",
+      "databases",
+      "ai",
+      "embeddings",
+      "vector",
+      "rag",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "AI"
@@ -586,6 +1410,14 @@
   {
     "id": "plaid",
     "name": "plaid",
+    "tags": [
+      "plaid",
+      "payments",
+      "finance",
+      "webhooks",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Payments",
       "Finance"
@@ -594,6 +1426,14 @@
   {
     "id": "planetscale",
     "name": "planetscale",
+    "tags": [
+      "planetscale",
+      "databases",
+      "cloud",
+      "sql",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Cloud"
@@ -602,6 +1442,12 @@
   {
     "id": "playwright",
     "name": "playwright",
+    "tags": [
+      "playwright",
+      "developer-tools",
+      "testing",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Testing"
@@ -610,6 +1456,12 @@
   {
     "id": "polar",
     "name": "polar",
+    "tags": [
+      "polar",
+      "payments",
+      "commerce",
+      "webhooks"
+    ],
     "categories": [
       "Payments",
       "Commerce"
@@ -618,6 +1470,13 @@
   {
     "id": "postgresql",
     "name": "postgresql",
+    "tags": [
+      "postgresql",
+      "databases",
+      "vector",
+      "sql",
+      "serverless"
+    ],
     "categories": [
       "Databases"
     ]
@@ -625,6 +1484,13 @@
   {
     "id": "posthog",
     "name": "posthog",
+    "tags": [
+      "posthog",
+      "analytics",
+      "queues",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Analytics"
     ]
@@ -632,6 +1498,13 @@
   {
     "id": "postmark",
     "name": "postmark",
+    "tags": [
+      "postmark",
+      "email",
+      "communications",
+      "webhooks",
+      "auth"
+    ],
     "categories": [
       "Email",
       "Communications"
@@ -640,6 +1513,11 @@
   {
     "id": "prettier",
     "name": "prettier",
+    "tags": [
+      "prettier",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Developer Tools"
     ]
@@ -647,6 +1525,14 @@
   {
     "id": "prisma",
     "name": "prisma",
+    "tags": [
+      "prisma",
+      "databases",
+      "developer-tools",
+      "sql",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Developer Tools"
@@ -655,6 +1541,12 @@
   {
     "id": "prometheus",
     "name": "prometheus",
+    "tags": [
+      "prometheus",
+      "observability",
+      "sql",
+      "serverless"
+    ],
     "categories": [
       "Observability"
     ]
@@ -662,6 +1554,12 @@
   {
     "id": "pulumi",
     "name": "pulumi",
+    "tags": [
+      "pulumi",
+      "developer-tools",
+      "infrastructure",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
@@ -670,6 +1568,17 @@
   {
     "id": "qdrant",
     "name": "qdrant",
+    "tags": [
+      "qdrant",
+      "ai",
+      "databases",
+      "search",
+      "embeddings",
+      "vector",
+      "rag",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Databases",
@@ -679,6 +1588,15 @@
   {
     "id": "rabbitmq",
     "name": "rabbitmq",
+    "tags": [
+      "rabbitmq",
+      "messaging",
+      "enterprise",
+      "email",
+      "queues",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Messaging",
       "Enterprise"
@@ -687,14 +1605,44 @@
   {
     "id": "railway",
     "name": "railway",
+    "tags": [
+      "railway",
+      "cloud",
+      "devops",
+      "graphql",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "Cloud",
       "DevOps"
     ]
   },
   {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "tags": [
+      "razorpay",
+      "payments",
+      "upi",
+      "orders",
+      "webhooks",
+      "hmac",
+      "checkout"
+    ],
+    "categories": [
+      "Payments"
+    ]
+  },
+  {
     "id": "react",
     "name": "react",
+    "tags": [
+      "react",
+      "frontend-frameworks",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Frontend Frameworks"
     ]
@@ -702,6 +1650,13 @@
   {
     "id": "redis",
     "name": "redis",
+    "tags": [
+      "redis",
+      "databases",
+      "queues",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Databases"
     ]
@@ -709,6 +1664,16 @@
   {
     "id": "redis-streams",
     "name": "redis-streams",
+    "tags": [
+      "redis-streams",
+      "redis",
+      "streams",
+      "messaging",
+      "databases",
+      "sql",
+      "streaming",
+      "queues"
+    ],
     "categories": [
       "Messaging",
       "Databases"
@@ -717,6 +1682,14 @@
   {
     "id": "render",
     "name": "render",
+    "tags": [
+      "render",
+      "cloud",
+      "devops",
+      "sql",
+      "queues",
+      "observability"
+    ],
     "categories": [
       "Cloud",
       "DevOps"
@@ -725,6 +1698,15 @@
   {
     "id": "replicate",
     "name": "replicate",
+    "tags": [
+      "replicate",
+      "ai",
+      "media",
+      "machine-learning",
+      "webhooks",
+      "streaming",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Media",
@@ -734,6 +1716,14 @@
   {
     "id": "resend",
     "name": "resend",
+    "tags": [
+      "resend",
+      "messaging",
+      "webhooks",
+      "email",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Messaging"
     ]
@@ -741,6 +1731,15 @@
   {
     "id": "revenuecat",
     "name": "revenuecat",
+    "tags": [
+      "revenuecat",
+      "payments",
+      "finance",
+      "webhooks",
+      "sql",
+      "queues",
+      "auth"
+    ],
     "categories": [
       "Payments",
       "Finance"
@@ -749,6 +1748,14 @@
   {
     "id": "sendgrid",
     "name": "sendgrid",
+    "tags": [
+      "sendgrid",
+      "messaging",
+      "email",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging"
     ]
@@ -756,6 +1763,13 @@
   {
     "id": "sentry",
     "name": "sentry",
+    "tags": [
+      "sentry",
+      "monitoring",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Monitoring"
     ]
@@ -763,6 +1777,16 @@
   {
     "id": "shopify",
     "name": "shopify",
+    "tags": [
+      "shopify",
+      "commerce",
+      "webhooks",
+      "oauth2",
+      "graphql",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Commerce"
     ]
@@ -770,6 +1794,16 @@
   {
     "id": "slack",
     "name": "slack",
+    "tags": [
+      "slack",
+      "messaging",
+      "productivity",
+      "webhooks",
+      "oauth2",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging",
       "Productivity"
@@ -778,6 +1812,13 @@
   {
     "id": "sqlite",
     "name": "sqlite",
+    "tags": [
+      "sqlite",
+      "databases",
+      "sql",
+      "observability",
+      "serverless"
+    ],
     "categories": [
       "Databases"
     ]
@@ -785,6 +1826,15 @@
   {
     "id": "stripe",
     "name": "stripe",
+    "tags": [
+      "stripe",
+      "payments",
+      "commerce",
+      "webhooks",
+      "queues",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Payments",
       "Commerce"
@@ -793,6 +1843,15 @@
   {
     "id": "supabase",
     "name": "supabase",
+    "tags": [
+      "supabase",
+      "databases",
+      "authentication",
+      "sql",
+      "queues",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Databases",
       "Authentication"
@@ -801,6 +1860,16 @@
   {
     "id": "supabase-ssr",
     "name": "supabase-ssr",
+    "tags": [
+      "supabase-ssr",
+      "supabase",
+      "ssr",
+      "authentication",
+      "databases",
+      "security",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Authentication",
       "Databases",
@@ -810,6 +1879,11 @@
   {
     "id": "sveltekit",
     "name": "sveltekit",
+    "tags": [
+      "sveltekit",
+      "frontend-frameworks",
+      "observability"
+    ],
     "categories": [
       "Frontend Frameworks"
     ]
@@ -817,6 +1891,14 @@
   {
     "id": "svix",
     "name": "svix",
+    "tags": [
+      "svix",
+      "developer-tools",
+      "security",
+      "communications",
+      "webhooks",
+      "payments"
+    ],
     "categories": [
       "Developer Tools",
       "Security",
@@ -826,6 +1908,12 @@
   {
     "id": "terraform",
     "name": "terraform",
+    "tags": [
+      "terraform",
+      "developer-tools",
+      "infrastructure",
+      "observability"
+    ],
     "categories": [
       "Developer Tools",
       "Infrastructure"
@@ -834,6 +1922,12 @@
   {
     "id": "traefik",
     "name": "traefik",
+    "tags": [
+      "traefik",
+      "infrastructure",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Infrastructure",
       "Developer Tools"
@@ -842,6 +1936,19 @@
   {
     "id": "trigger-dev",
     "name": "trigger-dev",
+    "tags": [
+      "trigger-dev",
+      "trigger",
+      "dev",
+      "developer-tools",
+      "serverless",
+      "workflows",
+      "webhooks",
+      "streaming",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Developer Tools",
       "Serverless",
@@ -851,6 +1958,12 @@
   {
     "id": "trpc",
     "name": "trpc",
+    "tags": [
+      "trpc",
+      "backend-frameworks",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Backend Frameworks",
       "Developer Tools"
@@ -859,6 +1972,11 @@
   {
     "id": "turborepo",
     "name": "turborepo",
+    "tags": [
+      "turborepo",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Developer Tools"
     ]
@@ -866,6 +1984,14 @@
   {
     "id": "turso",
     "name": "turso",
+    "tags": [
+      "turso",
+      "databases",
+      "cloud",
+      "sql",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Cloud"
@@ -874,6 +2000,14 @@
   {
     "id": "twilio",
     "name": "twilio",
+    "tags": [
+      "twilio",
+      "messaging",
+      "webhooks",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Messaging"
     ]
@@ -881,6 +2015,12 @@
   {
     "id": "typesense",
     "name": "typesense",
+    "tags": [
+      "typesense",
+      "search",
+      "databases",
+      "queues"
+    ],
     "categories": [
       "Search",
       "Databases"
@@ -889,6 +2029,13 @@
   {
     "id": "unkey",
     "name": "unkey",
+    "tags": [
+      "unkey",
+      "security",
+      "developer-tools",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Security",
       "Developer Tools",
@@ -898,6 +2045,14 @@
   {
     "id": "upstash",
     "name": "upstash",
+    "tags": [
+      "upstash",
+      "databases",
+      "messaging",
+      "vector",
+      "queues",
+      "serverless"
+    ],
     "categories": [
       "Databases",
       "Messaging"
@@ -906,6 +2061,14 @@
   {
     "id": "upstash-ratelimit",
     "name": "upstash-ratelimit",
+    "tags": [
+      "upstash-ratelimit",
+      "upstash",
+      "ratelimit",
+      "security",
+      "serverless",
+      "databases"
+    ],
     "categories": [
       "Security",
       "Serverless",
@@ -915,6 +2078,16 @@
   {
     "id": "vercel",
     "name": "vercel",
+    "tags": [
+      "vercel",
+      "cloud",
+      "devops",
+      "embeddings",
+      "queues",
+      "observability",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "Cloud",
       "DevOps"
@@ -923,6 +2096,18 @@
   {
     "id": "vercel-ai-sdk",
     "name": "vercel-ai-sdk",
+    "tags": [
+      "vercel-ai-sdk",
+      "vercel",
+      "sdk",
+      "ai",
+      "developer-tools",
+      "frontend-frameworks",
+      "streaming",
+      "queues",
+      "serverless",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Developer Tools",
@@ -932,6 +2117,12 @@
   {
     "id": "vitest",
     "name": "vitest",
+    "tags": [
+      "vitest",
+      "testing",
+      "developer-tools",
+      "observability"
+    ],
     "categories": [
       "Testing",
       "Developer Tools"
@@ -940,6 +2131,14 @@
   {
     "id": "vllm",
     "name": "vllm",
+    "tags": [
+      "vllm",
+      "ai",
+      "infrastructure",
+      "embeddings",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Infrastructure"
@@ -948,6 +2147,12 @@
   {
     "id": "vue",
     "name": "vue",
+    "tags": [
+      "vue",
+      "frontend-frameworks",
+      "vector",
+      "observability"
+    ],
     "categories": [
       "Frontend Frameworks"
     ]
@@ -955,6 +2160,17 @@
   {
     "id": "weaviate",
     "name": "weaviate",
+    "tags": [
+      "weaviate",
+      "ai",
+      "databases",
+      "search",
+      "embeddings",
+      "vector",
+      "rag",
+      "graphql",
+      "auth"
+    ],
     "categories": [
       "AI",
       "Databases",
@@ -962,8 +2178,51 @@
     ]
   },
   {
+    "id": "whatsapp-cloud-api",
+    "name": "WhatsApp Cloud API",
+    "tags": [
+      "whatsapp",
+      "meta",
+      "messaging",
+      "webhooks",
+      "hmac",
+      "communications"
+    ],
+    "categories": [
+      "Communications",
+      "Messaging"
+    ]
+  },
+  {
+    "id": "workos",
+    "name": "WorkOS",
+    "tags": [
+      "workos",
+      "authkit",
+      "sso",
+      "saml",
+      "scim",
+      "auth",
+      "oauth2",
+      "webhooks"
+    ],
+    "categories": [
+      "Authentication"
+    ]
+  },
+  {
     "id": "xquik",
     "name": "xquik",
+    "tags": [
+      "xquik",
+      "developer-tools",
+      "ai",
+      "webhooks",
+      "sql",
+      "queues",
+      "observability",
+      "auth"
+    ],
     "categories": [
       "Developer Tools",
       "AI"
@@ -972,6 +2231,11 @@
   {
     "id": "zod",
     "name": "zod",
+    "tags": [
+      "zod",
+      "developer-tools",
+      "security"
+    ],
     "categories": [
       "Developer Tools",
       "Security"

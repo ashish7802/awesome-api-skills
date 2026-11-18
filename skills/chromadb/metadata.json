@@ -1,0 +1,65 @@
+{
+  "id": "chromadb",
+  "name": "ChromaDB",
+  "description": "Open-source AI-native vector database for embeddings storage, metadata filtering, and RAG semantic retrieval.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://docs.trychroma.com/docs/overview/introduction",
+  "documentationSource": "https://docs.trychroma.com/docs/overview/introduction",
+  "categories": [
+    "AI",
+    "Databases"
+  ],
+  "tags": [
+    "chromadb",
+    "chroma",
+    "vector",
+    "embeddings",
+    "rag",
+    "search",
+    "databases"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "qdrant",
+    "pinecone",
+    "langchain"
+  ],
+  "relationships": [
+    {
+      "target": "qdrant",
+      "type": "alternative_to",
+      "reason": "Open-source vector database alternative"
+    },
+    {
+      "target": "pinecone",
+      "type": "alternative_to",
+      "reason": "Managed vector search alternative"
+    },
+    {
+      "target": "langchain",
+      "type": "integrates_with",
+      "reason": "Standard RAG retriever integration"
+    }
+  ]
+}

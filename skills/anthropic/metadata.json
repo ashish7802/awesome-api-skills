@@ -1,7 +1,7 @@
 {
   "name": "anthropic",
   "version": "1.0.0",
-  "description": "Claude 3 model family for advanced reasoning and coding.",
+  "description": "Anthropic Claude API for reasoning, coding, tool use, and structured outputs.",
   "categories": [
     "AI"
   ],
@@ -26,5 +26,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-11-18",
+  "id": "anthropic",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "documentation_checked",
+  "tags": [
+    "anthropic",
+    "ai",
+    "embeddings",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
 }

@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { assertSkillId } from '../skill-id.js';
+import { assertSkillId, resolveSafeTargetDir } from '../skill-id.js';
 import path from 'path';
 import { Command } from '../interfaces.js';
 import pc from 'picocolors';
@@ -35,7 +35,7 @@ const command: Command = {
     }
 
     const targetArg = (context.options.target as string) || '.claude/skills';
-    const destDir = path.resolve(process.cwd(), targetArg, skillId);
+    const destDir = resolveSafeTargetDir(process.cwd(), targetArg, skillId);
 
     if (!fs.existsSync(destDir)) {
       fs.mkdirSync(destDir, { recursive: true });

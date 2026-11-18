@@ -17,8 +17,8 @@
     "Paddle API": "https://developer.paddle.com/api-reference"
   },
   "relatedSkills": [
-    "Stripe",
-    "Lemon Squeezy"
+    "stripe",
+    "lemon-squeezy"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "paddle",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "paddle",
+    "payments",
+    "finance",
+    "webhooks",
+    "queues",
+    "serverless"
+  ]
 }

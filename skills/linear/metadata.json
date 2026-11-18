@@ -1,0 +1,63 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "description": "Linear GraphQL API and @linear/sdk for issues, cycles, projects, rate-limit complexity headers, and HMAC-SHA256 signed webhooks.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://linear.app/developers/graphql",
+  "documentationSource": "https://linear.app/developers/graphql",
+  "categories": [
+    "DevOps",
+    "Productivity"
+  ],
+  "tags": [
+    "linear",
+    "graphql",
+    "issues",
+    "webhooks",
+    "hmac",
+    "devops",
+    "productivity"
+  ],
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "github",
+    "notion",
+    "slack"
+  ],
+  "relationships": [
+    {
+      "target": "github",
+      "type": "integrates_with",
+      "reason": "Links pull requests and commits to Linear issues"
+    },
+    {
+      "target": "notion",
+      "type": "works_well_with",
+      "reason": "Syncs product specs with issue tracking"
+    },
+    {
+      "target": "slack",
+      "type": "works_well_with",
+      "reason": "Real-time issue and cycle notifications"
+    }
+  ]
+}

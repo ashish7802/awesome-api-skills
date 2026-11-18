@@ -54,7 +54,9 @@ Use this when your agent works with **anthropic** — structured patterns beat p
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`vercel-ai-sdk`](../vercel-ai-sdk/SKILL.md) — integrates with
+- [`langchain`](../langchain/SKILL.md) — integrates with
+- [`anthropic-mcp`](../anthropic-mcp/SKILL.md) — works well with
 
 ---
 > **Last Verified:** 2026-07-02

@@ -17,8 +17,8 @@
     "RevenueCat API": "https://www.revenuecat.com/docs/api-v1"
   },
   "relatedSkills": [
-    "Stripe",
-    "Paddle"
+    "stripe",
+    "paddle"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "revenuecat",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "revenuecat",
+    "payments",
+    "finance",
+    "webhooks",
+    "sql",
+    "queues",
+    "auth"
+  ]
 }

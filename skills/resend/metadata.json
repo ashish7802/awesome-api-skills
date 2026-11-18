@@ -16,9 +16,9 @@
     "API Reference": "https://resend.com/docs/api-reference"
   },
   "relatedSkills": [
-    "React-Email",
-    "Stripe",
-    "Clerk"
+    "stripe",
+    "clerk",
+    "svix"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-11-18",
+  "id": "resend",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "documentation_checked",
+  "tags": [
+    "resend",
+    "messaging",
+    "webhooks",
+    "email",
+    "queues",
+    "auth"
+  ]
 }

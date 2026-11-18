@@ -38,5 +38,24 @@
     "Using groq-sdk or OpenAI client with baseURL: \"https://api.groq.com/openai/v1\"",
     "GROQ_API_KEY loaded securely in backend environment",
     "Model ID verified against current Groq production catalog"
+  ],
+  "id": "groq",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "groq",
+    "ai",
+    "performance",
+    "machine-learning",
+    "sql",
+    "streaming",
+    "queues",
+    "auth"
   ]
 }

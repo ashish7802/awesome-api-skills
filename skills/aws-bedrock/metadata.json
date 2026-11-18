@@ -1,0 +1,66 @@
+{
+  "id": "aws-bedrock",
+  "name": "AWS Bedrock Runtime",
+  "description": "Amazon Bedrock Converse & ConverseStream APIs for invoking foundation models (Claude, Nova, Llama) using AWS IAM SigV4 authentication.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html",
+  "documentationSource": "https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html",
+  "categories": [
+    "AI",
+    "Cloud"
+  ],
+  "tags": [
+    "aws",
+    "bedrock",
+    "converse",
+    "iam",
+    "sigv4",
+    "llm",
+    "streaming",
+    "cloud"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "aws_sigv4",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "aws-lambda",
+    "aws-s3",
+    "anthropic"
+  ],
+  "relationships": [
+    {
+      "target": "aws-lambda",
+      "type": "works_well_with",
+      "reason": "Serverless invocation via IAM execution role"
+    },
+    {
+      "target": "aws-s3",
+      "type": "works_well_with",
+      "reason": "Knowledge Bases and batch inference storage"
+    },
+    {
+      "target": "anthropic",
+      "type": "integrates_with",
+      "reason": "Hosts Anthropic Claude models inside AWS VPC"
+    }
+  ]
+}

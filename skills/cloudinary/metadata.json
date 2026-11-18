@@ -1,0 +1,65 @@
+{
+  "id": "cloudinary",
+  "name": "Cloudinary",
+  "description": "Programmable image and video upload, signed direct browser uploads, eager transformations, and CDN delivery optimization.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://cloudinary.com/documentation/node_integration",
+  "documentationSource": "https://cloudinary.com/documentation/node_integration",
+  "categories": [
+    "Storage",
+    "Media"
+  ],
+  "tags": [
+    "cloudinary",
+    "images",
+    "video",
+    "media",
+    "cdn",
+    "uploads",
+    "storage"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "cloudflare-r2",
+    "aws-s3",
+    "nextjs"
+  ],
+  "relationships": [
+    {
+      "target": "cloudflare-r2",
+      "type": "works_well_with",
+      "reason": "Origin storage paired with media transformations"
+    },
+    {
+      "target": "aws-s3",
+      "type": "alternative_to",
+      "reason": "Raw object storage without built-in media pipeline"
+    },
+    {
+      "target": "nextjs",
+      "type": "integrates_with",
+      "reason": "Optimized responsive image delivery"
+    }
+  ]
+}

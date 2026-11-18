@@ -55,5 +55,21 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "fastapi",
+  "sdkLanguages": [
+    "python"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "fastapi",
+    "backend-frameworks",
+    "oauth2",
+    "sql",
+    "observability",
+    "auth"
+  ]
 }

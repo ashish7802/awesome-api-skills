@@ -52,5 +52,22 @@
     "All user inputs bound via env.DB.prepare(sql).bind(...params)",
     "Multi-statement atomic transactions executed via env.DB.batch([...])",
     "wrangler.toml includes [[d1_databases]] binding and database_id"
+  ],
+  "id": "cloudflare-d1",
+  "sdkLanguages": [
+    "typescript",
+    "sql"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "cloudflare-d1",
+    "cloudflare",
+    "databases",
+    "cloud",
+    "serverless",
+    "sql"
   ]
 }

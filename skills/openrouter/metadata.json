@@ -1,0 +1,63 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "description": "Unified multi-provider LLM routing API supporting model fallbacks, cost tracking, and OpenAI-compatible chat completions.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://openrouter.ai/docs/quickstart",
+  "documentationSource": "https://openrouter.ai/docs/quickstart",
+  "categories": [
+    "AI"
+  ],
+  "tags": [
+    "openrouter",
+    "llm",
+    "routing",
+    "fallback",
+    "openai-compatible",
+    "ai"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "openai",
+    "langfuse",
+    "vercel-ai-sdk"
+  ],
+  "relationships": [
+    {
+      "target": "openai",
+      "type": "alternative_to",
+      "reason": "OpenAI-compatible gateway across hundreds of models"
+    },
+    {
+      "target": "langfuse",
+      "type": "works_well_with",
+      "reason": "Cost and latency tracing across routed models"
+    },
+    {
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with",
+      "reason": "Supported OpenRouter provider in AI SDK"
+    }
+  ]
+}

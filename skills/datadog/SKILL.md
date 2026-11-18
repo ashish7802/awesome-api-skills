@@ -54,7 +54,9 @@ Use this when your agent works with **datadog** — structured patterns beat pas
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`sentry`](../sentry/SKILL.md) — works well with
+- [`opentelemetry`](../opentelemetry/SKILL.md) — integrates with
+- [`grafana`](../grafana/SKILL.md) — alternative to
 
 ---
 > **Last Verified:** 2026-07-02

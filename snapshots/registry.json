@@ -29,12 +29,28 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "algolia"
+      "id": "algolia",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "algolia",
+        "search",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "anthropic",
       "version": "1.0.0",
-      "description": "Claude 3 model family for advanced reasoning and coding.",
+      "description": "Anthropic Claude API for reasoning, coding, tool use, and structured outputs.",
       "categories": [
         "AI"
       ],
@@ -59,8 +75,25 @@
         "continue"
       ],
       "compatibility": "SKILL.md v1.0",
-      "lastVerified": "2026-07-02",
-      "id": "anthropic"
+      "lastVerified": "2026-11-18",
+      "id": "anthropic",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "documentation_checked",
+      "tags": [
+        "anthropic",
+        "ai",
+        "embeddings",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "anthropic-mcp",
@@ -112,7 +145,23 @@
         "Tools registered via server.tool(name, zodSchemaShape, handler)",
         "StdioServerTransport connected via await server.connect(transport)"
       ],
-      "id": "anthropic-mcp"
+      "id": "anthropic-mcp",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "anthropic-mcp",
+        "anthropic",
+        "mcp",
+        "ai",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "argo-cd",
@@ -170,7 +219,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "argo-cd"
+      "id": "argo-cd",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "argo-cd",
+        "argo",
+        "ci-cd",
+        "infrastructure",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "auth0",
@@ -216,7 +280,91 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "auth0"
+      "id": "auth0",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "auth0",
+        "authentication",
+        "security",
+        "oauth2",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
+    },
+    {
+      "id": "aws-bedrock",
+      "name": "AWS Bedrock Runtime",
+      "description": "Amazon Bedrock Converse & ConverseStream APIs for invoking foundation models (Claude, Nova, Llama) using AWS IAM SigV4 authentication.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html",
+      "documentationSource": "https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html",
+      "categories": [
+        "AI",
+        "Cloud"
+      ],
+      "tags": [
+        "aws",
+        "bedrock",
+        "converse",
+        "iam",
+        "sigv4",
+        "llm",
+        "streaming",
+        "cloud"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "aws_sigv4",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "aws-lambda",
+        "aws-s3",
+        "anthropic"
+      ],
+      "relationships": [
+        {
+          "target": "aws-lambda",
+          "type": "works_well_with",
+          "reason": "Serverless invocation via IAM execution role"
+        },
+        {
+          "target": "aws-s3",
+          "type": "works_well_with",
+          "reason": "Knowledge Bases and batch inference storage"
+        },
+        {
+          "target": "anthropic",
+          "type": "integrates_with",
+          "reason": "Hosts Anthropic Claude models inside AWS VPC"
+        }
+      ]
     },
     {
       "name": "aws-dynamodb",
@@ -258,7 +406,88 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "aws-dynamodb"
+      "id": "aws-dynamodb",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "aws-dynamodb",
+        "aws",
+        "dynamodb",
+        "databases",
+        "cloud",
+        "queues",
+        "auth"
+      ]
+    },
+    {
+      "id": "aws-lambda",
+      "name": "AWS Lambda",
+      "description": "Production AWS Lambda TypeScript/Node.js handler patterns: cold-start client reuse, SQS partial batch failures, and bounded timeouts.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html",
+      "documentationSource": "https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html",
+      "categories": [
+        "Cloud",
+        "Serverless"
+      ],
+      "tags": [
+        "aws",
+        "lambda",
+        "serverless",
+        "sqs",
+        "batch-failures",
+        "cloud"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "aws_sigv4",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "aws-bedrock",
+        "aws-s3",
+        "aws-dynamodb"
+      ],
+      "relationships": [
+        {
+          "target": "aws-bedrock",
+          "type": "works_well_with",
+          "reason": "Invokes Bedrock models via Lambda IAM execution role"
+        },
+        {
+          "target": "aws-s3",
+          "type": "works_well_with",
+          "reason": "Processes S3 object events and stores outputs"
+        },
+        {
+          "target": "aws-dynamodb",
+          "type": "works_well_with",
+          "reason": "Low-latency serverless persistence"
+        }
+      ]
     },
     {
       "name": "aws-s3",
@@ -300,7 +529,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "aws-s3"
+      "id": "aws-s3",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "aws-s3",
+        "aws",
+        "cloud",
+        "storage",
+        "streaming",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "azure-blob-storage",
@@ -321,8 +568,8 @@
         "Azure Blob SDK": "https://learn.microsoft.com/en-us/javascript/api/@azure/storage-blob"
       },
       "relatedSkills": [
-        "AWS S3",
-        "Google Cloud Storage"
+        "aws-s3",
+        "google-cloud-storage"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -337,7 +584,26 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "azure-blob-storage"
+      "id": "azure-blob-storage",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "azure-blob-storage",
+        "azure",
+        "blob",
+        "storage",
+        "cloud",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "azure-openai",
@@ -358,8 +624,8 @@
         "Azure OpenAI Docs": "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       },
       "relatedSkills": [
-        "OpenAI",
-        "Anthropic"
+        "openai",
+        "anthropic"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -374,7 +640,27 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "azure-openai"
+      "id": "azure-openai",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "azure-openai",
+        "azure",
+        "openai",
+        "ai",
+        "enterprise",
+        "embeddings",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "better-auth",
@@ -394,8 +680,8 @@
         "Better Auth Docs": "https://www.better-auth.com/docs"
       },
       "relatedSkills": [
-        "Clerk",
-        "Neon"
+        "clerk",
+        "neon"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -410,7 +696,27 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "better-auth"
+      "id": "better-auth",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "better-auth",
+        "better",
+        "auth",
+        "authentication",
+        "oauth2",
+        "email",
+        "queues",
+        "observability",
+        "serverless"
+      ]
     },
     {
       "name": "better-sqlite3",
@@ -461,7 +767,22 @@
         "Prepared statements cached or reused via db.prepare()",
         "Batch writes wrapped inside synchronous db.transaction((items) => { ... })"
       ],
-      "id": "better-sqlite3"
+      "id": "better-sqlite3",
+      "sdkLanguages": [
+        "typescript",
+        "sql"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "better-sqlite3",
+        "better",
+        "sqlite3",
+        "databases",
+        "sql"
+      ]
     },
     {
       "name": "biome",
@@ -518,7 +839,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "biome"
+      "id": "biome",
+      "sdkLanguages": [
+        "json"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "biome",
+        "developer-tools",
+        "vector",
+        "observability"
+      ]
     },
     {
       "name": "braintree",
@@ -561,7 +895,23 @@
         "Frontend collects payment and returns paymentMethodNonce",
         "Server calls gateway.transaction.sale() with submitForSettlement: true"
       ],
-      "id": "braintree"
+      "id": "braintree",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "java"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "braintree",
+        "payments",
+        "commerce",
+        "webhooks",
+        "auth"
+      ]
     },
     {
       "name": "bullmq",
@@ -620,7 +970,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "bullmq"
+      "id": "bullmq",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "bullmq",
+        "messaging",
+        "developer-tools",
+        "email",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "caddy",
@@ -675,7 +1041,85 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "caddy"
+      "id": "caddy",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "caddy",
+        "infrastructure",
+        "security",
+        "observability"
+      ]
+    },
+    {
+      "id": "chromadb",
+      "name": "ChromaDB",
+      "description": "Open-source AI-native vector database for embeddings storage, metadata filtering, and RAG semantic retrieval.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://docs.trychroma.com/docs/overview/introduction",
+      "documentationSource": "https://docs.trychroma.com/docs/overview/introduction",
+      "categories": [
+        "AI",
+        "Databases"
+      ],
+      "tags": [
+        "chromadb",
+        "chroma",
+        "vector",
+        "embeddings",
+        "rag",
+        "search",
+        "databases"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "qdrant",
+        "pinecone",
+        "langchain"
+      ],
+      "relationships": [
+        {
+          "target": "qdrant",
+          "type": "alternative_to",
+          "reason": "Open-source vector database alternative"
+        },
+        {
+          "target": "pinecone",
+          "type": "alternative_to",
+          "reason": "Managed vector search alternative"
+        },
+        {
+          "target": "langchain",
+          "type": "integrates_with",
+          "reason": "Standard RAG retriever integration"
+        }
+      ]
     },
     {
       "name": "clerk",
@@ -696,9 +1140,9 @@
         "Backend API": "https://clerk.com/docs/reference/backend-api"
       },
       "relatedSkills": [
-        "Neon",
-        "Supabase",
-        "Resend"
+        "neon",
+        "supabase",
+        "resend"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -713,7 +1157,26 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "clerk"
+      "id": "clerk",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "clerk",
+        "authentication",
+        "security",
+        "webhooks",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "cloudflare",
@@ -745,7 +1208,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "cloudflare"
+      "id": "cloudflare",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "cloudflare",
+        "cloud",
+        "security",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "cloudflare-d1",
@@ -802,7 +1282,88 @@
         "Multi-statement atomic transactions executed via env.DB.batch([...])",
         "wrangler.toml includes [[d1_databases]] binding and database_id"
       ],
-      "id": "cloudflare-d1"
+      "id": "cloudflare-d1",
+      "sdkLanguages": [
+        "typescript",
+        "sql"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "cloudflare-d1",
+        "cloudflare",
+        "databases",
+        "cloud",
+        "serverless",
+        "sql"
+      ]
+    },
+    {
+      "id": "cloudflare-r2",
+      "name": "Cloudflare R2",
+      "description": "Zero-egress-fee S3-compatible object storage with presigned browser uploads, CORS configuration, and Workers integration.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://developers.cloudflare.com/r2/api/s3/api/",
+      "documentationSource": "https://developers.cloudflare.com/r2/api/s3/api/",
+      "categories": [
+        "Storage",
+        "Cloud"
+      ],
+      "tags": [
+        "cloudflare-r2",
+        "r2",
+        "s3",
+        "storage",
+        "presigned-urls",
+        "cloudflare",
+        "cloud"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "aws_sigv4",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "aws-s3",
+        "cloudflare-workers",
+        "cloudinary"
+      ],
+      "relationships": [
+        {
+          "target": "aws-s3",
+          "type": "alternative_to",
+          "reason": "S3-compatible object storage with zero egress fees"
+        },
+        {
+          "target": "cloudflare-workers",
+          "type": "integrates_with",
+          "reason": "Direct R2 bucket binding inside Workers"
+        },
+        {
+          "target": "cloudinary",
+          "type": "works_well_with",
+          "reason": "Origin media storage for image/video pipelines"
+        }
+      ]
     },
     {
       "name": "cloudflare-workers",
@@ -856,7 +1417,90 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "cloudflare-workers"
+      "id": "cloudflare-workers",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "cloudflare-workers",
+        "cloudflare",
+        "workers",
+        "cloud",
+        "developer-tools",
+        "email",
+        "queues",
+        "observability",
+        "serverless"
+      ]
+    },
+    {
+      "id": "cloudinary",
+      "name": "Cloudinary",
+      "description": "Programmable image and video upload, signed direct browser uploads, eager transformations, and CDN delivery optimization.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://cloudinary.com/documentation/node_integration",
+      "documentationSource": "https://cloudinary.com/documentation/node_integration",
+      "categories": [
+        "Storage",
+        "Media"
+      ],
+      "tags": [
+        "cloudinary",
+        "images",
+        "video",
+        "media",
+        "cdn",
+        "uploads",
+        "storage"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "cloudflare-r2",
+        "aws-s3",
+        "nextjs"
+      ],
+      "relationships": [
+        {
+          "target": "cloudflare-r2",
+          "type": "works_well_with",
+          "reason": "Origin storage paired with media transformations"
+        },
+        {
+          "target": "aws-s3",
+          "type": "alternative_to",
+          "reason": "Raw object storage without built-in media pipeline"
+        },
+        {
+          "target": "nextjs",
+          "type": "integrates_with",
+          "reason": "Optimized responsive image delivery"
+        }
+      ]
     },
     {
       "name": "cohere",
@@ -899,7 +1543,27 @@
         "Rerank endpoint utilized for reordering top-k semantic search results",
         "COHERE_API_KEY stored securely on the backend"
       ],
-      "id": "cohere"
+      "id": "cohere",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "cohere",
+        "ai",
+        "search",
+        "machine-learning",
+        "embeddings",
+        "vector",
+        "rag",
+        "sql",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "convex",
@@ -920,8 +1584,8 @@
         "Convex Docs": "https://docs.convex.dev/home"
       },
       "relatedSkills": [
-        "Clerk",
-        "Vercel"
+        "clerk",
+        "vercel"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -936,7 +1600,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "convex"
+      "id": "convex",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "convex",
+        "databases",
+        "cloud",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "datadog",
@@ -968,7 +1648,90 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "datadog"
+      "id": "datadog",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "datadog",
+        "monitoring",
+        "devops",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "description": "Low-latency Speech-to-Text (Nova-3) pre-recorded transcription and live streaming WebSocket audio API via @deepgram/sdk.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://developers.deepgram.com/docs/getting-started-with-pre-recorded-audio",
+      "documentationSource": "https://developers.deepgram.com/docs/getting-started-with-pre-recorded-audio",
+      "categories": [
+        "AI",
+        "Audio"
+      ],
+      "tags": [
+        "deepgram",
+        "speech-to-text",
+        "asr",
+        "transcription",
+        "nova-3",
+        "websocket",
+        "audio",
+        "ai"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "elevenlabs",
+        "openai-responses",
+        "twilio"
+      ],
+      "relationships": [
+        {
+          "target": "elevenlabs",
+          "type": "works_well_with",
+          "reason": "Pairs STT (Deepgram) with TTS (ElevenLabs) for voice agents"
+        },
+        {
+          "target": "openai-responses",
+          "type": "works_well_with",
+          "reason": "Streams transcripts into LLM reasoning"
+        },
+        {
+          "target": "twilio",
+          "type": "integrates_with",
+          "reason": "Live Media Streams telephony transcription"
+        }
+      ]
     },
     {
       "name": "deepseek",
@@ -1010,7 +1773,23 @@
         "DEEPSEEK_API_KEY loaded securely in server environment variables",
         "Streaming handler separates delta.reasoning_content from delta.content on deepseek-reasoner"
       ],
-      "id": "deepseek"
+      "id": "deepseek",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "deepseek",
+        "ai",
+        "machine-learning",
+        "sql",
+        "streaming",
+        "auth"
+      ]
     },
     {
       "name": "deno-deploy",
@@ -1064,7 +1843,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "deno-deploy"
+      "id": "deno-deploy",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "deno-deploy",
+        "deno",
+        "deploy",
+        "cloud",
+        "developer-tools",
+        "observability",
+        "serverless"
+      ]
     },
     {
       "name": "digitalocean",
@@ -1084,8 +1879,8 @@
         "DigitalOcean API": "https://docs.digitalocean.com/reference/api/"
       },
       "relatedSkills": [
-        "AWS S3",
-        "Render"
+        "aws-s3",
+        "render"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -1100,7 +1895,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "digitalocean"
+      "id": "digitalocean",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "digitalocean",
+        "cloud",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "discord",
@@ -1141,7 +1952,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "discord"
+      "id": "discord",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "discord",
+        "messaging",
+        "webhooks",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "docker",
@@ -1197,7 +2024,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "docker"
+      "id": "docker",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "docker",
+        "developer-tools",
+        "infrastructure",
+        "observability"
+      ]
     },
     {
       "name": "drizzle",
@@ -1268,7 +2108,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "drizzle"
+      "id": "drizzle",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "drizzle",
+        "databases",
+        "developer-tools",
+        "sql",
+        "serverless"
+      ]
     },
     {
       "name": "elevenlabs",
@@ -1311,7 +2165,24 @@
         "ELEVENLABS_API_KEY stored securely in backend server environment",
         "Voice IDs loaded dynamically via client.voices.getAll()"
       ],
-      "id": "elevenlabs"
+      "id": "elevenlabs",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "elevenlabs",
+        "ai",
+        "audio",
+        "media",
+        "streaming",
+        "payments",
+        "auth"
+      ]
     },
     {
       "name": "eslint",
@@ -1367,7 +2238,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "eslint"
+      "id": "eslint",
+      "sdkLanguages": [
+        "javascript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "eslint",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "express",
@@ -1430,7 +2313,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "express"
+      "id": "express",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "express",
+        "backend-frameworks",
+        "observability"
+      ]
     },
     {
       "name": "fastapi",
@@ -1490,7 +2385,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "fastapi"
+      "id": "fastapi",
+      "sdkLanguages": [
+        "python"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "fastapi",
+        "backend-frameworks",
+        "oauth2",
+        "sql",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "firebase",
@@ -1522,7 +2432,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "firebase"
+      "id": "firebase",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "firebase",
+        "cloud",
+        "databases",
+        "queues",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "fly",
@@ -1543,8 +2469,8 @@
         "Machines API Docs": "https://fly.io/docs/machines/api/"
       },
       "relatedSkills": [
-        "Turso",
-        "Render"
+        "turso",
+        "render"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -1559,7 +2485,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "fly"
+      "id": "fly",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "fly",
+        "cloud",
+        "devops",
+        "sql",
+        "queues",
+        "observability"
+      ]
     },
     {
       "name": "gemini",
@@ -1599,8 +2542,23 @@
         "continue"
       ],
       "compatibility": "SKILL.md v1.0",
-      "lastVerified": "2026-07-02",
-      "id": "gemini"
+      "lastVerified": "2026-11-18",
+      "id": "gemini",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "documentation_checked",
+      "tags": [
+        "gemini",
+        "ai",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "git",
@@ -1649,7 +2607,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "git"
+      "id": "git",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "git",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "github",
@@ -1681,7 +2651,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "github"
+      "id": "github",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "github",
+        "devops",
+        "developer-tools",
+        "graphql",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "github-actions",
@@ -1735,7 +2723,88 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "github-actions"
+      "id": "github-actions",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "github-actions",
+        "github",
+        "actions",
+        "ci-cd",
+        "developer-tools",
+        "queues",
+        "observability"
+      ]
+    },
+    {
+      "id": "google-cloud-run",
+      "name": "Google Cloud Run",
+      "description": "Serverless container runtime on GCP covering OIDC service-to-service authentication, PORT binding, and SIGTERM graceful shutdown.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://cloud.google.com/run/docs/authenticating/service-to-service",
+      "documentationSource": "https://cloud.google.com/run/docs/authenticating/service-to-service",
+      "categories": [
+        "Cloud",
+        "Serverless"
+      ],
+      "tags": [
+        "google-cloud-run",
+        "gcp",
+        "cloud-run",
+        "oidc",
+        "containers",
+        "serverless",
+        "cloud"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "oauth2",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "docker",
+        "google-cloud-storage",
+        "google-maps-platform"
+      ],
+      "relationships": [
+        {
+          "target": "docker",
+          "type": "depends_on",
+          "reason": "Deploys OCI container images"
+        },
+        {
+          "target": "google-cloud-storage",
+          "type": "works_well_with",
+          "reason": "Authenticated object storage via service account"
+        },
+        {
+          "target": "google-maps-platform",
+          "type": "works_well_with",
+          "reason": "Hosts backend API proxies on GCP"
+        }
+      ]
     },
     {
       "name": "google-cloud-storage",
@@ -1756,8 +2825,8 @@
         "GCS Node.js SDK": "https://googleapis.dev/nodejs/storage/latest/"
       },
       "relatedSkills": [
-        "AWS S3",
-        "Firebase"
+        "aws-s3",
+        "firebase"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -1772,7 +2841,89 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "google-cloud-storage"
+      "id": "google-cloud-storage",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "google-cloud-storage",
+        "google",
+        "cloud",
+        "storage",
+        "streaming",
+        "queues",
+        "observability"
+      ]
+    },
+    {
+      "id": "google-maps-platform",
+      "name": "Google Maps Platform",
+      "description": "Google Maps Places API (New) v1 and Routes API v1 with mandatory X-Goog-FieldMask billing control and key restrictions.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://developers.google.com/maps/documentation/places/web-service/overview",
+      "documentationSource": "https://developers.google.com/maps/documentation/places/web-service/overview",
+      "categories": [
+        "Maps",
+        "Geospatial"
+      ],
+      "tags": [
+        "google-maps",
+        "places-api",
+        "routes-api",
+        "geospatial",
+        "maps",
+        "fieldmask"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "mapbox",
+        "google-cloud-run",
+        "nextjs"
+      ],
+      "relationships": [
+        {
+          "target": "mapbox",
+          "type": "alternative_to",
+          "reason": "Mapping and routing API alternative"
+        },
+        {
+          "target": "google-cloud-run",
+          "type": "works_well_with",
+          "reason": "Server-side proxy protecting backend Maps API keys"
+        },
+        {
+          "target": "nextjs",
+          "type": "integrates_with",
+          "reason": "Frontend map rendering and autocomplete"
+        }
+      ]
     },
     {
       "name": "grafana",
@@ -1830,7 +2981,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "grafana"
+      "id": "grafana",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "basic",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "grafana",
+        "observability",
+        "sql",
+        "auth"
+      ]
     },
     {
       "name": "groq",
@@ -1873,7 +3037,25 @@
         "GROQ_API_KEY loaded securely in backend environment",
         "Model ID verified against current Groq production catalog"
       ],
-      "id": "groq"
+      "id": "groq",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "groq",
+        "ai",
+        "performance",
+        "machine-learning",
+        "sql",
+        "streaming",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "helm",
@@ -1926,7 +3108,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "helm"
+      "id": "helm",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "helm",
+        "developer-tools",
+        "infrastructure",
+        "observability"
+      ]
     },
     {
       "name": "hono",
@@ -1982,7 +3177,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "hono"
+      "id": "hono",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "basic",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "hono",
+        "backend-frameworks",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "inngest",
@@ -2025,7 +3234,23 @@
         "All side-effects and external API calls wrapped in step.run()",
         "INNGEST_SIGNING_KEY and INNGEST_EVENT_KEY set in production"
       ],
-      "id": "inngest"
+      "id": "inngest",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "inngest",
+        "developer-tools",
+        "serverless",
+        "workflows",
+        "email",
+        "queues"
+      ]
     },
     {
       "name": "jaeger",
@@ -2079,7 +3304,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "jaeger"
+      "id": "jaeger",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "jaeger",
+        "observability",
+        "oauth2",
+        "auth"
+      ]
     },
     {
       "name": "jwt",
@@ -2133,7 +3371,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "jwt"
+      "id": "jwt",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "jwt",
+        "authentication",
+        "security",
+        "oauth2",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "kafka",
@@ -2189,7 +3442,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "kafka"
+      "id": "kafka",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "kafka",
+        "messaging",
+        "enterprise",
+        "streaming",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "kubernetes",
@@ -2253,7 +3522,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "kubernetes"
+      "id": "kubernetes",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "kubernetes",
+        "developer-tools",
+        "infrastructure",
+        "sql",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "langchain",
@@ -2312,7 +3596,90 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "langchain"
+      "id": "langchain",
+      "sdkLanguages": [
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "langchain",
+        "ai",
+        "developer-tools",
+        "embeddings",
+        "vector",
+        "rag",
+        "sql",
+        "streaming",
+        "observability"
+      ]
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "description": "Open-source LLM engineering platform for OpenTelemetry tracing, prompt management, token cost analytics, and evaluation scoring.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://langfuse.com/docs/observability/sdk/overview",
+      "documentationSource": "https://langfuse.com/docs/observability/sdk/overview",
+      "categories": [
+        "AI",
+        "Observability"
+      ],
+      "tags": [
+        "langfuse",
+        "observability",
+        "tracing",
+        "opentelemetry",
+        "evals",
+        "llm",
+        "ai"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "basic",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "opentelemetry",
+        "openai-responses",
+        "vercel-ai-sdk"
+      ],
+      "relationships": [
+        {
+          "target": "opentelemetry",
+          "type": "depends_on",
+          "reason": "Built on OpenTelemetry span export pipelines"
+        },
+        {
+          "target": "openai-responses",
+          "type": "works_well_with",
+          "reason": "Traces model generations, tool calls, and token usage"
+        },
+        {
+          "target": "vercel-ai-sdk",
+          "type": "integrates_with",
+          "reason": "Captures experimental_telemetry spans natively"
+        }
+      ]
     },
     {
       "name": "langgraph",
@@ -2369,7 +3736,25 @@
         "Conditional edges explicitly map terminal conditions to END",
         "Checkpointer (MemorySaver or PostgresSaver) configured with thread_id for multi-turn memory"
       ],
-      "id": "langgraph"
+      "id": "langgraph",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "langgraph",
+        "ai",
+        "workflows",
+        "developer-tools",
+        "sql",
+        "streaming",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "lemon-squeezy",
@@ -2390,8 +3775,8 @@
         "Lemon Squeezy API": "https://docs.lemonsqueezy.com/api"
       },
       "relatedSkills": [
-        "Paddle",
-        "Stripe"
+        "paddle",
+        "stripe"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -2406,7 +3791,89 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "lemon-squeezy"
+      "id": "lemon-squeezy",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "lemon-squeezy",
+        "lemon",
+        "squeezy",
+        "payments",
+        "finance",
+        "webhooks",
+        "queues",
+        "auth"
+      ]
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "description": "Linear GraphQL API and @linear/sdk for issues, cycles, projects, rate-limit complexity headers, and HMAC-SHA256 signed webhooks.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://linear.app/developers/graphql",
+      "documentationSource": "https://linear.app/developers/graphql",
+      "categories": [
+        "DevOps",
+        "Productivity"
+      ],
+      "tags": [
+        "linear",
+        "graphql",
+        "issues",
+        "webhooks",
+        "hmac",
+        "devops",
+        "productivity"
+      ],
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "github",
+        "notion",
+        "slack"
+      ],
+      "relationships": [
+        {
+          "target": "github",
+          "type": "integrates_with",
+          "reason": "Links pull requests and commits to Linear issues"
+        },
+        {
+          "target": "notion",
+          "type": "works_well_with",
+          "reason": "Syncs product specs with issue tracking"
+        },
+        {
+          "target": "slack",
+          "type": "works_well_with",
+          "reason": "Real-time issue and cycle notifications"
+        }
+      ]
     },
     {
       "name": "linux",
@@ -2462,7 +3929,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "linux"
+      "id": "linux",
+      "sdkLanguages": [
+        "bash"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "linux",
+        "infrastructure",
+        "enterprise",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "llamaindex",
@@ -2520,7 +4001,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "llamaindex"
+      "id": "llamaindex",
+      "sdkLanguages": [
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "llamaindex",
+        "ai",
+        "developer-tools",
+        "embeddings",
+        "vector",
+        "rag",
+        "sql",
+        "observability"
+      ]
     },
     {
       "name": "loki",
@@ -2573,7 +4071,18 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "loki"
+      "id": "loki",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "loki",
+        "observability"
+      ]
     },
     {
       "name": "mapbox",
@@ -2615,7 +4124,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "mapbox"
+      "id": "mapbox",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "mapbox",
+        "maps",
+        "developer-tools",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "meilisearch",
@@ -2636,8 +4161,8 @@
         "Meilisearch JS": "https://github.com/meilisearch/meilisearch-js"
       },
       "relatedSkills": [
-        "Typesense",
-        "Algolia"
+        "typesense",
+        "algolia"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -2652,7 +4177,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "meilisearch"
+      "id": "meilisearch",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "meilisearch",
+        "search",
+        "databases",
+        "queues"
+      ]
     },
     {
       "name": "mistral",
@@ -2694,7 +4234,22 @@
         "Using mistral-large-latest or codestral-latest models",
         "Tool calls properly formatted with function schemas"
       ],
-      "id": "mistral"
+      "id": "mistral",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "mistral",
+        "ai",
+        "developer-tools",
+        "embeddings",
+        "auth"
+      ]
     },
     {
       "name": "mixpanel",
@@ -2714,7 +4269,7 @@
         "Mixpanel Node SDK": "https://developer.mixpanel.com/docs/nodejs"
       },
       "relatedSkills": [
-        "PostHog"
+        "posthog"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -2729,7 +4284,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "mixpanel"
+      "id": "mixpanel",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "mixpanel",
+        "analytics",
+        "payments",
+        "queues",
+        "observability"
+      ]
     },
     {
       "name": "mongodb-atlas",
@@ -2767,7 +4338,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "mongodb-atlas"
+      "id": "mongodb-atlas",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "mongodb-atlas",
+        "mongodb",
+        "atlas",
+        "databases",
+        "cloud",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "mysql",
@@ -2826,7 +4414,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "mysql"
+      "id": "mysql",
+      "sdkLanguages": [
+        "sql"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "mysql",
+        "databases",
+        "sql"
+      ]
     },
     {
       "name": "nats",
@@ -2847,8 +4447,8 @@
         "NATS Documentation": "https://docs.nats.io/"
       },
       "relatedSkills": [
-        "Kafka",
-        "Redis"
+        "kafka",
+        "redis"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -2863,7 +4463,26 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "nats"
+      "id": "nats",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "nats",
+        "messaging",
+        "devops",
+        "streaming",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "neon",
@@ -2884,8 +4503,8 @@
         "Neon API Docs": "https://neon.tech/docs/manage/api-reference"
       },
       "relatedSkills": [
-        "Vercel",
-        "Supabase"
+        "vercel",
+        "supabase"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -2900,7 +4519,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "neon"
+      "id": "neon",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "neon",
+        "databases",
+        "cloud",
+        "sql",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "nestjs",
@@ -2959,7 +4595,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "nestjs"
+      "id": "nestjs",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "nestjs",
+        "backend-frameworks",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "nextjs",
@@ -3030,7 +4679,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "nextjs"
+      "id": "nextjs",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "nextjs",
+        "frontend-frameworks",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "nginx",
@@ -3085,7 +4750,84 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "nginx"
+      "id": "nginx",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "nginx",
+        "developer-tools",
+        "infrastructure",
+        "observability"
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "description": "Official Notion REST API via @notionhq/client for querying databases, managing pages/blocks, cursor pagination, and rate-limit handling.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://developers.notion.com/reference/intro",
+      "documentationSource": "https://developers.notion.com/reference/intro",
+      "categories": [
+        "CMS",
+        "Productivity"
+      ],
+      "tags": [
+        "notion",
+        "cms",
+        "knowledge-base",
+        "databases",
+        "pagination",
+        "productivity"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "linear",
+        "slack",
+        "github"
+      ],
+      "relationships": [
+        {
+          "target": "linear",
+          "type": "works_well_with",
+          "reason": "Syncs engineering specs and issue tracking"
+        },
+        {
+          "target": "slack",
+          "type": "works_well_with",
+          "reason": "Workspace notifications on page updates"
+        },
+        {
+          "target": "github",
+          "type": "works_well_with",
+          "reason": "Links product documentation to pull requests and releases"
+        }
+      ]
     },
     {
       "name": "novu",
@@ -3127,7 +4869,23 @@
         "Subscribers identified with consistent subscriberId",
         "Trigger workflow slugs verified against Novu console"
       ],
-      "id": "novu"
+      "id": "novu",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "novu",
+        "communications",
+        "developer-tools",
+        "email",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "nuxt",
@@ -3187,7 +4945,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "nuxt"
+      "id": "nuxt",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "nuxt",
+        "frontend-frameworks",
+        "observability"
+      ]
     },
     {
       "name": "oauth2",
@@ -3249,7 +5019,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "oauth2"
+      "id": "oauth2",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "oauth2",
+        "authentication",
+        "security",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "okta",
@@ -3291,7 +5075,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "okta"
+      "id": "okta",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "okta",
+        "authentication",
+        "enterprise",
+        "oauth2",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "ollama",
@@ -3350,7 +5151,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "ollama"
+      "id": "ollama",
+      "sdkLanguages": [
+        "yaml",
+        "bash"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "ollama",
+        "ai",
+        "developer-tools",
+        "embeddings",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "openai",
@@ -3381,8 +5198,92 @@
         "continue"
       ],
       "compatibility": "SKILL.md v1.0",
-      "lastVerified": "2026-07-02",
-      "id": "openai"
+      "lastVerified": "2026-11-18",
+      "id": "openai",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "documentation_checked",
+      "tags": [
+        "openai",
+        "ai",
+        "developer-tools",
+        "embeddings",
+        "streaming",
+        "payments",
+        "queues",
+        "observability",
+        "auth"
+      ]
+    },
+    {
+      "id": "openai-responses",
+      "name": "OpenAI Responses API",
+      "description": "Unified OpenAI Responses API (/v1/responses) for stateful reasoning, Structured Outputs, built-in tools, and remote MCP integrations.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://platform.openai.com/docs/api-reference/responses",
+      "documentationSource": "https://platform.openai.com/docs/api-reference/responses",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "openai",
+        "responses-api",
+        "llm",
+        "structured-outputs",
+        "tools",
+        "mcp",
+        "streaming",
+        "ai"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "openai",
+        "vercel-ai-sdk",
+        "langfuse"
+      ],
+      "relationships": [
+        {
+          "target": "openai",
+          "type": "integrates_with",
+          "reason": "Next-generation successor to Chat Completions and Assistants"
+        },
+        {
+          "target": "vercel-ai-sdk",
+          "type": "integrates_with",
+          "reason": "First-class Responses provider adapter"
+        },
+        {
+          "target": "langfuse",
+          "type": "works_well_with",
+          "reason": "LLM tracing and token cost observability"
+        }
+      ]
     },
     {
       "name": "openid-connect",
@@ -3440,7 +5341,89 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "openid-connect"
+      "id": "openid-connect",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "openid-connect",
+        "openid",
+        "connect",
+        "authentication",
+        "security",
+        "oauth2",
+        "email",
+        "queues",
+        "observability",
+        "auth"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "description": "Unified multi-provider LLM routing API supporting model fallbacks, cost tracking, and OpenAI-compatible chat completions.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://openrouter.ai/docs/quickstart",
+      "documentationSource": "https://openrouter.ai/docs/quickstart",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "openrouter",
+        "llm",
+        "routing",
+        "fallback",
+        "openai-compatible",
+        "ai"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "openai",
+        "langfuse",
+        "vercel-ai-sdk"
+      ],
+      "relationships": [
+        {
+          "target": "openai",
+          "type": "alternative_to",
+          "reason": "OpenAI-compatible gateway across hundreds of models"
+        },
+        {
+          "target": "langfuse",
+          "type": "works_well_with",
+          "reason": "Cost and latency tracing across routed models"
+        },
+        {
+          "target": "vercel-ai-sdk",
+          "type": "integrates_with",
+          "reason": "Supported OpenRouter provider in AI SDK"
+        }
+      ]
     },
     {
       "name": "opentelemetry",
@@ -3495,7 +5478,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "opentelemetry"
+      "id": "opentelemetry",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "opentelemetry",
+        "observability",
+        "sql",
+        "auth"
+      ]
     },
     {
       "name": "paddle",
@@ -3516,8 +5512,8 @@
         "Paddle API": "https://developer.paddle.com/api-reference"
       },
       "relatedSkills": [
-        "Stripe",
-        "Lemon Squeezy"
+        "stripe",
+        "lemon-squeezy"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -3532,7 +5528,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "paddle"
+      "id": "paddle",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "paddle",
+        "payments",
+        "finance",
+        "webhooks",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "pinecone",
@@ -3553,9 +5566,9 @@
         "API Reference": "https://docs.pinecone.io/reference/api/introduction"
       },
       "relatedSkills": [
-        "OpenAI",
-        "Anthropic",
-        "Upstash"
+        "openai",
+        "anthropic",
+        "upstash"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -3570,7 +5583,26 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "pinecone"
+      "id": "pinecone",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "pinecone",
+        "databases",
+        "ai",
+        "embeddings",
+        "vector",
+        "rag",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "plaid",
@@ -3608,7 +5640,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "plaid"
+      "id": "plaid",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "plaid",
+        "payments",
+        "finance",
+        "webhooks",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "planetscale",
@@ -3629,9 +5677,9 @@
         "PlanetScale Serverless JS": "https://github.com/planetscale/database-js"
       },
       "relatedSkills": [
-        "Vercel",
-        "Cloudflare",
-        "Clerk"
+        "vercel",
+        "cloudflare",
+        "clerk"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -3646,7 +5694,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "planetscale"
+      "id": "planetscale",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "planetscale",
+        "databases",
+        "cloud",
+        "sql",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "playwright",
@@ -3700,7 +5765,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "playwright"
+      "id": "playwright",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "playwright",
+        "developer-tools",
+        "testing",
+        "observability"
+      ]
     },
     {
       "name": "polar",
@@ -3756,7 +5834,21 @@
         "Webhooks verified with validateEvent(rawBody, headers, process.env.POLAR_WEBHOOK_SECRET)",
         "Sandbox testing explicitly sets server: 'sandbox'"
       ],
-      "id": "polar"
+      "id": "polar",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "polar",
+        "payments",
+        "commerce",
+        "webhooks"
+      ]
     },
     {
       "name": "postgresql",
@@ -3819,7 +5911,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "postgresql"
+      "id": "postgresql",
+      "sdkLanguages": [
+        "sql"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "postgresql",
+        "databases",
+        "vector",
+        "sql",
+        "serverless"
+      ]
     },
     {
       "name": "posthog",
@@ -3839,7 +5945,7 @@
         "PostHog Node SDK": "https://posthog.com/docs/libraries/node"
       },
       "relatedSkills": [
-        "Mixpanel"
+        "mixpanel"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -3854,7 +5960,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "posthog"
+      "id": "posthog",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "posthog",
+        "analytics",
+        "queues",
+        "observability",
+        "serverless"
+      ]
     },
     {
       "name": "postmark",
@@ -3896,7 +6018,22 @@
         "From address matches verified domain with DKIM/SPF passing",
         "Batch emails use sendEmailBatch for bulk delivery"
       ],
-      "id": "postmark"
+      "id": "postmark",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "basic",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "postmark",
+        "email",
+        "communications",
+        "webhooks",
+        "auth"
+      ]
     },
     {
       "name": "prettier",
@@ -3948,7 +6085,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "prettier"
+      "id": "prettier",
+      "sdkLanguages": [
+        "json"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "prettier",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "prisma",
@@ -4013,7 +6162,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "prisma"
+      "id": "prisma",
+      "sdkLanguages": [
+        "prisma",
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "prisma",
+        "databases",
+        "developer-tools",
+        "sql",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "prometheus",
@@ -4067,7 +6232,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "prometheus"
+      "id": "prometheus",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "prometheus",
+        "observability",
+        "sql",
+        "serverless"
+      ]
     },
     {
       "name": "pulumi",
@@ -4104,10 +6282,6 @@
         {
           "target": "terraform",
           "type": "alternative_to"
-        },
-        {
-          "target": "terraform",
-          "type": "alternative_to"
         }
       ],
       "schemaVersion": "1.0.0",
@@ -4123,7 +6297,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "pulumi"
+      "id": "pulumi",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "pulumi",
+        "developer-tools",
+        "infrastructure",
+        "observability"
+      ]
     },
     {
       "name": "qdrant",
@@ -4168,7 +6356,27 @@
         "Payload fields used in filter queries are indexed with createPayloadIndex",
         "QDRANT_URL and QDRANT_API_KEY are configured in server-side environment variables"
       ],
-      "id": "qdrant"
+      "id": "qdrant",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "rust"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "qdrant",
+        "ai",
+        "databases",
+        "search",
+        "embeddings",
+        "vector",
+        "rag",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "rabbitmq",
@@ -4224,7 +6432,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "rabbitmq"
+      "id": "rabbitmq",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "rabbitmq",
+        "messaging",
+        "enterprise",
+        "email",
+        "queues",
+        "observability",
+        "serverless"
+      ]
     },
     {
       "name": "railway",
@@ -4245,9 +6469,9 @@
         "Railway API": "https://docs.railway.app/reference/public-api"
       },
       "relatedSkills": [
-        "Render",
-        "Fly.io",
-        "GitHub"
+        "render",
+        "fly",
+        "github"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -4262,7 +6486,88 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "railway"
+      "id": "railway",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "railway",
+        "cloud",
+        "devops",
+        "graphql",
+        "queues",
+        "observability"
+      ]
+    },
+    {
+      "id": "razorpay",
+      "name": "Razorpay",
+      "description": "Indian and international payment gateway API for Orders, Checkout verification, Refunds, Subscriptions, and HMAC-SHA256 webhooks.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://razorpay.com/docs/api/",
+      "documentationSource": "https://razorpay.com/docs/api/",
+      "categories": [
+        "Payments"
+      ],
+      "tags": [
+        "razorpay",
+        "payments",
+        "upi",
+        "orders",
+        "webhooks",
+        "hmac",
+        "checkout"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "basic",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "stripe",
+        "paddle",
+        "resend"
+      ],
+      "relationships": [
+        {
+          "target": "stripe",
+          "type": "alternative_to",
+          "reason": "Global payment gateway alternative"
+        },
+        {
+          "target": "paddle",
+          "type": "alternative_to",
+          "reason": "Merchant-of-record billing alternative"
+        },
+        {
+          "target": "resend",
+          "type": "works_well_with",
+          "reason": "Payment receipt transactional emails"
+        }
+      ]
     },
     {
       "name": "react",
@@ -4321,7 +6626,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "react"
+      "id": "react",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "react",
+        "frontend-frameworks",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "redis",
@@ -4352,7 +6670,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "redis"
+      "id": "redis",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "redis",
+        "databases",
+        "queues",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "redis-streams",
@@ -4408,7 +6741,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "redis-streams"
+      "id": "redis-streams",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "redis-streams",
+        "redis",
+        "streams",
+        "messaging",
+        "databases",
+        "sql",
+        "streaming",
+        "queues"
+      ]
     },
     {
       "name": "render",
@@ -4429,8 +6779,8 @@
         "Render API": "https://docs.render.com/api"
       },
       "relatedSkills": [
-        "Railway",
-        "Fly.io"
+        "railway",
+        "fly"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -4445,7 +6795,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "render"
+      "id": "render",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "render",
+        "cloud",
+        "devops",
+        "sql",
+        "queues",
+        "observability"
+      ]
     },
     {
       "name": "replicate",
@@ -4488,7 +6855,24 @@
         "Async workflows use webhook callbacks or replicate.predictions.create() with polling",
         "Generated media URLs downloaded and stored in persistent S3/GCS buckets"
       ],
-      "id": "replicate"
+      "id": "replicate",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "replicate",
+        "ai",
+        "media",
+        "machine-learning",
+        "webhooks",
+        "streaming",
+        "auth"
+      ]
     },
     {
       "name": "resend",
@@ -4508,9 +6892,9 @@
         "API Reference": "https://resend.com/docs/api-reference"
       },
       "relatedSkills": [
-        "React-Email",
-        "Stripe",
-        "Clerk"
+        "stripe",
+        "clerk",
+        "svix"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -4524,8 +6908,25 @@
         "continue"
       ],
       "compatibility": "SKILL.md v1.0",
-      "lastVerified": "2026-07-02",
-      "id": "resend"
+      "lastVerified": "2026-11-18",
+      "id": "resend",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "documentation_checked",
+      "tags": [
+        "resend",
+        "messaging",
+        "webhooks",
+        "email",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "revenuecat",
@@ -4546,8 +6947,8 @@
         "RevenueCat API": "https://www.revenuecat.com/docs/api-v1"
       },
       "relatedSkills": [
-        "Stripe",
-        "Paddle"
+        "stripe",
+        "paddle"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -4562,7 +6963,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "revenuecat"
+      "id": "revenuecat",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "revenuecat",
+        "payments",
+        "finance",
+        "webhooks",
+        "sql",
+        "queues",
+        "auth"
+      ]
     },
     {
       "name": "sendgrid",
@@ -4599,7 +7018,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "sendgrid"
+      "id": "sendgrid",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "sendgrid",
+        "messaging",
+        "email",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "sentry",
@@ -4644,7 +7079,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "sentry"
+      "id": "sentry",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "sentry",
+        "monitoring",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "shopify",
@@ -4685,7 +7135,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "shopify"
+      "id": "shopify",
+      "sdkLanguages": [
+        "typescript",
+        "php"
+      ],
+      "authType": "oauth2",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "shopify",
+        "commerce",
+        "webhooks",
+        "oauth2",
+        "graphql",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "slack",
@@ -4727,7 +7195,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "slack"
+      "id": "slack",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "slack",
+        "messaging",
+        "productivity",
+        "webhooks",
+        "oauth2",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "sqlite",
@@ -4782,7 +7268,21 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "sqlite"
+      "id": "sqlite",
+      "sdkLanguages": [
+        "sql"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "sqlite",
+        "databases",
+        "sql",
+        "observability",
+        "serverless"
+      ]
     },
     {
       "name": "stripe",
@@ -4814,7 +7314,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-03",
-      "id": "stripe"
+      "id": "stripe",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "stripe",
+        "payments",
+        "commerce",
+        "webhooks",
+        "queues",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "supabase",
@@ -4846,7 +7363,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "supabase"
+      "id": "supabase",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "supabase",
+        "databases",
+        "authentication",
+        "sql",
+        "queues",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "supabase-ssr",
@@ -4898,7 +7432,24 @@
         "Server routes and middleware authenticate via supabase.auth.getUser(), never getSession()",
         "Cookie adapter implements getAll() and setAll()"
       ],
-      "id": "supabase-ssr"
+      "id": "supabase-ssr",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "supabase-ssr",
+        "supabase",
+        "ssr",
+        "authentication",
+        "databases",
+        "security",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "sveltekit",
@@ -4953,7 +7504,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "sveltekit"
+      "id": "sveltekit",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "sveltekit",
+        "frontend-frameworks",
+        "observability"
+      ]
     },
     {
       "name": "svix",
@@ -4997,7 +7560,24 @@
         "Webhook secret starts with whsec_ and is retrieved from environment variables",
         "Verification runs on the raw, unparsed request payload string"
       ],
-      "id": "svix"
+      "id": "svix",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "svix",
+        "developer-tools",
+        "security",
+        "communications",
+        "webhooks",
+        "payments"
+      ]
     },
     {
       "name": "terraform",
@@ -5053,7 +7633,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "terraform"
+      "id": "terraform",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "terraform",
+        "developer-tools",
+        "infrastructure",
+        "observability"
+      ]
     },
     {
       "name": "traefik",
@@ -5116,7 +7709,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "traefik"
+      "id": "traefik",
+      "sdkLanguages": [
+        "yaml"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "traefik",
+        "infrastructure",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "trigger-dev",
@@ -5158,7 +7764,27 @@
         "Tasks defined with task({ id: \"...\", run: async (payload) => { ... } })",
         "TRIGGER_SECRET_KEY set in deployment environment"
       ],
-      "id": "trigger-dev"
+      "id": "trigger-dev",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "trigger-dev",
+        "trigger",
+        "dev",
+        "developer-tools",
+        "serverless",
+        "workflows",
+        "webhooks",
+        "streaming",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "trpc",
@@ -5212,7 +7838,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "trpc"
+      "id": "trpc",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "trpc",
+        "backend-frameworks",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "turborepo",
@@ -5265,7 +7904,19 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "turborepo"
+      "id": "turborepo",
+      "sdkLanguages": [
+        "json"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "turborepo",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "turso",
@@ -5287,8 +7938,8 @@
         "Turso Documentation": "https://docs.turso.tech"
       },
       "relatedSkills": [
-        "Fly.io",
-        "Render"
+        "fly",
+        "render"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -5303,7 +7954,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "turso"
+      "id": "turso",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go",
+        "rust"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "turso",
+        "databases",
+        "cloud",
+        "sql",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "twilio",
@@ -5340,7 +8009,23 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "twilio"
+      "id": "twilio",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "twilio",
+        "messaging",
+        "webhooks",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "typesense",
@@ -5361,8 +8046,8 @@
         "Typesense API": "https://typesense.org/docs/"
       },
       "relatedSkills": [
-        "Meilisearch",
-        "Algolia"
+        "meilisearch",
+        "algolia"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -5377,7 +8062,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "typesense"
+      "id": "typesense",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "typesense",
+        "search",
+        "databases",
+        "queues"
+      ]
     },
     {
       "name": "unkey",
@@ -5421,7 +8121,23 @@
         "Key verification checks result.data.valid and handles result.error",
         "Global edge rate limits enabled with Ratelimit module"
       ],
-      "id": "unkey"
+      "id": "unkey",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "unkey",
+        "security",
+        "developer-tools",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "upstash",
@@ -5442,9 +8158,9 @@
         "Redis API Docs": "https://docs.upstash.com/redis"
       },
       "relatedSkills": [
-        "Vercel",
-        "Cloudflare",
-        "OpenAI"
+        "vercel",
+        "cloudflare",
+        "openai"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -5459,7 +8175,24 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "upstash"
+      "id": "upstash",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "upstash",
+        "databases",
+        "messaging",
+        "vector",
+        "queues",
+        "serverless"
+      ]
     },
     {
       "name": "upstash-ratelimit",
@@ -5515,7 +8248,22 @@
         "Redis.fromEnv() used with UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN",
         "Rate limit headers (X-RateLimit-Limit, X-RateLimit-Remaining) attached to 429 responses"
       ],
-      "id": "upstash-ratelimit"
+      "id": "upstash-ratelimit",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "upstash-ratelimit",
+        "upstash",
+        "ratelimit",
+        "security",
+        "serverless",
+        "databases"
+      ]
     },
     {
       "name": "vercel",
@@ -5547,7 +8295,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "vercel"
+      "id": "vercel",
+      "sdkLanguages": [
+        "typescript",
+        "go"
+      ],
+      "authType": "bearer",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "vercel",
+        "cloud",
+        "devops",
+        "embeddings",
+        "queues",
+        "observability",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "vercel-ai-sdk",
@@ -5607,7 +8373,26 @@
         "Provider packages (@ai-sdk/openai, @ai-sdk/anthropic, @ai-sdk/google) installed separately",
         "Streaming endpoints return result.toDataStreamResponse() for useChat compatibility"
       ],
-      "id": "vercel-ai-sdk"
+      "id": "vercel-ai-sdk",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "vercel-ai-sdk",
+        "vercel",
+        "sdk",
+        "ai",
+        "developer-tools",
+        "frontend-frameworks",
+        "streaming",
+        "queues",
+        "serverless",
+        "auth"
+      ]
     },
     {
       "name": "vitest",
@@ -5660,7 +8445,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "vitest"
+      "id": "vitest",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "vitest",
+        "testing",
+        "developer-tools",
+        "observability"
+      ]
     },
     {
       "name": "vllm",
@@ -5714,7 +8512,22 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "vllm"
+      "id": "vllm",
+      "sdkLanguages": [
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "vllm",
+        "ai",
+        "infrastructure",
+        "embeddings",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "vue",
@@ -5773,7 +8586,20 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-02",
-      "id": "vue"
+      "id": "vue",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "vue",
+        "frontend-frameworks",
+        "vector",
+        "observability"
+      ]
     },
     {
       "name": "weaviate",
@@ -5817,7 +8643,156 @@
         "Collections defined with explicit vectorIndexType and distance metric",
         "Hybrid search configured with alpha balancing (0 = sparse BM25, 1 = dense vector)"
       ],
-      "id": "weaviate"
+      "id": "weaviate",
+      "sdkLanguages": [
+        "typescript",
+        "python",
+        "go"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "weaviate",
+        "ai",
+        "databases",
+        "search",
+        "embeddings",
+        "vector",
+        "rag",
+        "graphql",
+        "auth"
+      ]
+    },
+    {
+      "id": "whatsapp-cloud-api",
+      "name": "WhatsApp Cloud API",
+      "description": "Meta WhatsApp Business Cloud API for template/session messaging, GET webhook verification handshake, and X-Hub-Signature-256 HMAC validation.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+      "documentationSource": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+      "categories": [
+        "Communications",
+        "Messaging"
+      ],
+      "tags": [
+        "whatsapp",
+        "meta",
+        "messaging",
+        "webhooks",
+        "hmac",
+        "communications"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "bearer",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "twilio",
+        "resend",
+        "svix"
+      ],
+      "relationships": [
+        {
+          "target": "twilio",
+          "type": "alternative_to",
+          "reason": "Multi-channel SMS/WhatsApp provider alternative"
+        },
+        {
+          "target": "resend",
+          "type": "works_well_with",
+          "reason": "Email fallback alongside WhatsApp alerts"
+        },
+        {
+          "target": "svix",
+          "type": "works_well_with",
+          "reason": "Webhook processing and event routing"
+        }
+      ]
+    },
+    {
+      "id": "workos",
+      "name": "WorkOS",
+      "description": "Enterprise authentication, AuthKit user management, SAML/OIDC SSO, SCIM Directory Sync, and Audit Logs via @workos-inc/node.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "code_example_tested",
+      "lastVerified": "2026-11-18",
+      "officialDocs": "https://workos.com/docs/user-management",
+      "documentationSource": "https://workos.com/docs/user-management",
+      "categories": [
+        "Authentication"
+      ],
+      "tags": [
+        "workos",
+        "authkit",
+        "sso",
+        "saml",
+        "scim",
+        "auth",
+        "oauth2",
+        "webhooks"
+      ],
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "languages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "oauth2",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli",
+        "cline",
+        "continue"
+      ],
+      "relatedSkills": [
+        "clerk",
+        "auth0",
+        "nextjs"
+      ],
+      "relationships": [
+        {
+          "target": "clerk",
+          "type": "alternative_to",
+          "reason": "Authentication and user management alternative"
+        },
+        {
+          "target": "auth0",
+          "type": "alternative_to",
+          "reason": "Enterprise SSO/IAM alternative"
+        },
+        {
+          "target": "nextjs",
+          "type": "integrates_with",
+          "reason": "AuthKit middleware integration for Next.js"
+        }
+      ]
     },
     {
       "name": "xquik",
@@ -5839,9 +8814,9 @@
         "MCP Manifest": "https://xquik.com/.well-known/mcp.json"
       },
       "relatedSkills": [
-        "GitHub",
-        "PostgreSQL",
-        "Playwright"
+        "github",
+        "postgresql",
+        "playwright"
       ],
       "schemaVersion": "1.0.0",
       "validationStatus": "validated",
@@ -5856,7 +8831,25 @@
       ],
       "compatibility": "SKILL.md v1.0",
       "lastVerified": "2026-07-03",
-      "id": "xquik"
+      "id": "xquik",
+      "sdkLanguages": [
+        "typescript",
+        "python"
+      ],
+      "authType": "api_key",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "xquik",
+        "developer-tools",
+        "ai",
+        "webhooks",
+        "sql",
+        "queues",
+        "observability",
+        "auth"
+      ]
     },
     {
       "name": "zod",
@@ -5911,7 +8904,19 @@
         "Static TypeScript types derived via z.infer<typeof Schema>",
         "Query/URL string parameters coerced using z.coerce.number() or z.coerce.boolean()"
       ],
-      "id": "zod"
+      "id": "zod",
+      "sdkLanguages": [
+        "typescript"
+      ],
+      "authType": "none",
+      "official": false,
+      "verified": false,
+      "verificationTier": "schema_validated",
+      "tags": [
+        "zod",
+        "developer-tools",
+        "security"
+      ]
     }
   ]
 }

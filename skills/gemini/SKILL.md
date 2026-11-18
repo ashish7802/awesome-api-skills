@@ -13,43 +13,43 @@ pip install google-genai
 Use a Google API key passed to the client initialization. For GCP environments, Vertex AI authentication via IAM is preferred.
 
 ## Core Concepts
-- **Parts**: The building blocks of a message. A part can be text or inline data (images).
-- **Gemini 1.5 Pro**: Features a massive 1-million to 2-million token context window.
-- **System Instructions**: Provided at the model initialization level.
+- **Parts**: The building blocks of a message. A part can be text, inline binary data (`inlineData`), or a Files API URI (`fileData`).
+- **Long-Context Multimodal Models**: Modern Gemini models (e.g., `gemini-2.5-flash`, `gemini-2.5-pro`) support large multimodal context windows across text, images, audio, and video.
+- **System Instructions**: Passed inside `config.systemInstruction` on `ai.models.generateContent`.
 
 ## Common Workflows
-1. Initialize `GoogleGenAI`.
-2. Call `models.generateContent` with a multimodal array of parts.
-3. Extract the text from the response candidate.
+1. Initialize `new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY })`.
+2. Call `ai.models.generateContent({ model: 'gemini-2.5-flash', contents })`.
+3. Read `response.text` and inspect candidate `finishReason` / `usageMetadata`.
 
 ## Error Handling
-Watch for `FinishReason.SAFETY`. If the model refuses to answer due to safety settings, the response will be empty but the `finishReason` will indicate why.
+Watch for safety/recitation `finishReason` values and HTTP `429` quota errors. Implement exponential backoff with jitter and explicit request timeouts.
 
 ## Security
-Tune safety settings (`HARM_CATEGORY_HATE_SPEECH`, etc.) according to your application's risk tolerance.
+Keep `GEMINI_API_KEY` server-side only; never ship raw API keys in browser bundles. Tune safety settings according to your application's risk tolerance.
 
 ## Rate Limits
-Free tier offers 15 RPM for Gemini 1.5 Flash. Paid tiers depend on GCP quotas.
+Rate limits (RPM, TPM, RPD) depend on the model and Gemini API / Vertex AI tier. Check the official Google AI rate limits table and handle `429 RESOURCE_EXHAUSTED` with backoff.
 
 ## Best Practices
-Leverage the massive context window by uploading entire codebases or PDFs rather than aggressively chunking, as Gemini 1.5's recall is exceptionally high.
+Use structured outputs (`responseMimeType: 'application/json'` with `responseSchema`) for deterministic JSON extraction, and use Context Caching when repeatedly querying large documents or codebases.
 
 ## Troubleshooting
-If multimodal requests fail, ensure inline data is base64 encoded and the correct MIME type (e.g., `image/jpeg`) is specified.
+If multimodal requests fail, ensure inline data is base64-encoded with a valid MIME type (e.g., `image/jpeg`, `application/pdf`) or upload larger payloads via the Files API.
 
 ## References
-- [API Reference](https://ai.google.dev/api)
+- [Google Gemini API Reference](https://ai.google.dev/api)
 
 ## Why use this skill
 Use this when your agent works with **gemini** — structured patterns beat pasted docs and prevent common hallucinations.
 
 ## AI pitfalls
-- Using deprecated model IDs or wrong API endpoints
-- Confusing chat vs completions vs embeddings APIs
-- Omitting rate-limit and token budget handling
+- Importing the deprecated `@google/generative-ai` SDK instead of `@google/genai`
+- Hardcoding retired `gemini-1.0` or `gemini-1.5` model IDs
+- Omitting rate-limit (`429`) and token budget handling
 
 ## Production checklist
-- [ ] Secrets in environment variables, not source code
+- [ ] Secrets in environment variables (`GEMINI_API_KEY`), not source code
 - [ ] Error handling and logging in place
 - [ ] Rate limits and timeouts configured
 
@@ -58,4 +58,5 @@ Use this when your agent works with **gemini** — structured patterns beat past
 - [`llamaindex`](../llamaindex/SKILL.md) — integrates with
 
 ---
-> **Last Verified:** 2026-07-02
+> **Last Verified:** 2026-11-18
+

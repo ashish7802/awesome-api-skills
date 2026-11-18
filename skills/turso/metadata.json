@@ -18,8 +18,8 @@
     "Turso Documentation": "https://docs.turso.tech"
   },
   "relatedSkills": [
-    "Fly.io",
-    "Render"
+    "fly",
+    "render"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -33,5 +33,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "turso",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go",
+    "rust"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "turso",
+    "databases",
+    "cloud",
+    "sql",
+    "queues",
+    "serverless"
+  ]
 }

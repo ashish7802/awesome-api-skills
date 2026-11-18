@@ -16,15 +16,15 @@ function findRepoRoot(): string {
 const command: Command = {
   name: 'create-skill',
   aliases: ['new', 'scaffold'],
-  description: 'Scaffold a new API skill template',
+  description: 'Scaffold a new unverified API skill template',
   arguments: '<skill-id>',
   options: {
     category: { type: 'string', description: 'Primary skill category (e.g. Payments, AI)' },
-    auth: { type: 'string', description: 'Authentication type (APIKey, OAuth2, BearerToken)' },
+    auth: { type: 'string', description: 'Authentication type (api_key, oauth2, bearer, basic)' },
   },
   examples: [
     'awesome-api create-skill my-api',
-    'awesome-api create-skill payment-gateway --category=Payments --auth=APIKey',
+    'awesome-api create-skill payment-gateway --category=Payments --auth=api_key',
   ],
   async execute(context) {
     const skillId = context.args[0];
@@ -40,51 +40,65 @@ const command: Command = {
       throw new Error(`Skill folder '${skillId}' already exists at ${targetDir}`);
     }
 
-    fs.mkdirSync(targetDir, { recursive: true });
+    fs.mkdirSync(path.join(targetDir, 'examples'), { recursive: true });
 
     const category = (context.options.category as string) || 'General';
-    const authType = (context.options.auth as string) || 'APIKey';
+    const authType = (context.options.auth as string) || 'api_key';
+    const displayName = skillId
+      .split('-')
+      .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+      .join(' ');
 
     const metadata = {
       id: skillId,
-      name: skillId
-        .split('-')
-        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-        .join(' '),
-      description: `Official SKILL.md context file for ${skillId} API integration`,
+      name: displayName,
+      description: `Community-authored SKILL.md integration guide for the ${displayName} API (unverified scaffold).`,
       version: '1.0.0',
       license: 'MIT',
+      official: false,
+      verified: false,
+      verificationTier: 'unverified',
       categories: [category],
-      tags: [skillId, 'api', 'integration'],
-      sdkLanguages: ['TypeScript', 'Python'],
+      tags: [skillId, 'api', category.toLowerCase()],
+      sdkLanguages: ['typescript', 'python'],
+      languages: ['typescript', 'python'],
       authType,
-      supportedAgents: ['ClaudeCode', 'Cursor', 'Antigravity'],
-      lastVerified: new Date().toISOString().split('T')[0],
+      supportedAgents: ['claude-code', 'cursor', 'codex-cli', 'gemini-cli'],
     };
 
+    const envPrefix = skillId.toUpperCase().replace(/-/g, '_');
     const skillMarkdown = `---
 name: ${skillId}
 description: ${metadata.description}
 ---
 
-# ${metadata.name} Skill
+# ${displayName}
 
-> **Last Verified:** ${metadata.lastVerified}
+> **Verification Tier:** \`unverified\` (scaffold — verify against official vendor docs before promotion)
 
 ## Overview
-Learn how to authenticate, request, and integrate with the ${metadata.name} API.
+Document verified endpoints, official SDK packages, and production integration patterns for ${displayName}.
 
 ## Authentication
-Configure your API credentials:
+Configure credentials strictly via environment variables:
 \`\`\`bash
-export ${skillId.toUpperCase().replace(/-/g, '_')}_API_KEY="your_api_key_here"
+export ${envPrefix}_API_KEY="your_api_key_here"
 \`\`\`
 
 ## Quickstart Example
 \`\`\`typescript
-// Quickstart code snippet for ${metadata.name}
-console.log("Integrating with ${metadata.name}...");
+const apiKey = process.env.${envPrefix}_API_KEY;
+if (!apiKey) {
+  throw new Error('Missing ${envPrefix}_API_KEY');
+}
 \`\`\`
+
+## Error Handling & Rate Limits
+Document retryable status codes (\`429\`, \`5xx\`), \`Retry-After\` handling, and timeouts.
+
+## Security Best Practices
+- Never expose secret keys in client-side bundles.
+- Validate webhook signatures using raw request bodies and constant-time comparison.
 `;
 
     fs.writeFileSync(
@@ -98,7 +112,7 @@ console.log("Integrating with ${metadata.name}...");
       skillId,
       createdPath: targetDir,
       filesCreated: ['metadata.json', 'SKILL.md'],
-      message: `Scaffolding completed for skill '${skillId}'`,
+      message: `Scaffolding completed for unverified skill '${skillId}'`,
     };
   },
 };

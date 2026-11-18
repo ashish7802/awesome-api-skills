@@ -54,7 +54,9 @@ Use this when your agent works with **vercel** — structured patterns beat past
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`nextjs`](../nextjs/SKILL.md) — integrates with
+- [`cloudflare`](../cloudflare/SKILL.md) — alternative to
+- [`supabase`](../supabase/SKILL.md) — works well with
 
 ---
 > **Last Verified:** 2026-07-02

@@ -40,5 +40,26 @@
     "Collection vector size matches the exact embedding model output dimensions",
     "Payload fields used in filter queries are indexed with createPayloadIndex",
     "QDRANT_URL and QDRANT_API_KEY are configured in server-side environment variables"
+  ],
+  "id": "qdrant",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "rust"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "qdrant",
+    "ai",
+    "databases",
+    "search",
+    "embeddings",
+    "vector",
+    "rag",
+    "serverless",
+    "auth"
   ]
 }

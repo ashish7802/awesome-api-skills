@@ -51,5 +51,21 @@
     "Ratelimit instance initialized outside the request handler for ephemeral cache reuse",
     "Redis.fromEnv() used with UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN",
     "Rate limit headers (X-RateLimit-Limit, X-RateLimit-Remaining) attached to 429 responses"
+  ],
+  "id": "upstash-ratelimit",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "upstash-ratelimit",
+    "upstash",
+    "ratelimit",
+    "security",
+    "serverless",
+    "databases"
   ]
 }

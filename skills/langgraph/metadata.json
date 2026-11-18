@@ -52,5 +52,24 @@
     "State schema defined via Annotation.Root (TS) or TypedDict with Annotated reducers (Python)",
     "Conditional edges explicitly map terminal conditions to END",
     "Checkpointer (MemorySaver or PostgresSaver) configured with thread_id for multi-turn memory"
+  ],
+  "id": "langgraph",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "langgraph",
+    "ai",
+    "workflows",
+    "developer-tools",
+    "sql",
+    "streaming",
+    "queues",
+    "serverless"
   ]
 }

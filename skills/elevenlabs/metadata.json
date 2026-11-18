@@ -38,5 +38,23 @@
     "Stream TTS audio directly via HTTP chunked response or WebSockets",
     "ELEVENLABS_API_KEY stored securely in backend server environment",
     "Voice IDs loaded dynamically via client.voices.getAll()"
+  ],
+  "id": "elevenlabs",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "elevenlabs",
+    "ai",
+    "audio",
+    "media",
+    "streaming",
+    "payments",
+    "auth"
   ]
 }

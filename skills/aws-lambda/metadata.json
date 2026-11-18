@@ -1,0 +1,64 @@
+{
+  "id": "aws-lambda",
+  "name": "AWS Lambda",
+  "description": "Production AWS Lambda TypeScript/Node.js handler patterns: cold-start client reuse, SQS partial batch failures, and bounded timeouts.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html",
+  "documentationSource": "https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html",
+  "categories": [
+    "Cloud",
+    "Serverless"
+  ],
+  "tags": [
+    "aws",
+    "lambda",
+    "serverless",
+    "sqs",
+    "batch-failures",
+    "cloud"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "aws_sigv4",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "aws-bedrock",
+    "aws-s3",
+    "aws-dynamodb"
+  ],
+  "relationships": [
+    {
+      "target": "aws-bedrock",
+      "type": "works_well_with",
+      "reason": "Invokes Bedrock models via Lambda IAM execution role"
+    },
+    {
+      "target": "aws-s3",
+      "type": "works_well_with",
+      "reason": "Processes S3 object events and stores outputs"
+    },
+    {
+      "target": "aws-dynamodb",
+      "type": "works_well_with",
+      "reason": "Low-latency serverless persistence"
+    }
+  ]
+}

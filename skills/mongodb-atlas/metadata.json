@@ -33,5 +33,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "mongodb-atlas",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "mongodb-atlas",
+    "mongodb",
+    "atlas",
+    "databases",
+    "cloud",
+    "queues",
+    "auth"
+  ]
 }

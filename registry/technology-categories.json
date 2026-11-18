@@ -1,18 +1,85 @@
 {
-  "Search": ["algolia", "meilisearch", "typesense"],
+  "Search": [
+    "algolia",
+    "cohere",
+    "meilisearch",
+    "qdrant",
+    "typesense",
+    "weaviate"
+  ],
   "AI": [
     "anthropic",
+    "anthropic-mcp",
+    "aws-bedrock",
     "azure-openai",
+    "chromadb",
+    "cohere",
+    "deepgram",
+    "deepseek",
+    "elevenlabs",
     "gemini",
+    "groq",
     "langchain",
+    "langfuse",
+    "langgraph",
     "llamaindex",
+    "mistral",
     "ollama",
     "openai",
+    "openai-responses",
+    "openrouter",
     "pinecone",
+    "qdrant",
+    "replicate",
+    "vercel-ai-sdk",
     "vllm",
+    "weaviate",
     "xquik"
   ],
-  "CI/CD": ["argo-cd", "github-actions"],
+  "Developer Tools": [
+    "anthropic-mcp",
+    "biome",
+    "bullmq",
+    "cloudflare-workers",
+    "deno-deploy",
+    "docker",
+    "drizzle",
+    "eslint",
+    "git",
+    "github",
+    "github-actions",
+    "helm",
+    "inngest",
+    "kubernetes",
+    "langchain",
+    "langgraph",
+    "llamaindex",
+    "mapbox",
+    "mistral",
+    "nginx",
+    "novu",
+    "ollama",
+    "openai",
+    "playwright",
+    "prettier",
+    "prisma",
+    "pulumi",
+    "svix",
+    "terraform",
+    "traefik",
+    "trigger-dev",
+    "trpc",
+    "turborepo",
+    "unkey",
+    "vercel-ai-sdk",
+    "vitest",
+    "xquik",
+    "zod"
+  ],
+  "CI/CD": [
+    "argo-cd",
+    "github-actions"
+  ],
   "Infrastructure": [
     "argo-cd",
     "caddy",
@@ -34,11 +101,54 @@
     "oauth2",
     "okta",
     "openid-connect",
-    "supabase"
+    "supabase",
+    "supabase-ssr",
+    "workos"
   ],
-  "Security": ["auth0", "caddy", "clerk", "cloudflare", "jwt", "oauth2", "openid-connect"],
+  "Security": [
+    "auth0",
+    "caddy",
+    "clerk",
+    "cloudflare",
+    "jwt",
+    "oauth2",
+    "openid-connect",
+    "supabase-ssr",
+    "svix",
+    "unkey",
+    "upstash-ratelimit",
+    "zod"
+  ],
+  "Cloud": [
+    "aws-bedrock",
+    "aws-dynamodb",
+    "aws-lambda",
+    "aws-s3",
+    "azure-blob-storage",
+    "cloudflare",
+    "cloudflare-d1",
+    "cloudflare-r2",
+    "cloudflare-workers",
+    "convex",
+    "deno-deploy",
+    "digitalocean",
+    "firebase",
+    "fly",
+    "google-cloud-run",
+    "google-cloud-storage",
+    "mongodb-atlas",
+    "neon",
+    "planetscale",
+    "railway",
+    "render",
+    "turso",
+    "vercel"
+  ],
   "Databases": [
     "aws-dynamodb",
+    "better-sqlite3",
+    "chromadb",
+    "cloudflare-d1",
     "convex",
     "drizzle",
     "firebase",
@@ -50,65 +160,56 @@
     "planetscale",
     "postgresql",
     "prisma",
+    "qdrant",
     "redis",
     "redis-streams",
     "sqlite",
     "supabase",
+    "supabase-ssr",
     "turso",
     "typesense",
-    "upstash"
+    "upstash",
+    "upstash-ratelimit",
+    "weaviate"
   ],
-  "Cloud": [
-    "aws-dynamodb",
+  "Serverless": [
+    "aws-lambda",
+    "cloudflare-d1",
+    "google-cloud-run",
+    "inngest",
+    "trigger-dev",
+    "unkey",
+    "upstash-ratelimit"
+  ],
+  "Storage": [
     "aws-s3",
     "azure-blob-storage",
-    "cloudflare",
-    "cloudflare-workers",
-    "convex",
-    "deno-deploy",
-    "digitalocean",
-    "firebase",
-    "fly",
-    "google-cloud-storage",
-    "mongodb-atlas",
-    "neon",
-    "planetscale",
-    "railway",
-    "render",
-    "turso",
-    "vercel"
+    "cloudflare-r2",
+    "cloudinary",
+    "google-cloud-storage"
   ],
-  "Storage": ["aws-s3", "azure-blob-storage", "google-cloud-storage"],
-  "Enterprise": ["azure-openai", "kafka", "linux", "okta", "rabbitmq"],
-  "Developer Tools": [
-    "biome",
-    "bullmq",
-    "cloudflare-workers",
-    "deno-deploy",
-    "docker",
-    "drizzle",
-    "eslint",
-    "git",
-    "github",
-    "github-actions",
-    "helm",
-    "kubernetes",
-    "langchain",
-    "llamaindex",
-    "mapbox",
-    "nginx",
-    "ollama",
-    "openai",
-    "playwright",
-    "prettier",
-    "prisma",
-    "pulumi",
-    "terraform",
-    "traefik",
-    "trpc",
-    "turborepo",
-    "vitest",
-    "xquik"
+  "Enterprise": [
+    "azure-openai",
+    "kafka",
+    "linux",
+    "okta",
+    "rabbitmq"
+  ],
+  "Payments": [
+    "braintree",
+    "lemon-squeezy",
+    "paddle",
+    "plaid",
+    "polar",
+    "razorpay",
+    "revenuecat",
+    "stripe"
+  ],
+  "Commerce": [
+    "braintree",
+    "polar",
+    "shopify",
+    "stripe"
   ],
   "Messaging": [
     "bullmq",
@@ -121,18 +222,105 @@
     "sendgrid",
     "slack",
     "twilio",
-    "upstash"
+    "upstash",
+    "whatsapp-cloud-api"
   ],
-  "Monitoring": ["datadog", "sentry"],
-  "DevOps": ["datadog", "fly", "github", "nats", "railway", "render", "vercel"],
-  "Backend Frameworks": ["express", "fastapi", "hono", "nestjs", "trpc"],
-  "Observability": ["grafana", "jaeger", "loki", "opentelemetry", "prometheus"],
-  "Payments": ["lemon-squeezy", "paddle", "plaid", "revenuecat", "stripe"],
-  "Finance": ["lemon-squeezy", "paddle", "plaid", "revenuecat"],
-  "Maps": ["mapbox"],
-  "Analytics": ["mixpanel", "posthog"],
-  "Frontend Frameworks": ["nextjs", "nuxt", "react", "sveltekit", "vue"],
-  "Testing": ["playwright", "vitest"],
-  "Commerce": ["shopify", "stripe"],
-  "Productivity": ["slack"]
+  "Media": [
+    "cloudinary",
+    "elevenlabs",
+    "replicate"
+  ],
+  "Machine Learning": [
+    "cohere",
+    "deepseek",
+    "groq",
+    "replicate"
+  ],
+  "Monitoring": [
+    "datadog",
+    "sentry"
+  ],
+  "DevOps": [
+    "datadog",
+    "fly",
+    "github",
+    "linear",
+    "nats",
+    "railway",
+    "render",
+    "vercel"
+  ],
+  "Audio": [
+    "deepgram",
+    "elevenlabs"
+  ],
+  "Backend Frameworks": [
+    "express",
+    "fastapi",
+    "hono",
+    "nestjs",
+    "trpc"
+  ],
+  "Maps": [
+    "google-maps-platform",
+    "mapbox"
+  ],
+  "Geospatial": [
+    "google-maps-platform"
+  ],
+  "Observability": [
+    "grafana",
+    "jaeger",
+    "langfuse",
+    "loki",
+    "opentelemetry",
+    "prometheus"
+  ],
+  "Performance": [
+    "groq"
+  ],
+  "Workflows": [
+    "inngest",
+    "langgraph",
+    "trigger-dev"
+  ],
+  "Finance": [
+    "lemon-squeezy",
+    "paddle",
+    "plaid",
+    "revenuecat"
+  ],
+  "Productivity": [
+    "linear",
+    "notion",
+    "slack"
+  ],
+  "Analytics": [
+    "mixpanel",
+    "posthog"
+  ],
+  "Frontend Frameworks": [
+    "nextjs",
+    "nuxt",
+    "react",
+    "sveltekit",
+    "vercel-ai-sdk",
+    "vue"
+  ],
+  "CMS": [
+    "notion"
+  ],
+  "Communications": [
+    "novu",
+    "postmark",
+    "svix",
+    "whatsapp-cloud-api"
+  ],
+  "Testing": [
+    "playwright",
+    "vitest"
+  ],
+  "Email": [
+    "postmark"
+  ]
 }

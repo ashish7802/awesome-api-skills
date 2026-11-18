@@ -50,5 +50,19 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "nginx",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "nginx",
+    "developer-tools",
+    "infrastructure",
+    "observability"
+  ]
 }

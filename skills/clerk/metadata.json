@@ -17,9 +17,9 @@
     "Backend API": "https://clerk.com/docs/reference/backend-api"
   },
   "relatedSkills": [
-    "Neon",
-    "Supabase",
-    "Resend"
+    "neon",
+    "supabase",
+    "resend"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -33,5 +33,25 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "clerk",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "clerk",
+    "authentication",
+    "security",
+    "webhooks",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
 }

@@ -2,40 +2,70 @@
   "various": [
     "algolia",
     "anthropic",
+    "anthropic-mcp",
     "auth0",
+    "aws-bedrock",
     "aws-dynamodb",
+    "aws-lambda",
     "aws-s3",
     "azure-blob-storage",
     "azure-openai",
     "better-auth",
+    "better-sqlite3",
+    "braintree",
+    "chromadb",
     "clerk",
     "cloudflare",
+    "cloudflare-d1",
+    "cloudflare-r2",
+    "cloudinary",
+    "cohere",
     "convex",
     "datadog",
+    "deepgram",
+    "deepseek",
     "digitalocean",
     "discord",
+    "elevenlabs",
     "firebase",
     "fly",
     "gemini",
     "github",
+    "google-cloud-run",
     "google-cloud-storage",
+    "google-maps-platform",
+    "groq",
+    "inngest",
+    "langfuse",
+    "langgraph",
     "lemon-squeezy",
+    "linear",
     "mapbox",
     "meilisearch",
+    "mistral",
     "mixpanel",
     "mongodb-atlas",
     "nats",
     "neon",
+    "notion",
+    "novu",
     "okta",
     "openai",
+    "openai-responses",
+    "openrouter",
     "paddle",
     "pinecone",
     "plaid",
     "planetscale",
+    "polar",
     "posthog",
+    "postmark",
+    "qdrant",
     "railway",
+    "razorpay",
     "redis",
     "render",
+    "replicate",
     "resend",
     "revenuecat",
     "sendgrid",
@@ -44,12 +74,22 @@
     "slack",
     "stripe",
     "supabase",
+    "supabase-ssr",
+    "svix",
+    "trigger-dev",
     "turso",
     "twilio",
     "typesense",
+    "unkey",
     "upstash",
+    "upstash-ratelimit",
     "vercel",
-    "xquik"
+    "vercel-ai-sdk",
+    "weaviate",
+    "whatsapp-cloud-api",
+    "workos",
+    "xquik",
+    "zod"
   ],
   "devops": [
     "argo-cd",
@@ -85,13 +125,43 @@
     "vitest",
     "vue"
   ],
-  "typescript": ["drizzle", "nestjs", "prisma", "trpc"],
-  "python": ["fastapi"],
-  "security": ["jwt", "oauth2", "openid-connect"],
-  "infrastructure": ["kafka", "rabbitmq"],
-  "ai": ["langchain", "llamaindex", "ollama", "vllm"],
-  "database": ["mysql", "postgresql", "redis-streams", "sqlite"],
-  "react": ["nextjs"],
-  "vue": ["nuxt"],
-  "svelte": ["sveltekit"]
+  "typescript": [
+    "drizzle",
+    "nestjs",
+    "prisma",
+    "trpc"
+  ],
+  "python": [
+    "fastapi"
+  ],
+  "security": [
+    "jwt",
+    "oauth2",
+    "openid-connect"
+  ],
+  "infrastructure": [
+    "kafka",
+    "rabbitmq"
+  ],
+  "ai": [
+    "langchain",
+    "llamaindex",
+    "ollama",
+    "vllm"
+  ],
+  "database": [
+    "mysql",
+    "postgresql",
+    "redis-streams",
+    "sqlite"
+  ],
+  "react": [
+    "nextjs"
+  ],
+  "vue": [
+    "nuxt"
+  ],
+  "svelte": [
+    "sveltekit"
+  ]
 }

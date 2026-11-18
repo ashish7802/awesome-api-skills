@@ -88,3 +88,16 @@ export enum OperatingSystem {
   Linux = 'linux',
   Any = 'any',
 }
+
+/**
+ * Explicit, non-inflated verification tiers for skills.
+ */
+export enum VerificationTier {
+  Unverified = 'unverified',
+  SchemaValidated = 'schema_validated',
+  DocumentationChecked = 'documentation_checked',
+  CodeExampleTested = 'code_example_tested',
+  SandboxIntegrationTested = 'sandbox_integration_tested',
+  OfficiallyMaintained = 'officially_maintained',
+}
+

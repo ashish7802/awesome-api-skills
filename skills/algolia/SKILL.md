@@ -54,7 +54,9 @@ Use this when your agent works with **algolia** — structured patterns beat pas
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`meilisearch`](../meilisearch/SKILL.md) — alternative to
+- [`typesense`](../typesense/SKILL.md) — alternative to
+- [`nextjs`](../nextjs/SKILL.md) — integrates with
 
 ---
 > **Last Verified:** 2026-07-02

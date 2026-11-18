@@ -1,6 +1,5 @@
 import fs from 'fs';
-import { assertSkillId } from '../skill-id.js';
-import path from 'path';
+import { assertSkillId, resolveSafeTargetDir } from '../skill-id.js';
 import { Command } from '../interfaces.js';
 import pc from 'picocolors';
 
@@ -19,7 +18,7 @@ const command: Command = {
     if (!skillId) throw new Error('Skill ID is required. Example: awesome-api uninstall stripe');
 
     const targetArg = (context.options.target as string) || '.claude/skills';
-    const destDir = path.resolve(process.cwd(), targetArg, skillId);
+    const destDir = resolveSafeTargetDir(process.cwd(), targetArg, skillId);
 
     if (!fs.existsSync(destDir)) {
       throw new Error(`Skill '${skillId}' is not installed at ${destDir}`);

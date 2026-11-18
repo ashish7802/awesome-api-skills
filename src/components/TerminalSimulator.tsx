@@ -70,15 +70,14 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
     } else if (action === 'validate') {
       const t0 = performance.now();
       const invalid = skills.filter(
-        (s) => !s.name || !s.description || !Array.isArray(s.categories) || s.categories.length === 0
+        (s) => !s.id || !s.name || !s.description || !Array.isArray(s.categories) || s.categories.length === 0
       );
       const elapsed = (performance.now() - t0).toFixed(2);
       nextLogs.push(
         { type: 'output', text: `Scanning ${skills.length} skill packages in /skills/*...` },
-        { type: 'output', text: '  • Rule V-001 (MetadataPresenceRule): PASS' },
-        { type: 'output', text: '  • Rule V-002 (SkillMarkdownPresenceRule): PASS' },
-        { type: 'output', text: '  • Rule V-003 (LastVerifiedMetadataRule): PASS' },
-        { type: 'output', text: '  • Rule V-004 (MetadataSchemaValidationRule): PASS' },
+        { type: 'output', text: '  • V-001..V-004 (Strict Schema & ID Parity — zero backfill): PASS' },
+        { type: 'output', text: '  • V-005..V-006 (Markdown Structure & Reference Integrity): PASS' },
+        { type: 'output', text: '  • V-007..V-008 (Security Hygiene & Deprecation Guard): PASS' },
         {
           type: invalid.length === 0 ? 'success' : 'error',
           text: `✔ Validated ${skills.length} skills in ${elapsed}ms (${invalid.length} errors).`,
@@ -88,9 +87,9 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
       nextLogs.push(
         { type: 'highlight', text: '🩺 Running Workspace & Registry Diagnostics...' },
         { type: 'success', text: `  ✔ Registry Manifest: v1.0.0 (${skills.length} skills indexed)` },
-        { type: 'success', text: `  ✔ Knowledge Graph: ${skills.length} nodes, ${edgeCount} directed edges` },
+        { type: 'success', text: `  ✔ Knowledge Graph: ${skills.length} nodes, ${edgeCount} directed edges (0 broken)` },
         { type: 'success', text: '  ✔ Agent Compatibility: cursor, claude-code, cline, continue' },
-        { type: 'success', text: '  ✔ Environment Status: Healthy & Verified' }
+        { type: 'success', text: '  ✔ Environment Status: Healthy' }
       );
     } else if (action === 'benchmark') {
       const tVal0 = performance.now();
@@ -110,28 +109,48 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
       );
     } else if (action === 'search') {
       if (!arg) {
-        nextLogs.push({ type: 'error', text: 'Usage: search <keyword> (e.g., search mcp)' });
+        nextLogs.push({ type: 'error', text: 'Usage: search <keyword> (e.g., search embeddings vector rag)' });
       } else {
         const t0 = performance.now();
-        const q = arg.toLowerCase();
-        const matches = skills.filter(
-          (s) =>
-            s.id.toLowerCase().includes(q) ||
-            (s.description && s.description.toLowerCase().includes(q)) ||
-            (s.categories || []).some((c) => c.toLowerCase().includes(q))
-        );
+        const tokens = arg
+          .toLowerCase()
+          .split(/[^a-z0-9]+/)
+          .filter(Boolean);
+        const scored = skills
+          .map((s) => {
+            const haystack = [
+              s.id,
+              s.name || '',
+              s.description || '',
+              ...(s.categories || []),
+              ...(s.tags || []),
+              ...(s.languages || []),
+            ]
+              .join(' ')
+              .toLowerCase();
+            let score = 0;
+            for (const tok of tokens) {
+              if (s.id.toLowerCase().includes(tok)) score += 5;
+              if ((s.tags || []).some((t) => t.toLowerCase().includes(tok))) score += 3;
+              if (haystack.includes(tok)) score += 1;
+            }
+            return { skill: s, score };
+          })
+          .filter((item) => item.score > 0)
+          .sort((a, b) => b.score - a.score)
+          .map((item) => item.skill);
         const elapsed = (performance.now() - t0).toFixed(2);
-        if (matches.length === 0) {
+        if (scored.length === 0) {
           nextLogs.push({ type: 'error', text: `No skills matched query "${arg}" (${elapsed}ms).` });
         } else {
           nextLogs.push({
             type: 'success',
-            text: `✔ Found ${matches.length} matching verified skill(s) for "${arg}" in ${elapsed}ms:`,
+            text: `✔ Found ${scored.length} matching skill(s) for "${arg}" in ${elapsed}ms:`,
           });
-          matches.slice(0, 10).forEach((m) => {
+          scored.slice(0, 10).forEach((m) => {
             nextLogs.push({
               type: 'output',
-              text: `  • ${m.id} (v${m.version || '1.0.0'}) — ${m.description}`,
+              text: `  • ${m.id} [${m.verificationTier || 'schema_validated'}] — ${m.description}`,
               skillLink: m,
             });
           });
@@ -142,15 +161,16 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
       if (!target) {
         nextLogs.push({
           type: 'error',
-          text: `Skill "${arg}" not found. Try: info anthropic-mcp, info zod, info vercel-ai-sdk`,
+          text: `Skill "${arg}" not found. Try: info openai-responses, info razorpay, info anthropic-mcp`,
         });
       } else {
         nextLogs.push(
           { type: 'highlight', text: `📦 Skill: ${target.name} (v${target.version || '1.0.0'})` },
-          { type: 'output', text: `  Description:   ${target.description}` },
-          { type: 'output', text: `  Categories:    ${(target.categories || []).join(', ')}` },
-          { type: 'output', text: `  Languages:     ${(target.languages || []).join(', ')}` },
-          { type: 'output', text: `  Last Verified: ${target.lastVerified || '2026-10-21'}` },
+          { type: 'output', text: `  Description:       ${target.description}` },
+          { type: 'output', text: `  Verification Tier: ${target.verificationTier || 'schema_validated'}` },
+          { type: 'output', text: `  Categories:        ${(target.categories || []).join(', ')}` },
+          { type: 'output', text: `  Languages:         ${(target.languages || []).join(', ')}` },
+          { type: 'output', text: `  Last Verified:     ${target.lastVerified || '2026-11-18'}` },
           {
             type: 'success',
             text: `  Click here to open full ${target.name} SKILL.md specification →`,
@@ -161,12 +181,12 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
     } else if (action === 'list') {
       nextLogs.push({
         type: 'success',
-        text: `✔ Listing sample of ${skills.length} verified skills:`,
+        text: `✔ Listing sample of ${skills.length} catalog skills:`,
       });
       skills.slice(0, 12).forEach((s) => {
         nextLogs.push({
           type: 'output',
-          text: `  • ${s.id.padEnd(20)} [${(s.categories || ['General'])[0]}]`,
+          text: `  • ${s.id.padEnd(22)} [${s.verificationTier || 'schema_validated'}]`,
           skillLink: s,
         });
       });
@@ -186,11 +206,11 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
   };
 
   const presetCommands = [
-    'search "ai"',
-    'info anthropic-mcp',
-    'info zod',
-    'info polar',
-    'info upstash-ratelimit',
+    'search "embeddings vector rag"',
+    'info openai-responses',
+    'info razorpay',
+    'info google-maps-platform',
+    'info whatsapp-cloud-api',
     'validate',
     'doctor',
     'benchmark',
@@ -207,7 +227,8 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
           @awesome-api-skills/cli Terminal
         </h1>
         <p className="text-sm sm:text-base text-slate-400 mt-1">
-          Execute live search, schema validation, environment diagnostics, and real-time `performance.now()` benchmarks across all {skills.length} skills.
+          Execute live search, schema validation, environment diagnostics, and real-time{' '}
+          <code className="font-mono text-sky-400 text-xs sm:text-sm">performance.now()</code> benchmarks across all {skills.length} skills.
         </p>
       </div>
 

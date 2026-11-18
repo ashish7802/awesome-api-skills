@@ -17,8 +17,8 @@
     "Typesense API": "https://typesense.org/docs/"
   },
   "relatedSkills": [
-    "Meilisearch",
-    "Algolia"
+    "meilisearch",
+    "algolia"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,21 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "typesense",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "typesense",
+    "search",
+    "databases",
+    "queues"
+  ]
 }

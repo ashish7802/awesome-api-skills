@@ -66,8 +66,9 @@ The `metadata.json` file is the machine-readable identity of the skill.
 ### Optional / Vendor Fields
 
 - `owner` _(string)_: The organization or vendor that owns the API.
-- `verified` _(boolean)_: Indicates if the skill has passed official ecosystem verification.
-- `official` _(boolean)_: Indicates if the skill is maintained directly by the API vendor.
+- `verificationTier` _(string)_: Transparent verification level — one of `unverified`, `schema_validated`, `documentation_checked`, `code_example_tested`, `sandbox_integration_tested`, or `officially_maintained`.
+- `verified` _(boolean)_: Indicates if the skill has passed official ecosystem verification (must not be self-declared without supporting evidence).
+- `official` _(boolean)_: Indicates if the skill is maintained directly by the API vendor. Validator rule `V-003` requires `verificationTier: "officially_maintained"` whenever `official: true`.
 - `maintainer` _(string)_: Contact email or handle of the primary maintainer.
 - `repository` _(string)_: URL to the skill's source repository.
 - `documentation` _(string)_: URL to the API's official documentation.
@@ -79,27 +80,33 @@ The `metadata.json` file is the machine-readable identity of the skill.
 
 Consumers MAY include an `x-` prefixed field (e.g., `x-custom-ide-config`) for proprietary metadata. Validators MUST ignore `x-` fields.
 
-## 5. JSON Schema Rules
+## 5. JSON Schema & Strict Validation Rules
 
-Every `metadata.json` MUST define its schema using the `$schema` directive.
-
-- **Validation:** All tools processing skills MUST validate the metadata against the declared JSON Schema before execution.
-- **Schema Versions:** The platform will publish versioned schemas (e.g., `v1`, `v2`).
+- **Zero-Backfill Schema Validation (`V-004`):** Validators MUST validate `metadata.json` strictly as written against `skill.schema.json` and MUST NOT silently backfill missing fields (`id`, `tags`, `sdkLanguages`, `authType`, `supportedAgents`, etc.).
+- **Core Rule Set (`@awesome-api-skills/validator`):**
+  - `V-001` (`MetadataPresenceRule`): `metadata.json` exists and parses cleanly.
+  - `V-002` (`SkillMarkdownPresenceRule`): `SKILL.md` exists and is non-empty.
+  - `V-003` (`LastVerifiedMetadataRule`): `lastVerified` uses `YYYY-MM-DD` format and `official: true` requires `verificationTier: "officially_maintained"`.
+  - `V-004` (`MetadataSchemaValidationRule`): Strict Ajv JSON Schema check + directory name / `id` match.
+  - `V-005` (`SkillMarkdownStructureRule`): Requires H1 heading, fenced code example, and rejects unresolved placeholders such as `"No graph relationships yet"`.
+  - `V-006` (`SkillReferenceIntegrityRule`): Rejects duplicate relationships, broken `relatedSkills` targets, and broken relative `../<id>/SKILL.md` links.
+  - `V-007` (`SecurityHygieneRule`): Flags live credential patterns, prompt-injection directives, and unsafe `curl | sh` pipes.
+  - `V-008` (`DeprecatedApiPatternRule`): Warns on retired model IDs and known stale vendor limits.
+  - `V-009` (`ExampleQualityRule`): Warns when `examples/` is missing or contains only trivial stub files.
+- **Schema Versions:** The platform publishes versioned schemas (e.g., `v1`, `v2`).
 - **Compatibility Guarantees:** Schema updates MUST be additive. Required fields MUST NOT be removed in minor versions.
-- **Migration Rules:** If a major schema version introduces breaking changes, the SDK MUST provide automated upgrade scripts (codemods) to migrate older `metadata.json` files.
 
 ## 6. Skill Lifecycle
 
-A skill progresses through a defined lifecycle, tracked via the `status` metadata field.
+A skill progresses through a defined lifecycle, tracked via `status` and `verificationTier`:
 
-1. **Draft:** Work in progress. Tools SHOULD ignore these skills in production registries.
-2. **Experimental:** Functional but unstable. APIs might change.
-3. **Stable:** Fully tested and standardized format. Backwards compatibility is maintained.
-4. **Verified:** A Stable skill that has passed extensive automated and manual review by the registry administrators.
-5. **Official:** A Verified skill maintained by the actual API vendor.
-6. **Deprecated:** The skill is no longer recommended for new projects. Tools MUST display a warning before installation.
-7. **Archived:** The skill is read-only and no longer receives updates.
-8. **Removed:** The skill is pulled from the registry (only permitted for extreme security or legal violations).
+1. **Unverified / Draft:** Work in progress. Newly scaffolded skills start with `official: false`, `verified: false`, `verificationTier: "unverified"`.
+2. **Schema Validated (`schema_validated`):** Passes strict schema, markdown structure, reference integrity, security hygiene, and deprecation rules (`V-001`–`V-008`).
+3. **Documentation Checked (`documentation_checked`):** Cross-checked against current official vendor documentation.
+4. **Code Example Tested (`code_example_tested`):** Includes realistic code examples and automated offline contract/cryptographic tests verified in CI.
+5. **Sandbox Integration Tested (`sandbox_integration_tested`):** Verified end-to-end against a live vendor sandbox environment.
+6. **Officially Maintained (`officially_maintained`):** Maintained directly by the API vendor (`official: true`).
+7. **Deprecated / Archived / Removed:** Deprecated skills warn before installation; archived skills are read-only; removed skills are pulled for security or legal violations.
 
 ## 7. Versioning Policy
 

@@ -5,7 +5,14 @@ import {
   RegistryType,
   SkillStatus,
   License,
+  VerificationTier,
 } from '../enums/index.js';
+
+export interface SkillRelationship {
+  target: string;
+  type: string;
+  reason?: string;
+}
 
 /**
  * Contains metadata information for a skill.
@@ -18,19 +25,24 @@ export interface SkillMetadata {
   owner?: string;
   verified?: boolean;
   official?: boolean;
+  verificationTier?: VerificationTier | string;
   maintainer?: string;
   repository?: string;
   documentation?: string;
+  officialDocs?: string;
   support?: string;
-  license: License;
-  categories: Category[];
+  license: License | string;
+  categories: (Category | string)[];
   tags: string[];
   sdkLanguages: string[];
-  authType: AuthenticationType;
-  supportedAgents: AgentType[];
-  status?: SkillStatus;
+  languages?: string[];
+  authType: AuthenticationType | string;
+  supportedAgents: (AgentType | string)[];
+  status?: SkillStatus | string;
   popularity?: number;
   lastVerified?: string;
+  relatedSkills?: string[];
+  relationships?: SkillRelationship[];
 }
 
 /**

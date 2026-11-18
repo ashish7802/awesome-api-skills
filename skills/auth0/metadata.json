@@ -41,5 +41,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "auth0",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "auth0",
+    "authentication",
+    "security",
+    "oauth2",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
 }

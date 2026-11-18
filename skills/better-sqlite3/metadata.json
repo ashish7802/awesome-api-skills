@@ -46,5 +46,21 @@
     "db.pragma('journal_mode = WAL') and db.pragma('foreign_keys = ON') executed on connection initialization",
     "Prepared statements cached or reused via db.prepare()",
     "Batch writes wrapped inside synchronous db.transaction((items) => { ... })"
+  ],
+  "id": "better-sqlite3",
+  "sdkLanguages": [
+    "typescript",
+    "sql"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "better-sqlite3",
+    "better",
+    "sqlite3",
+    "databases",
+    "sql"
   ]
 }

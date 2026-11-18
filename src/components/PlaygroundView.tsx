@@ -1,8 +1,8 @@
 import React, { useState, useMemo } from 'react';
 import { Diagnostic } from '../types';
-import { Sparkles, Check, Copy, AlertCircle, CheckCircle2, FileCode, Database, Search } from 'lucide-react';
+import { Sparkles, Check, Copy, CheckCircle2, FileCode, Search } from 'lucide-react';
 
-const PRESETS: Record<string, { label: string; data: Record<string, any> }> = {
+const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> = {
   stripe: {
     label: 'Stripe (Payments)',
     data: {
@@ -362,8 +362,11 @@ export const PlaygroundView: React.FC = () => {
   const { parsedMetadata, jsonParseError } = useMemo(() => {
     try {
       return { parsedMetadata: JSON.parse(metadataText), jsonParseError: null };
-    } catch (e: any) {
-      return { parsedMetadata: null, jsonParseError: e?.message || 'Invalid JSON' };
+    } catch (e: unknown) {
+      return {
+        parsedMetadata: null,
+        jsonParseError: e instanceof Error ? e.message : 'Invalid JSON',
+      };
     }
   }, [metadataText]);
 
@@ -648,7 +651,7 @@ ${checklistItems}
     };
   }, [parsedMetadata, searchQuery]);
 
-  const copyToClipboard = (content: any, targetId: string) => {
+  const copyToClipboard = (content: unknown, targetId: string) => {
     if (!content) return;
     const str = typeof content === 'string' ? content : JSON.stringify(content, null, 2);
     navigator.clipboard.writeText(str);
@@ -689,7 +692,7 @@ ${checklistItems}
                 : 'bg-[#131d33] text-slate-300 border-[#1e293b] hover:border-sky-500/50 hover:text-white'
             }`}
           >
-            {val.data.name}
+            {String(val.data.name ?? key)}
           </button>
         ))}
         <button

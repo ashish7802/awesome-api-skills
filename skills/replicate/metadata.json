@@ -38,5 +38,23 @@
     "REPLICATE_API_TOKEN loaded in server environment",
     "Async workflows use webhook callbacks or replicate.predictions.create() with polling",
     "Generated media URLs downloaded and stored in persistent S3/GCS buckets"
+  ],
+  "id": "replicate",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "replicate",
+    "ai",
+    "media",
+    "machine-learning",
+    "webhooks",
+    "streaming",
+    "auth"
   ]
 }

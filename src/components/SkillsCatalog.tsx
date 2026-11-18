@@ -50,7 +50,7 @@ export const SkillsCatalog: React.FC<SkillsCatalogProps> = ({ skills, onSelectSk
       const matchPitfalls =
         !onlyNewOrPitfalls ||
         (skill.pitfalls && skill.pitfalls.length > 0) ||
-        skill.lastVerified === '2026-10-21';
+        skill.verificationTier === 'code_example_tested';
 
       return matchSearch && matchCat && matchAgent && matchPitfalls;
     });
@@ -70,10 +70,10 @@ export const SkillsCatalog: React.FC<SkillsCatalogProps> = ({ skills, onSelectSk
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#1e293b] pb-6">
         <div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            Verified API Skills Catalog
+            API Skills Catalog
           </h1>
           <p className="text-sm sm:text-base text-slate-400 mt-1">
-            Explore <strong className="text-slate-200">{skills.length} structured skill specifications</strong> tested against AI coding agents (Claude Code, Cursor, Cline, Continue).
+            Explore <strong className="text-slate-200">{skills.length} strictly schema-validated skill specifications</strong> with transparent verification tiers for AI coding agents.
           </p>
         </div>
         <div className="flex items-center gap-2 font-mono text-xs text-slate-400 bg-[#0f172a] px-3.5 py-2 rounded-lg border border-[#1e293b] self-start md:self-auto">
@@ -193,7 +193,13 @@ export const SkillsCatalog: React.FC<SkillsCatalogProps> = ({ skills, onSelectSk
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
           {filteredSkills.map((skill) => {
-            const isRecentlyVerified = skill.lastVerified === '2026-10-21';
+            const isCodeTested = skill.verificationTier === 'code_example_tested';
+            const isDocChecked = skill.verificationTier === 'documentation_checked';
+            const tierLabel = isCodeTested
+              ? 'code tested'
+              : isDocChecked
+                ? 'docs checked'
+                : 'schema ok';
             return (
               <div
                 key={skill.id}
@@ -207,24 +213,41 @@ export const SkillsCatalog: React.FC<SkillsCatalogProps> = ({ skills, onSelectSk
                       <h3 className="font-mono font-bold text-base text-white truncate group-hover:text-sky-400 transition-colors">
                         {skill.name || skill.id}
                       </h3>
-                      {isRecentlyVerified && (
+                      {isCodeTested && (
                         <span className="px-1.5 py-0.5 text-[10px] font-mono font-bold uppercase rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 shrink-0">
                           NEW
                         </span>
                       )}
                     </div>
-                    <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold uppercase bg-emerald-500/15 text-emerald-400 shrink-0">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      {skill.validationStatus || 'validated'}
+                    <span
+                      className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold uppercase shrink-0 ${
+                        isCodeTested
+                          ? 'bg-emerald-500/15 text-emerald-400'
+                          : isDocChecked
+                            ? 'bg-sky-500/15 text-sky-300'
+                            : 'bg-slate-800 text-slate-300'
+                      }`}
+                      title={`verificationTier: ${skill.verificationTier || 'schema_validated'}`}
+                    >
+                      <span
+                        className={`w-1.5 h-1.5 rounded-full ${
+                          isCodeTested
+                            ? 'bg-emerald-400'
+                            : isDocChecked
+                              ? 'bg-sky-400'
+                              : 'bg-slate-400'
+                        }`}
+                      />
+                      {tierLabel}
                     </span>
                   </div>
 
                   {/* Description */}
                   <p className="text-xs text-slate-300 line-clamp-2 mb-3.5 leading-relaxed">
-                    {skill.description || 'Verified API skill specification for AI coding agents.'}
+                    {skill.description || 'Schema-validated API skill specification for AI coding agents.'}
                   </p>
 
-                  {/* Category, Language & Verified P50 Latency Pills */}
+                  {/* Category, Language & Reference P50 Latency Pills */}
                   <div className="flex flex-wrap gap-1.5 mb-4">
                     {(skill.categories || ['General']).slice(0, 2).map((cat) => (
                       <span
@@ -242,12 +265,12 @@ export const SkillsCatalog: React.FC<SkillsCatalogProps> = ({ skills, onSelectSk
                         {lang}
                       </span>
                     ))}
-                    {skill.benchmarks && (
+                    {skill.benchmarks && skill.benchmarks.p50LatencyMs > 0 && (
                       <span
                         className="px-1.5 py-0.5 rounded text-[10px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20"
-                        title={`Verified P50 Latency: ${skill.benchmarks.p50LatencyMs}ms | P99: ${skill.benchmarks.p99LatencyMs}ms`}
+                        title={`Vendor Reference P50 Latency: ${skill.benchmarks.p50LatencyMs}ms | P99: ${skill.benchmarks.p99LatencyMs}ms`}
                       >
-                        p50: {skill.benchmarks.p50LatencyMs}ms
+                        ref p50: {skill.benchmarks.p50LatencyMs}ms
                       </span>
                     )}
                   </div>

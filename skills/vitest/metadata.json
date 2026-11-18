@@ -48,5 +48,19 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "vitest",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "vitest",
+    "testing",
+    "developer-tools",
+    "observability"
+  ]
 }

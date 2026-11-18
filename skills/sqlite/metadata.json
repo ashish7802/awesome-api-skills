@@ -50,5 +50,20 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "sqlite",
+  "sdkLanguages": [
+    "sql"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "sqlite",
+    "databases",
+    "sql",
+    "observability",
+    "serverless"
+  ]
 }

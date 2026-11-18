@@ -1,0 +1,5563 @@
+{
+  "generatedAt": "2026-11-18T22:09:22.218Z",
+  "baselineCommit": "9cd7e3130e35e3fc078786e6328be56107b3a505",
+  "upstreamCommit": "af0e0bc1c4987800ed00fce1fcd6940e60966dde",
+  "totalSkills": 125,
+  "gradeDistribution": {
+    "C": 80,
+    "D": 44,
+    "B": 1
+  },
+  "averageScore": 68.24,
+  "rawSchemaPassCount": 0,
+  "skillsWithRealExamples": 86,
+  "skillsWithStubOnlyExamples": 24,
+  "skillsWithNoExamples": 15,
+  "skillsWithRealTests": 0,
+  "skillsWithStubOnlyTests": 50,
+  "skillsWithBrokenRefs": [
+    {
+      "id": "azure-blob-storage",
+      "brokenRefs": [
+        "relatedSkills:AWS S3",
+        "relatedSkills:Google Cloud Storage"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "brokenRefs": [
+        "relatedSkills:AWS S3"
+      ]
+    },
+    {
+      "id": "google-cloud-storage",
+      "brokenRefs": [
+        "relatedSkills:AWS S3"
+      ]
+    },
+    {
+      "id": "paddle",
+      "brokenRefs": [
+        "relatedSkills:Lemon Squeezy"
+      ]
+    },
+    {
+      "id": "railway",
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ]
+    },
+    {
+      "id": "render",
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ]
+    },
+    {
+      "id": "resend",
+      "brokenRefs": [
+        "relatedSkills:React-Email",
+        "md_link:../react-email/SKILL.md"
+      ]
+    },
+    {
+      "id": "turso",
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ]
+    }
+  ],
+  "skillsWithDuplicateRels": [
+    {
+      "id": "pulumi",
+      "duplicateRels": [
+        "terraform:alternative_to"
+      ]
+    }
+  ],
+  "skillsWithDeprecations": [
+    {
+      "id": "algolia",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "deprecations": [
+        "References older Claude 3 generation",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "datadog",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "firebase",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "gemini",
+      "deprecations": [
+        "References deprecated Gemini 1.5 model family"
+      ]
+    },
+    {
+      "id": "github",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "openai",
+      "deprecations": [
+        "References legacy GPT-3.5 model",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "redis",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "stripe",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "supabase",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "vercel",
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "algolia",
+      "name": "algolia",
+      "categories": [
+        "Search"
+      ],
+      "mdBytes": 2124,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 10,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "anthropic",
+      "categories": [
+        "AI"
+      ],
+      "mdBytes": 2416,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "References older Claude 3 generation",
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 11,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 3,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 54
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "References older Claude 3 generation",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "anthropic-mcp",
+      "name": "anthropic-mcp",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 1309,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 57
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (1309B)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "argo-cd",
+      "name": "argo-cd",
+      "categories": [
+        "CI/CD",
+        "Infrastructure"
+      ],
+      "mdBytes": 2562,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "auth0",
+      "name": "auth0",
+      "categories": [
+        "Authentication",
+        "Security"
+      ],
+      "mdBytes": 2307,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "aws-dynamodb",
+      "name": "aws-dynamodb",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 2215,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "aws-s3",
+      "name": "aws-s3",
+      "categories": [
+        "Cloud",
+        "Storage"
+      ],
+      "mdBytes": 2272,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "azure-blob-storage",
+      "name": "azure-blob-storage",
+      "categories": [
+        "Cloud",
+        "Storage"
+      ],
+      "mdBytes": 2429,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:AWS S3",
+        "relatedSkills:Google Cloud Storage"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 9,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "Broken refs: relatedSkills:AWS S3, relatedSkills:Google Cloud Storage"
+      ]
+    },
+    {
+      "id": "azure-openai",
+      "name": "azure-openai",
+      "categories": [
+        "AI",
+        "Enterprise"
+      ],
+      "mdBytes": 2555,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 2,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 62
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (4)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "better-auth",
+      "name": "better-auth",
+      "categories": [
+        "Authentication"
+      ],
+      "mdBytes": 2389,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 18,
+        "docAccuracy": 15,
+        "examplesScore": 11,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 74
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "better-sqlite3",
+      "name": "better-sqlite3",
+      "categories": [
+        "Databases"
+      ],
+      "mdBytes": 959,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 55
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (959B)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "biome",
+      "name": "biome",
+      "categories": [
+        "Developer Tools"
+      ],
+      "mdBytes": 2744,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "braintree",
+      "name": "braintree",
+      "categories": [
+        "Payments",
+        "Commerce"
+      ],
+      "mdBytes": 2093,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 61
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "bullmq",
+      "name": "bullmq",
+      "categories": [
+        "Messaging",
+        "Developer Tools"
+      ],
+      "mdBytes": 2595,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 74
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "caddy",
+      "name": "caddy",
+      "categories": [
+        "Infrastructure",
+        "Security"
+      ],
+      "mdBytes": 2553,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "clerk",
+      "name": "clerk",
+      "categories": [
+        "Authentication",
+        "Security"
+      ],
+      "mdBytes": 2595,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 14,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 75
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "cloudflare",
+      "categories": [
+        "Cloud",
+        "Security"
+      ],
+      "mdBytes": 1978,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 11,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "cloudflare-d1",
+      "name": "cloudflare-d1",
+      "categories": [
+        "Databases",
+        "Cloud",
+        "Serverless"
+      ],
+      "mdBytes": 1176,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 55
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (1176B)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "cloudflare-workers",
+      "name": "cloudflare-workers",
+      "categories": [
+        "Cloud",
+        "Developer Tools"
+      ],
+      "mdBytes": 2782,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "cohere",
+      "categories": [
+        "AI",
+        "Search",
+        "Machine Learning"
+      ],
+      "mdBytes": 2406,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 61
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "convex",
+      "name": "convex",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 2540,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "datadog",
+      "categories": [
+        "Monitoring",
+        "DevOps"
+      ],
+      "mdBytes": 2039,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "deepseek",
+      "categories": [
+        "AI",
+        "Machine Learning"
+      ],
+      "mdBytes": 2733,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 20,
+        "docAccuracy": 15,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests"
+      ]
+    },
+    {
+      "id": "deno-deploy",
+      "name": "deno-deploy",
+      "categories": [
+        "Cloud",
+        "Developer Tools"
+      ],
+      "mdBytes": 2545,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "digitalocean",
+      "categories": [
+        "Cloud"
+      ],
+      "mdBytes": 2452,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:AWS S3"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 11,
+        "examplesScore": 2,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (4)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "Broken refs: relatedSkills:AWS S3"
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "discord",
+      "categories": [
+        "Messaging"
+      ],
+      "mdBytes": 2166,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)"
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "docker",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2310,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "drizzle",
+      "name": "drizzle",
+      "categories": [
+        "Databases",
+        "Developer Tools"
+      ],
+      "mdBytes": 3167,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "elevenlabs",
+      "categories": [
+        "AI",
+        "Audio",
+        "Media"
+      ],
+      "mdBytes": 1943,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 59
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "eslint",
+      "name": "eslint",
+      "categories": [
+        "Developer Tools"
+      ],
+      "mdBytes": 2708,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "express",
+      "name": "express",
+      "categories": [
+        "Backend Frameworks"
+      ],
+      "mdBytes": 2385,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 75
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "fastapi",
+      "name": "fastapi",
+      "categories": [
+        "Backend Frameworks"
+      ],
+      "mdBytes": 2353,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "firebase",
+      "name": "firebase",
+      "categories": [
+        "Cloud",
+        "Databases"
+      ],
+      "mdBytes": 2123,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "fly",
+      "name": "fly",
+      "categories": [
+        "Cloud",
+        "DevOps"
+      ],
+      "mdBytes": 2647,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 20,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 63
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (4)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "gemini",
+      "categories": [
+        "AI"
+      ],
+      "mdBytes": 2270,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "References deprecated Gemini 1.5 model family"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 62
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)",
+        "References deprecated Gemini 1.5 model family"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "git",
+      "categories": [
+        "Developer Tools"
+      ],
+      "mdBytes": 1897,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 11,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 68
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "github",
+      "categories": [
+        "DevOps",
+        "Developer Tools"
+      ],
+      "mdBytes": 2058,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "name": "github-actions",
+      "categories": [
+        "CI/CD",
+        "Developer Tools"
+      ],
+      "mdBytes": 2282,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "google-cloud-storage",
+      "name": "google-cloud-storage",
+      "categories": [
+        "Cloud",
+        "Storage"
+      ],
+      "mdBytes": 2445,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:AWS S3"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 11,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 69
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Broken refs: relatedSkills:AWS S3"
+      ]
+    },
+    {
+      "id": "grafana",
+      "name": "grafana",
+      "categories": [
+        "Observability"
+      ],
+      "mdBytes": 2308,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "groq",
+      "categories": [
+        "AI",
+        "Performance",
+        "Machine Learning"
+      ],
+      "mdBytes": 2264,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 67
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests"
+      ]
+    },
+    {
+      "id": "helm",
+      "name": "helm",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2203,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "hono",
+      "name": "hono",
+      "categories": [
+        "Backend Frameworks"
+      ],
+      "mdBytes": 2089,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "inngest",
+      "name": "inngest",
+      "categories": [
+        "Developer Tools",
+        "Serverless",
+        "Workflows"
+      ],
+      "mdBytes": 2193,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 12,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "jaeger",
+      "name": "jaeger",
+      "categories": [
+        "Observability"
+      ],
+      "mdBytes": 2278,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "jwt",
+      "name": "jwt",
+      "categories": [
+        "Authentication",
+        "Security"
+      ],
+      "mdBytes": 2735,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 74
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "kafka",
+      "name": "kafka",
+      "categories": [
+        "Messaging",
+        "Enterprise"
+      ],
+      "mdBytes": 2767,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 4,
+      "stubExamples": 1,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 73
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "kubernetes",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2471,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "langchain",
+      "name": "langchain",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 3008,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "langgraph",
+      "name": "langgraph",
+      "categories": [
+        "AI",
+        "Workflows",
+        "Developer Tools"
+      ],
+      "mdBytes": 1550,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 9,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 59
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "lemon-squeezy",
+      "categories": [
+        "Payments",
+        "Finance"
+      ],
+      "mdBytes": 2491,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 77
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "linux",
+      "categories": [
+        "Infrastructure",
+        "Enterprise"
+      ],
+      "mdBytes": 2668,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "name": "llamaindex",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 2907,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "loki",
+      "name": "loki",
+      "categories": [
+        "Observability"
+      ],
+      "mdBytes": 2250,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "mapbox",
+      "name": "mapbox",
+      "categories": [
+        "Maps",
+        "Developer Tools"
+      ],
+      "mdBytes": 2099,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "meilisearch",
+      "name": "meilisearch",
+      "categories": [
+        "Search",
+        "Databases"
+      ],
+      "mdBytes": 2599,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 68
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "mistral",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 2208,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 61
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "mixpanel",
+      "name": "mixpanel",
+      "categories": [
+        "Analytics"
+      ],
+      "mdBytes": 2397,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 18,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "mongodb-atlas",
+      "name": "mongodb-atlas",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 2029,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 15,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 78
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "mysql",
+      "name": "mysql",
+      "categories": [
+        "Databases"
+      ],
+      "mdBytes": 2789,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "nats",
+      "name": "nats",
+      "categories": [
+        "Messaging",
+        "DevOps"
+      ],
+      "mdBytes": 2470,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 18,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "neon",
+      "name": "neon",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 3106,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 74
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "nestjs",
+      "name": "nestjs",
+      "categories": [
+        "Backend Frameworks"
+      ],
+      "mdBytes": 2260,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 75
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "nextjs",
+      "name": "nextjs",
+      "categories": [
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2729,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 3,
+      "stubExamples": 2,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 73
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "nginx",
+      "name": "nginx",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2334,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "novu",
+      "name": "novu",
+      "categories": [
+        "Communications",
+        "Developer Tools"
+      ],
+      "mdBytes": 1681,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 11,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "name": "nuxt",
+      "categories": [
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2101,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "oauth2",
+      "name": "oauth2",
+      "categories": [
+        "Authentication",
+        "Security"
+      ],
+      "mdBytes": 2931,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 15,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 76
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "okta",
+      "name": "okta",
+      "categories": [
+        "Authentication",
+        "Enterprise"
+      ],
+      "mdBytes": 2095,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "ollama",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 2777,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "openai",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "mdBytes": 2355,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 1,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "References legacy GPT-3.5 model",
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 13,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 3,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 64
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (2)",
+        "References legacy GPT-3.5 model",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "openid-connect",
+      "name": "openid-connect",
+      "categories": [
+        "Authentication",
+        "Security"
+      ],
+      "mdBytes": 2782,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 74
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "opentelemetry",
+      "name": "opentelemetry",
+      "categories": [
+        "Observability"
+      ],
+      "mdBytes": 2309,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "paddle",
+      "name": "paddle",
+      "categories": [
+        "Payments",
+        "Finance"
+      ],
+      "mdBytes": 2600,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:Lemon Squeezy"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 11,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Broken refs: relatedSkills:Lemon Squeezy"
+      ]
+    },
+    {
+      "id": "pinecone",
+      "name": "pinecone",
+      "categories": [
+        "Databases",
+        "AI"
+      ],
+      "mdBytes": 2878,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 76
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "plaid",
+      "name": "plaid",
+      "categories": [
+        "Payments",
+        "Finance"
+      ],
+      "mdBytes": 2253,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "planetscale",
+      "name": "planetscale",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 2980,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 73
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "playwright",
+      "name": "playwright",
+      "categories": [
+        "Developer Tools",
+        "Testing"
+      ],
+      "mdBytes": 2127,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "polar",
+      "name": "polar",
+      "categories": [
+        "Payments",
+        "Commerce"
+      ],
+      "mdBytes": 836,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 13,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 56
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (836B)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "postgresql",
+      "categories": [
+        "Databases"
+      ],
+      "mdBytes": 2967,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "posthog",
+      "name": "posthog",
+      "categories": [
+        "Analytics"
+      ],
+      "mdBytes": 2478,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 18,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 69
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "postmark",
+      "name": "postmark",
+      "categories": [
+        "Email",
+        "Communications"
+      ],
+      "mdBytes": 1713,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 63
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "prettier",
+      "name": "prettier",
+      "categories": [
+        "Developer Tools"
+      ],
+      "mdBytes": 2609,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "prisma",
+      "name": "prisma",
+      "categories": [
+        "Databases",
+        "Developer Tools"
+      ],
+      "mdBytes": 2799,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 73
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "name": "prometheus",
+      "categories": [
+        "Observability"
+      ],
+      "mdBytes": 2165,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "pulumi",
+      "name": "pulumi",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2273,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [
+        "terraform:alternative_to"
+      ],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Duplicate rels: terraform:alternative_to"
+      ]
+    },
+    {
+      "id": "qdrant",
+      "name": "qdrant",
+      "categories": [
+        "AI",
+        "Databases",
+        "Search"
+      ],
+      "mdBytes": 2620,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 20,
+        "docAccuracy": 15,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 66
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "rabbitmq",
+      "name": "rabbitmq",
+      "categories": [
+        "Messaging",
+        "Enterprise"
+      ],
+      "mdBytes": 2631,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "railway",
+      "name": "railway",
+      "categories": [
+        "Cloud",
+        "DevOps"
+      ],
+      "mdBytes": 2467,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 11,
+        "examplesScore": 2,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (4)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "Broken refs: relatedSkills:Fly.io"
+      ]
+    },
+    {
+      "id": "react",
+      "name": "react",
+      "categories": [
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2249,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 3,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "redis",
+      "name": "redis",
+      "categories": [
+        "Databases"
+      ],
+      "mdBytes": 2116,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 68
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "redis-streams",
+      "name": "redis-streams",
+      "categories": [
+        "Messaging",
+        "Databases"
+      ],
+      "mdBytes": 2656,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "render",
+      "categories": [
+        "Cloud",
+        "DevOps"
+      ],
+      "mdBytes": 2413,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 11,
+        "examplesScore": 3,
+        "securityScore": 11,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 64
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (4)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "Broken refs: relatedSkills:Fly.io"
+      ]
+    },
+    {
+      "id": "replicate",
+      "name": "replicate",
+      "categories": [
+        "AI",
+        "Media",
+        "Machine Learning"
+      ],
+      "mdBytes": 2081,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 67
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "resend",
+      "name": "resend",
+      "categories": [
+        "Messaging"
+      ],
+      "mdBytes": 2696,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:React-Email",
+        "md_link:../react-email/SKILL.md"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 9,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "Broken refs: relatedSkills:React-Email, md_link:../react-email/SKILL.md"
+      ]
+    },
+    {
+      "id": "revenuecat",
+      "name": "revenuecat",
+      "categories": [
+        "Payments",
+        "Finance"
+      ],
+      "mdBytes": 2404,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 75
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "sendgrid",
+      "name": "sendgrid",
+      "categories": [
+        "Messaging"
+      ],
+      "mdBytes": 2010,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "sentry",
+      "name": "sentry",
+      "categories": [
+        "Monitoring"
+      ],
+      "mdBytes": 2253,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "shopify",
+      "categories": [
+        "Commerce"
+      ],
+      "mdBytes": 2148,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 1,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 15,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 80
+      },
+      "grade": "B",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "slack",
+      "name": "slack",
+      "categories": [
+        "Messaging",
+        "Productivity"
+      ],
+      "mdBytes": 2124,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 15,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (2)",
+        "Stub-only tests (1)"
+      ]
+    },
+    {
+      "id": "sqlite",
+      "name": "sqlite",
+      "categories": [
+        "Databases"
+      ],
+      "mdBytes": 2635,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 73
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "stripe",
+      "categories": [
+        "Payments",
+        "Commerce"
+      ],
+      "mdBytes": 2565,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 10,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 63
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "supabase",
+      "name": "supabase",
+      "categories": [
+        "Databases",
+        "Authentication"
+      ],
+      "mdBytes": 2155,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "supabase-ssr",
+      "name": "supabase-ssr",
+      "categories": [
+        "Authentication",
+        "Databases",
+        "Security"
+      ],
+      "mdBytes": 996,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 10,
+        "examplesScore": 9,
+        "securityScore": 12,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (996B)",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "name": "sveltekit",
+      "categories": [
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2144,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 3,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "svix",
+      "name": "svix",
+      "categories": [
+        "Developer Tools",
+        "Security",
+        "Communications"
+      ],
+      "mdBytes": 1822,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 9,
+        "examplesScore": 4,
+        "securityScore": 11,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 56
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "terraform",
+      "categories": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "mdBytes": 2328,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 70
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "traefik",
+      "name": "traefik",
+      "categories": [
+        "Infrastructure",
+        "Developer Tools"
+      ],
+      "mdBytes": 2973,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "trigger-dev",
+      "name": "trigger-dev",
+      "categories": [
+        "Developer Tools",
+        "Serverless",
+        "Workflows"
+      ],
+      "mdBytes": 2186,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 4,
+        "securityScore": 11,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 65
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "trpc",
+      "name": "trpc",
+      "categories": [
+        "Backend Frameworks",
+        "Developer Tools"
+      ],
+      "mdBytes": 2163,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "turborepo",
+      "name": "turborepo",
+      "categories": [
+        "Developer Tools"
+      ],
+      "mdBytes": 2584,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "turso",
+      "name": "turso",
+      "categories": [
+        "Databases",
+        "Cloud"
+      ],
+      "mdBytes": 2633,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 4,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [
+        "relatedSkills:Fly.io"
+      ],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 11,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 1,
+        "testScore": 0,
+        "total": 65
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Broken refs: relatedSkills:Fly.io"
+      ]
+    },
+    {
+      "id": "twilio",
+      "name": "twilio",
+      "categories": [
+        "Messaging"
+      ],
+      "mdBytes": 1954,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 68
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)"
+      ]
+    },
+    {
+      "id": "typesense",
+      "name": "typesense",
+      "categories": [
+        "Search",
+        "Databases"
+      ],
+      "mdBytes": 2516,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 3,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 68
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "unkey",
+      "name": "unkey",
+      "categories": [
+        "Security",
+        "Developer Tools",
+        "Serverless"
+      ],
+      "mdBytes": 1952,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 9,
+        "examplesScore": 4,
+        "securityScore": 14,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 60
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "upstash",
+      "name": "upstash",
+      "categories": [
+        "Databases",
+        "Messaging"
+      ],
+      "mdBytes": 2499,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 2,
+      "promptFiles": 1,
+      "realTests": 0,
+      "stubTests": 1,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 18,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 8,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only tests (1)",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "upstash-ratelimit",
+      "name": "upstash-ratelimit",
+      "categories": [
+        "Security",
+        "Serverless",
+        "Databases"
+      ],
+      "mdBytes": 1000,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 16,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (1000B)",
+        "No ## Authentication section",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "vercel",
+      "categories": [
+        "Cloud",
+        "DevOps"
+      ],
+      "mdBytes": 1922,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 3,
+      "promptFiles": 2,
+      "realTests": 0,
+      "stubTests": 2,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [
+        "Unresolved placeholder graph text"
+      ],
+      "scores": {
+        "apiCorrectness": 15,
+        "docAccuracy": 11,
+        "examplesScore": 3,
+        "securityScore": 14,
+        "resilienceScore": 8,
+        "versionScore": 5,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 58
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "Stub-only examples (3)",
+        "Stub-only tests (2)",
+        "Unresolved placeholder graph text"
+      ]
+    },
+    {
+      "id": "vercel-ai-sdk",
+      "name": "vercel-ai-sdk",
+      "categories": [
+        "AI",
+        "Developer Tools",
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2097,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 19,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 12,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "vitest",
+      "name": "vitest",
+      "categories": [
+        "Testing",
+        "Developer Tools"
+      ],
+      "mdBytes": 2709,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 14,
+        "resilienceScore": 7,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 76
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "vllm",
+      "name": "vllm",
+      "categories": [
+        "AI",
+        "Infrastructure"
+      ],
+      "mdBytes": 2706,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 9,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 71
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "vue",
+      "name": "vue",
+      "categories": [
+        "Frontend Frameworks"
+      ],
+      "mdBytes": 2041,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 21,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 5,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 72
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance"
+      ]
+    },
+    {
+      "id": "weaviate",
+      "name": "weaviate",
+      "categories": [
+        "AI",
+        "Databases",
+        "Search"
+      ],
+      "mdBytes": 2243,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 0,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 17,
+        "docAccuracy": 11,
+        "examplesScore": 4,
+        "securityScore": 11,
+        "resilienceScore": 2,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 56
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No example files",
+        "No tests",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    },
+    {
+      "id": "xquik",
+      "name": "xquik",
+      "categories": [
+        "Developer Tools",
+        "AI"
+      ],
+      "mdBytes": 3733,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 2,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 22,
+        "docAccuracy": 13,
+        "examplesScore": 11,
+        "securityScore": 11,
+        "resilienceScore": 10,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 78
+      },
+      "grade": "C",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "No ## Authentication section"
+      ]
+    },
+    {
+      "id": "zod",
+      "name": "zod",
+      "categories": [
+        "Developer Tools",
+        "Security"
+      ],
+      "mdBytes": 1293,
+      "rawSchemaValid": false,
+      "rawSchemaMissing": [
+        "id",
+        "tags",
+        "sdkLanguages",
+        "authType"
+      ],
+      "realExamples": 1,
+      "stubExamples": 0,
+      "promptFiles": 0,
+      "realTests": 0,
+      "stubTests": 0,
+      "brokenRefs": [],
+      "duplicateRels": [],
+      "deprecations": [],
+      "scores": {
+        "apiCorrectness": 13,
+        "docAccuracy": 8,
+        "examplesScore": 9,
+        "securityScore": 9,
+        "resilienceScore": 4,
+        "versionScore": 9,
+        "metaScore": 2,
+        "testScore": 0,
+        "total": 54
+      },
+      "grade": "D",
+      "verificationStatus": "UNVERIFIED",
+      "issues": [
+        "Fails strict schema (missing: id, tags, sdkLanguages, authType)",
+        "No tests",
+        "Thin SKILL.md (1293B)",
+        "No ## Authentication section",
+        "No rate-limit guidance",
+        "Limited error handling"
+      ]
+    }
+  ]
+}

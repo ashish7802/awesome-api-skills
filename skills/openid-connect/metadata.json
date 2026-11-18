@@ -53,5 +53,25 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "openid-connect",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "openid-connect",
+    "openid",
+    "connect",
+    "authentication",
+    "security",
+    "oauth2",
+    "email",
+    "queues",
+    "observability",
+    "auth"
+  ]
 }

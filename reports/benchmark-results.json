@@ -1,0 +1,177 @@
+{
+  "timestamp": "2026-11-18T22:25:59.334Z",
+  "environment": {
+    "nodeVersion": "v22.23.2",
+    "platform": "linux x64 (4.19.0-gvisor)",
+    "cpuModel": "unknown",
+    "cpuCores": 4,
+    "totalMemoryGiB": 12
+  },
+  "catalog": {
+    "totalSkills": 141,
+    "invertedIndexTerms": 867,
+    "strictValidationFailures": 0
+  },
+  "benchmarks": {
+    "coldWorkspaceParseMs": 11.423,
+    "warmWorkspaceParse": {
+      "iterations": 25,
+      "minMs": 5.029,
+      "medianMs": 5.641,
+      "meanMs": 6.703,
+      "p95Ms": 9.675,
+      "maxMs": 10.147
+    },
+    "registryLoadAndIndexBuild": {
+      "iterations": 25,
+      "minMs": 2.254,
+      "medianMs": 3.154,
+      "meanMs": 3.877,
+      "p95Ms": 7.502,
+      "maxMs": 7.855
+    },
+    "invertedIndexSearch": {
+      "iterations": 200,
+      "minMs": 0.052,
+      "medianMs": 0.359,
+      "meanMs": 0.342,
+      "p95Ms": 0.671,
+      "maxMs": 1.165
+    },
+    "strictCatalogValidation": {
+      "iterations": 15,
+      "minMs": 0.963,
+      "medianMs": 1.042,
+      "meanMs": 5.274,
+      "p95Ms": 2.794,
+      "maxMs": 62.536
+    },
+    "cliStartupVersionCmd": {
+      "iterations": 5,
+      "minMs": 160.313,
+      "medianMs": 169.79,
+      "meanMs": 169.597,
+      "p95Ms": 172.025,
+      "maxMs": 177.631
+    },
+    "synthetic1000IndexBuildMs": 19.031,
+    "synthetic1000Search": {
+      "iterations": 100,
+      "minMs": 0.556,
+      "medianMs": 0.595,
+      "meanMs": 0.923,
+      "p95Ms": 2.953,
+      "maxMs": 3.249
+    }
+  },
+  "searchAccuracy": {
+    "passed": 8,
+    "total": 8,
+    "details": [
+      {
+        "query": "stripe",
+        "expectedInTop5": "stripe",
+        "matched": true,
+        "resultCount": 1,
+        "top5": [
+          "stripe"
+        ]
+      },
+      {
+        "query": "embeddings vector rag",
+        "expectedInTop5": "qdrant",
+        "matched": true,
+        "resultCount": 18,
+        "top5": [
+          "chromadb",
+          "qdrant",
+          "weaviate",
+          "cohere",
+          "pinecone"
+        ]
+      },
+      {
+        "query": "razorpay webhooks",
+        "expectedInTop5": "razorpay",
+        "matched": true,
+        "resultCount": 22,
+        "top5": [
+          "razorpay",
+          "linear",
+          "postmark",
+          "braintree",
+          "clerk"
+        ]
+      },
+      {
+        "query": "aws bedrock converse",
+        "expectedInTop5": "aws-bedrock",
+        "matched": true,
+        "resultCount": 4,
+        "top5": [
+          "aws-bedrock",
+          "aws-dynamodb",
+          "aws-s3",
+          "aws-lambda"
+        ]
+      },
+      {
+        "query": "google maps fieldmask",
+        "expectedInTop5": "google-maps-platform",
+        "matched": true,
+        "resultCount": 6,
+        "top5": [
+          "google-maps-platform",
+          "google-cloud-storage",
+          "google-cloud-run",
+          "mapbox",
+          "firebase"
+        ]
+      },
+      {
+        "query": "oauth2 authkit sso",
+        "expectedInTop5": "workos",
+        "matched": true,
+        "resultCount": 11,
+        "top5": [
+          "oauth2",
+          "workos",
+          "okta",
+          "auth0",
+          "better-auth"
+        ]
+      },
+      {
+        "query": "cloudflare r2 presigned",
+        "expectedInTop5": "cloudflare-r2",
+        "matched": true,
+        "resultCount": 5,
+        "top5": [
+          "cloudflare-r2",
+          "cloudflare-d1",
+          "cloudflare-workers",
+          "cloudflare",
+          "upstash-ratelimit"
+        ]
+      },
+      {
+        "query": "whatsapp webhook hmac",
+        "expectedInTop5": "whatsapp-cloud-api",
+        "matched": true,
+        "resultCount": 22,
+        "top5": [
+          "whatsapp-cloud-api",
+          "linear",
+          "razorpay",
+          "svix",
+          "xquik"
+        ]
+      }
+    ]
+  },
+  "memoryUsageMB": {
+    "rss": 106.71,
+    "heapUsed": 16.13,
+    "heapTotal": 44.85
+  }
+}

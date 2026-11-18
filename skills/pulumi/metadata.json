@@ -33,10 +33,6 @@
     {
       "target": "terraform",
       "type": "alternative_to"
-    },
-    {
-      "target": "terraform",
-      "type": "alternative_to"
     }
   ],
   "schemaVersion": "1.0.0",
@@ -51,5 +47,20 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "pulumi",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "pulumi",
+    "developer-tools",
+    "infrastructure",
+    "observability"
+  ]
 }

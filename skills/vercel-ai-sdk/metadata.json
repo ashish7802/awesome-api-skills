@@ -55,5 +55,25 @@
     "Using ai v4+ core primitives (generateText, streamText, generateObject, streamObject)",
     "Provider packages (@ai-sdk/openai, @ai-sdk/anthropic, @ai-sdk/google) installed separately",
     "Streaming endpoints return result.toDataStreamResponse() for useChat compatibility"
+  ],
+  "id": "vercel-ai-sdk",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "vercel-ai-sdk",
+    "vercel",
+    "sdk",
+    "ai",
+    "developer-tools",
+    "frontend-frameworks",
+    "streaming",
+    "queues",
+    "serverless",
+    "auth"
   ]
 }

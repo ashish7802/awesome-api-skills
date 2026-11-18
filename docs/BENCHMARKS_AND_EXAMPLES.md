@@ -146,20 +146,29 @@ async function notifyUsers(users: { email: string; name: string }[]) {
 import { Resend } from 'resend';
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-// ✅ Single HTTP POST request using batch API, respecting rate limits and latency
-async function notifyUsers(users: { email: string; name: string }[]) {
-  const payload = users.map((user) => ({
-    from: 'updates@example.com',
-    to: user.email,
-    subject: 'Product Update',
-    html: `<p>Hi ${user.name}, check out our new features!</p>`,
-  }));
+const RESEND_BATCH_MAX = 100; // Official Resend batch.send() limit per request
 
-  const { data, error } = await resend.batch.send(payload);
-  if (error) {
-    console.error('Batch email sending failed:', error);
-    return;
+// ✅ Chunks into <= 100 emails per batch request, respecting API limits and latency
+async function notifyUsers(users: { email: string; name: string }[]) {
+  let sentCount = 0;
+
+  for (let i = 0; i < users.length; i += RESEND_BATCH_MAX) {
+    const chunk = users.slice(i, i + RESEND_BATCH_MAX);
+    const payload = chunk.map((user) => ({
+      from: 'updates@example.com',
+      to: user.email,
+      subject: 'Product Update',
+      html: `<p>Hi ${user.name}, check out our new features!</p>`,
+    }));
+
+    const { data, error } = await resend.batch.send(payload);
+    if (error) {
+      console.error(`Batch ${i / RESEND_BATCH_MAX + 1} failed:`, error);
+      throw new Error(error.message);
+    }
+    sentCount += data?.data.length ?? 0;
   }
-  console.log(`Successfully sent ${data?.data.length} emails in batch.`);
+
+  console.log(`Successfully sent ${sentCount} emails in ${Math.ceil(users.length / RESEND_BATCH_MAX)} batch requests.`);
 }
 ```

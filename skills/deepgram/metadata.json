@@ -1,0 +1,66 @@
+{
+  "id": "deepgram",
+  "name": "Deepgram",
+  "description": "Low-latency Speech-to-Text (Nova-3) pre-recorded transcription and live streaming WebSocket audio API via @deepgram/sdk.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://developers.deepgram.com/docs/getting-started-with-pre-recorded-audio",
+  "documentationSource": "https://developers.deepgram.com/docs/getting-started-with-pre-recorded-audio",
+  "categories": [
+    "AI",
+    "Audio"
+  ],
+  "tags": [
+    "deepgram",
+    "speech-to-text",
+    "asr",
+    "transcription",
+    "nova-3",
+    "websocket",
+    "audio",
+    "ai"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "elevenlabs",
+    "openai-responses",
+    "twilio"
+  ],
+  "relationships": [
+    {
+      "target": "elevenlabs",
+      "type": "works_well_with",
+      "reason": "Pairs STT (Deepgram) with TTS (ElevenLabs) for voice agents"
+    },
+    {
+      "target": "openai-responses",
+      "type": "works_well_with",
+      "reason": "Streams transcripts into LLM reasoning"
+    },
+    {
+      "target": "twilio",
+      "type": "integrates_with",
+      "reason": "Live Media Streams telephony transcription"
+    }
+  ]
+}

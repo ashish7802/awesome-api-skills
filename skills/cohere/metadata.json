@@ -38,5 +38,26 @@
     "Embeddings specify inputType: \"search_document\" when indexing and \"search_query\" when searching",
     "Rerank endpoint utilized for reordering top-k semantic search results",
     "COHERE_API_KEY stored securely on the backend"
+  ],
+  "id": "cohere",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "cohere",
+    "ai",
+    "search",
+    "machine-learning",
+    "embeddings",
+    "vector",
+    "rag",
+    "sql",
+    "serverless",
+    "auth"
   ]
 }

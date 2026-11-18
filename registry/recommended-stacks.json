@@ -1,10 +1,49 @@
 [
   {
-    "name": "Python AI Microservice",
-    "stack": ["fastapi", "docker", "openai", "pinecone", "redis"]
+    "name": "AI Agent & RAG Stack",
+    "stack": [
+      "openai-responses",
+      "chromadb",
+      "langfuse",
+      "vercel-ai-sdk",
+      "nextjs"
+    ]
   },
   {
-    "name": "TypeScript Serverless",
-    "stack": ["hono", "cloudflare", "upstash", "planetscale"]
+    "name": "AWS Serverless AI",
+    "stack": [
+      "aws-lambda",
+      "aws-bedrock",
+      "aws-dynamodb",
+      "aws-s3"
+    ]
+  },
+  {
+    "name": "Enterprise B2B SaaS",
+    "stack": [
+      "nextjs",
+      "workos",
+      "stripe",
+      "linear",
+      "resend"
+    ]
+  },
+  {
+    "name": "Edge Serverless",
+    "stack": [
+      "hono",
+      "cloudflare-workers",
+      "cloudflare-r2",
+      "upstash-redis"
+    ]
+  },
+  {
+    "name": "Voice AI Pipeline",
+    "stack": [
+      "deepgram",
+      "openai-responses",
+      "elevenlabs",
+      "twilio"
+    ]
   }
 ]

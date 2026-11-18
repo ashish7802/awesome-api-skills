@@ -57,5 +57,20 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "oauth2",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "oauth2",
+    "authentication",
+    "security",
+    "observability",
+    "auth"
+  ]
 }

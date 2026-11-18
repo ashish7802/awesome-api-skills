@@ -53,7 +53,21 @@ export class SDKCore {
   }
 
   private isCompatible(apiVersion: string): boolean {
-    // Basic semver check stub - assumes exact major match for now
-    return apiVersion.startsWith(MIN_SUPPORTED_VERSION.split('.')[0]);
+    const parseSemver = (v: string): [number, number, number] | null => {
+      const m = /^(\d+)\.(\d+)\.(\d+)(?:-[0-9A-Za-z.-]+)?$/.exec(v.trim());
+      if (!m) return null;
+      return [Number(m[1]), Number(m[2]), Number(m[3])];
+    };
+
+    const target = parseSemver(apiVersion);
+    const min = parseSemver(MIN_SUPPORTED_VERSION);
+    const max = parseSemver(API_VERSION);
+    if (!target || !min || !max) return false;
+
+    // Exact major match and >= MIN_SUPPORTED_VERSION
+    if (target[0] !== min[0]) return false;
+    if (target[1] < min[1]) return false;
+    if (target[1] === min[1] && target[2] < min[2]) return false;
+    return true;
   }
 }

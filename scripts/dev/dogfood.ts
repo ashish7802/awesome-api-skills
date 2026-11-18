@@ -213,8 +213,8 @@ async function runBenchmarks() {
   health.benchmarks.search1000 = performance.now() - start;
   console.log(`Registry Search Latency (1000 synth): ${health.benchmarks.search1000.toFixed(2)}ms`);
 
-  fs.writeFileSync(path.join(process.cwd(), 'build-health.json'), JSON.stringify(health, null, 2));
-  console.log('\nSaved build-health.json. Dogfooding milestone complete!');
+  fs.writeFileSync(path.join(outDir, 'build-health.json'), JSON.stringify(health, null, 2));
+  console.log('\nSaved dist/dogfood/build-health.json. Dogfooding milestone complete!');
 }
 
 runBenchmarks().catch((err) => {

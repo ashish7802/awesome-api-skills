@@ -38,5 +38,22 @@
     "Server generates client token via gateway.clientToken.generate()",
     "Frontend collects payment and returns paymentMethodNonce",
     "Server calls gateway.transaction.sale() with submitForSettlement: true"
+  ],
+  "id": "braintree",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "java"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "braintree",
+    "payments",
+    "commerce",
+    "webhooks",
+    "auth"
   ]
 }

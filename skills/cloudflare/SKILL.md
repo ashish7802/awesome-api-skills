@@ -54,7 +54,9 @@ Use this when your agent works with **cloudflare** — structured patterns beat 
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`cloudflare-workers`](../cloudflare-workers/SKILL.md) — integrates with
+- [`cloudflare-d1`](../cloudflare-d1/SKILL.md) — works well with
+- [`vercel`](../vercel/SKILL.md) — alternative to
 
 ---
 > **Last Verified:** 2026-07-02

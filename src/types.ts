@@ -51,6 +51,11 @@ export interface Skill {
   supportedAgents?: string[];
   compatibility?: string;
   lastVerified?: string;
+  verificationTier?: string;
+  official?: boolean;
+  verified?: boolean;
+  authType?: string;
+  tags?: string[];
   pitfalls?: string[];
   checklist?: string[];
   relationships?: SkillRelationship[];

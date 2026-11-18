@@ -51,5 +51,20 @@
     "Polar SDK initialized with accessToken: process.env.POLAR_ACCESS_TOKEN",
     "Webhooks verified with validateEvent(rawBody, headers, process.env.POLAR_WEBHOOK_SECRET)",
     "Sandbox testing explicitly sets server: 'sandbox'"
+  ],
+  "id": "polar",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "polar",
+    "payments",
+    "commerce",
+    "webhooks"
   ]
 }

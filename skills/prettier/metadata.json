@@ -47,5 +47,18 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "prettier",
+  "sdkLanguages": [
+    "json"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "prettier",
+    "developer-tools",
+    "observability"
+  ]
 }

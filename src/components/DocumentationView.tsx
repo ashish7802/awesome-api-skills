@@ -59,7 +59,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
                 Overview
               </h1>
               <p>
-                Stop AI from guessing APIs. This repository ships <strong className="text-white">{skillCount} verified skills</strong> — deterministic markdown packages your coding agent reads to eliminate SDK hallucinations, broken method calls, and missing configuration flags.
+                Stop AI from guessing APIs. This repository ships <strong className="text-white">{skillCount} schema-validated skills</strong> — deterministic markdown packages with explicit verification tiers that your coding agent reads to reduce SDK hallucinations, deprecated method calls, and missing security checks.
               </p>
 
               <h2 className="text-xl font-bold text-white pt-2">Why API Skills?</h2>
@@ -112,16 +112,21 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
               <h2 className="text-xl font-bold text-white">Required Metadata Schema</h2>
               <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-sky-300 overflow-x-auto">
 {`{
+  "id": "stripe",
   "name": "stripe",
   "version": "1.0.0",
   "description": "Financial infrastructure platform for the internet.",
   "categories": ["Payments", "Commerce"],
-  "languages": ["typescript", "python"],
+  "tags": ["stripe", "payments", "webhooks"],
+  "sdkLanguages": ["typescript", "python"],
+  "authType": "api_key",
   "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
   "documentationSource": "https://stripe.com/docs/api",
   "supportedAgents": ["cursor", "claude-code", "cline", "continue"],
-  "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-10-21"
+  "lastVerified": "2026-11-18"
 }`}
               </pre>
             </div>
@@ -183,11 +188,14 @@ sdk.events.on('PluginLoaded', (event) => {
                 Enforces structural, schema, and anti-hallucination trust integrity across all {skillCount} skills.
               </p>
               <ul className="space-y-2 text-sm list-disc pl-5">
-                <li><strong className="text-white">V-001 (MetadataPresenceRule):</strong> Ensures <code className="text-sky-400">metadata.json</code> exists and parses as valid JSON with kebab-case slug.</li>
-                <li><strong className="text-white">V-002 (SemanticVersionRule):</strong> Verifies strict semver version string.</li>
-                <li><strong className="text-white">V-004 (MetadataSchemaValidationRule):</strong> Validates required categories and schema fields.</li>
-                <li><strong className="text-white">V-006 (LastVerifiedMetadataRule):</strong> Confirms <code className="text-sky-400">lastVerified</code> ISO timestamp is present.</li>
-                <li><strong className="text-white">V-008 (PitfallsCoverageRule):</strong> Checks for documented LLM anti-hallucination pitfalls.</li>
+                <li><strong className="text-white">V-001 (MetadataPresenceRule):</strong> Ensures <code className="text-sky-400">metadata.json</code> exists and parses cleanly.</li>
+                <li><strong className="text-white">V-002 (SkillMarkdownPresenceRule):</strong> Verifies <code className="text-sky-400">SKILL.md</code> exists and is non-empty.</li>
+                <li><strong className="text-white">V-003 (LastVerifiedMetadataRule):</strong> Enforces ISO date format and requires <code className="text-sky-400">verificationTier: &quot;officially_maintained&quot;</code> whenever <code className="text-sky-400">official: true</code>.</li>
+                <li><strong className="text-white">V-004 (MetadataSchemaValidationRule):</strong> Strict zero-backfill Ajv JSON Schema check and directory-name/ID parity.</li>
+                <li><strong className="text-white">V-005 (SkillMarkdownStructureRule):</strong> Enforces H1 heading, code examples, and rejects placeholder relationship stubs.</li>
+                <li><strong className="text-white">V-006 (SkillReferenceIntegrityRule):</strong> Catches duplicate relationships, broken <code className="text-sky-400">relatedSkills</code>, and broken relative markdown links.</li>
+                <li><strong className="text-white">V-007 (SecurityHygieneRule):</strong> Flags live secrets, prompt-injection directives, and unsafe shell pipes.</li>
+                <li><strong className="text-white">V-008 &amp; V-009 (DeprecatedApiPatternRule / ExampleQualityRule):</strong> Warns on retired model IDs and stub-only <code className="text-sky-400">examples/</code> folders.</li>
               </ul>
             </div>
           )}

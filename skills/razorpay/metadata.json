@@ -1,0 +1,64 @@
+{
+  "id": "razorpay",
+  "name": "Razorpay",
+  "description": "Indian and international payment gateway API for Orders, Checkout verification, Refunds, Subscriptions, and HMAC-SHA256 webhooks.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://razorpay.com/docs/api/",
+  "documentationSource": "https://razorpay.com/docs/api/",
+  "categories": [
+    "Payments"
+  ],
+  "tags": [
+    "razorpay",
+    "payments",
+    "upi",
+    "orders",
+    "webhooks",
+    "hmac",
+    "checkout"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "basic",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "stripe",
+    "paddle",
+    "resend"
+  ],
+  "relationships": [
+    {
+      "target": "stripe",
+      "type": "alternative_to",
+      "reason": "Global payment gateway alternative"
+    },
+    {
+      "target": "paddle",
+      "type": "alternative_to",
+      "reason": "Merchant-of-record billing alternative"
+    },
+    {
+      "target": "resend",
+      "type": "works_well_with",
+      "reason": "Payment receipt transactional emails"
+    }
+  ]
+}

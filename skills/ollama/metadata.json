@@ -54,5 +54,22 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "ollama",
+  "sdkLanguages": [
+    "yaml",
+    "bash"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "ollama",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "observability",
+    "auth"
+  ]
 }

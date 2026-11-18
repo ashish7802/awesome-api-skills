@@ -18,9 +18,9 @@
     "MCP Manifest": "https://xquik.com/.well-known/mcp.json"
   },
   "relatedSkills": [
-    "GitHub",
-    "PostgreSQL",
-    "Playwright"
+    "github",
+    "postgresql",
+    "playwright"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -34,5 +34,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-03"
+  "lastVerified": "2026-07-03",
+  "id": "xquik",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "xquik",
+    "developer-tools",
+    "ai",
+    "webhooks",
+    "sql",
+    "queues",
+    "observability",
+    "auth"
+  ]
 }

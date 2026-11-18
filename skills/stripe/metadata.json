@@ -27,5 +27,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-03"
+  "lastVerified": "2026-07-03",
+  "id": "stripe",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "stripe",
+    "payments",
+    "commerce",
+    "webhooks",
+    "queues",
+    "serverless",
+    "auth"
+  ]
 }

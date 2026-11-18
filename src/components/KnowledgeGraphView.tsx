@@ -7,7 +7,7 @@ interface KnowledgeGraphViewProps {
   edges: GraphEdge[];
   stacks: RecommendedStack[];
   learningPaths: LearningPath[];
-  stats: any;
+  stats: Record<string, unknown>;
   onSelectSkillById: (skillId: string) => void;
 }
 
@@ -92,11 +92,14 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
         <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
           <span className="text-xs font-mono uppercase text-slate-400 block">Avg Edges / Skill</span>
           <span className="text-2xl font-mono font-black text-emerald-400 mt-1 block">
-            {stats?.averageRelationshipsPerNode || '2.17'}
+            {String(
+              stats?.averageRelationshipsPerNode ??
+                (nodes.length > 0 ? (edges.length / nodes.length).toFixed(2) : '0.00')
+            )}
           </span>
         </div>
         <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
-          <span className="text-xs font-mono uppercase text-slate-400 block">Production Stacks</span>
+          <span className="text-xs font-mono uppercase text-slate-400 block">Recommended Stacks</span>
           <span className="text-2xl font-mono font-black text-purple-400 mt-1 block">{stacks.length}</span>
         </div>
       </div>
@@ -105,7 +108,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
       <div className="space-y-4">
         <div className="flex items-center gap-2">
           <Layers className="w-5 h-5 text-sky-400" />
-          <h2 className="text-xl font-bold text-white">Verified Production Stacks</h2>
+          <h2 className="text-xl font-bold text-white">Recommended Production Stacks</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {stacks.map((st, idx) => (

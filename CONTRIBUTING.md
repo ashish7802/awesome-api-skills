@@ -7,39 +7,41 @@ Thank you for your interest in contributing.
 Use Node.js 22.19+ (22.x), 24.x, or 26+ and npm.
 
 ```bash
-git clone https://github.com/Ghost7802/awesome-api-skills.git
+git clone https://github.com/ashish7802/awesome-api-skills.git
 cd awesome-api-skills
-npm ci
-npm run build
+npm install
+npm run build:packages
+npm run validate:skills
 npm test
 npm run lint
 ```
 
 ## Adding a new skill
 
-1. Scaffold with the generator:
+1. Scaffold with the CLI:
 
    ```bash
-   node scripts/generators/build-skill-v4.js
+   node packages/cli/dist/bin.js create-skill <skill-id>
    ```
 
-2. Write production-quality content in `SKILL.md`.
+2. Write accurate, vendor-checked content in `SKILL.md` and `metadata.json` (set `official: false`, `verified: false`, and an accurate `verificationTier`).
 
-3. Add runnable examples under `examples/`.
+3. Add realistic runnable examples under `examples/` (avoid one-line stubs).
 
-4. Define relationships in `metadata.json`.
+4. Define valid relationships in `metadata.json` referencing existing skill IDs.
 
-5. Rebuild registry artifacts:
+5. Rebuild graph and web data artifacts:
 
    ```bash
-   node scripts/dev/build-registry-v1.js
    node scripts/dev/build-knowledge-graph.js
+   node scripts/dev/build-react-data.js
    ```
 
-6. Validate:
+6. Validate strictly (rules `V-001` through `V-009`):
 
    ```bash
-   node scripts/dev/run-validation-v2.js
+   npm run validate:skills
+   npm test
    ```
 
 ## Quality standards

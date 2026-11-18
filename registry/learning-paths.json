@@ -1,10 +1,44 @@
 [
   {
-    "name": "Modern React Fullstack",
-    "path": ["react", "nextjs", "vercel", "clerk", "neon"]
+    "name": "Modern React & AI Fullstack",
+    "path": [
+      "react",
+      "nextjs",
+      "zod",
+      "vercel-ai-sdk",
+      "supabase-ssr",
+      "vercel"
+    ]
+  },
+  {
+    "name": "Production LLM & Observability",
+    "path": [
+      "openai-responses",
+      "openrouter",
+      "chromadb",
+      "langfuse",
+      "opentelemetry"
+    ]
+  },
+  {
+    "name": "Cloudflare Edge Native",
+    "path": [
+      "hono",
+      "cloudflare-workers",
+      "cloudflare-d1",
+      "cloudflare-r2",
+      "drizzle"
+    ]
   },
   {
     "name": "Kubernetes DevSecOps",
-    "path": ["docker", "kubernetes", "helm", "argo-cd", "prometheus", "grafana"]
+    "path": [
+      "docker",
+      "kubernetes",
+      "helm",
+      "argo-cd",
+      "prometheus",
+      "grafana"
+    ]
   }
 ]

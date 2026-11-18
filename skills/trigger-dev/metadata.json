@@ -37,5 +37,26 @@
     "trigger.config.ts configured with project ID and runtime settings",
     "Tasks defined with task({ id: \"...\", run: async (payload) => { ... } })",
     "TRIGGER_SECRET_KEY set in deployment environment"
+  ],
+  "id": "trigger-dev",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "trigger-dev",
+    "trigger",
+    "dev",
+    "developer-tools",
+    "serverless",
+    "workflows",
+    "webhooks",
+    "streaming",
+    "queues",
+    "observability",
+    "auth"
   ]
 }

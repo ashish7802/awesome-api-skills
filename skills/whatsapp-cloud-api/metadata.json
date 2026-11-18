@@ -1,0 +1,64 @@
+{
+  "id": "whatsapp-cloud-api",
+  "name": "WhatsApp Cloud API",
+  "description": "Meta WhatsApp Business Cloud API for template/session messaging, GET webhook verification handshake, and X-Hub-Signature-256 HMAC validation.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+  "documentationSource": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+  "categories": [
+    "Communications",
+    "Messaging"
+  ],
+  "tags": [
+    "whatsapp",
+    "meta",
+    "messaging",
+    "webhooks",
+    "hmac",
+    "communications"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "twilio",
+    "resend",
+    "svix"
+  ],
+  "relationships": [
+    {
+      "target": "twilio",
+      "type": "alternative_to",
+      "reason": "Multi-channel SMS/WhatsApp provider alternative"
+    },
+    {
+      "target": "resend",
+      "type": "works_well_with",
+      "reason": "Email fallback alongside WhatsApp alerts"
+    },
+    {
+      "target": "svix",
+      "type": "works_well_with",
+      "reason": "Webhook processing and event routing"
+    }
+  ]
+}

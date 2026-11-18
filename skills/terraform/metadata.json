@@ -51,5 +51,19 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "terraform",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "terraform",
+    "developer-tools",
+    "infrastructure",
+    "observability"
+  ]
 }

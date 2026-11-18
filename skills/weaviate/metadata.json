@@ -39,5 +39,26 @@
     "Connect using weaviate.connectToWeaviateCloud or connectToCustom",
     "Collections defined with explicit vectorIndexType and distance metric",
     "Hybrid search configured with alpha balancing (0 = sparse BM25, 1 = dense vector)"
+  ],
+  "id": "weaviate",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "weaviate",
+    "ai",
+    "databases",
+    "search",
+    "embeddings",
+    "vector",
+    "rag",
+    "graphql",
+    "auth"
   ]
 }

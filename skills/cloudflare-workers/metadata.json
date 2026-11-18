@@ -49,5 +49,24 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "cloudflare-workers",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "cloudflare-workers",
+    "cloudflare",
+    "workers",
+    "cloud",
+    "developer-tools",
+    "email",
+    "queues",
+    "observability",
+    "serverless"
+  ]
 }

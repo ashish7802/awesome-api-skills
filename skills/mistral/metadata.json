@@ -37,5 +37,21 @@
     "MISTRAL_API_KEY initialized via Mistral client",
     "Using mistral-large-latest or codestral-latest models",
     "Tool calls properly formatted with function schemas"
+  ],
+  "id": "mistral",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "mistral",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "auth"
   ]
 }

@@ -54,7 +54,9 @@ Use this when your agent works with **github** — structured patterns beat past
 - [ ] Rate limits and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`vercel`](../vercel/SKILL.md) — integrates with
+- [`docker`](../docker/SKILL.md) — works well with
+- [`terraform`](../terraform/SKILL.md) — works well with
 
 ---
 > **Last Verified:** 2026-07-02

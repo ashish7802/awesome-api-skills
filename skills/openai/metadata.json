@@ -27,5 +27,25 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-11-18",
+  "id": "openai",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "documentation_checked",
+  "tags": [
+    "openai",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "streaming",
+    "payments",
+    "queues",
+    "observability",
+    "auth"
+  ]
 }

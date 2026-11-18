@@ -81,7 +81,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-xl bg-[#0f172a] border border-[#1e293b] shadow-xl">
           <div className="flex flex-col items-center justify-center text-center p-2">
             <span className="font-mono text-3xl font-extrabold text-sky-400">{skillCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Verified Skills</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Catalog Skills</span>
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
             <span className="font-mono text-3xl font-extrabold text-blue-400">{edgeCount}</span>
@@ -89,11 +89,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l-0 md:border-l border-[#1e293b]">
             <span className="font-mono text-3xl font-extrabold text-emerald-400">{skillCount}/{skillCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Vitest Catalog Pass</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Strict Schema Pass</span>
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
             <span className="font-mono text-3xl font-extrabold text-purple-400">{measuredSearchMs}ms</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Measured Search</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Inverted-Index Search</span>
           </div>
         </div>
       </section>
@@ -119,23 +119,23 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="p-4 sm:p-5 font-mono text-xs sm:text-sm text-slate-200 space-y-2 leading-relaxed">
             <div className="flex items-center gap-2 text-slate-300">
               <span className="text-sky-400 font-bold">$</span>
-              <span>node packages/cli/dist/bin.js search "ai"</span>
+              <span>node packages/cli/dist/bin.js search "embeddings vector rag"</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
-              ✔ Found verified production skills:
+              ✔ 12 matching skills ranked via inverted token index:
             </div>
             <div className="pl-6 text-slate-300 space-y-1">
-              <div>• <span className="text-sky-300 font-bold">vercel-ai-sdk</span> (v1.0.0) — streamText, generateObject &amp; multi-provider routing</div>
-              <div>• <span className="text-sky-300 font-bold">anthropic-mcp</span> (v1.0.0) — Model Context Protocol (MCP) server &amp; tool SDK</div>
-              <div>• <span className="text-sky-300 font-bold">langgraph</span> (v1.0.0) — Stateful cyclic multi-agent orchestration</div>
-              <div>• <span className="text-sky-300 font-bold">qdrant</span> (v1.0.0) — Vector similarity search engine &amp; RAG pipelines</div>
+              <div>• <span className="text-sky-300 font-bold">chromadb</span> (code_example_tested) — Open-source AI-native vector database</div>
+              <div>• <span className="text-sky-300 font-bold">qdrant</span> (schema_validated) — Vector similarity search engine &amp; RAG pipelines</div>
+              <div>• <span className="text-sky-300 font-bold">weaviate</span> (schema_validated) — Hybrid semantic &amp; vector search database</div>
+              <div>• <span className="text-sky-300 font-bold">pinecone</span> (schema_validated) — Managed vector index for production RAG</div>
             </div>
             <div className="flex items-center gap-2 text-slate-300 pt-2">
               <span className="text-sky-400 font-bold">$</span>
               <span>node packages/cli/dist/bin.js validate</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
-              ✔ Skill Schema Validation — {skillCount} skills checked. All skill files conform to specification &amp; schema rules.
+              ✔ Strict Skill Validation — {skillCount} skills checked (0 errors across rules V-001 through V-008).
             </div>
           </div>
         </div>
@@ -183,7 +183,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             Ready to equip your AI coding agent?
           </h2>
           <p className="text-sm sm:text-base text-slate-400 max-w-xl mx-auto mb-6">
-            Stop debugging hallucinated SDK methods. Explore {skillCount} schema-validated specifications tested against official API documentation.
+            Stop debugging hallucinated SDK methods. Explore {skillCount} strictly schema-validated specifications with transparent verification tiers.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <button

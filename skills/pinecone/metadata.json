@@ -17,9 +17,9 @@
     "API Reference": "https://docs.pinecone.io/reference/api/introduction"
   },
   "relatedSkills": [
-    "OpenAI",
-    "Anthropic",
-    "Upstash"
+    "openai",
+    "anthropic",
+    "upstash"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -33,5 +33,25 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "pinecone",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "pinecone",
+    "databases",
+    "ai",
+    "embeddings",
+    "vector",
+    "rag",
+    "queues",
+    "serverless"
+  ]
 }

@@ -17,8 +17,8 @@
     "Neon API Docs": "https://neon.tech/docs/manage/api-reference"
   },
   "relatedSkills": [
-    "Vercel",
-    "Supabase"
+    "vercel",
+    "supabase"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "neon",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "neon",
+    "databases",
+    "cloud",
+    "sql",
+    "queues",
+    "serverless"
+  ]
 }

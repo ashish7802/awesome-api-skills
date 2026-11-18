@@ -29,32 +29,35 @@ Catch `OpenAIError`. Handle `RateLimitError` (HTTP 429) via exponential backoff.
 Never inject unsanitized user input directly into system prompts to avoid prompt injection attacks. Do not leak API keys in frontend bundles.
 
 ## Rate Limits
-Limits are tiered based on usage. Tier 1 allows 500 RPM for GPT-3.5 and 500 RPM for GPT-4. Tier 5 allows 10,000 RPM.
+Limits are tiered by organization usage tier (RPM, TPM, and batch queue limits). Always read `x-ratelimit-remaining-requests`, `x-ratelimit-remaining-tokens`, and `retry-after` response headers, and back off exponentially on HTTP `429`.
 
 ## Best Practices
-Use `max_tokens` defensively to bound costs. Utilize function calling (`tools`) to ensure the model outputs strictly typed JSON data rather than relying on regex parsing.
+Use `max_completion_tokens` (or `max_output_tokens` on the newer Responses API — see [`openai-responses`](../openai-responses/SKILL.md)) defensively to bound costs. Utilize Structured Outputs (`response_format` / `text.format`) and function calling (`tools`) rather than fragile regex parsing.
 
 ## Troubleshooting
-If you receive 'Context window exceeded', count tokens using `tiktoken` before sending the request.
+If you receive a context-length error, count tokens before sending the request or summarize earlier turns.
 
 ## References
-- [API Reference](https://platform.openai.com/docs/api-reference)
+- [OpenAI API Reference](https://platform.openai.com/docs/api-reference)
 
 ## Why use this skill
 Use this when your agent works with **openai** — structured patterns beat pasted docs and prevent common hallucinations.
 
 ## AI pitfalls
-- Using deprecated model IDs or wrong API endpoints
-- Confusing chat vs completions vs embeddings APIs
-- Omitting rate-limit and token budget handling
+- Using retired legacy Completions or deprecated pre-2024 model IDs instead of current supported model families
+- Confusing Chat Completions (`/v1/chat/completions`) with the newer Responses API (`/v1/responses`) or Embeddings API (`/v1/embeddings`)
+- Omitting rate-limit, timeout, and token budget handling
 
 ## Production checklist
-- [ ] Secrets in environment variables, not source code
+- [ ] Secrets in environment variables (`OPENAI_API_KEY`), not source code
 - [ ] Error handling and logging in place
-- [ ] Rate limits and timeouts configured
+- [ ] Rate limits, retries, and timeouts configured
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`vercel-ai-sdk`](../vercel-ai-sdk/SKILL.md) — integrates with
+- [`langchain`](../langchain/SKILL.md) — integrates with
+- [`pinecone`](../pinecone/SKILL.md) — works well with
 
 ---
-> **Last Verified:** 2026-07-02
+> **Last Verified:** 2026-11-18
+

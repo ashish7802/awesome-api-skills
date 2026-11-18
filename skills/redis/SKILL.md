@@ -54,7 +54,9 @@ Use this when your agent works with **redis** — structured patterns beat paste
 - [ ] Backups and restore procedure documented
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`upstash`](../upstash/SKILL.md) — alternative to
+- [`bullmq`](../bullmq/SKILL.md) — works well with
+- [`postgresql`](../postgresql/SKILL.md) — works well with
 
 ---
 > **Last Verified:** 2026-07-02

@@ -54,7 +54,9 @@ Use this when your agent works with **firebase** — structured patterns beat pa
 - [ ] Backups and restore procedure documented
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`supabase`](../supabase/SKILL.md) — alternative to
+- [`clerk`](../clerk/SKILL.md) — alternative to
+- [`nextjs`](../nextjs/SKILL.md) — integrates with
 
 ---
 > **Last Verified:** 2026-07-02

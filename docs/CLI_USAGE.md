@@ -1,66 +1,27 @@
 # Awesome API Skills CLI Reference
 
-This document is generated directly from the `@awesome-api-skills/cli` binary to ensure zero documentation drift.
+Run the CLI locally after building workspace packages (`npm run build:packages`):
 
----
-
-## Command Overview
-
+```bash
+node packages/cli/dist/bin.js <command> [options]
 ```
-[1mAwesome API Skills CLI[22m
-[2mFind and validate API skills for your agent[22m
 
-[1mUsage:[22m
-  awesome-api <command> [options]
-
-[1mStart here:[22m
-  [36msearch[39m [2m<term>[22m   Find a skill (stripe, postgres, auth…)
-  [36mdoctor[39m              Check workspace & next steps
-  [36mvalidate[39m            Validate skill schemas
-
-[1mAll commands:[22m
-  [36mhelp           [39m
-  [36mdoctor         [39m
-  [36msearch         [39m
-  [36mvalidate       [39m
-  [36mcompletion     [39m
-  [36minit           [39m
-  [36minstall        [39m
-  [36muninstall      [39m
-  [36mlist           [39m
-  [36mregistry       [39m
-  [36mgenerate       [39m
-  [36mbuild          [39m
-  [36msync           [39m
-  [36mbenchmark      [39m
-  [36mcreate-skill   [39m
-  [36mupdate         [39m
-  [36mcache          [39m
-  [36mconfig         [39m
-  [36mversion        [39m
-
-[1mGlobal Options:[22m
-  --json     Output in JSON format
-  --verbose  Show verbose output
-  --quiet    Suppress non-error output
-  --help     Show help
-```
+**Global Options:** `--json` (machine-readable JSON output), `--verbose`, `--quiet`, `--help`.
 
 ---
 
 ## Core Commands
 
-### 1. `awesome-api search <term>`
+### 1. `search <query>`
 
-Search for skills by API name, category, or keyword.
-
-**Example:**
+Performs multi-term tokenized search across the inverted token index (`id`, `name`, `description`, `categories`, `tags`, `sdkLanguages`).
 
 ```bash
-awesome-api search stripe --json
+node packages/cli/dist/bin.js search "embeddings vector rag"
+node packages/cli/dist/bin.js search stripe --json
 ```
 
-**Actual Output:**
+**Example JSON Output:**
 
 ```json
 {
@@ -85,562 +46,68 @@ awesome-api search stripe --json
 
 ---
 
-### 2. `awesome-api doctor`
+### 2. `validate`
 
-Inspect workspace health, local skill folders, and registry state.
-
-**Example:**
+Runs strict validation rules `V-001` through `V-009` across all `141` skills in `skills/` (zero silent schema backfilling, broken reference detection, security hygiene scanning, deprecation checks, and example quality warnings).
 
 ```bash
-awesome-api doctor --json
+npm run validate:skills
+node packages/cli/dist/bin.js validate --json
 ```
 
-**Actual Output:**
+- Exits with code `0` when there are `0` error-severity diagnostics (`V-001`–`V-008`).
+- Exits with non-zero code on any schema, structure, reference integrity, or security error.
 
-```json
-{
-  "success": true,
-  "summary": "doctor completed",
-  "data": {
-    "status": "healthy",
-    "nodeVersion": "v24.11.1",
-    "platform": "win32",
-    "skillsFound": 100,
-    "registriesConfigured": 1,
-    "issues": [],
-    "nextSteps": [
-      "awesome-api search <topic>  — find a skill",
-      "npm run dev                    — browse skills in docs",
-      "cp -r skills/stripe .skills/stripe — use in your project"
-    ]
-  }
-}
+---
+
+### 3. `doctor`
+
+Checks Node.js runtime, local `skills/` directory availability, and configured registry state.
+
+```bash
+node packages/cli/dist/bin.js doctor
+node packages/cli/dist/bin.js doctor --json
 ```
 
 ---
 
-### 3. `awesome-api validate`
+### 4. `install <skill-id>` & `uninstall <skill-id>`
 
-Validate skill schemas against `@awesome-api-skills/validator` rules.
-
-**Example:**
+Copies or removes a skill inside a safe workspace-relative target directory (default: `.skills/`).
 
 ```bash
-awesome-api validate --json
+node packages/cli/dist/bin.js install openai-responses --target .cursor/skills
+node packages/cli/dist/bin.js uninstall openai-responses --target .cursor/skills
 ```
 
-**Actual Output:**
+**Security Guard:** Both commands enforce `resolveSafeTargetDir()` — absolute paths, `..` traversal segments, null bytes, and symlinks resolving outside the workspace root are strictly rejected.
 
-```json
-{
-  "success": true,
-  "summary": "validate completed",
-  "data": {
-    "valid": true,
-    "totalSkills": 100,
-    "diagnosticsCount": 0,
-    "results": [
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\algolia",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\anthropic",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\argo-cd",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\auth0",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\aws-dynamodb",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\aws-s3",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\azure-blob-storage",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\azure-openai",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\better-auth",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\biome",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\bullmq",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\caddy",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\clerk",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\cloudflare",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\cloudflare-workers",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\convex",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\datadog",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\deno-deploy",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\digitalocean",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\discord",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\docker",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\drizzle",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\eslint",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\express",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\fastapi",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\firebase",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\fly",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\gemini",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\git",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\github",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\github-actions",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\google-cloud-storage",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\grafana",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\helm",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\hono",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\jaeger",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\jwt",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\kafka",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\kubernetes",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\langchain",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\lemon-squeezy",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\linux",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\llamaindex",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\loki",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\mapbox",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\meilisearch",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\mixpanel",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\mongodb-atlas",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\mysql",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\nats",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\neon",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\nestjs",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\nextjs",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\nginx",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\nuxt",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\oauth2",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\okta",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\ollama",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\openai",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\openid-connect",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\opentelemetry",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\paddle",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\pinecone",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\plaid",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\planetscale",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\playwright",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\postgresql",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\posthog",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\prettier",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\prisma",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\prometheus",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\pulumi",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\rabbitmq",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\railway",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\react",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\redis",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\redis-streams",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\render",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\resend",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\revenuecat",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\sendgrid",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\sentry",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\shopify",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\slack",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\sqlite",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\stripe",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\supabase",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\sveltekit",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\terraform",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\traefik",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\trpc",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\turborepo",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\turso",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\twilio",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\typesense",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\upstash",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\vercel",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\vitest",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\vllm",
-        "isValid": true,
-        "diagnostics": []
-      },
-      {
-        "skillId": "C:\\Users\\KASHIF\\.gemini\\antigravity\\scratch\\awesome-api-skills\\skills\\vue",
-        "isValid": true,
-        "diagnostics": []
-      }
-    ]
-  }
-}
+---
+
+### 5. `update [--max-age-days <N>]`
+
+Read-only freshness audit command. Reports skills whose `lastVerified` date is missing or older than `--max-age-days` (default `90`) without mutating or fabricating verification timestamps.
+
+```bash
+node packages/cli/dist/bin.js update --max-age-days 90
+```
+
+---
+
+### 6. `create-skill <skill-id>`
+
+Scaffolds a new skill directory under `skills/<skill-id>/` with honest default metadata (`official: false`, `verified: false`, `verificationTier: "unverified"`).
+
+```bash
+node packages/cli/dist/bin.js create-skill my-new-api
+```
+
+---
+
+### 7. `benchmark [--iterations <N>]`
+
+Runs bounded local validation benchmarks (`--iterations` clamped to `[1, 1000]`) and reports median and p95 timings. For the full reproducible multi-workload benchmark suite (including inverted-index search, 1,000-skill scalability, and CLI startup), run:
+
+```bash
+npm run benchmark
 ```

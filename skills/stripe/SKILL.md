@@ -54,7 +54,9 @@ Use this when your agent works with **stripe** — structured patterns beat past
 - [ ] Test and live keys isolated by environment
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`resend`](../resend/SKILL.md) — works well with
+- [`clerk`](../clerk/SKILL.md) — works well with
+- [`paddle`](../paddle/SKILL.md) — alternative to
 
 ---
 > **Last Verified:** 2026-07-02

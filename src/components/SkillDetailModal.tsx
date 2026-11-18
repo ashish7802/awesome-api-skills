@@ -40,12 +40,32 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
               <h2 className="text-2xl font-black text-white tracking-tight font-mono">
                 {skill.name}
               </h2>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                {skill.validationStatus || 'validated'}
+              <span
+                className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold border ${
+                  skill.verificationTier === 'code_example_tested'
+                    ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30'
+                    : skill.verificationTier === 'documentation_checked'
+                      ? 'bg-sky-500/15 text-sky-300 border-sky-500/30'
+                      : 'bg-slate-800/80 text-slate-300 border-slate-700'
+                }`}
+                title="Transparent verification tier from metadata.json"
+              >
+                <span
+                  className={`w-1.5 h-1.5 rounded-full ${
+                    skill.verificationTier === 'code_example_tested'
+                      ? 'bg-emerald-400'
+                      : skill.verificationTier === 'documentation_checked'
+                        ? 'bg-sky-400'
+                        : 'bg-slate-400'
+                  }`}
+                />
+                {skill.verificationTier || 'schema_validated'}
               </span>
               <span className="text-xs font-mono text-slate-400 px-2 py-0.5 rounded bg-[#1e293b]">
                 v{skill.version || '1.0.0'}
+              </span>
+              <span className="text-xs font-mono text-slate-300 px-2 py-0.5 rounded bg-[#1e293b]/80 border border-slate-700/60">
+                {skill.official ? 'vendor-official' : 'community'}
               </span>
               {skill.compatibility && (
                 <span className="text-xs font-mono text-sky-400 px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20">
@@ -58,13 +78,13 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               onClick={handleCopySkillMd}
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono font-semibold rounded-lg bg-sky-500/10 hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 transition-all"
+              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono font-semibold rounded-lg bg-sky-500/10 hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 transition-all whitespace-nowrap"
               title="Copy complete SKILL.md to clipboard"
             >
-              {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
+              {copied ? <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" /> : <Copy className="w-3.5 h-3.5 shrink-0" />}
               <span>{copied ? 'Copied SKILL.md!' : 'Copy SKILL.md'}</span>
             </button>
             <button
@@ -185,21 +205,21 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
           {/* TAB: GUIDE */}
           {activeTab === 'guide' && (
             <div className="space-y-6">
-              {/* Verified API Performance Benchmarks Panel */}
+              {/* Vendor Reference Specs & Local Telemetry Panel */}
               {skill.benchmarks && (
                 <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b] space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-sky-400">
-                      Verified API Performance Benchmarks
+                      Vendor Reference Specs &amp; Local Telemetry
                     </h4>
                     <span className="text-[11px] font-mono text-slate-400">
-                      {skill.benchmarks.benchmarkSource}
+                      Source: {skill.benchmarks.benchmarkSource}
                     </span>
                   </div>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
                     <div className="p-2.5 rounded-lg bg-[#090d16] border border-[#1e293b]">
                       <span className="text-[10px] font-mono uppercase text-slate-400 block">
-                        P50 / P99 Latency
+                        Ref. P50 / P99 Latency
                       </span>
                       <span className="font-mono font-bold text-emerald-400 text-sm mt-0.5 block">
                         {skill.benchmarks.p50LatencyMs}ms / {skill.benchmarks.p99LatencyMs}ms
@@ -207,7 +227,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
                     </div>
                     <div className="p-2.5 rounded-lg bg-[#090d16] border border-[#1e293b]">
                       <span className="text-[10px] font-mono uppercase text-slate-400 block">
-                        SLA / Availability
+                        Published SLA
                       </span>
                       <span className="font-mono font-bold text-sky-400 text-xs mt-0.5 block truncate" title={skill.benchmarks.slaUptime}>
                         {skill.benchmarks.slaUptime}
@@ -215,7 +235,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
                     </div>
                     <div className="p-2.5 rounded-lg bg-[#090d16] border border-[#1e293b]">
                       <span className="text-[10px] font-mono uppercase text-slate-400 block">
-                        Context Budget
+                        Measured Context Budget
                       </span>
                       <span className="font-mono font-bold text-purple-400 text-xs mt-0.5 block">
                         ~{skill.benchmarks.estimatedContextTokens} tokens ({(skill.benchmarks.skillMdBytes / 1024).toFixed(1)} KB)
@@ -233,7 +253,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs pt-1">
                     <div className="p-2.5 rounded-lg bg-[#090d16]/70 border border-[#1e293b]">
                       <span className="text-[10px] font-mono uppercase text-slate-400 block">
-                        Verified Throughput Profile
+                        Reference Throughput Profile
                       </span>
                       <span className="font-mono text-slate-200 mt-0.5 block">
                         {skill.benchmarks.throughput}
@@ -241,15 +261,16 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
                     </div>
                     <div className="p-2.5 rounded-lg bg-[#090d16]/70 border border-[#1e293b]">
                       <span className="text-[10px] font-mono uppercase text-slate-400 block">
-                        Production Rate Limit &amp; Quotas
+                        Published Rate Limits &amp; Quotas
                       </span>
                       <span className="font-mono text-amber-300/90 mt-0.5 block">
                         {skill.benchmarks.rateLimit}
                       </span>
                     </div>
                   </div>
-                  <div className="text-[11px] font-mono text-slate-400 pt-0.5">
-                    Workload: <span className="text-slate-300">{skill.benchmarks.benchmarkWorkload}</span>
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 pt-0.5">
+                    <span>Reference Workload: <span className="text-slate-300">{skill.benchmarks.benchmarkWorkload}</span></span>
+                    <span>Local Parse: <span className="text-slate-300">{skill.benchmarks.measuredParseMs}ms</span></span>
                   </div>
                 </div>
               )}
@@ -280,10 +301,10 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
               <div className="prose prose-invert max-w-none space-y-4">
                 <div className="p-4 rounded-xl bg-[#0c121e] border border-[#1e293b]">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-xs font-mono text-slate-400">Quick Installation</span>
+                    <span className="text-xs font-mono text-slate-400">Install Skill into Agent Workspace</span>
                   </div>
                   <pre className="font-mono text-xs text-sky-300 p-3 bg-[#060a12] rounded-lg border border-[#1e293b] overflow-x-auto">
-                    <code>npm install {skill.name}</code>
+                    <code>{`node packages/cli/dist/bin.js install ${skill.id} --target .claude/skills`}</code>
                   </pre>
                 </div>
 
@@ -321,7 +342,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
                       <div className="space-y-1">
                         <p className="font-medium text-slate-200 text-sm leading-snug">{pitfall}</p>
                         <span className="text-xs text-rose-400/90 font-mono block">
-                          Verified prevention standard in SKILL.md v1.0
+                          Documented pitfall guidance in SKILL.md v1.0
                         </span>
                       </div>
                     </div>

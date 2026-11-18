@@ -47,5 +47,22 @@
     "All diagnostic logging uses console.error() so stdout remains pure JSON-RPC",
     "Tools registered via server.tool(name, zodSchemaShape, handler)",
     "StdioServerTransport connected via await server.connect(transport)"
+  ],
+  "id": "anthropic-mcp",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "anthropic-mcp",
+    "anthropic",
+    "mcp",
+    "ai",
+    "developer-tools",
+    "observability"
   ]
 }

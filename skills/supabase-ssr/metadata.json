@@ -47,5 +47,23 @@
     "Using @supabase/ssr with createServerClient and createBrowserClient",
     "Server routes and middleware authenticate via supabase.auth.getUser(), never getSession()",
     "Cookie adapter implements getAll() and setAll()"
+  ],
+  "id": "supabase-ssr",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "supabase-ssr",
+    "supabase",
+    "ssr",
+    "authentication",
+    "databases",
+    "security",
+    "serverless",
+    "auth"
   ]
 }

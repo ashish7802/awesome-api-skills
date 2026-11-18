@@ -53,7 +53,9 @@ Use this when your agent works with **supabase** — structured patterns beat pa
 - [ ] Backups and restore procedure documented
 
 ## Related skills
-- No graph relationships yet — see the knowledge graph in the docs site.
+- [`postgresql`](../postgresql/SKILL.md) — depends on
+- [`nextjs`](../nextjs/SKILL.md) — integrates with
+- [`supabase-ssr`](../supabase-ssr/SKILL.md) — works well with
 
 ---
 > **Last Verified:** 2026-07-02

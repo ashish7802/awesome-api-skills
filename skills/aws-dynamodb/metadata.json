@@ -37,5 +37,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "aws-dynamodb",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "aws-dynamodb",
+    "aws",
+    "dynamodb",
+    "databases",
+    "cloud",
+    "queues",
+    "auth"
+  ]
 }

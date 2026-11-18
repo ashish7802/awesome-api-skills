@@ -17,8 +17,8 @@
     "Lemon Squeezy API": "https://docs.lemonsqueezy.com/api"
   },
   "relatedSkills": [
-    "Paddle",
-    "Stripe"
+    "paddle",
+    "stripe"
   ],
   "schemaVersion": "1.0.0",
   "validationStatus": "validated",
@@ -32,5 +32,25 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "lemon-squeezy",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "lemon-squeezy",
+    "lemon",
+    "squeezy",
+    "payments",
+    "finance",
+    "webhooks",
+    "queues",
+    "auth"
+  ]
 }

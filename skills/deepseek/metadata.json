@@ -37,5 +37,22 @@
     "Client sets baseURL: \"https://api.deepseek.com\"",
     "DEEPSEEK_API_KEY loaded securely in server environment variables",
     "Streaming handler separates delta.reasoning_content from delta.content on deepseek-reasoner"
+  ],
+  "id": "deepseek",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "deepseek",
+    "ai",
+    "machine-learning",
+    "sql",
+    "streaming",
+    "auth"
   ]
 }

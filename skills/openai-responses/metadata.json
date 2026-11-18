@@ -1,0 +1,65 @@
+{
+  "id": "openai-responses",
+  "name": "OpenAI Responses API",
+  "description": "Unified OpenAI Responses API (/v1/responses) for stateful reasoning, Structured Outputs, built-in tools, and remote MCP integrations.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://platform.openai.com/docs/api-reference/responses",
+  "documentationSource": "https://platform.openai.com/docs/api-reference/responses",
+  "categories": [
+    "AI"
+  ],
+  "tags": [
+    "openai",
+    "responses-api",
+    "llm",
+    "structured-outputs",
+    "tools",
+    "mcp",
+    "streaming",
+    "ai"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "openai",
+    "vercel-ai-sdk",
+    "langfuse"
+  ],
+  "relationships": [
+    {
+      "target": "openai",
+      "type": "integrates_with",
+      "reason": "Next-generation successor to Chat Completions and Assistants"
+    },
+    {
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with",
+      "reason": "First-class Responses provider adapter"
+    },
+    {
+      "target": "langfuse",
+      "type": "works_well_with",
+      "reason": "LLM tracing and token cost observability"
+    }
+  ]
+}

@@ -1,502 +1,566 @@
 [
   {
     "id": "algolia",
-    "checksum": "456ef9621a512d6f9ba33c975e4545908af9d93b3b3bb86a481f1f073fe7980f"
+    "checksum": "fb92b81845ca48be6c3248d3aa7c1119af9555b4bf06d0a50843b5bd1e06c2ae"
   },
   {
     "id": "anthropic",
-    "checksum": "ba6267566b17f60f80a46201a77846ef4ca08616e7b2212a80587db6a3b4887a"
+    "checksum": "83ce104d47914112206b357006014b8c0e012e12cf7cc9bb0ef3c3f7357fcb0c"
   },
   {
     "id": "anthropic-mcp",
-    "checksum": "08f24c7a22bf67b274b4d48e0b028810ef14e5f2d3f74520509d144a9883419d"
+    "checksum": "b092e077afcd031b95be396f18409acebef2bfb51898bf7cef9d13beb02e7be3"
   },
   {
     "id": "argo-cd",
-    "checksum": "ca825c1b1b5e78ec9cafdf4bc9727ec165e863a1be671173a6066dfc2329b066"
+    "checksum": "fba31b378851dc846c3a0a261ac2acac2949e6227088e7be80b60c1bc1065db7"
   },
   {
     "id": "auth0",
-    "checksum": "8a738afba858734b567fffd151541ccc47e6f2e176830716bfb466f9b57a4d29"
+    "checksum": "ca6dc53436f3d85195db7502defbd75c5550d26af402c2cb0e37d44b375f1ad0"
+  },
+  {
+    "id": "aws-bedrock",
+    "checksum": "d14714520e4f00e1d6b78384543b88e1e6145c23914bca98c1d155a0e4e8517e"
   },
   {
     "id": "aws-dynamodb",
-    "checksum": "e1e1403716f87bc1902ecab1a0c97c2939cb754ce170bd5909e04372e50020f6"
+    "checksum": "ab9a5f742075256e67215a3dc4abd5bb6766ad1c11a480450ed33c089e78e782"
+  },
+  {
+    "id": "aws-lambda",
+    "checksum": "01e39c0eb5267408ad58f5a96163bccccd32ecd671e7026cf31bcabb25d8040f"
   },
   {
     "id": "aws-s3",
-    "checksum": "a87cede930a271c1747609acd87ecb26acc650ec05c64382fd51864e14b1bf96"
+    "checksum": "6b10bccbb6ad74d0334ea913a6a48857e0f98b27b2995ec8835bdd24432e3dca"
   },
   {
     "id": "azure-blob-storage",
-    "checksum": "5e95998aa291d12a5352ba119a986127f40059a8c55316cddf1ead08a56ff982"
+    "checksum": "b4b791bebfae5da306bae24cda9b124f90c7c6088329bca12925ec37f6a43862"
   },
   {
     "id": "azure-openai",
-    "checksum": "44c016741551ff5b61f355c21f55422cc8bcad1f9b986cf71a969296b1f4ddd3"
+    "checksum": "c14d882f4a3206a90d8615ee2c6998bdbd09dc7d86d87a2650a043e013783d30"
   },
   {
     "id": "better-auth",
-    "checksum": "cf0f92b43ed86eb39e0401d340a891e6133e07ddfe21c792d178f212229ef6d5"
+    "checksum": "5612a6329fafeb11abcecd58d62409ea439e4272e84c36b724de3bef78596da5"
   },
   {
     "id": "better-sqlite3",
-    "checksum": "a906e9e9181915ed0d6b92996a28bc741b6dcc1afd77a2a12d46987dd60fefd6"
+    "checksum": "4ed018c9fd3fc78651beb5eba5e7de4438490ee06b924dde6ccb3e7e5136c5ae"
   },
   {
     "id": "biome",
-    "checksum": "034691a23d8346b8132cbd273d74e57e425f51265cf9ae63e79af810786e324b"
+    "checksum": "d3b848d9673b686849199d9858dab3ac0203dfe38134e8fb17b7db226ba01af8"
   },
   {
     "id": "braintree",
-    "checksum": "cf2696a415d27697f78c577009a1e061a856efc9f9613cbaf88a80a211594c72"
+    "checksum": "325e5867964e041f37f24867d7e5a0adf9494f50edbbbfe589bd2d5eaa4793fa"
   },
   {
     "id": "bullmq",
-    "checksum": "0fc2e373b5d63fc9113488a7690ce03b52e94e240e124fb7fa769cf34bc5b80a"
+    "checksum": "e0c554b1009be5ba358f0925be5a02acf9ddba914090bba53eb52067c6515bae"
   },
   {
     "id": "caddy",
-    "checksum": "e6326f32d1d2d81b56f4a60564d63aa7452c8ac91435047e122e75d7ccf11e47"
+    "checksum": "6042a8325250c3af6f6c70e3472fa8ee7e9e09a3eb6f12b779d28c585f2b5d99"
+  },
+  {
+    "id": "chromadb",
+    "checksum": "82523b4b3e8779aeac8145ce8da1208562f0c7dc3eab4fb775a5ad8337d45ba0"
   },
   {
     "id": "clerk",
-    "checksum": "b109820954b1e1e309751d026d59bce5d060724fa4bf5d4e467b4d5a1fa0e840"
+    "checksum": "2c8f77185f729d0b7b8e2e0c8d3503a8712d58bc324264090fde43d0253537d7"
   },
   {
     "id": "cloudflare",
-    "checksum": "9400054c445b77264ee1846237f6a73ea9a734fe217e8f727fa40b2b28e71d91"
+    "checksum": "741652067e3749a67a14850485b73e336ec89161ff87670afd54b5dee7f0deec"
   },
   {
     "id": "cloudflare-d1",
-    "checksum": "5bd1ae4d824dadf44234905f2ab80576ef32f20db1018217ad3957f88b827798"
+    "checksum": "207029f4e41eec2786854c922d259e7c0be5090aa7e307dc40223b8376659d2e"
+  },
+  {
+    "id": "cloudflare-r2",
+    "checksum": "b97c305ad6b5cf8df5357c96dd1cdc2fead8118b967d08060be9333b151da116"
   },
   {
     "id": "cloudflare-workers",
-    "checksum": "e6be724df7cd7e94a50e5ba47d593e75c2db71b8404d8e6f96c44450dde43bb1"
+    "checksum": "7b00143a562dcdfc290a8dee310d4deaaf74edafd3bbba6b7b696177616f2c73"
+  },
+  {
+    "id": "cloudinary",
+    "checksum": "57a121831a8574ec39dd796ef3d24e082257558d765ce332489e432a6bc99511"
   },
   {
     "id": "cohere",
-    "checksum": "4cc05f6e1c03c760921f92fe237fdd7c6388be9f41e15adfed7225373d42a5e7"
+    "checksum": "df3f893a66339dcf3e1c00fcca70698d0fb6545460ef626426d44d96e92631c9"
   },
   {
     "id": "convex",
-    "checksum": "f231723b5b572d5c69b61adc9e0c87cac5d9ebd04908f9ce96bf351e174a9194"
+    "checksum": "3363470fc60538865bc16bed7a02d06b3ef37236aa4e08ac55f6d5d93bc413a4"
   },
   {
     "id": "datadog",
-    "checksum": "559c7949d29aaa6c1734bbc4ad5bdbdd91791b81c8c610794be10e396182e1c4"
+    "checksum": "e899aac9c0f32fd00e59f2f36a1f897c43557e2ffd545e79fd8924d3916700f2"
+  },
+  {
+    "id": "deepgram",
+    "checksum": "81ef1b12f3ca382e819c80ad3c64e5d8c7f3f10590de05dfa2679d0059537df9"
   },
   {
     "id": "deepseek",
-    "checksum": "5898288b3c91154e25a7f0e76ab4c3121bb9e70ff35793aa8329376cb63a3ea4"
+    "checksum": "e5c06a946c5ee6ced652f2fff29a940dabfa84bc35b8c00ab6b007af6937fd98"
   },
   {
     "id": "deno-deploy",
-    "checksum": "b91b0aea0833efbdf70e8b28219bf89bf518eadc6d8383680685c84bfb481623"
+    "checksum": "21eead8f5f247a235a2b3e4e2e9b49e437c958b9a011ef6794d4755ff3ea5cae"
   },
   {
     "id": "digitalocean",
-    "checksum": "255c8dd3263b7e19ef52270327c027ed61f5bc46b38d133c50931dbe83b41146"
+    "checksum": "d42d32cbdcbc06afdfc1b1896f5cf553df9e6dc42dd2c9ffd2c864262f994f8b"
   },
   {
     "id": "discord",
-    "checksum": "56e0e0b415666487522277f2acc4713e640db31c822ce8e06e01f67fde586257"
+    "checksum": "273ab126ac426ef3636a245430ee6d98624bbfcb96386f50291163b1744de576"
   },
   {
     "id": "docker",
-    "checksum": "1bbd84e871960bbd5a4a586b2b10fbc34c0445bbd20b6e62343f85ada8dd5aab"
+    "checksum": "e52ca4ae0691baa3bacb859910043b9f0cdc5d8e1ce28c508648e9bd698be460"
   },
   {
     "id": "drizzle",
-    "checksum": "47f367b3b2a509fc84a0dd5d57be9aa650290f27fae6f4606bf8970050847ca6"
+    "checksum": "48e27e934c02a058c47a37b9d53732c943c73e8f12b01e9d3546f4e23bc65172"
   },
   {
     "id": "elevenlabs",
-    "checksum": "bae9281fab673a85ac921e3f314d275d86f00ac012739670d94b005d1451fc48"
+    "checksum": "b1b8467d1e69111fc67cb9afee31fcd69b2c798f313049a56254bf28ff550207"
   },
   {
     "id": "eslint",
-    "checksum": "40c2c717598fae8779acc28c7c15b89cdbcdde4641bb899297cc54d5a4502c40"
+    "checksum": "6a97b1f83d14389b908089cb2ccab50f1ab4219907874389d8833ff559b8d983"
   },
   {
     "id": "express",
-    "checksum": "dcdf4daf57d89999ff1a1a2916b4a7861b41d1d894e6e2c22550b74490913993"
+    "checksum": "44bfad987ca006b2e986c5c67e6a26807c116aed7c669571614985d292646331"
   },
   {
     "id": "fastapi",
-    "checksum": "8d638e9f86af024bb5165a8367acf4b3404042f1e5af4d16e79c8caf9bea759b"
+    "checksum": "6b1050d657a10d85c988e0296afc099c2b2d5cc0e2a391d9945b8c67d4cb6865"
   },
   {
     "id": "firebase",
-    "checksum": "89bfa8f6f1c266252c24f6fbe656ca54f3752a5b49c184453f29966891403cf2"
+    "checksum": "01351bec60fce1b5667dc77864320844f32b59b69382dd09114d013a43cc6044"
   },
   {
     "id": "fly",
-    "checksum": "171cb575ba9d23c433655810b57893a7e694a47ffc170fe7ae2fbd0cdb149fb3"
+    "checksum": "f98145c78eeec49058f179ebe5acd58b20ffe98f21093fa3717c881a8f8fdb6a"
   },
   {
     "id": "gemini",
-    "checksum": "839a7230a778a74d61507eacbceb415ad5ea9e584abd8362d28ee15d82a28eb7"
+    "checksum": "df18cde3af8c5313d1d9acc95b7e16bed69d778cd8532f7ad66d956e7563d935"
   },
   {
     "id": "git",
-    "checksum": "4996a6f4a5f4d20f87c3fb52f98aa1c411f897bde0aadbd040140e740afaa070"
+    "checksum": "586269c7b0130aab830615b482d56fdd5efd3b228aa5bcc1ab6d59e20cdbf9d3"
   },
   {
     "id": "github",
-    "checksum": "06c378c96fb6f8ddee876f2cad9a4b239c39c525ef530b538aa71ba4bcbe17b0"
+    "checksum": "3f177d535cd5be12cf3fbf807e106408084d6ca4408dab9093a06b062a84153d"
   },
   {
     "id": "github-actions",
-    "checksum": "b20797f903c26ba19bb6a82e715f8061406944b3632cbdb5485fa19af6a6cc79"
+    "checksum": "5dc426a6d62b2e67af39f60bf1992d6ca122ce50964fe276711418e0421bd871"
+  },
+  {
+    "id": "google-cloud-run",
+    "checksum": "12fbda0a71d3dfc0d7358014d7a55a9a2001902605169b6ff25fa5290a265322"
   },
   {
     "id": "google-cloud-storage",
-    "checksum": "a3a7e180239167660a707e38a84d73948c130568f0823b566cd874d9e5254785"
+    "checksum": "ef2a3a39dcac1309fcb2bc47fb9c78b8271348559159c92f32cb54d79b2fc585"
+  },
+  {
+    "id": "google-maps-platform",
+    "checksum": "f0f2c13a267a83c11e0aca2a74054a9623e07fe50ff62e5ccaf1a1823972e90f"
   },
   {
     "id": "grafana",
-    "checksum": "6f6675036dd641568b66c44fbddfb5b66f8b36db8eaff86a7ef20293811ae69c"
+    "checksum": "ed6705f86b62af5a970e8a44c4c6b2b8532be58d73030c5e0c0a33f1ead051cb"
   },
   {
     "id": "groq",
-    "checksum": "36305252cab80f893e1f5cf384a87bde821a378393e6069dbd2de0e9e99fadf8"
+    "checksum": "3052014f00b1e9a1b26aff7990c747c245fe643daf308900c6a66603977943f4"
   },
   {
     "id": "helm",
-    "checksum": "ff0500d2ba6fe0b59f6df47bb237dd279513881d3492cafd3be06c9af1e1abec"
+    "checksum": "0f6daf118c04815bd637ebd8cb3742a2179bc8422c007d8e6f730e6bc5c0590c"
   },
   {
     "id": "hono",
-    "checksum": "bb8c6f3f267a864541cd0ea1b08d37ea10176a3434b258a25265c91def4d822d"
+    "checksum": "eddd1c886aa39cb81b2d97a7140890601879e24d962a4e808d7f9fe09ec5511e"
   },
   {
     "id": "inngest",
-    "checksum": "b177eb3d9d41b1fc1499b623e5cd4255510c59f53804b40b7ed0901df98a7f7b"
+    "checksum": "3166f0b0deb124971467cc67da8a3060aeb70bc09511247d0a72a339ded391d1"
   },
   {
     "id": "jaeger",
-    "checksum": "68cb74bf2382928343bcb986780b1f3253fd2eaf6ffbf6d9f3857987ec223e53"
+    "checksum": "6c37dc9f001f0b445fc05c8d493389bce1bd67f7ee7ae25dd100edde11e7830f"
   },
   {
     "id": "jwt",
-    "checksum": "47521c09bfd318310c3380af195bbf807655fb5e5c681b29117feec193779e8e"
+    "checksum": "b095de87c0b08ca64f9c31b7d9e78d670b2ea071ddfdc3d1d6547ecbf47b27cf"
   },
   {
     "id": "kafka",
-    "checksum": "ec2d31d33ddf5221769840afb568fdf0b4bdf7b409b7d447d9c6cd843fea4e07"
+    "checksum": "9c774cec497108dc60c3038ebc09430b268fe3df0deefeca2e175bdc53514e68"
   },
   {
     "id": "kubernetes",
-    "checksum": "bf5067bd33271c194380375f4cda202356affaf4cfc4d260b0ae53673e4dc57a"
+    "checksum": "5d2ea011241598889190a440fc1a068cc23aa89b32c654d12fc962a50408c81c"
   },
   {
     "id": "langchain",
-    "checksum": "093dcc5cf9d8062ff6b2f45247b6339ecb89888fb35dd9835cff1c435b72a3d1"
+    "checksum": "f79f3d16ac1c6f0c22a2b58a5786e652fda587200a05f8e3797224b0d7584d21"
+  },
+  {
+    "id": "langfuse",
+    "checksum": "9f494c6d6a3bbd8cc021e79a940b853762bef81be311bf92b11aec6ae4f54fc8"
   },
   {
     "id": "langgraph",
-    "checksum": "9ab02c142df0cf74e65a0059134c1ed376a4c2d1f1382d20895d3153014a2221"
+    "checksum": "0963bb5265c4728d39b83c78e95018284f48fdac78fddd4012e795b4c4d7fc5b"
   },
   {
     "id": "lemon-squeezy",
-    "checksum": "510a8f8bc7c22283136bc7ce7393aa7b7123579900907d7481815f7d277456f2"
+    "checksum": "83d340753b4f6084aea2bc61fb9904aa978905bff555c352c989f32a5c383ef1"
+  },
+  {
+    "id": "linear",
+    "checksum": "48a57090a7043a40d99d49612cca8845cb86e9cd9099d580bb46c1d097ad64fb"
   },
   {
     "id": "linux",
-    "checksum": "ccc84f1caae63f99f83ceeed5feccee20c9db48d22578b9c86d0ee86d8f29a75"
+    "checksum": "ecb0fa6e6b306ba697c29d87555f2ee1833a7a11469c619c28fdb72a76ea2dec"
   },
   {
     "id": "llamaindex",
-    "checksum": "d8ef1dbdb5fc0b22cb8d66836f3e2ab2fd3339610f4912531a3e762460bcadcb"
+    "checksum": "852fa61564691cc84c037f0d4b660d3d516c4f704c66385501cafad713b45996"
   },
   {
     "id": "loki",
-    "checksum": "6b0fec09254a5b0646531c8f4a44c632b6ba006992492f2a5d0649f54b14aa07"
+    "checksum": "80a25955aa279654b235eb6714b39420ad066c52ab6a69d4308379a4c3deed83"
   },
   {
     "id": "mapbox",
-    "checksum": "d3b3562b61673d1f6c6166d1fefd7bb2abe5f5dd208f9f5cdd687b403fbf1d0f"
+    "checksum": "5fc2adf0fd3839a7abfd4dda32ec0bb3476cd1aa3a9be555d5630a15437d2b1d"
   },
   {
     "id": "meilisearch",
-    "checksum": "530bd4c470eee37f038fc0296216dca6fe04f4d4448cf70f6eaa5168821a9a09"
+    "checksum": "2c64c11b1edf7b831222dbf6126118fa33e0eede7c8a77aa90932e22023f40ea"
   },
   {
     "id": "mistral",
-    "checksum": "d9bc4e37b94442107967940f07f1bc1c9c301c96ebd4b6c0993dd81395c666c8"
+    "checksum": "844741a966469b250c7f38e0ffbb47d1c450cfad19f8cfb3c515895697bea1ed"
   },
   {
     "id": "mixpanel",
-    "checksum": "7f8b3e260d887ae14598654b4364b5864effccf2fd1aa802fa84fe643b3acfac"
+    "checksum": "1b414c4d72c73b00a6e435a656946bfe40607e7572abaa87e8d7ed1f9f9a66c7"
   },
   {
     "id": "mongodb-atlas",
-    "checksum": "51b8e589a42dbba5fab8ba4cf35eec451ecb70e1949c963f77c9f469edcc649f"
+    "checksum": "06e43d124996e9bb18a17b049e4398479857f4cbeb147e51ad1110b0a16bbce1"
   },
   {
     "id": "mysql",
-    "checksum": "d38a2ba7ba06740e7c8d450b7fec24c5c939628b9ac343dafa0388c1834cb65c"
+    "checksum": "ebc32ad2ba435fa5d5915dc910e22851d0ac2cad425fff3c3daefde39316e295"
   },
   {
     "id": "nats",
-    "checksum": "6d0986e547de4f8be6973c3fce025bff5907287a257149d0f14765cffeb67477"
+    "checksum": "3845d1cf5027cc08878f3e377288cd48ce1d786ac87823657d222ce084ba66a7"
   },
   {
     "id": "neon",
-    "checksum": "bdb0d2484a4d3aa92dc946ee42dc840c43871033d1268de4b0743f0ba787235f"
+    "checksum": "d391b09e5e571529d180d6028b18e881d598487d71fb918511302b44d7a77ebb"
   },
   {
     "id": "nestjs",
-    "checksum": "6dccf7c2f5dd3fd6324d299d50fbae5e03b3c99fb95865344037d2c29450f30c"
+    "checksum": "59836d6b2dd1520ee4b59938ff1cbad00f7a870eda57b706c656ce920468daf0"
   },
   {
     "id": "nextjs",
-    "checksum": "e2d5007206b96d92534a2592d2a197f017559e9cc62c47af920d1bddf99bc52b"
+    "checksum": "05f5a9ecefba43739f715a0f900e05783065f17773efe49c073136acef3e1e5e"
   },
   {
     "id": "nginx",
-    "checksum": "5e5fcd1e4339b9979c13098271a3c68e2fa90dfe392947f99b4331a7c13ce543"
+    "checksum": "105615680d7e2a9ddcf62d58c2948affe3d10a6d0dab399fe6c11bbd0b9b137f"
+  },
+  {
+    "id": "notion",
+    "checksum": "6d819f1fdebaa2e30164d183d826412a812e862cca9d64b72b8a1184414c9ceb"
   },
   {
     "id": "novu",
-    "checksum": "91780aad8fda7ac47c7345551ab1d1002a7215a85a8dbaddfa034b48e4477d2b"
+    "checksum": "29f75fe7532a3c54e52794c547d053462e7586b040f6ff26ef9a8324f1ec04b4"
   },
   {
     "id": "nuxt",
-    "checksum": "24dadcc51d5666f0d668564868acffcad0301cace797069bbc3e40569f403877"
+    "checksum": "5ba6494a730a45c25ae63b7e8342b1a8bfc974afeef3cb4c6fae24d2b6d1f295"
   },
   {
     "id": "oauth2",
-    "checksum": "52af796ef660ef1d500e9a30f8caaf943bd69316522fcfbeff94d54cdd3c82cd"
+    "checksum": "33582cd0615bb965afea4b18e99e55a1a746139d53b5efbdcc9a77c20d3727c0"
   },
   {
     "id": "okta",
-    "checksum": "0fbf648eafc663301fe449971571f8c85fd7ef80b27140defafa850acb6ac787"
+    "checksum": "3aa79c78d04ed8b51ce2823e61837c03271e3dec01017bc0b9097fa044ebf33d"
   },
   {
     "id": "ollama",
-    "checksum": "0ff3f3189a3f05d027ada19ac20538604bf15a3881311b2f33855ffc9e023fe0"
+    "checksum": "fe27b55f6a3e6be7a80214a0c2952b54c82ec5879f41fafa07096b34a26417d9"
   },
   {
     "id": "openai",
-    "checksum": "aa2fddd11dac2d543911732152cef8a97942280f26f7176ea82a7d9114772e3a"
+    "checksum": "31136dcea896caf495fbfe5fe57daed95daa49a418f8d58dd771d680fc070629"
+  },
+  {
+    "id": "openai-responses",
+    "checksum": "0e3bf8e88153afe626d2c59639c08ae62acde1010d22ea97a9d0aed5e386468b"
   },
   {
     "id": "openid-connect",
-    "checksum": "7d9876f3942da209c0a25fb3e0cb761d64d9c39424f823cc37585eb501c16677"
+    "checksum": "feac919c910a6a8334c2ef2487022cf3adf448e0563e834e6569b454e8a5c884"
+  },
+  {
+    "id": "openrouter",
+    "checksum": "de6ae853c8116b222e8f20fb3a3917ed548a9b0e2af6212bed137163db2c842e"
   },
   {
     "id": "opentelemetry",
-    "checksum": "c5c639b706184886d65c161201936f68d93f32ec4cf00efc95bcf4b2a3ddf740"
+    "checksum": "5825b235cc2fad3267a39d6e2ec725aa401c0bf4c2dd779a52e8629c1fe6791c"
   },
   {
     "id": "paddle",
-    "checksum": "8da3f67c5b1f6fb88dbae106273a66709d398fe665dddd7af0e87cd5be1bfd51"
+    "checksum": "bc90342e24f4907f64d55cad1f3a3db21fef5be68f3bce8b626e1c4d40aedf21"
   },
   {
     "id": "pinecone",
-    "checksum": "1a795465972a34d22260568a3dd84ce815660768df2ccce1ea62a4a967d90b0b"
+    "checksum": "ffb462dd20b0130075bb55ec64857c8e6bf49a2139133217ccd5a7b9a5698f55"
   },
   {
     "id": "plaid",
-    "checksum": "2e5dbf4684d2b0cad0cec112bc8251cd85c399399295427453bfe7dcef80e70f"
+    "checksum": "134259ce5925a488d117a126604a54275d5cdc53a18bdeb158bdeb8c2a00aa91"
   },
   {
     "id": "planetscale",
-    "checksum": "9f67b0859250e79e8bed6f60ba4ad7b87e26006639ddf21d84a85e6dbf8df272"
+    "checksum": "60258fcb7a6ab4622738e32958f4b9657e96cab48148e3006ecdac989499f6d2"
   },
   {
     "id": "playwright",
-    "checksum": "151d583e66f89a7a2e5d2ec32282f8b5918e5ef36de32d950be73e3092268f0c"
+    "checksum": "b8548e79f65e3fb811a8d2d565f9ccf9884592bec505238553101b19b0d5f468"
   },
   {
     "id": "polar",
-    "checksum": "f5adaccb4c9cbda4a5a55d71367190984a34a0ba738b87782d41c81703d48b3a"
+    "checksum": "3a0b5f9e687155d8539ffeabb5bc28baaeda27f17f91d22d97c309fdebd1325e"
   },
   {
     "id": "postgresql",
-    "checksum": "6c908feb36dac1cc243c2973c5a837900f6cc56f5825ad6b3c7be00036e13ac4"
+    "checksum": "66fd33685711c7932f66f623eaeebb1a25a5172b2fd89ab30bd33588b20fa90f"
   },
   {
     "id": "posthog",
-    "checksum": "d3bd3f7f6cd94dcb6b399e68b3c5cf268f8b9d3f88fff87d9c97220572d17144"
+    "checksum": "4833f374977cf56516cc154b3fdeaa240c5c60144740d583c903c7cf411e96ee"
   },
   {
     "id": "postmark",
-    "checksum": "e8f5f03cadeafb9fe2c65f5753159bdd508825c076391e942bd720a3d3248131"
+    "checksum": "4956558adb0bd542586f57f40a6f7fccc7e647f6762832ee7b0541b60e5d8f3d"
   },
   {
     "id": "prettier",
-    "checksum": "ab82771501afa58f5eae9ac898f2f9f2e0ae88e9a95142a699b830a02b3aaccc"
+    "checksum": "bad44de886eb030d9a925b004a81bae1b451c6f98b2f5128912175eb8740c1c9"
   },
   {
     "id": "prisma",
-    "checksum": "e9fd075ba093c7b85ec05aa93fb12ec37f8e4fd34887b5fe2addb4679cd90127"
+    "checksum": "facb09830789eceb7789c6c648933a8d8018db1fcc52de7c0e92783bf7ee168f"
   },
   {
     "id": "prometheus",
-    "checksum": "1a25e3a666c752d14b2d424a5dfd093646d4068fbe3c42e685763fe232c3b103"
+    "checksum": "79fc5fd46059137cbd6276fc9b5869acfe992e455418c8c17af8ab1e634276cb"
   },
   {
     "id": "pulumi",
-    "checksum": "8d78521ef068a9c6c4360f49635b5009a0b62adb0fa6ecf7a690253c7c98ebc0"
+    "checksum": "c88b1c4fa09ceca635974b26437c8ea3a72a06a11b2d6d29bce78f7ec8dd8add"
   },
   {
     "id": "qdrant",
-    "checksum": "2fe0dc38f36e12baeb5a2d07a48a7d8833bb7f6605327695034b2ca243959f10"
+    "checksum": "5e5669577c2f2a8d94fdbad53a89c6cd20dc866ee3ef564294ea12ee85beb857"
   },
   {
     "id": "rabbitmq",
-    "checksum": "a038fb87969bc583ff6466a4cc8da003d584d04fd2891a76f76f1b06114d1303"
+    "checksum": "dfde18368f3f58d83149956b7b48089a43c3ec26b8c5cb47c723d408c70a8ca3"
   },
   {
     "id": "railway",
-    "checksum": "7873399d3775013b66e7edd4074ebd9903408e6e5c3dd0ed49f0860e40558ed4"
+    "checksum": "7785342d6743e5987223297197eb1fefee001644f9bde593d2b8ce95f352472d"
+  },
+  {
+    "id": "razorpay",
+    "checksum": "bc2b0647d0407cc21f1828531867f16e03032b8a8b60023a079b0d1940228275"
   },
   {
     "id": "react",
-    "checksum": "ce47eff659dd506a22d059ba29222bad306e707a9f09df6491fd8a2dbff59859"
+    "checksum": "b057793af05e53a061c149f3b5085d3e18dc315c64912871b9365da4f955732e"
   },
   {
     "id": "redis",
-    "checksum": "dde8891127693efae7fc581aaffc6c6647aae24de8d4a9b700a267173b21bc2a"
+    "checksum": "704bec121ccf5c91cb84d61ec9bb19611e63d7336ea27a2d7d030228266bc29f"
   },
   {
     "id": "redis-streams",
-    "checksum": "ebb13d7d69c5be2349a88c8248a3089084fd06ba3bc5f3f8da5ff8d98e675903"
+    "checksum": "f60971ec26767ace0327bbb40636e56903f3c9d9f1a3f54b6671d87f2eb31161"
   },
   {
     "id": "render",
-    "checksum": "a8d43ca587771082207d40108d9c7f5994e9b7b99be5b379399232442b69825a"
+    "checksum": "f712e1c09e1e43384a396726f72523c2c37669c606de102ad6820122b4746c04"
   },
   {
     "id": "replicate",
-    "checksum": "b8ae3f1605db90b961c78e7f58b4ea1aeb113f25365f5ea345a79a5d5c4e44a6"
+    "checksum": "b4b0e14f5c708c5424bfc8eed3d845aa36e52d08730aa027286e5f2c31118b69"
   },
   {
     "id": "resend",
-    "checksum": "9a3f4fbe5728939a0e0b59a4950fcb8321d80c771c7ca667a4ca9781b7d1c11f"
+    "checksum": "ee9c302923812b078b500553accf9a62854a035ff4513b234b5101726e1555b9"
   },
   {
     "id": "revenuecat",
-    "checksum": "699cac7b8c7dff6d0beda7f7906903046ca4ca2f4e09fc31ec8af6798a40e748"
+    "checksum": "f423da106598fa7dbe3ed78f1ee7e6c75fe4b53646c8b405882d01133a878fba"
   },
   {
     "id": "sendgrid",
-    "checksum": "081f55ccc5beb5206023eb601a5802a2e68131b02f3199913d7b598f777545e6"
+    "checksum": "f8e54cc3bb895f0a49461e00b6a30484d1dc754f4924cff57e68718103d1e1fb"
   },
   {
     "id": "sentry",
-    "checksum": "64f944a3e198e6ffce43f72dbc062df6a17265a2ce2a9282acd5f1d0a00060bc"
+    "checksum": "c3e3dd222e9b83f6d22880617426551d29c5ce17c8947a021c129cca24d28e5c"
   },
   {
     "id": "shopify",
-    "checksum": "fc79b241c562d78b67088cf0b0927c061743a9bfc971feb8567d31f1ee067213"
+    "checksum": "9680ce709d84cdb2ce007303bed9bb9e9506cd71fa9cbc60b8a42ae1b02d4d12"
   },
   {
     "id": "slack",
-    "checksum": "b010832173a66cfb30a6f5d82487952c0a433167f17a6a4ce83e48a0b992f934"
+    "checksum": "41b17efee61727d4867a78be088a3969c279a4a8670abf23d573bc4b22b053e8"
   },
   {
     "id": "sqlite",
-    "checksum": "c4ee1e11eb09d33b428f105707d9c15f43749d9777bf40aebbbe590a147cfb17"
+    "checksum": "2cf5ca0646e71a785df7401751739b5093c679c962502fabab9f5a8e566c1d1d"
   },
   {
     "id": "stripe",
-    "checksum": "2cbe7bcad10eee0ec6fe88af7fe71e8986a8ee43e68dbf5b5f35fcf0c9e396aa"
+    "checksum": "f0c93f54f8b16b83341fc248786525bf152ef330bf70ddee6ff607be982ac335"
   },
   {
     "id": "supabase",
-    "checksum": "6684d50527f0e6bef136bb64f24f9d3b08e235d225c554b70f65335f0db854ef"
+    "checksum": "f2ea2d3703a8a4a1681b682878e824d5be3376a330f32d3b25511ac0be1b984a"
   },
   {
     "id": "supabase-ssr",
-    "checksum": "e99b663e699422fa3edf6cb021c8828b05dc545b9aff191bb3a55041a30bd8dd"
+    "checksum": "d412dc7086f15fe55daea17570c20fde6cf914149ecd7c37b4e3a50498e86588"
   },
   {
     "id": "sveltekit",
-    "checksum": "8151076be6d72e1b22ad65fd9a92395fe03e8283d93e5f98535b4b5b23c609d7"
+    "checksum": "cd731ae90f590115e78a941f773e85c51966b953282c2535b0d9ca0a111c5eb4"
   },
   {
     "id": "svix",
-    "checksum": "439cb2a8afb36b86b0934b56f3d438e8c51a492219554ba4159693ff785c2b1d"
+    "checksum": "36a7a8f90d01131d4e9f2059662640fc6dea032c3a112190d9b5ce02530cf52d"
   },
   {
     "id": "terraform",
-    "checksum": "f74e45679647fd988afae4974148a28fbe078d6695d76de13610b0f892e7e26d"
+    "checksum": "e172316f608cce7585d6142a15fb48243615be5786f99dd0a8995427961c5cc7"
   },
   {
     "id": "traefik",
-    "checksum": "fecbd344455b0d5e48e62eafbe9852719f0667b3565d03957800af32cf0eceea"
+    "checksum": "86abbf30723ff54221b867bf0e6db88e6d020547464d245e7004733d99f99c97"
   },
   {
     "id": "trigger-dev",
-    "checksum": "e00cd076ea5cd0faa63fb609aec88cc0045cbc6e27f05b8ff296a44465aec224"
+    "checksum": "08ae0abecfed2f9aeff5c6ed18c75dfab7e4ec15fbfe2993771d5e6c003414b4"
   },
   {
     "id": "trpc",
-    "checksum": "579338d42c7a6bfd48846ec564c3daba9817d98770d37983ff80a8663ffd527a"
+    "checksum": "afad63d1b389d7375ad926574773528674eeb0a280e137b143f26ede74f15186"
   },
   {
     "id": "turborepo",
-    "checksum": "2c46a36eb633db35d22824a4c4515a59458b3445ec6db2f1fc68d766e939c4f2"
+    "checksum": "f0ddd3b77004a0ae35e743a7625005c941648cf3e761a66cb0b6d9691e85f1d1"
   },
   {
     "id": "turso",
-    "checksum": "174446bfd8cbdb8af06e1bcc12285ee4f681dbdfdc9a3e68c6e5d8c7dec8bb66"
+    "checksum": "1190f44c04e53ba3394d27d1214478d09aa0960747d28cea50ec4147f1166d21"
   },
   {
     "id": "twilio",
-    "checksum": "5ad7d28d4ad75ba4052b90085a768c8f3f7c992ee5888069b34c1f7a1f766d23"
+    "checksum": "d08bd5132027b11fdb8d08dfa330fbc4f8db49f35f9ea0bc50fdbff12c49fc28"
   },
   {
     "id": "typesense",
-    "checksum": "0a90af38921b4eb4c2c83c608267c74d18e982bdde5a06a38d6e881b62d14be8"
+    "checksum": "c749efe731f738246491bde36bd076f58b5708d1d844aade4ef63d9c4e22f8a5"
   },
   {
     "id": "unkey",
-    "checksum": "d60ef67bd0aa2dd6c0c109f2f5cd216901ba1df2d07b4ee692d140eab32c6c66"
+    "checksum": "a3f27cdc339aa3d0c6f67fdb8b72065872d25310251c2381e3131e47e7ebe958"
   },
   {
     "id": "upstash",
-    "checksum": "31d602173a8ce3827468d890a6ad0ff9e5c4f3a27338503a1f757e0209a65e60"
+    "checksum": "9634ad2e667a558a04d70c1be1c76877f2839a19b8c2a84363ada1b853f3ea1e"
   },
   {
     "id": "upstash-ratelimit",
-    "checksum": "7e9982bd7fc2af3b1fafc1ac160128ebd2c48a8ebdf03536e74c287fe75df1a7"
+    "checksum": "1ab94339ae00bf665b76a97fa04b5e460536a45fd500c193216a9b4fc15f975e"
   },
   {
     "id": "vercel",
-    "checksum": "d0773c8ffe90d23b2304034f244d26eb6772d6d22fd33fab2e7ba22e8c92bbe5"
+    "checksum": "f11da53fe55e2b78b47af876621abfdcea0dfac7252820d1408c02600b372c11"
   },
   {
     "id": "vercel-ai-sdk",
-    "checksum": "f809237d1dc29dd1e26817aa7727d4bbdbae56eee8d5296cedd59eb9b635c8e1"
+    "checksum": "7765da04d2d3d985d3647f2ac736f134696d8b5e0ebb731ef4474fdb436cbeea"
   },
   {
     "id": "vitest",
-    "checksum": "0a9d9db11fdba015b07327d137a7151eb9311d0f1e76c612b1948fe413863bee"
+    "checksum": "0b670ca3271a21cd8deee6d3025b27ebeb4269339eb29a7205640f7a4dd999f5"
   },
   {
     "id": "vllm",
-    "checksum": "374963e4787bdf684eedde406adb045102a589586e06a087bfa24e326d083802"
+    "checksum": "f32e0dd76072e9961aa666446ee200e0eeb5c96aba3c315d7843e46619422f09"
   },
   {
     "id": "vue",
-    "checksum": "973d09900ee08d479f03374408d9b7fefe9547b0b0c86f6224f246c203b0e90f"
+    "checksum": "a6dfe83bb0ce3e375c9a6224391efea0566f229aa5d0587d99a6b0a953ea450f"
   },
   {
     "id": "weaviate",
-    "checksum": "95f11dcd5ef31f7c7c6b37e247a49a0e8df4d9854278362bcc72ff4bc7e6325d"
+    "checksum": "ad0da9819ab3f955ad7f6cc70a19fc1dec2925d74f497ffbf4a7b6601aa878b6"
+  },
+  {
+    "id": "whatsapp-cloud-api",
+    "checksum": "b981652adf92cc3b5c05dc397db83d26b55f0888eac0a143cad6266cb510f14a"
+  },
+  {
+    "id": "workos",
+    "checksum": "ad29631773530bb6d88a7efafb06993c64f904774c9c56e9b8afb535b5586486"
   },
   {
     "id": "xquik",
-    "checksum": "78e8702c79dbda8c40c0d64699d499917b8915e9cb1034081dacbf282954ade0"
+    "checksum": "9402b31dfb88f4b0c87c937bbe2c74942555b2483bc55acd461358cceceea468"
   },
   {
     "id": "zod",
-    "checksum": "7313bd01554e057a8be1f61eec01530b4b3a8d06c2a06ab4fbe718d17271e1c2"
+    "checksum": "8eb68484b7193558568042e5e79fbbc50cc721adf684c33fc4c56ed78868a144"
   }
 ]

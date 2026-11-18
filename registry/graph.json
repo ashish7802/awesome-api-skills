@@ -6,7 +6,8 @@
       "categories": [
         "Search"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "anthropic",
@@ -14,7 +15,18 @@
       "categories": [
         "AI"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
+    },
+    {
+      "id": "anthropic-mcp",
+      "label": "anthropic-mcp",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "argo-cd",
@@ -23,7 +35,8 @@
         "CI/CD",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "auth0",
@@ -32,7 +45,18 @@
         "Authentication",
         "Security"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "aws-bedrock",
+      "label": "AWS Bedrock Runtime",
+      "categories": [
+        "AI",
+        "Cloud"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "aws-dynamodb",
@@ -41,7 +65,18 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "aws-lambda",
+      "label": "AWS Lambda",
+      "categories": [
+        "Cloud",
+        "Serverless"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "aws-s3",
@@ -50,7 +85,8 @@
         "Cloud",
         "Storage"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "azure-blob-storage",
@@ -59,7 +95,8 @@
         "Cloud",
         "Storage"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "azure-openai",
@@ -68,7 +105,8 @@
         "AI",
         "Enterprise"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "better-auth",
@@ -76,7 +114,17 @@
       "categories": [
         "Authentication"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "better-sqlite3",
+      "label": "better-sqlite3",
+      "categories": [
+        "Databases"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "biome",
@@ -84,7 +132,18 @@
       "categories": [
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "braintree",
+      "label": "braintree",
+      "categories": [
+        "Payments",
+        "Commerce"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "bullmq",
@@ -93,7 +152,8 @@
         "Messaging",
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "caddy",
@@ -102,7 +162,18 @@
         "Infrastructure",
         "Security"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "chromadb",
+      "label": "ChromaDB",
+      "categories": [
+        "AI",
+        "Databases"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "clerk",
@@ -111,7 +182,8 @@
         "Authentication",
         "Security"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "cloudflare",
@@ -120,7 +192,29 @@
         "Cloud",
         "Security"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "cloudflare-d1",
+      "label": "cloudflare-d1",
+      "categories": [
+        "Databases",
+        "Cloud",
+        "Serverless"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "cloudflare-r2",
+      "label": "Cloudflare R2",
+      "categories": [
+        "Storage",
+        "Cloud"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "cloudflare-workers",
@@ -129,7 +223,29 @@
         "Cloud",
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "cloudinary",
+      "label": "Cloudinary",
+      "categories": [
+        "Storage",
+        "Media"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
+    },
+    {
+      "id": "cohere",
+      "label": "cohere",
+      "categories": [
+        "AI",
+        "Search",
+        "Machine Learning"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "convex",
@@ -138,7 +254,8 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "datadog",
@@ -147,7 +264,28 @@
         "Monitoring",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "deepgram",
+      "label": "Deepgram",
+      "categories": [
+        "AI",
+        "Audio"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
+    },
+    {
+      "id": "deepseek",
+      "label": "deepseek",
+      "categories": [
+        "AI",
+        "Machine Learning"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "deno-deploy",
@@ -156,7 +294,8 @@
         "Cloud",
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "digitalocean",
@@ -164,7 +303,8 @@
       "categories": [
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "discord",
@@ -172,7 +312,8 @@
       "categories": [
         "Messaging"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "docker",
@@ -181,7 +322,8 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "drizzle",
@@ -190,7 +332,19 @@
         "Databases",
         "Developer Tools"
       ],
-      "ecosystem": "typescript"
+      "ecosystem": "typescript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "elevenlabs",
+      "label": "elevenlabs",
+      "categories": [
+        "AI",
+        "Audio",
+        "Media"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "eslint",
@@ -198,7 +352,8 @@
       "categories": [
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "express",
@@ -206,7 +361,8 @@
       "categories": [
         "Backend Frameworks"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "fastapi",
@@ -214,7 +370,8 @@
       "categories": [
         "Backend Frameworks"
       ],
-      "ecosystem": "python"
+      "ecosystem": "python",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "firebase",
@@ -223,7 +380,8 @@
         "Cloud",
         "Databases"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "fly",
@@ -232,7 +390,8 @@
         "Cloud",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "gemini",
@@ -240,7 +399,8 @@
       "categories": [
         "AI"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
     },
     {
       "id": "git",
@@ -248,7 +408,8 @@
       "categories": [
         "Developer Tools"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "github",
@@ -257,7 +418,8 @@
         "DevOps",
         "Developer Tools"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "github-actions",
@@ -266,7 +428,18 @@
         "CI/CD",
         "Developer Tools"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "google-cloud-run",
+      "label": "Google Cloud Run",
+      "categories": [
+        "Cloud",
+        "Serverless"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "google-cloud-storage",
@@ -275,7 +448,18 @@
         "Cloud",
         "Storage"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "google-maps-platform",
+      "label": "Google Maps Platform",
+      "categories": [
+        "Maps",
+        "Geospatial"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "grafana",
@@ -283,7 +467,19 @@
       "categories": [
         "Observability"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "groq",
+      "label": "groq",
+      "categories": [
+        "AI",
+        "Performance",
+        "Machine Learning"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "helm",
@@ -292,7 +488,8 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "hono",
@@ -300,7 +497,19 @@
       "categories": [
         "Backend Frameworks"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "inngest",
+      "label": "inngest",
+      "categories": [
+        "Developer Tools",
+        "Serverless",
+        "Workflows"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "jaeger",
@@ -308,7 +517,8 @@
       "categories": [
         "Observability"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "jwt",
@@ -317,7 +527,8 @@
         "Authentication",
         "Security"
       ],
-      "ecosystem": "security"
+      "ecosystem": "security",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "kafka",
@@ -326,7 +537,8 @@
         "Messaging",
         "Enterprise"
       ],
-      "ecosystem": "infrastructure"
+      "ecosystem": "infrastructure",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "kubernetes",
@@ -335,7 +547,8 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "langchain",
@@ -344,7 +557,29 @@
         "AI",
         "Developer Tools"
       ],
-      "ecosystem": "ai"
+      "ecosystem": "ai",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "langfuse",
+      "label": "Langfuse",
+      "categories": [
+        "AI",
+        "Observability"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
+    },
+    {
+      "id": "langgraph",
+      "label": "langgraph",
+      "categories": [
+        "AI",
+        "Workflows",
+        "Developer Tools"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "lemon-squeezy",
@@ -353,7 +588,18 @@
         "Payments",
         "Finance"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "linear",
+      "label": "Linear",
+      "categories": [
+        "DevOps",
+        "Productivity"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "linux",
@@ -362,7 +608,8 @@
         "Infrastructure",
         "Enterprise"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "llamaindex",
@@ -371,7 +618,8 @@
         "AI",
         "Developer Tools"
       ],
-      "ecosystem": "ai"
+      "ecosystem": "ai",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "loki",
@@ -379,7 +627,8 @@
       "categories": [
         "Observability"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "mapbox",
@@ -388,7 +637,8 @@
         "Maps",
         "Developer Tools"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "meilisearch",
@@ -397,7 +647,18 @@
         "Search",
         "Databases"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "mistral",
+      "label": "mistral",
+      "categories": [
+        "AI",
+        "Developer Tools"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "mixpanel",
@@ -405,7 +666,8 @@
       "categories": [
         "Analytics"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "mongodb-atlas",
@@ -414,7 +676,8 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "mysql",
@@ -422,7 +685,8 @@
       "categories": [
         "Databases"
       ],
-      "ecosystem": "database"
+      "ecosystem": "database",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "nats",
@@ -431,7 +695,8 @@
         "Messaging",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "neon",
@@ -440,7 +705,8 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "nestjs",
@@ -448,7 +714,8 @@
       "categories": [
         "Backend Frameworks"
       ],
-      "ecosystem": "typescript"
+      "ecosystem": "typescript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "nextjs",
@@ -456,7 +723,8 @@
       "categories": [
         "Frontend Frameworks"
       ],
-      "ecosystem": "react"
+      "ecosystem": "react",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "nginx",
@@ -465,7 +733,28 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "notion",
+      "label": "Notion",
+      "categories": [
+        "CMS",
+        "Productivity"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
+    },
+    {
+      "id": "novu",
+      "label": "novu",
+      "categories": [
+        "Communications",
+        "Developer Tools"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "nuxt",
@@ -473,7 +762,8 @@
       "categories": [
         "Frontend Frameworks"
       ],
-      "ecosystem": "vue"
+      "ecosystem": "vue",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "oauth2",
@@ -482,7 +772,8 @@
         "Authentication",
         "Security"
       ],
-      "ecosystem": "security"
+      "ecosystem": "security",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "okta",
@@ -491,7 +782,8 @@
         "Authentication",
         "Enterprise"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "ollama",
@@ -500,7 +792,8 @@
         "AI",
         "Developer Tools"
       ],
-      "ecosystem": "ai"
+      "ecosystem": "ai",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "openai",
@@ -509,7 +802,17 @@
         "AI",
         "Developer Tools"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
+    },
+    {
+      "id": "openai-responses",
+      "label": "OpenAI Responses API",
+      "categories": [
+        "AI"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "openid-connect",
@@ -518,7 +821,17 @@
         "Authentication",
         "Security"
       ],
-      "ecosystem": "security"
+      "ecosystem": "security",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter",
+      "categories": [
+        "AI"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "opentelemetry",
@@ -526,7 +839,8 @@
       "categories": [
         "Observability"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "paddle",
@@ -535,7 +849,8 @@
         "Payments",
         "Finance"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "pinecone",
@@ -544,7 +859,8 @@
         "Databases",
         "AI"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "plaid",
@@ -553,7 +869,8 @@
         "Payments",
         "Finance"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "planetscale",
@@ -562,7 +879,8 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "playwright",
@@ -571,7 +889,18 @@
         "Developer Tools",
         "Testing"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "polar",
+      "label": "polar",
+      "categories": [
+        "Payments",
+        "Commerce"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "postgresql",
@@ -579,7 +908,8 @@
       "categories": [
         "Databases"
       ],
-      "ecosystem": "database"
+      "ecosystem": "database",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "posthog",
@@ -587,7 +917,18 @@
       "categories": [
         "Analytics"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "postmark",
+      "label": "postmark",
+      "categories": [
+        "Email",
+        "Communications"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "prettier",
@@ -595,7 +936,8 @@
       "categories": [
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "prisma",
@@ -604,7 +946,8 @@
         "Databases",
         "Developer Tools"
       ],
-      "ecosystem": "typescript"
+      "ecosystem": "typescript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "prometheus",
@@ -612,7 +955,8 @@
       "categories": [
         "Observability"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "pulumi",
@@ -621,7 +965,19 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "qdrant",
+      "label": "qdrant",
+      "categories": [
+        "AI",
+        "Databases",
+        "Search"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "rabbitmq",
@@ -630,7 +986,8 @@
         "Messaging",
         "Enterprise"
       ],
-      "ecosystem": "infrastructure"
+      "ecosystem": "infrastructure",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "railway",
@@ -639,7 +996,17 @@
         "Cloud",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "razorpay",
+      "label": "Razorpay",
+      "categories": [
+        "Payments"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "react",
@@ -647,7 +1014,8 @@
       "categories": [
         "Frontend Frameworks"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "redis",
@@ -655,7 +1023,8 @@
       "categories": [
         "Databases"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "redis-streams",
@@ -664,7 +1033,8 @@
         "Messaging",
         "Databases"
       ],
-      "ecosystem": "database"
+      "ecosystem": "database",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "render",
@@ -673,7 +1043,19 @@
         "Cloud",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "replicate",
+      "label": "replicate",
+      "categories": [
+        "AI",
+        "Media",
+        "Machine Learning"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "resend",
@@ -681,7 +1063,8 @@
       "categories": [
         "Messaging"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
     },
     {
       "id": "revenuecat",
@@ -690,7 +1073,8 @@
         "Payments",
         "Finance"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "sendgrid",
@@ -698,7 +1082,8 @@
       "categories": [
         "Messaging"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "sentry",
@@ -706,7 +1091,8 @@
       "categories": [
         "Monitoring"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "shopify",
@@ -714,7 +1100,8 @@
       "categories": [
         "Commerce"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "slack",
@@ -723,7 +1110,8 @@
         "Messaging",
         "Productivity"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "sqlite",
@@ -731,7 +1119,8 @@
       "categories": [
         "Databases"
       ],
-      "ecosystem": "database"
+      "ecosystem": "database",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "stripe",
@@ -740,7 +1129,8 @@
         "Payments",
         "Commerce"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "supabase",
@@ -749,7 +1139,19 @@
         "Databases",
         "Authentication"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "supabase-ssr",
+      "label": "supabase-ssr",
+      "categories": [
+        "Authentication",
+        "Databases",
+        "Security"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "sveltekit",
@@ -757,7 +1159,19 @@
       "categories": [
         "Frontend Frameworks"
       ],
-      "ecosystem": "svelte"
+      "ecosystem": "svelte",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "svix",
+      "label": "svix",
+      "categories": [
+        "Developer Tools",
+        "Security",
+        "Communications"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "terraform",
@@ -766,7 +1180,8 @@
         "Developer Tools",
         "Infrastructure"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "traefik",
@@ -775,7 +1190,19 @@
         "Infrastructure",
         "Developer Tools"
       ],
-      "ecosystem": "devops"
+      "ecosystem": "devops",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "trigger-dev",
+      "label": "trigger-dev",
+      "categories": [
+        "Developer Tools",
+        "Serverless",
+        "Workflows"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "trpc",
@@ -784,7 +1211,8 @@
         "Backend Frameworks",
         "Developer Tools"
       ],
-      "ecosystem": "typescript"
+      "ecosystem": "typescript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "turborepo",
@@ -792,7 +1220,8 @@
       "categories": [
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "turso",
@@ -801,7 +1230,8 @@
         "Databases",
         "Cloud"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "twilio",
@@ -809,7 +1239,8 @@
       "categories": [
         "Messaging"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "typesense",
@@ -818,7 +1249,19 @@
         "Search",
         "Databases"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "unkey",
+      "label": "unkey",
+      "categories": [
+        "Security",
+        "Developer Tools",
+        "Serverless"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "upstash",
@@ -827,7 +1270,19 @@
         "Databases",
         "Messaging"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "upstash-ratelimit",
+      "label": "upstash-ratelimit",
+      "categories": [
+        "Security",
+        "Serverless",
+        "Databases"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "vercel",
@@ -836,7 +1291,19 @@
         "Cloud",
         "DevOps"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "vercel-ai-sdk",
+      "label": "vercel-ai-sdk",
+      "categories": [
+        "AI",
+        "Developer Tools",
+        "Frontend Frameworks"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "vitest",
@@ -845,7 +1312,8 @@
         "Testing",
         "Developer Tools"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "vllm",
@@ -854,7 +1322,8 @@
         "AI",
         "Infrastructure"
       ],
-      "ecosystem": "ai"
+      "ecosystem": "ai",
+      "verificationTier": "schema_validated"
     },
     {
       "id": "vue",
@@ -862,7 +1331,38 @@
       "categories": [
         "Frontend Frameworks"
       ],
-      "ecosystem": "javascript"
+      "ecosystem": "javascript",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "weaviate",
+      "label": "weaviate",
+      "categories": [
+        "AI",
+        "Databases",
+        "Search"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
+    },
+    {
+      "id": "whatsapp-cloud-api",
+      "label": "WhatsApp Cloud API",
+      "categories": [
+        "Communications",
+        "Messaging"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
+    },
+    {
+      "id": "workos",
+      "label": "WorkOS",
+      "categories": [
+        "Authentication"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "code_example_tested"
     },
     {
       "id": "xquik",
@@ -871,230 +1371,31 @@
         "Developer Tools",
         "AI"
       ],
-      "ecosystem": "various"
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     },
     {
-      "id": "qdrant",
-      "name": "qdrant",
-      "categories": [
-        "AI",
-        "Databases",
-        "Search"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "deepseek",
-      "categories": [
-        "AI",
-        "Machine Learning"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "groq",
-      "name": "groq",
-      "categories": [
-        "AI",
-        "Performance",
-        "Machine Learning"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "mistral",
-      "name": "mistral",
-      "categories": [
-        "AI",
-        "Developer Tools"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "cohere",
-      "name": "cohere",
-      "categories": [
-        "AI",
-        "Search",
-        "Machine Learning"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "elevenlabs",
-      "name": "elevenlabs",
-      "categories": [
-        "AI",
-        "Audio",
-        "Media"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "replicate",
-      "name": "replicate",
-      "categories": [
-        "AI",
-        "Media",
-        "Machine Learning"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "svix",
-      "name": "svix",
+      "id": "zod",
+      "label": "zod",
       "categories": [
         "Developer Tools",
-        "Security",
-        "Communications"
+        "Security"
       ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "inngest",
-      "name": "inngest",
-      "categories": [
-        "Developer Tools",
-        "Serverless",
-        "Workflows"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "trigger-dev",
-      "name": "trigger-dev",
-      "categories": [
-        "Developer Tools",
-        "Serverless",
-        "Workflows"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "unkey",
-      "name": "unkey",
-      "categories": [
-        "Security",
-        "Developer Tools",
-        "Serverless"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "novu",
-      "name": "novu",
-      "categories": [
-        "Communications",
-        "Developer Tools"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "postmark",
-      "name": "postmark",
-      "categories": [
-        "Email",
-        "Communications"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "braintree",
-      "name": "braintree",
-      "categories": [
-        "Payments",
-        "Commerce"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
-    },
-    {
-      "id": "weaviate",
-      "name": "weaviate",
-      "categories": [
-        "AI",
-        "Databases",
-        "Search"
-      ],
-      "supportedAgents": [
-        "cursor",
-        "claude-code",
-        "cline",
-        "continue"
-      ]
+      "ecosystem": "various",
+      "verificationTier": "schema_validated"
     }
   ],
   "edges": [
+    {
+      "source": "anthropic-mcp",
+      "target": "anthropic",
+      "type": "integrates_with"
+    },
+    {
+      "source": "anthropic-mcp",
+      "target": "zod",
+      "type": "depends_on"
+    },
     {
       "source": "argo-cd",
       "target": "kubernetes",
@@ -1126,6 +1427,21 @@
       "type": "integrates_with"
     },
     {
+      "source": "aws-bedrock",
+      "target": "aws-lambda",
+      "type": "works_well_with"
+    },
+    {
+      "source": "aws-bedrock",
+      "target": "aws-s3",
+      "type": "works_well_with"
+    },
+    {
+      "source": "aws-bedrock",
+      "target": "anthropic",
+      "type": "integrates_with"
+    },
+    {
       "source": "aws-dynamodb",
       "target": "terraform",
       "type": "provisioned_by"
@@ -1134,6 +1450,21 @@
       "source": "aws-dynamodb",
       "target": "pulumi",
       "type": "provisioned_by"
+    },
+    {
+      "source": "aws-lambda",
+      "target": "aws-bedrock",
+      "type": "works_well_with"
+    },
+    {
+      "source": "aws-lambda",
+      "target": "aws-s3",
+      "type": "works_well_with"
+    },
+    {
+      "source": "aws-lambda",
+      "target": "aws-dynamodb",
+      "type": "works_well_with"
     },
     {
       "source": "aws-s3",
@@ -1176,6 +1507,16 @@
       "type": "related_to"
     },
     {
+      "source": "better-sqlite3",
+      "target": "sqlite",
+      "type": "implements"
+    },
+    {
+      "source": "better-sqlite3",
+      "target": "drizzle",
+      "type": "works_well_with"
+    },
+    {
       "source": "biome",
       "target": "eslint",
       "type": "replaces"
@@ -1216,6 +1557,21 @@
       "type": "works_well_with"
     },
     {
+      "source": "chromadb",
+      "target": "qdrant",
+      "type": "alternative_to"
+    },
+    {
+      "source": "chromadb",
+      "target": "pinecone",
+      "type": "alternative_to"
+    },
+    {
+      "source": "chromadb",
+      "target": "langchain",
+      "type": "integrates_with"
+    },
+    {
       "source": "clerk",
       "target": "neon",
       "type": "related_to"
@@ -1231,6 +1587,36 @@
       "type": "related_to"
     },
     {
+      "source": "cloudflare-d1",
+      "target": "cloudflare-workers",
+      "type": "depends_on"
+    },
+    {
+      "source": "cloudflare-d1",
+      "target": "drizzle",
+      "type": "works_well_with"
+    },
+    {
+      "source": "cloudflare-d1",
+      "target": "turso",
+      "type": "alternative_to"
+    },
+    {
+      "source": "cloudflare-r2",
+      "target": "aws-s3",
+      "type": "alternative_to"
+    },
+    {
+      "source": "cloudflare-r2",
+      "target": "cloudflare-workers",
+      "type": "integrates_with"
+    },
+    {
+      "source": "cloudflare-r2",
+      "target": "cloudinary",
+      "type": "works_well_with"
+    },
+    {
       "source": "cloudflare-workers",
       "target": "hono",
       "type": "works_well_with"
@@ -1238,6 +1624,21 @@
     {
       "source": "cloudflare-workers",
       "target": "drizzle",
+      "type": "integrates_with"
+    },
+    {
+      "source": "cloudinary",
+      "target": "cloudflare-r2",
+      "type": "works_well_with"
+    },
+    {
+      "source": "cloudinary",
+      "target": "aws-s3",
+      "type": "alternative_to"
+    },
+    {
+      "source": "cloudinary",
+      "target": "nextjs",
       "type": "integrates_with"
     },
     {
@@ -1249,6 +1650,21 @@
       "source": "convex",
       "target": "vercel",
       "type": "related_to"
+    },
+    {
+      "source": "deepgram",
+      "target": "elevenlabs",
+      "type": "works_well_with"
+    },
+    {
+      "source": "deepgram",
+      "target": "openai-responses",
+      "type": "works_well_with"
+    },
+    {
+      "source": "deepgram",
+      "target": "twilio",
+      "type": "integrates_with"
     },
     {
       "source": "deno-deploy",
@@ -1406,6 +1822,21 @@
       "type": "works_well_with"
     },
     {
+      "source": "google-cloud-run",
+      "target": "docker",
+      "type": "depends_on"
+    },
+    {
+      "source": "google-cloud-run",
+      "target": "google-cloud-storage",
+      "type": "works_well_with"
+    },
+    {
+      "source": "google-cloud-run",
+      "target": "google-maps-platform",
+      "type": "works_well_with"
+    },
+    {
       "source": "google-cloud-storage",
       "target": "aws-s3",
       "type": "related_to"
@@ -1414,6 +1845,21 @@
       "source": "google-cloud-storage",
       "target": "firebase",
       "type": "related_to"
+    },
+    {
+      "source": "google-maps-platform",
+      "target": "mapbox",
+      "type": "alternative_to"
+    },
+    {
+      "source": "google-maps-platform",
+      "target": "google-cloud-run",
+      "type": "works_well_with"
+    },
+    {
+      "source": "google-maps-platform",
+      "target": "nextjs",
+      "type": "integrates_with"
     },
     {
       "source": "grafana",
@@ -1516,6 +1962,36 @@
       "type": "integrates_with"
     },
     {
+      "source": "langfuse",
+      "target": "opentelemetry",
+      "type": "depends_on"
+    },
+    {
+      "source": "langfuse",
+      "target": "openai-responses",
+      "type": "works_well_with"
+    },
+    {
+      "source": "langfuse",
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
+      "source": "langgraph",
+      "target": "langchain",
+      "type": "depends_on"
+    },
+    {
+      "source": "langgraph",
+      "target": "openai",
+      "type": "integrates_with"
+    },
+    {
+      "source": "langgraph",
+      "target": "anthropic",
+      "type": "integrates_with"
+    },
+    {
       "source": "lemon-squeezy",
       "target": "paddle",
       "type": "related_to"
@@ -1524,6 +2000,21 @@
       "source": "lemon-squeezy",
       "target": "stripe",
       "type": "related_to"
+    },
+    {
+      "source": "linear",
+      "target": "github",
+      "type": "integrates_with"
+    },
+    {
+      "source": "linear",
+      "target": "notion",
+      "type": "works_well_with"
+    },
+    {
+      "source": "linear",
+      "target": "slack",
+      "type": "works_well_with"
     },
     {
       "source": "linux",
@@ -1676,6 +2167,21 @@
       "type": "integrates_with"
     },
     {
+      "source": "notion",
+      "target": "linear",
+      "type": "works_well_with"
+    },
+    {
+      "source": "notion",
+      "target": "slack",
+      "type": "works_well_with"
+    },
+    {
+      "source": "notion",
+      "target": "github",
+      "type": "works_well_with"
+    },
+    {
       "source": "nuxt",
       "target": "vue",
       "type": "depends_on"
@@ -1736,6 +2242,21 @@
       "type": "alternative_to"
     },
     {
+      "source": "openai-responses",
+      "target": "openai",
+      "type": "integrates_with"
+    },
+    {
+      "source": "openai-responses",
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
+      "source": "openai-responses",
+      "target": "langfuse",
+      "type": "works_well_with"
+    },
+    {
       "source": "openid-connect",
       "target": "oauth2",
       "type": "depends_on"
@@ -1749,6 +2270,21 @@
       "source": "openid-connect",
       "target": "github-actions",
       "type": "works_well_with"
+    },
+    {
+      "source": "openrouter",
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "source": "openrouter",
+      "target": "langfuse",
+      "type": "works_well_with"
+    },
+    {
+      "source": "openrouter",
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
     },
     {
       "source": "opentelemetry",
@@ -1814,6 +2350,21 @@
       "source": "playwright",
       "target": "nextjs",
       "type": "works_well_with"
+    },
+    {
+      "source": "polar",
+      "target": "stripe",
+      "type": "alternative_to"
+    },
+    {
+      "source": "polar",
+      "target": "lemon-squeezy",
+      "type": "alternative_to"
+    },
+    {
+      "source": "polar",
+      "target": "nextjs",
+      "type": "integrates_with"
     },
     {
       "source": "postgresql",
@@ -1886,11 +2437,6 @@
       "type": "alternative_to"
     },
     {
-      "source": "pulumi",
-      "target": "terraform",
-      "type": "alternative_to"
-    },
-    {
       "source": "rabbitmq",
       "target": "kafka",
       "type": "alternative_to"
@@ -1914,6 +2460,21 @@
       "source": "railway",
       "target": "github",
       "type": "related_to"
+    },
+    {
+      "source": "razorpay",
+      "target": "stripe",
+      "type": "alternative_to"
+    },
+    {
+      "source": "razorpay",
+      "target": "paddle",
+      "type": "alternative_to"
+    },
+    {
+      "source": "razorpay",
+      "target": "resend",
+      "type": "works_well_with"
     },
     {
       "source": "react",
@@ -1952,17 +2513,17 @@
     },
     {
       "source": "resend",
-      "target": "react",
-      "type": "related_to"
-    },
-    {
-      "source": "resend",
       "target": "stripe",
       "type": "related_to"
     },
     {
       "source": "resend",
       "target": "clerk",
+      "type": "related_to"
+    },
+    {
+      "source": "resend",
+      "target": "svix",
       "type": "related_to"
     },
     {
@@ -2023,6 +2584,16 @@
     {
       "source": "sqlite",
       "target": "drizzle",
+      "type": "integrates_with"
+    },
+    {
+      "source": "supabase-ssr",
+      "target": "supabase",
+      "type": "depends_on"
+    },
+    {
+      "source": "supabase-ssr",
+      "target": "nextjs",
       "type": "integrates_with"
     },
     {
@@ -2126,6 +2697,41 @@
       "type": "related_to"
     },
     {
+      "source": "upstash-ratelimit",
+      "target": "upstash",
+      "type": "depends_on"
+    },
+    {
+      "source": "upstash-ratelimit",
+      "target": "nextjs",
+      "type": "works_well_with"
+    },
+    {
+      "source": "upstash-ratelimit",
+      "target": "cloudflare-workers",
+      "type": "works_well_with"
+    },
+    {
+      "source": "vercel-ai-sdk",
+      "target": "openai",
+      "type": "integrates_with"
+    },
+    {
+      "source": "vercel-ai-sdk",
+      "target": "anthropic",
+      "type": "integrates_with"
+    },
+    {
+      "source": "vercel-ai-sdk",
+      "target": "nextjs",
+      "type": "works_well_with"
+    },
+    {
+      "source": "vercel-ai-sdk",
+      "target": "vercel",
+      "type": "deploys_to"
+    },
+    {
       "source": "vitest",
       "target": "playwright",
       "type": "works_well_with"
@@ -2161,6 +2767,36 @@
       "type": "works_well_with"
     },
     {
+      "source": "whatsapp-cloud-api",
+      "target": "twilio",
+      "type": "alternative_to"
+    },
+    {
+      "source": "whatsapp-cloud-api",
+      "target": "resend",
+      "type": "works_well_with"
+    },
+    {
+      "source": "whatsapp-cloud-api",
+      "target": "svix",
+      "type": "works_well_with"
+    },
+    {
+      "source": "workos",
+      "target": "clerk",
+      "type": "alternative_to"
+    },
+    {
+      "source": "workos",
+      "target": "auth0",
+      "type": "alternative_to"
+    },
+    {
+      "source": "workos",
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
       "source": "xquik",
       "target": "github",
       "type": "related_to"
@@ -2176,164 +2812,19 @@
       "type": "related_to"
     },
     {
-      "source": "qdrant",
-      "target": "openai",
+      "source": "zod",
+      "target": "trpc",
       "type": "works_well_with"
     },
     {
-      "source": "qdrant",
-      "target": "langchain",
+      "source": "zod",
+      "target": "vercel-ai-sdk",
       "type": "integrates_with"
     },
     {
-      "source": "qdrant",
-      "target": "pinecone",
-      "type": "alternative_to"
-    },
-    {
-      "source": "weaviate",
+      "source": "zod",
       "target": "openai",
       "type": "works_well_with"
-    },
-    {
-      "source": "weaviate",
-      "target": "qdrant",
-      "type": "alternative_to"
-    },
-    {
-      "source": "deepseek",
-      "target": "openai",
-      "type": "alternative_to"
-    },
-    {
-      "source": "deepseek",
-      "target": "langchain",
-      "type": "integrates_with"
-    },
-    {
-      "source": "groq",
-      "target": "openai",
-      "type": "alternative_to"
-    },
-    {
-      "source": "groq",
-      "target": "nextjs",
-      "type": "works_well_with"
-    },
-    {
-      "source": "mistral",
-      "target": "openai",
-      "type": "alternative_to"
-    },
-    {
-      "source": "mistral",
-      "target": "langchain",
-      "type": "integrates_with"
-    },
-    {
-      "source": "cohere",
-      "target": "pinecone",
-      "type": "works_well_with"
-    },
-    {
-      "source": "cohere",
-      "target": "openai",
-      "type": "alternative_to"
-    },
-    {
-      "source": "elevenlabs",
-      "target": "openai",
-      "type": "works_well_with"
-    },
-    {
-      "source": "elevenlabs",
-      "target": "nextjs",
-      "type": "works_well_with"
-    },
-    {
-      "source": "replicate",
-      "target": "nextjs",
-      "type": "works_well_with"
-    },
-    {
-      "source": "replicate",
-      "target": "aws-s3",
-      "type": "works_well_with"
-    },
-    {
-      "source": "svix",
-      "target": "stripe",
-      "type": "works_well_with"
-    },
-    {
-      "source": "svix",
-      "target": "clerk",
-      "type": "works_well_with"
-    },
-    {
-      "source": "svix",
-      "target": "resend",
-      "type": "works_well_with"
-    },
-    {
-      "source": "inngest",
-      "target": "nextjs",
-      "type": "works_well_with"
-    },
-    {
-      "source": "inngest",
-      "target": "stripe",
-      "type": "works_well_with"
-    },
-    {
-      "source": "inngest",
-      "target": "bullmq",
-      "type": "alternative_to"
-    },
-    {
-      "source": "trigger-dev",
-      "target": "nextjs",
-      "type": "works_well_with"
-    },
-    {
-      "source": "trigger-dev",
-      "target": "inngest",
-      "type": "alternative_to"
-    },
-    {
-      "source": "unkey",
-      "target": "hono",
-      "type": "works_well_with"
-    },
-    {
-      "source": "unkey",
-      "target": "cloudflare-workers",
-      "type": "works_well_with"
-    },
-    {
-      "source": "novu",
-      "target": "resend",
-      "type": "integrates_with"
-    },
-    {
-      "source": "novu",
-      "target": "twilio",
-      "type": "integrates_with"
-    },
-    {
-      "source": "postmark",
-      "target": "resend",
-      "type": "alternative_to"
-    },
-    {
-      "source": "postmark",
-      "target": "sendgrid",
-      "type": "alternative_to"
-    },
-    {
-      "source": "braintree",
-      "target": "stripe",
-      "type": "alternative_to"
     }
   ]
 }

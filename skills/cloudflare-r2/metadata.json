@@ -1,0 +1,65 @@
+{
+  "id": "cloudflare-r2",
+  "name": "Cloudflare R2",
+  "description": "Zero-egress-fee S3-compatible object storage with presigned browser uploads, CORS configuration, and Workers integration.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://developers.cloudflare.com/r2/api/s3/api/",
+  "documentationSource": "https://developers.cloudflare.com/r2/api/s3/api/",
+  "categories": [
+    "Storage",
+    "Cloud"
+  ],
+  "tags": [
+    "cloudflare-r2",
+    "r2",
+    "s3",
+    "storage",
+    "presigned-urls",
+    "cloudflare",
+    "cloud"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "aws_sigv4",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "aws-s3",
+    "cloudflare-workers",
+    "cloudinary"
+  ],
+  "relationships": [
+    {
+      "target": "aws-s3",
+      "type": "alternative_to",
+      "reason": "S3-compatible object storage with zero egress fees"
+    },
+    {
+      "target": "cloudflare-workers",
+      "type": "integrates_with",
+      "reason": "Direct R2 bucket binding inside Workers"
+    },
+    {
+      "target": "cloudinary",
+      "type": "works_well_with",
+      "reason": "Origin media storage for image/video pipelines"
+    }
+  ]
+}

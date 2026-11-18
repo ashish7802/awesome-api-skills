@@ -29,6 +29,8 @@ export interface ValidationContext {
   skillPath: string;
   metadata?: SkillMetadata;
   contentHash: string; // Used for incremental validation
+  skillContent?: string;
+  allSkillIds?: Set<string>;
 }
 
 export interface ValidationRule {

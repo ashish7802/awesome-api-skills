@@ -37,5 +37,23 @@
     "continue"
   ],
   "compatibility": "SKILL.md v1.0",
-  "lastVerified": "2026-07-02"
+  "lastVerified": "2026-07-02",
+  "id": "okta",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "okta",
+    "authentication",
+    "enterprise",
+    "oauth2",
+    "queues",
+    "observability",
+    "auth"
+  ]
 }

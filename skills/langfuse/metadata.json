@@ -1,0 +1,65 @@
+{
+  "id": "langfuse",
+  "name": "Langfuse",
+  "description": "Open-source LLM engineering platform for OpenTelemetry tracing, prompt management, token cost analytics, and evaluation scoring.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://langfuse.com/docs/observability/sdk/overview",
+  "documentationSource": "https://langfuse.com/docs/observability/sdk/overview",
+  "categories": [
+    "AI",
+    "Observability"
+  ],
+  "tags": [
+    "langfuse",
+    "observability",
+    "tracing",
+    "opentelemetry",
+    "evals",
+    "llm",
+    "ai"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "basic",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "opentelemetry",
+    "openai-responses",
+    "vercel-ai-sdk"
+  ],
+  "relationships": [
+    {
+      "target": "opentelemetry",
+      "type": "depends_on",
+      "reason": "Built on OpenTelemetry span export pipelines"
+    },
+    {
+      "target": "openai-responses",
+      "type": "works_well_with",
+      "reason": "Traces model generations, tool calls, and token usage"
+    },
+    {
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with",
+      "reason": "Captures experimental_telemetry spans natively"
+    }
+  ]
+}

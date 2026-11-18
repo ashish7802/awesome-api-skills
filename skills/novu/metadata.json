@@ -37,5 +37,22 @@
     "NOVU_SECRET_KEY loaded in server environment",
     "Subscribers identified with consistent subscriberId",
     "Trigger workflow slugs verified against Novu console"
+  ],
+  "id": "novu",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "novu",
+    "communications",
+    "developer-tools",
+    "email",
+    "queues",
+    "auth"
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "google-maps-platform",
+  "name": "Google Maps Platform",
+  "description": "Google Maps Places API (New) v1 and Routes API v1 with mandatory X-Goog-FieldMask billing control and key restrictions.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://developers.google.com/maps/documentation/places/web-service/overview",
+  "documentationSource": "https://developers.google.com/maps/documentation/places/web-service/overview",
+  "categories": [
+    "Maps",
+    "Geospatial"
+  ],
+  "tags": [
+    "google-maps",
+    "places-api",
+    "routes-api",
+    "geospatial",
+    "maps",
+    "fieldmask"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "mapbox",
+    "google-cloud-run",
+    "nextjs"
+  ],
+  "relationships": [
+    {
+      "target": "mapbox",
+      "type": "alternative_to",
+      "reason": "Mapping and routing API alternative"
+    },
+    {
+      "target": "google-cloud-run",
+      "type": "works_well_with",
+      "reason": "Server-side proxy protecting backend Maps API keys"
+    },
+    {
+      "target": "nextjs",
+      "type": "integrates_with",
+      "reason": "Frontend map rendering and autocomplete"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "google-cloud-run",
+  "name": "Google Cloud Run",
+  "description": "Serverless container runtime on GCP covering OIDC service-to-service authentication, PORT binding, and SIGTERM graceful shutdown.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "official": false,
+  "verified": false,
+  "verificationTier": "code_example_tested",
+  "lastVerified": "2026-11-18",
+  "officialDocs": "https://cloud.google.com/run/docs/authenticating/service-to-service",
+  "documentationSource": "https://cloud.google.com/run/docs/authenticating/service-to-service",
+  "categories": [
+    "Cloud",
+    "Serverless"
+  ],
+  "tags": [
+    "google-cloud-run",
+    "gcp",
+    "cloud-run",
+    "oidc",
+    "containers",
+    "serverless",
+    "cloud"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "oauth2",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli",
+    "cline",
+    "continue"
+  ],
+  "relatedSkills": [
+    "docker",
+    "google-cloud-storage",
+    "google-maps-platform"
+  ],
+  "relationships": [
+    {
+      "target": "docker",
+      "type": "depends_on",
+      "reason": "Deploys OCI container images"
+    },
+    {
+      "target": "google-cloud-storage",
+      "type": "works_well_with",
+      "reason": "Authenticated object storage via service account"
+    },
+    {
+      "target": "google-maps-platform",
+      "type": "works_well_with",
+      "reason": "Hosts backend API proxies on GCP"
+    }
+  ]
+}
