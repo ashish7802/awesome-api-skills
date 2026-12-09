@@ -17,9 +17,13 @@ jobs:
       NPM_PUBLISH_ENABLED: ${{ secrets.NPM_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v7
+        with:
+          fetch-depth: 0
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
         with:
           node-version: 22.x
+          registry-url: 'https://registry.npmjs.org'
 
       - name: Install Dependencies
         run: npm install --no-audit --no-fund
@@ -33,8 +37,8 @@ jobs:
         id: changesets
         uses: changesets/action@v2
         with:
-          version: npm run version:packages
-          publish: ${{ env.NPM_PUBLISH_ENABLED == 'true' && 'npm run release:packages' || '' }}
+          version-script: npm run version:packages
+          publish-script: ${{ env.NPM_PUBLISH_ENABLED == 'true' && 'npm run release:packages' || '' }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

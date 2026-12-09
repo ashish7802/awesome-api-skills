@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { BookOpen, Terminal, Code, Database, ShieldCheck, Cpu, FileSpreadsheet } from 'lucide-react';
 
 interface DocumentationViewProps {
@@ -45,7 +45,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({
                     className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all shrink-0 border ${
                       isActive
                         ? 'bg-sky-500/15 text-sky-400 border-sky-500/30 font-semibold'
-                        : 'bg-[#0f172a] lg:bg-transparent text-slate-400 border-[#1e293b] lg:border-transparent hover:text-white hover:bg-[#0f172a]'
+                        : 'bg-[#0b101b] lg:bg-transparent text-slate-400 border-slate-800/80 lg:border-transparent hover:text-white hover:bg-[#0b101b]'
                     }`}
                   >
                     <Icon className="w-4 h-4 shrink-0" />
@@ -58,10 +58,10 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({
         </aside>
 
         {/* Main Content Area */}
-        <main className="lg:col-span-9 p-6 sm:p-8 rounded-2xl bg-[#0f172a] border border-[#1e293b] space-y-6 text-slate-300 leading-relaxed">
+        <main className="lg:col-span-9 p-6 sm:p-8 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-6 text-slate-300 leading-relaxed">
           {activeDoc === 'overview' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 Overview
               </h1>
               <p>
@@ -77,15 +77,15 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({
                 LLMs are regularly trained on outdated API documentation and legacy CSS patterns. When asking an agent to write code for modern SDKs or WCAG 2.2 AA interfaces, models frequently invent deprecated parameters or skip focus management and responsive edge cases.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-                <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
+                <div className="p-4 rounded-xl bg-[#060911] border border-slate-800/80">
                   <h4 className="font-bold text-sky-400 text-sm mb-1">Exact Signatures</h4>
                   <p className="text-xs text-slate-400">Up-to-date import paths, CSS specs, ARIA patterns, and environment variable names.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
+                <div className="p-4 rounded-xl bg-[#060911] border border-slate-800/80">
                   <h4 className="font-bold text-rose-400 text-sm mb-1">Critical AI Pitfalls</h4>
                   <p className="text-xs text-slate-400">Explicit warnings against known LLM hallucinations and breaking production patterns.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
+                <div className="p-4 rounded-xl bg-[#060911] border border-slate-800/80">
                   <h4 className="font-bold text-emerald-400 text-sm mb-1">Production Checklists</h4>
                   <p className="text-xs text-slate-400">Step-by-step verification items before shipping code to production.</p>
                 </div>
@@ -103,7 +103,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({
 
           {activeDoc === 'specification' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 SKILL.md v1.0 Specification
               </h1>
               <p>
@@ -111,7 +111,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({
               </p>
 
               <h2 className="text-xl font-bold text-white">Directory Layout</h2>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 overflow-x-auto">
 {`skills/stripe/
 ├── SKILL.md       # Primary agent context and implementation patterns
 ├── metadata.json  # Machine-readable schema metadata
@@ -130,7 +130,7 @@ ui-ux-skills/
               </pre>
 
               <h2 className="text-xl font-bold text-white">Required Metadata Schema</h2>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-sky-300 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-sky-300 overflow-x-auto">
 {`{
   "id": "stripe",
   "name": "stripe",
@@ -154,7 +154,7 @@ ui-ux-skills/
 
           {activeDoc === 'cli' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 CLI Reference
               </h1>
               <p>
@@ -162,18 +162,18 @@ ui-ux-skills/
               </p>
 
               <h2 className="text-lg font-bold text-white">Search Skills</h2>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 overflow-x-auto">
 {`node packages/cli/dist/bin.js search stripe
 node packages/cli/dist/bin.js search database --json`}
               </pre>
 
               <h2 className="text-lg font-bold text-white">Validate All Skills</h2>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 overflow-x-auto">
 {`node packages/cli/dist/bin.js validate`}
               </pre>
 
               <h2 className="text-lg font-bold text-white">Doctor &amp; Environment Health</h2>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 overflow-x-auto">
 {`node packages/cli/dist/bin.js doctor`}
               </pre>
             </div>
@@ -181,13 +181,13 @@ node packages/cli/dist/bin.js search database --json`}
 
           {activeDoc === 'sdk' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 SDK Guide (@awesome-api-skills/sdk)
               </h1>
               <p>
                 The <code className="text-sky-400">@awesome-api-skills/sdk</code> package provides programmatic access for embedding skill management, lifecycle hooks, and validation events into custom developer tooling.
               </p>
-              <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 overflow-x-auto">
 {`import { SDKCore, DefaultLogger, DefaultEventBus } from '@awesome-api-skills/sdk';
 
 const sdk = new SDKCore();
@@ -201,7 +201,7 @@ sdk.events.on('PluginLoaded', (event) => {
 
           {activeDoc === 'validator' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 Validation Engine (@awesome-api-skills/validator)
               </h1>
               <p>
@@ -222,7 +222,7 @@ sdk.events.on('PluginLoaded', (event) => {
 
           {activeDoc === 'registry' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 Registry &amp; Knowledge Graph
               </h1>
               <p>
@@ -236,7 +236,7 @@ sdk.events.on('PluginLoaded', (event) => {
 
           {activeDoc === 'generator' && (
             <div className="space-y-6">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-[#1e293b] pb-4">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-white border-b border-slate-800/80 pb-4">
                 Generator &amp; Exporters
               </h1>
               <p>

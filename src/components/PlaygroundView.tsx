@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+﻿import React, { useState, useMemo } from 'react';
 import { Diagnostic } from '../types';
 import { safeCopyText } from '../utils/skillFilters';
 import { Sparkles, Check, Copy, CheckCircle2, FileCode, Search } from 'lucide-react';
@@ -718,12 +718,12 @@ ${checklistItems}
           Skill Studio Playground
         </h1>
         <p className="text-sm sm:text-base text-slate-400 mt-1">
-          Author, validate, and preview <code className="text-sky-400 bg-[#0f172a] px-1.5 py-0.5 rounded border border-[#1e293b]">metadata.json</code> and generated <code className="text-sky-400 bg-[#0f172a] px-1.5 py-0.5 rounded border border-[#1e293b]">SKILL.md</code> packages in real time.
+          Author, validate, and preview <code className="text-sky-400 bg-[#0b101b] px-1.5 py-0.5 rounded border border-slate-800/80">metadata.json</code> and generated <code className="text-sky-400 bg-[#0b101b] px-1.5 py-0.5 rounded border border-slate-800/80">SKILL.md</code> packages in real time.
         </p>
       </div>
 
       {/* Preset Blueprints Bar */}
-      <div className="flex flex-wrap items-center gap-2 p-3.5 rounded-xl bg-[#0f172a] border border-[#1e293b] shadow-lg">
+      <div className="flex flex-wrap items-center gap-2 p-3.5 rounded-xl bg-[#0b101b] border border-slate-800/80 shadow-lg">
         <span className="text-xs font-mono font-semibold text-slate-400 mr-1 flex items-center gap-1.5">
           <FileCode className="w-4 h-4 text-sky-400" />
           Preset Blueprints:
@@ -736,7 +736,7 @@ ${checklistItems}
             className={`px-3 py-1.5 rounded-lg text-xs font-mono transition-all border ${
               selectedPreset === key
                 ? 'bg-sky-500/15 text-sky-400 border-sky-400 font-bold shadow-sm shadow-sky-500/20'
-                : 'bg-[#131d33] text-slate-300 border-[#1e293b] hover:border-sky-500/50 hover:text-white'
+                : 'bg-[#111827] text-slate-300 border-slate-800/80 hover:border-sky-500/50 hover:text-white'
             }`}
           >
             {String(val.data.name ?? key)}
@@ -748,7 +748,7 @@ ${checklistItems}
           className={`px-3 py-1.5 rounded-lg text-xs font-mono transition-all border border-dashed ${
             selectedPreset === 'custom'
               ? 'bg-sky-500/15 text-sky-400 border-sky-400 font-bold'
-              : 'bg-[#090d16] text-slate-400 border-slate-700 hover:border-sky-400 hover:text-white'
+              : 'bg-[#060911] text-slate-400 border-slate-700 hover:border-sky-400 hover:text-white'
           }`}
         >
           + Custom Skill
@@ -758,8 +758,8 @@ ${checklistItems}
       {/* Main Split Playground: Stacked on mobile/tablet, Side-by-side on lg+ */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:h-[680px]">
         {/* Left Column: JSON Editor */}
-        <div className="flex flex-col rounded-xl bg-[#0f172a] border border-[#1e293b] overflow-hidden shadow-xl h-[500px] lg:h-full">
-          <div className="flex items-center justify-between px-4 py-3 bg-[#131d33] border-b border-[#1e293b] font-mono text-xs">
+        <div className="flex flex-col rounded-xl bg-[#0b101b] border border-slate-800/80 overflow-hidden shadow-xl h-[500px] lg:h-full">
+          <div className="flex items-center justify-between px-4 py-3 bg-[#111827] border-b border-slate-800/80 font-mono text-xs">
             <div className="flex items-center gap-2 text-white font-semibold">
               <span>📄</span>
               <span>metadata.json</span>
@@ -781,7 +781,7 @@ ${checklistItems}
               <button
                 type="button"
                 onClick={() => copyToClipboard(metadataText, 'metadata')}
-                className="flex items-center gap-1 px-2.5 py-1 rounded bg-[#0f172a] hover:bg-[#1e293b] text-slate-300 border border-[#1e293b] transition-colors"
+                className="flex items-center gap-1 px-2.5 py-1 rounded bg-[#0b101b] hover:bg-[#1e293b] text-slate-300 border border-slate-800/80 transition-colors"
               >
                 {copiedTarget === 'metadata' ? <Check className="w-3 h-3 text-emerald-400" /> : <Copy className="w-3 h-3" />}
                 <span>{copiedTarget === 'metadata' ? 'Copied!' : 'Copy'}</span>
@@ -793,20 +793,20 @@ ${checklistItems}
             onChange={(e) => setMetadataText(e.target.value)}
             spellCheck={false}
             aria-label="Skill metadata JSON editor"
-            className="flex-1 w-full p-4 bg-[#090d16] text-slate-100 font-mono text-xs sm:text-sm leading-relaxed resize-none outline-none"
+            className="flex-1 w-full p-4 bg-[#060911] text-slate-100 font-mono text-xs sm:text-sm leading-relaxed resize-none outline-none"
           />
         </div>
 
         {/* Right Column: Live Tabbed Preview */}
-        <div className="flex flex-col rounded-xl bg-[#0f172a] border border-[#1e293b] overflow-hidden shadow-xl h-[560px] lg:h-full">
+        <div className="flex flex-col rounded-xl bg-[#0b101b] border border-slate-800/80 overflow-hidden shadow-xl h-[560px] lg:h-full">
           {/* Tabs Bar */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 border-b border-[#1e293b] bg-[#131d33] text-xs font-medium">
+          <div className="grid grid-cols-2 sm:grid-cols-4 border-b border-slate-800/80 bg-[#111827] text-xs font-medium">
             <button
               type="button"
               onClick={() => setActiveTab('validator')}
               className={`py-3 px-2 flex items-center justify-center gap-1.5 border-b-2 transition-all ${
                 activeTab === 'validator'
-                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0f172a]'
+                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0b101b]'
                   : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
@@ -822,7 +822,7 @@ ${checklistItems}
               onClick={() => setActiveTab('docs')}
               className={`py-3 px-2 flex items-center justify-center gap-1.5 border-b-2 transition-all ${
                 activeTab === 'docs'
-                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0f172a]'
+                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0b101b]'
                   : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
@@ -833,7 +833,7 @@ ${checklistItems}
               onClick={() => setActiveTab('registry')}
               className={`py-3 px-2 flex items-center justify-center gap-1.5 border-b-2 transition-all ${
                 activeTab === 'registry'
-                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0f172a]'
+                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0b101b]'
                   : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
@@ -844,7 +844,7 @@ ${checklistItems}
               onClick={() => setActiveTab('search')}
               className={`py-3 px-2 flex items-center justify-center gap-1.5 border-b-2 transition-all ${
                 activeTab === 'search'
-                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0f172a]'
+                  ? 'border-sky-400 text-sky-400 font-semibold bg-[#0b101b]'
                   : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
@@ -900,7 +900,7 @@ ${checklistItems}
                   </div>
                 ))}
 
-                <div className="p-4 rounded-xl bg-[#131d33] border border-[#1e293b] text-xs space-y-2">
+                <div className="p-4 rounded-xl bg-[#111827] border border-slate-800/80 text-xs space-y-2">
                   <h4 className="font-bold text-white text-sm">
                     Active Rules (@awesome-api-skills/validator)
                   </h4>
@@ -921,17 +921,17 @@ ${checklistItems}
             {/* SKILL.MD PREVIEW TAB */}
             {activeTab === 'docs' && (
               <div className="space-y-3">
-                <div className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[#131d33] border border-[#1e293b] text-xs text-slate-300">
+                <div className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[#111827] border border-slate-800/80 text-xs text-slate-300">
                   <span>Generated <code className="text-sky-400">SKILL.md</code> ingested by Cursor, Claude Code, Cline:</span>
                   <button
                     type="button"
                     onClick={() => copyToClipboard(generatedSkillMarkdown, 'skillmd')}
-                    className="px-2.5 py-1 rounded bg-[#0f172a] hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 font-mono shrink-0"
+                    className="px-2.5 py-1 rounded bg-[#0b101b] hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 font-mono shrink-0"
                   >
                     {copiedTarget === 'skillmd' ? 'Copied SKILL.md!' : 'Copy SKILL.md'}
                   </button>
                 </div>
-                <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
+                <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
                   {generatedSkillMarkdown}
                 </pre>
               </div>
@@ -940,17 +940,17 @@ ${checklistItems}
             {/* REGISTRY NODE TAB */}
             {activeTab === 'registry' && (
               <div className="space-y-3">
-                <div className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[#131d33] border border-[#1e293b] text-xs text-slate-300">
+                <div className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[#111827] border border-slate-800/80 text-xs text-slate-300">
                   <span>Exact schema representation inside <code className="text-sky-400">registry/graph.json</code>:</span>
                   <button
                     type="button"
                     onClick={() => copyToClipboard(registryNodeEntry, 'registry')}
-                    className="px-2.5 py-1 rounded bg-[#0f172a] hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 font-mono shrink-0"
+                    className="px-2.5 py-1 rounded bg-[#0b101b] hover:bg-sky-500/20 text-sky-400 border border-sky-500/30 font-mono shrink-0"
                   >
                     {copiedTarget === 'registry' ? 'Copied JSON!' : 'Copy Node JSON'}
                   </button>
                 </div>
-                <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
+                <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
                   {JSON.stringify(registryNodeEntry, null, 2)}
                 </pre>
               </div>
@@ -970,11 +970,11 @@ ${checklistItems}
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="e.g. stripe, rls, webhook, embeddings, vector, auth..."
-                      className="w-full pl-9 pr-3 py-2 rounded-lg bg-[#090d16] border border-[#1e293b] focus:border-sky-400 text-xs text-white outline-none"
+                      className="w-full pl-9 pr-3 py-2 rounded-lg bg-[#060911] border border-slate-800/80 focus:border-sky-400 text-xs text-white outline-none"
                     />
                   </div>
                 </div>
-                <pre className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b] font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
+                <pre className="p-4 rounded-xl bg-[#060911] border border-slate-800/80 font-mono text-xs text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">
                   {JSON.stringify(searchIndexEntry, null, 2)}
                 </pre>
               </div>

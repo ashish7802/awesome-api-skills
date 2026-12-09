@@ -77,7 +77,14 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#090d16] text-[#f8fafc]">
+    <div className="min-h-screen flex flex-col bg-[#060911] text-slate-50">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-sky-500 focus:text-slate-950 focus:font-semibold focus:text-sm"
+      >
+        Skip to main content
+      </a>
+
       <Navbar
         activeTab={activeTab}
         setActiveTab={setActiveTab}
@@ -86,10 +93,11 @@ export function App() {
         uiUxCount={uiUxSkills.length}
       />
 
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {activeTab === 'home' && (
           <HomeView
             onNavigate={setActiveTab}
+            onOpenSearch={() => setSearchOpen(true)}
             skillCount={apiSkills.length}
             uiUxCount={uiUxSkills.length}
             edgeCount={graphEdges.length}
@@ -149,51 +157,33 @@ export function App() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1e293b] bg-[#0c121e] py-6 px-4 text-xs text-slate-400">
+      <footer className="border-t border-slate-800/80 bg-[#080c16] py-7 px-4 text-xs text-slate-400">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2 font-mono">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true" />
+          <div className="flex items-center gap-2.5 font-mono">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.6)]" aria-hidden="true" />
             <span>
-              Awesome API Skills — {apiSkills.length} API &amp; {uiUxSkills.length} UI/UX Verified
-              SKILL.md Specifications
+              Awesome API Skills — <strong className="text-slate-200">{apiSkills.length}</strong> API &amp;{' '}
+              <strong className="text-slate-200">{uiUxSkills.length}</strong> UI/UX Verified SKILL.md Specs
             </span>
           </div>
-          <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-4">
-            <button
-              type="button"
-              onClick={() => setActiveTab('catalog')}
-              className="hover:text-sky-400 transition-colors cursor-pointer"
-            >
-              API Catalog
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('uiux')}
-              className="hover:text-sky-400 transition-colors cursor-pointer"
-            >
-              UI/UX Skills
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('playground')}
-              className="hover:text-sky-400 transition-colors cursor-pointer"
-            >
-              Studio
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('graph')}
-              className="hover:text-sky-400 transition-colors cursor-pointer"
-            >
-              Knowledge Graph
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('docs')}
-              className="hover:text-sky-400 transition-colors cursor-pointer"
-            >
-              SKILL.md Spec
-            </button>
+          <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-5">
+            {[
+              { id: 'catalog', label: 'API Catalog' },
+              { id: 'uiux', label: 'UI/UX Skills' },
+              { id: 'playground', label: 'Studio' },
+              { id: 'graph', label: 'Knowledge Graph' },
+              { id: 'terminal', label: 'CLI' },
+              { id: 'docs', label: 'SKILL.md Spec' },
+            ].map((link) => (
+              <button
+                key={link.id}
+                type="button"
+                onClick={() => setActiveTab(link.id)}
+                className="hover:text-sky-400 transition-colors cursor-pointer"
+              >
+                {link.label}
+              </button>
+            ))}
           </nav>
         </div>
       </footer>

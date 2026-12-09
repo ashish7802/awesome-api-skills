@@ -1,47 +1,81 @@
 @import "tailwindcss";
 
 :root {
-  --vp-c-brand-1: #38bdf8;
-  --vp-c-brand-2: #60a5fa;
-  --vp-c-brand-3: #818cf8;
-  --vp-c-brand-soft: rgba(56, 189, 248, 0.12);
+  color-scheme: dark;
 
-  --vp-c-bg: #090d16;
-  --vp-c-bg-soft: #0f172a;
-  --vp-c-bg-alt: #131d33;
-  --vp-c-bg-elv: #19243d;
+  --surface-0: #060911;
+  --surface-1: #0b101b;
+  --surface-2: #111827;
+  --surface-3: #182235;
 
-  --vp-c-divider: #1e293b;
-  --vp-c-border: #1e293b;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
 
-  --vp-c-text-1: #f8fafc;
-  --vp-c-text-2: #94a3b8;
-  --vp-c-text-3: #64748b;
+  --accent-api: #38bdf8;
+  --accent-uiux: #a78bfa;
+  --accent-ok: #34d399;
+  --accent-warn: #fbbf24;
+  --accent-err: #fb7185;
 
-  --vp-c-green-1: #10b981;
-  --vp-c-yellow-1: #f59e0b;
-  --vp-c-red-1: #f43f5e;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: #090d16;
-  color: #f8fafc;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--surface-0);
+  color: var(--text-primary);
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-code, pre, kbd {
-  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+code,
+pre,
+kbd,
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Subtle architectural grid background helper */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-api);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly where horizontal pill lists overflow */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* Custom scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1e293b #060911;
+}
+
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #090d16;
+  background: #060911;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -51,4 +85,17 @@ code, pre, kbd {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

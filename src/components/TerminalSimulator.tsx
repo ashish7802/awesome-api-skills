@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+﻿import React, { useState, useRef, useEffect } from 'react';
 import { Skill } from '../types';
 import { Terminal, Play, RotateCcw } from 'lucide-react';
 
@@ -260,7 +260,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
             key={c}
             type="button"
             onClick={() => executeCommand(c)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono bg-[#0f172a] hover:bg-sky-500/15 text-slate-300 hover:text-sky-400 border border-[#1e293b] hover:border-sky-500/40 transition-all"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono bg-[#0b101b] hover:bg-sky-500/15 text-slate-300 hover:text-sky-400 border border-slate-800/80 hover:border-sky-500/40 transition-all"
           >
             <Play className="w-3 h-3 text-sky-400" />
             <span>{c}</span>
@@ -272,7 +272,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
             hasInteractedRef.current = true;
             setLogs([]);
           }}
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-mono bg-[#0f172a] hover:bg-rose-500/15 text-slate-400 hover:text-rose-300 border border-[#1e293b] ml-auto"
+          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-mono bg-[#0b101b] hover:bg-rose-500/15 text-slate-400 hover:text-rose-300 border border-slate-800/80 ml-auto"
         >
           <RotateCcw className="w-3 h-3" />
           <span>Clear</span>
@@ -280,8 +280,8 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
       </div>
 
       {/* Terminal Window */}
-      <div className="rounded-xl overflow-hidden border border-[#1e293b] bg-[#060a12] shadow-2xl flex flex-col h-[500px]">
-        <div className="flex items-center justify-between px-4 py-2.5 bg-[#0d1424] border-b border-[#1e293b]">
+      <div className="rounded-xl overflow-hidden border border-slate-800/80 bg-[#060a12] shadow-2xl flex flex-col h-[500px]">
+        <div className="flex items-center justify-between px-4 py-2.5 bg-[#0d1424] border-b border-slate-800/80">
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
             <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
@@ -351,7 +351,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
             e.preventDefault();
             executeCommand(input);
           }}
-          className="flex items-center gap-2 px-4 py-3 bg-[#0c121e] border-t border-[#1e293b] font-mono text-xs sm:text-sm"
+          className="flex items-center gap-2 px-4 py-3 bg-[#080c16] border-t border-slate-800/80 font-mono text-xs sm:text-sm"
         >
           <span className="text-sky-400 font-bold">$</span>
           <span className="text-slate-500 hidden sm:inline">node packages/cli/dist/bin.js</span>

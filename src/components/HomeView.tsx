@@ -1,9 +1,23 @@
 import React from 'react';
-import { Compass, Sparkles, Network, ShieldAlert, Bot, ArrowRight, Copy, Check, Layers } from 'lucide-react';
+import {
+  Compass,
+  Sparkles,
+  Network,
+  ShieldAlert,
+  Bot,
+  ArrowRight,
+  Copy,
+  Check,
+  Layers,
+  Search,
+  Terminal,
+  BookOpen,
+} from 'lucide-react';
 import { safeCopyText } from '../utils/skillFilters';
 
 interface HomeViewProps {
   onNavigate: (tab: string) => void;
+  onOpenSearch?: () => void;
   skillCount: number;
   uiUxCount: number;
   edgeCount: number;
@@ -12,6 +26,7 @@ interface HomeViewProps {
 
 export const HomeView: React.FC<HomeViewProps> = ({
   onNavigate,
+  onOpenSearch,
   skillCount,
   uiUxCount,
   edgeCount,
@@ -28,35 +43,55 @@ export const HomeView: React.FC<HomeViewProps> = ({
   };
 
   return (
-    <div className="space-y-16 pb-16">
+    <div className="space-y-16 pb-20">
       {/* Hero Section */}
-      <section className="relative pt-12 pb-8 overflow-hidden text-center">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-sky-500/10 blur-[100px] pointer-events-none rounded-full" />
+      <section className="relative pt-14 pb-10 overflow-hidden bg-grid-pattern border-b border-slate-800/60">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-sky-500/10 blur-[120px] pointer-events-none rounded-full" />
+        <div className="absolute bottom-0 right-1/4 w-[420px] h-[240px] bg-violet-500/10 blur-[120px] pointer-events-none rounded-full" />
 
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium bg-sky-500/10 text-sky-400 border border-sky-500/20 mb-6">
-            <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
-            <span>The Deterministic API &amp; UI/UX Standard for AI Coding Agents</span>
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-[#0b101b] text-sky-300 border border-sky-500/25 mb-6 shadow-sm">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+            <span>Deterministic API &amp; UI/UX Standard for AI Coding Agents</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5 leading-[1.12]">
             Stop Guessing APIs &amp; UI.{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-violet-400">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-300 to-violet-400">
               Skills Your Agent Can Trust.
             </span>
           </h1>
 
-          <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
             <strong className="text-white font-semibold">{skillCount} schema-validated API skills</strong> and{' '}
-            <strong className="text-violet-300 font-semibold">{uiUxCount} authentic UI/UX &amp; frontend engineering skills</strong>{' '}
-            with anti-hallucination pitfalls, checklists, and a zero-isolated knowledge graph.
+            <strong className="text-violet-300 font-semibold">{uiUxCount} authentic UI/UX engineering skills</strong>{' '}
+            packaged with anti-hallucination pitfalls, production checklists, and a connected knowledge graph.
           </p>
+
+          {/* Prominent Command Search Trigger */}
+          {onOpenSearch && (
+            <div className="max-w-xl mx-auto mb-7">
+              <button
+                type="button"
+                onClick={onOpenSearch}
+                className="w-full flex items-center justify-between gap-3 px-4 py-3.5 rounded-2xl bg-[#0b101b]/95 hover:bg-[#111827] border border-slate-700/80 hover:border-sky-400/60 text-left shadow-xl shadow-black/40 transition-all cursor-pointer group"
+              >
+                <span className="flex items-center gap-3 text-sm text-slate-400 group-hover:text-slate-200">
+                  <Search className="w-4 h-4 text-sky-400 shrink-0" />
+                  <span>Search {skillCount + uiUxCount} verified API &amp; UI/UX skills (e.g. stripe, wcag, mcp)...</span>
+                </span>
+                <kbd className="px-2 py-1 text-[11px] font-mono bg-slate-800 text-slate-300 rounded-md border border-slate-700 shrink-0">
+                  ⌘K
+                </kbd>
+              </button>
+            </div>
+          )}
 
           <div className="flex flex-wrap items-center justify-center gap-3">
             <button
               type="button"
               onClick={() => onNavigate('catalog')}
-              className="px-6 py-3 rounded-lg font-semibold text-sm bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white shadow-lg shadow-sky-500/25 transition-all flex items-center gap-2"
+              className="px-6 py-3 rounded-xl font-semibold text-sm bg-sky-500 hover:bg-sky-400 text-slate-950 shadow-lg shadow-sky-500/20 transition-all flex items-center gap-2 cursor-pointer"
             >
               <Compass className="w-4 h-4" />
               Browse {skillCount} API Skills
@@ -65,7 +100,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('uiux')}
-              className="px-6 py-3 rounded-lg font-semibold text-sm bg-violet-500/15 hover:bg-violet-500/25 text-violet-200 border border-violet-500/40 transition-all flex items-center gap-2"
+              className="px-6 py-3 rounded-xl font-semibold text-sm bg-violet-500/15 hover:bg-violet-500/25 text-violet-200 border border-violet-500/35 transition-all flex items-center gap-2 cursor-pointer"
             >
               <Layers className="w-4 h-4 text-violet-300" />
               Explore {uiUxCount} UI/UX Skills
@@ -73,7 +108,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('playground')}
-              className="px-6 py-3 rounded-lg font-semibold text-sm bg-[#0f172a] hover:bg-[#131d33] text-slate-200 border border-[#1e293b] hover:border-sky-500/40 transition-all flex items-center gap-2"
+              className="px-6 py-3 rounded-xl font-semibold text-sm bg-[#0b101b] hover:bg-[#111827] text-slate-200 border border-slate-800 hover:border-slate-700 transition-all flex items-center gap-2 cursor-pointer"
             >
               <Sparkles className="w-4 h-4 text-sky-400" />
               Skill Studio
@@ -82,138 +117,166 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </section>
 
-      {/* Real Measured Stats Ticker */}
+      {/* Live Telemetry Strip */}
       <section className="max-w-5xl mx-auto px-4">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-xl bg-[#0f172a] border border-[#1e293b] shadow-xl">
-          <div className="flex flex-col items-center justify-center text-center p-2">
-            <span className="font-mono text-3xl font-extrabold text-sky-400">{skillCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">API Skills</span>
-          </div>
-          <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-violet-400">{uiUxCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">UI/UX Skills</span>
-          </div>
-          <div className="flex flex-col items-center justify-center text-center p-2 border-l-0 md:border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-emerald-400">{edgeCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Graph Edges (0 Isolated)</span>
-          </div>
-          <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-blue-400">{measuredSearchMs}ms</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Inverted-Index Search</span>
-          </div>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+          <button
+            type="button"
+            onClick={() => onNavigate('catalog')}
+            className="p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-sky-500/40 transition-all text-left cursor-pointer group"
+          >
+            <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">API Specifications</span>
+            <span className="font-mono text-3xl font-bold text-sky-400 mt-1.5 block tabular-nums group-hover:translate-x-0.5 transition-transform">
+              {skillCount}
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('uiux')}
+            className="p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-violet-500/40 transition-all text-left cursor-pointer group"
+          >
+            <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">UI/UX Skills</span>
+            <span className="font-mono text-3xl font-bold text-violet-400 mt-1.5 block tabular-nums group-hover:translate-x-0.5 transition-transform">
+              {uiUxCount}
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('graph')}
+            className="p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-emerald-500/40 transition-all text-left cursor-pointer group"
+          >
+            <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">Graph Edges</span>
+            <span className="font-mono text-3xl font-bold text-emerald-400 mt-1.5 block tabular-nums group-hover:translate-x-0.5 transition-transform">
+              {edgeCount}
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('terminal')}
+            className="p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-blue-500/40 transition-all text-left cursor-pointer group"
+          >
+            <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">Index Lookup</span>
+            <span className="font-mono text-3xl font-bold text-blue-400 mt-1.5 block tabular-nums group-hover:translate-x-0.5 transition-transform">
+              {measuredSearchMs}ms
+            </span>
+          </button>
         </div>
       </section>
 
       {/* Terminal Showcase */}
       <section className="max-w-4xl mx-auto px-4">
-        <div className="rounded-xl overflow-hidden border border-[#1e293b] bg-[#060a12] shadow-2xl">
-          <div className="flex items-center justify-between px-4 py-2.5 bg-[#0d1424] border-b border-[#1e293b]">
+        <div className="rounded-2xl overflow-hidden border border-slate-800 bg-[#05080f] shadow-2xl">
+          <div className="flex items-center justify-between px-4 py-3 bg-[#0b101b] border-b border-slate-800/80">
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
-              <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-              <span className="ml-2 font-mono text-xs text-slate-400">bash — node packages/cli/dist/bin.js</span>
+              <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" aria-hidden="true" />
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" aria-hidden="true" />
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" aria-hidden="true" />
+              <span className="ml-2 font-mono text-xs text-slate-400">cli — awesome-api-skills</span>
             </div>
             <button
               type="button"
               onClick={() => copyCommand('node packages/cli/dist/bin.js validate')}
-              className="flex items-center gap-1 text-[11px] font-mono text-slate-400 hover:text-white px-2 py-0.5 rounded bg-[#1e293b]/50 hover:bg-[#1e293b]"
+              className="flex items-center gap-1.5 text-[11px] font-mono text-slate-300 hover:text-white px-2.5 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors"
             >
               {copiedCmd ? <Check className="w-3 h-3 text-emerald-400" /> : <Copy className="w-3 h-3" />}
               <span>{copiedCmd ? 'Copied' : 'Copy command'}</span>
             </button>
           </div>
-          <div className="p-4 sm:p-5 font-mono text-xs sm:text-sm text-slate-200 space-y-2 leading-relaxed">
+          <div className="p-5 font-mono text-xs sm:text-sm text-slate-200 space-y-2.5 leading-relaxed overflow-x-auto">
             <div className="flex items-center gap-2 text-slate-300">
-              <span className="text-sky-400 font-bold">$</span>
+              <span className="text-sky-400 font-bold select-none">$</span>
               <span>node packages/cli/dist/bin.js search &quot;embeddings vector rag&quot;</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
-              ✔ 12 matching skills ranked via inverted token index:
+              ✔ Ranked matches via inverted token index:
             </div>
-            <div className="pl-6 text-slate-300 space-y-1">
-              <div>• <span className="text-sky-300 font-bold">chromadb</span> (code_example_tested) — Open-source AI-native vector database</div>
-              <div>• <span className="text-sky-300 font-bold">qdrant</span> (schema_validated) — Vector similarity search engine &amp; RAG pipelines</div>
-              <div>• <span className="text-sky-300 font-bold">weaviate</span> (schema_validated) — Hybrid semantic &amp; vector search database</div>
-              <div>• <span className="text-sky-300 font-bold">pinecone</span> (schema_validated) — Managed vector index for production RAG</div>
+            <div className="pl-6 text-slate-300 space-y-1 text-xs">
+              <div>• <span className="text-sky-300 font-semibold">chromadb</span> (code_example_tested) — Open-source AI-native vector database</div>
+              <div>• <span className="text-sky-300 font-semibold">qdrant</span> (schema_validated) — Vector similarity search engine &amp; RAG pipelines</div>
+              <div>• <span className="text-sky-300 font-semibold">weaviate</span> (schema_validated) — Hybrid semantic &amp; vector search database</div>
+              <div>• <span className="text-sky-300 font-semibold">pinecone</span> (schema_validated) — Managed vector index for production RAG</div>
             </div>
             <div className="flex items-center gap-2 text-slate-300 pt-2">
-              <span className="text-sky-400 font-bold">$</span>
+              <span className="text-sky-400 font-bold select-none">$</span>
               <span>node packages/cli/dist/bin.js validate</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
-              ✔ Strict Skill Validation — {skillCount} skills checked (0 errors, 0 warnings across V-001 through V-009).
+              ✔ Strict Skill Validation — {skillCount} skills checked (0 errors across V-001 through V-009).
             </div>
           </div>
         </div>
       </section>
 
-      {/* Triad Feature Cards */}
+      {/* Capability Triad */}
       <section className="max-w-5xl mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-sky-500/40 transition-all shadow-lg hover:shadow-sky-500/5 group">
-            <div className="w-10 h-10 rounded-lg bg-rose-500/10 border border-rose-500/20 text-rose-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="p-6 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-rose-500/35 transition-all">
+            <div className="w-10 h-10 rounded-xl bg-rose-500/10 border border-rose-500/25 text-rose-400 flex items-center justify-center mb-4">
               <ShieldAlert className="w-5 h-5" />
             </div>
-            <h3 className="text-lg font-bold text-white mb-2">Anti-Hallucination Pitfalls</h3>
+            <h2 className="text-lg font-bold text-white mb-2">Anti-Hallucination Pitfalls</h2>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Explicitly documents vendor-specific traps: deprecated SDK methods, raw body webhook signatures, and accessibility regressions.
+              Documents vendor-specific traps: deprecated SDK methods, raw-body webhook signatures, and accessibility regressions.
             </p>
           </div>
 
-          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-violet-500/40 transition-all shadow-lg hover:shadow-violet-500/5 group">
-            <div className="w-10 h-10 rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+          <div className="p-6 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-violet-500/35 transition-all">
+            <div className="w-10 h-10 rounded-xl bg-violet-500/10 border border-violet-500/25 text-violet-400 flex items-center justify-center mb-4">
               <Layers className="w-5 h-5" />
             </div>
-            <h3 className="text-lg font-bold text-white mb-2">Dedicated UI/UX Skills</h3>
+            <h2 className="text-lg font-bold text-white mb-2">Dedicated UI/UX Skills</h2>
             <p className="text-sm text-slate-400 leading-relaxed">
-              {uiUxCount} authentic, non-duplicate UI/UX skills spanning design laws, modern interfaces, GPU motion, WCAG 2.2 a11y, responsive layouts, and design systems.
+              {uiUxCount} authentic UI/UX skills spanning design laws, GPU motion, WCAG 2.2 accessibility, responsive layouts, and tokens.
             </p>
           </div>
 
-          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-emerald-500/40 transition-all shadow-lg hover:shadow-emerald-500/5 group">
-            <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+          <div className="p-6 rounded-2xl bg-[#0b101b] border border-slate-800/80 hover:border-emerald-500/35 transition-all">
+            <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 flex items-center justify-center mb-4">
               <Bot className="w-5 h-5" />
             </div>
-            <h3 className="text-lg font-bold text-white mb-2">Multi-Agent Compatibility</h3>
+            <h2 className="text-lg font-bold text-white mb-2">Multi-Agent Ready</h2>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Zero vendor lock-in. SKILL.md files are directly ingested by Claude Code, Cursor, Cline, Continue, Codex CLI, and Gemini CLI.
+              Zero vendor lock-in. SKILL.md specs work directly with Claude Code, Cursor, Cline, Continue, Codex CLI, and Gemini CLI.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Bottom CTA Banner */}
-      <section className="max-w-4xl mx-auto px-4 text-center">
-        <div className="p-8 sm:p-10 rounded-2xl bg-gradient-to-b from-[#0f172a] to-[#090d16] border border-[#1e293b]">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
-            Ready to equip your AI coding agent?
-          </h2>
-          <p className="text-sm sm:text-base text-slate-400 max-w-xl mx-auto mb-6">
-            Explore {skillCount} strictly schema-validated API specifications and {uiUxCount} authentic UI/UX engineering skills ready for immediate copy-paste or CLI install.
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigate('catalog')}
-              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-white transition-colors"
-            >
-              Explore API Catalog →
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('uiux')}
-              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-violet-600 hover:bg-violet-500 text-white transition-colors"
-            >
-              Explore UI/UX Library →
-            </button>
+      {/* Quick Workspace Jump Bar */}
+      <section className="max-w-5xl mx-auto px-4">
+        <div className="p-7 sm:p-9 rounded-2xl bg-gradient-to-br from-[#0b101b] via-[#0e1526] to-[#080c16] border border-slate-800/90 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="max-w-xl">
+            <h2 className="text-2xl font-bold text-white mb-2">
+              Ready to equip your AI coding agent?
+            </h2>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              Inspect verified specifications, explore {edgeCount} dependency edges, or author your own <code className="text-sky-300">SKILL.md</code> in the interactive Studio.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
             <button
               type="button"
               onClick={() => onNavigate('graph')}
-              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-[#1e293b] hover:bg-slate-700 text-slate-200 transition-colors inline-flex items-center gap-1.5"
+              className="px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#111827] hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition-colors inline-flex items-center gap-2 cursor-pointer"
             >
-              <Network className="w-4 h-4 text-sky-400" />
+              <Network className="w-3.5 h-3.5 text-sky-400" />
               Knowledge Graph
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('terminal')}
+              className="px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#111827] hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition-colors inline-flex items-center gap-2 cursor-pointer"
+            >
+              <Terminal className="w-3.5 h-3.5 text-emerald-400" />
+              CLI Simulator
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('docs')}
+              className="px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#111827] hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition-colors inline-flex items-center gap-2 cursor-pointer"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-violet-400" />
+              Spec &amp; Docs
             </button>
           </div>
         </div>

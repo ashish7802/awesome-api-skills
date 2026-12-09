@@ -911,6 +911,20 @@
         "commerce",
         "webhooks",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "stripe",
+          "type": "alternative_to"
+        },
+        {
+          "target": "paddle",
+          "type": "alternative_to"
+        },
+        {
+          "target": "nextjs",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -1563,6 +1577,20 @@
         "sql",
         "serverless",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "pinecone",
+          "type": "works_well_with"
+        },
+        {
+          "target": "qdrant",
+          "type": "works_well_with"
+        },
+        {
+          "target": "openai",
+          "type": "alternative_to"
+        }
       ]
     },
     {
@@ -1789,6 +1817,20 @@
         "sql",
         "streaming",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "openai",
+          "type": "alternative_to"
+        },
+        {
+          "target": "anthropic",
+          "type": "alternative_to"
+        },
+        {
+          "target": "openrouter",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -3055,6 +3097,20 @@
         "streaming",
         "queues",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "openai",
+          "type": "alternative_to"
+        },
+        {
+          "target": "deepgram",
+          "type": "works_well_with"
+        },
+        {
+          "target": "vercel-ai-sdk",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -3250,6 +3306,20 @@
         "workflows",
         "email",
         "queues"
+      ],
+      "relationships": [
+        {
+          "target": "nextjs",
+          "type": "integrates_with"
+        },
+        {
+          "target": "trigger-dev",
+          "type": "alternative_to"
+        },
+        {
+          "target": "vercel",
+          "type": "deploys_to"
+        }
       ]
     },
     {
@@ -4249,6 +4319,20 @@
         "developer-tools",
         "embeddings",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "openai",
+          "type": "alternative_to"
+        },
+        {
+          "target": "vercel-ai-sdk",
+          "type": "integrates_with"
+        },
+        {
+          "target": "langchain",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -4885,6 +4969,20 @@
         "email",
         "queues",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "resend",
+          "type": "integrates_with"
+        },
+        {
+          "target": "twilio",
+          "type": "integrates_with"
+        },
+        {
+          "target": "slack",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -6033,6 +6131,16 @@
         "communications",
         "webhooks",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "resend",
+          "type": "alternative_to"
+        },
+        {
+          "target": "sendgrid",
+          "type": "alternative_to"
+        }
       ]
     },
     {
@@ -6872,6 +6980,20 @@
         "webhooks",
         "streaming",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "aws-s3",
+          "type": "works_well_with"
+        },
+        {
+          "target": "cloudflare-r2",
+          "type": "works_well_with"
+        },
+        {
+          "target": "nextjs",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -7784,6 +7906,20 @@
         "queues",
         "observability",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "nextjs",
+          "type": "integrates_with"
+        },
+        {
+          "target": "inngest",
+          "type": "alternative_to"
+        },
+        {
+          "target": "bullmq",
+          "type": "alternative_to"
+        }
       ]
     },
     {
@@ -8137,6 +8273,20 @@
         "developer-tools",
         "serverless",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "upstash-ratelimit",
+          "type": "alternative_to"
+        },
+        {
+          "target": "cloudflare-workers",
+          "type": "works_well_with"
+        },
+        {
+          "target": "hono",
+          "type": "integrates_with"
+        }
       ]
     },
     {
@@ -8663,6 +8813,20 @@
         "rag",
         "graphql",
         "auth"
+      ],
+      "relationships": [
+        {
+          "target": "pinecone",
+          "type": "alternative_to"
+        },
+        {
+          "target": "qdrant",
+          "type": "alternative_to"
+        },
+        {
+          "target": "openai",
+          "type": "integrates_with"
+        }
       ]
     },
     {

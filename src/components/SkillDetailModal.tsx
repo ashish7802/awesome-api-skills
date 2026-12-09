@@ -40,6 +40,8 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
 
   useEffect(() => {
     if (!skill) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         e.preventDefault();
@@ -47,7 +49,10 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
       }
     };
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
   }, [skill, onClose]);
 
   if (!skill) return null;
@@ -103,9 +108,9 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
       }}
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-sm animate-in fade-in duration-200"
     >
-      <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col rounded-2xl bg-[#090d16] border border-[#1e293b] shadow-2xl overflow-hidden">
+      <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col rounded-2xl bg-[#060911] border border-slate-700/80 shadow-2xl shadow-black/70 overflow-hidden">
         {/* Modal Header */}
-        <div className="flex items-start justify-between gap-4 p-5 sm:p-6 border-b border-[#1e293b] bg-[#0c121e]">
+        <div className="shrink-0 flex items-start justify-between gap-4 p-5 sm:p-6 border-b border-slate-800 bg-[#080c16]">
           <div className="space-y-1.5 min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <h2
@@ -185,7 +190,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
         </div>
 
         {/* Trust & Metadata Banner */}
-        <div className="px-5 sm:px-6 py-3.5 bg-[#0f172a] border-b border-[#1e293b] text-xs">
+        <div className="shrink-0 px-5 sm:px-6 py-3.5 bg-[#0b101b] border-b border-slate-800 text-xs">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {isUiUx ? (
               <>
@@ -242,7 +247,7 @@ export const SkillDetailModal: React.FC<SkillDetailModalProps> = ({
         <div
           role="tablist"
           aria-label="Skill details sections"
-          className="flex items-center gap-1 px-5 sm:px-6 border-b border-[#1e293b] bg-[#0c121e] overflow-x-auto text-xs font-semibold"
+          className="shrink-0 flex items-center gap-1 px-5 sm:px-6 border-b border-slate-800 bg-[#080c16] overflow-x-auto text-xs font-semibold no-scrollbar"
         >
           <button
             type="button"

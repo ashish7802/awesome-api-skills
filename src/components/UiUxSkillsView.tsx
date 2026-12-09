@@ -4,7 +4,7 @@ import {
   Layers,
   Copy,
   Check,
-  ExternalLink,
+  ArrowRight,
   RotateCcw,
   BookOpen,
   X,
@@ -27,10 +27,10 @@ const DIFFICULTY_OPTIONS: Array<'All' | SkillDifficulty> = [
   'Advanced',
 ];
 
-const DIFFICULTY_TEXT_CLASS: Record<SkillDifficulty, string> = {
-  Foundational: 'text-emerald-400',
-  Intermediate: 'text-sky-400',
-  Advanced: 'text-amber-400',
+const DIFFICULTY_BADGE_CLASS: Record<SkillDifficulty, string> = {
+  Foundational: 'bg-emerald-500/10 text-emerald-300 border-emerald-500/25',
+  Intermediate: 'bg-sky-500/10 text-sky-300 border-sky-500/25',
+  Advanced: 'bg-amber-500/10 text-amber-300 border-amber-500/25',
 };
 
 export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
@@ -143,11 +143,11 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#1e293b] pb-6">
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-sky-400">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800/80 pb-6">
+        <div className="space-y-1.5">
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-violet-400">
             <Layers className="w-4 h-4" aria-hidden="true" />
-            <span>Dedicated Directory: ui-ux-skills/</span>
+            <span>Directory: ui-ux-skills/</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
             UI/UX Engineering &amp; Design Skills
@@ -158,171 +158,161 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
             <span className="text-slate-200 font-semibold tabular-nums">{domains.length}</span>{' '}
             domains and{' '}
             <span className="text-slate-200 font-semibold tabular-nums">{uniqueTotalSubdomains}</span>{' '}
-            subdomains — covering design principles, modern interfaces, motion, interactions,
-            WCAG 2.2 accessibility, responsive layouts, advanced frontend APIs, and UX systems.
+            subdomains — design laws, motion, WCAG 2.2 accessibility, responsive layouts, and design systems.
           </p>
         </div>
 
-        <div className="flex items-center gap-3 text-xs font-mono text-slate-400 shrink-0">
-          <span className="text-emerald-400">Zero duplicates</span>
-          <span aria-hidden="true">·</span>
-          <span>100% standards-verified</span>
+        <div className="flex items-center gap-2.5 text-xs font-mono text-slate-400 bg-[#0b101b] px-3.5 py-2 rounded-xl border border-slate-800/80 shrink-0 self-start md:self-auto">
+          <span className="w-2 h-2 rounded-full bg-violet-400" aria-hidden="true" />
+          <span role="status" aria-live="polite" className="tabular-nums">
+            Showing <strong className="text-white">{visibleSkills.length}</strong> of {filteredSkills.length}
+          </span>
         </div>
       </div>
 
-      {/* Domain Navigation Bar */}
-      <section aria-label="Filter UI/UX skills by domain" className="space-y-3">
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => handleSelectDomain('All')}
-            aria-pressed={selectedDomain === 'All'}
-            className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border cursor-pointer ${
-              selectedDomain === 'All'
-                ? 'bg-sky-500/15 text-sky-300 border-sky-500/40'
-                : 'bg-[#0f172a] text-slate-300 border-[#1e293b] hover:border-slate-600 hover:text-white'
-            }`}
-          >
-            All Domains{' '}
-            <span className="ml-1 text-slate-400 tabular-nums">({skills.length})</span>
-          </button>
-
-          {domains.map((domain) => {
-            const active = selectedDomain === domain.id;
-            return (
-              <button
-                key={domain.id}
-                type="button"
-                onClick={() => handleSelectDomain(domain.id)}
-                aria-pressed={active}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border cursor-pointer ${
-                  active
-                    ? 'bg-sky-500/15 text-sky-300 border-sky-500/40'
-                    : 'bg-[#0f172a] text-slate-300 border-[#1e293b] hover:border-slate-600 hover:text-white'
-                }`}
-              >
-                {domain.label}{' '}
-                <span className="ml-1 text-slate-400 tabular-nums">({domain.count})</span>
-              </button>
-            );
-          })}
-        </div>
-
-        {activeDomainSummary && (
-          <p className="text-xs text-slate-400 bg-[#0f172a]/70 border border-[#1e293b] rounded-lg px-3.5 py-2.5">
-            <span className="font-semibold text-slate-200">{activeDomainSummary.label}:</span>{' '}
-            {activeDomainSummary.description}
-          </p>
-        )}
-      </section>
-
-      {/* Search + Subdomain + Difficulty Controls */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center">
-        <div className="lg:col-span-5 relative">
-          <Search
-            className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
-            aria-hidden="true"
-          />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              setVisibleCount(PAGE_SIZE);
-            }}
-            placeholder="Search WCAG, Container Queries, OKLCH, Framer, ARIA..."
-            aria-label="Search UI/UX skills"
-            className="w-full pl-10 pr-9 py-2.5 rounded-lg bg-[#0f172a] border border-[#1e293b] text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-sky-500/60 focus:ring-2 focus:ring-sky-500/20"
-          />
-          {query && (
+      {/* Filter Toolbar */}
+      <div className="p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-4">
+        {/* Domain Navigation Bar */}
+        <section aria-label="Filter UI/UX skills by domain" className="space-y-3">
+          <div className="flex flex-wrap gap-2">
             <button
               type="button"
-              onClick={() => {
-                setQuery('');
+              onClick={() => handleSelectDomain('All')}
+              aria-pressed={selectedDomain === 'All'}
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border cursor-pointer ${
+                selectedDomain === 'All'
+                  ? 'bg-violet-500/15 text-violet-200 border-violet-500/40 font-semibold'
+                  : 'bg-[#060911] text-slate-300 border-slate-800 hover:border-slate-700 hover:text-white'
+              }`}
+            >
+              All Domains{' '}
+              <span className="ml-1 text-slate-400 tabular-nums">({skills.length})</span>
+            </button>
+
+            {domains.map((domain) => {
+              const active = selectedDomain === domain.id;
+              return (
+                <button
+                  key={domain.id}
+                  type="button"
+                  onClick={() => handleSelectDomain(domain.id)}
+                  aria-pressed={active}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border cursor-pointer ${
+                    active
+                      ? 'bg-violet-500/15 text-violet-200 border-violet-500/40 font-semibold'
+                      : 'bg-[#060911] text-slate-300 border-slate-800 hover:border-slate-700 hover:text-white'
+                  }`}
+                >
+                  {domain.label}{' '}
+                  <span className="ml-1 text-slate-400 tabular-nums">({domain.count})</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {activeDomainSummary && (
+            <p className="text-xs text-slate-300 bg-[#060911] border border-slate-800/80 rounded-xl px-3.5 py-2.5">
+              <span className="font-semibold text-violet-300">{activeDomainSummary.label}:</span>{' '}
+              {activeDomainSummary.description}
+            </p>
+          )}
+        </section>
+
+        {/* Search + Subdomain + Difficulty Controls */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center pt-1 border-t border-slate-800/60">
+          <div className="lg:col-span-5 relative">
+            <Search
+              className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              aria-hidden="true"
+            />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              aria-label="Clear search query"
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-white cursor-pointer"
-            >
-              <X className="w-3.5 h-3.5" aria-hidden="true" />
-            </button>
-          )}
-        </div>
-
-        <div className="lg:col-span-3">
-          <label htmlFor="uiux-subdomain-select" className="sr-only">
-            Filter by subdomain
-          </label>
-          <select
-            id="uiux-subdomain-select"
-            value={selectedSubdomain}
-            onChange={(e) => handleSelectSubdomain(e.target.value)}
-            className="w-full px-3 py-2.5 rounded-lg bg-[#0f172a] border border-[#1e293b] text-sm text-slate-200 focus:outline-none focus:border-sky-500/60"
-          >
-            <option value="All">All Subdomains ({availableSubdomains.length})</option>
-            {availableSubdomains.map((sub) => (
-              <option key={sub} value={sub}>
-                {sub}
-              </option>
-            ))}
-          </select>
-        </div>
-
-        <div
-          className="lg:col-span-4 flex flex-wrap items-center gap-1.5"
-          role="group"
-          aria-label="Filter by difficulty"
-        >
-          {DIFFICULTY_OPTIONS.map((diff) => {
-            const active = selectedDifficulty === diff;
-            return (
+              placeholder="Search WCAG, Container Queries, OKLCH, Framer, ARIA..."
+              aria-label="Search UI/UX skills"
+              className="w-full pl-10 pr-9 py-2.5 rounded-xl bg-[#060911] border border-slate-800 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-violet-400/70 transition-colors"
+            />
+            {query && (
               <button
-                key={diff}
                 type="button"
-                onClick={() => handleSelectDifficulty(diff)}
-                aria-pressed={active}
-                className={`px-2.5 py-2 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
-                  active
-                    ? 'bg-sky-500/15 text-sky-300 border-sky-500/40'
-                    : 'bg-[#0f172a] text-slate-400 border-[#1e293b] hover:text-slate-200 hover:border-slate-600'
-                }`}
+                onClick={() => {
+                  setQuery('');
+                  setVisibleCount(PAGE_SIZE);
+                }}
+                aria-label="Clear search query"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-white cursor-pointer"
               >
-                {diff}
+                <X className="w-3.5 h-3.5" aria-hidden="true" />
               </button>
-            );
-          })}
-        </div>
-      </div>
+            )}
+          </div>
 
-      {/* Results Meta Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
-        <div role="status" aria-live="polite">
-          Showing{' '}
-          <span className="font-mono font-semibold text-slate-200 tabular-nums">
-            {visibleSkills.length}
-          </span>{' '}
-          of{' '}
-          <span className="font-mono font-semibold text-slate-200 tabular-nums">
-            {filteredSkills.length}
-          </span>{' '}
-          matching UI/UX skills
-        </div>
+          <div className="lg:col-span-3">
+            <label htmlFor="uiux-subdomain-select" className="sr-only">
+              Filter by subdomain
+            </label>
+            <select
+              id="uiux-subdomain-select"
+              value={selectedSubdomain}
+              onChange={(e) => handleSelectSubdomain(e.target.value)}
+              className="w-full px-3 py-2.5 rounded-xl bg-[#060911] border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-violet-400/70 cursor-pointer"
+            >
+              <option value="All">All Subdomains ({availableSubdomains.length})</option>
+              {availableSubdomains.map((sub) => (
+                <option key={sub} value={sub}>
+                  {sub}
+                </option>
+              ))}
+            </select>
+          </div>
 
-        {hasActiveFilters && (
-          <button
-            type="button"
-            onClick={handleResetFilters}
-            className="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 font-medium cursor-pointer"
+          <div
+            className="lg:col-span-4 flex flex-wrap items-center justify-between gap-1.5"
+            role="group"
+            aria-label="Filter by difficulty"
           >
-            <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
-            Reset filters
-          </button>
-        )}
+            <div className="flex flex-wrap items-center gap-1.5">
+              {DIFFICULTY_OPTIONS.map((diff) => {
+                const active = selectedDifficulty === diff;
+                return (
+                  <button
+                    key={diff}
+                    type="button"
+                    onClick={() => handleSelectDifficulty(diff)}
+                    aria-pressed={active}
+                    className={`px-2.5 py-2 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
+                      active
+                        ? 'bg-violet-500/15 text-violet-200 border-violet-500/40 font-semibold'
+                        : 'bg-[#060911] text-slate-400 border-slate-800 hover:text-slate-200 hover:border-slate-700'
+                    }`}
+                  >
+                    {diff}
+                  </button>
+                );
+              })}
+            </div>
+
+            {hasActiveFilters && (
+              <button
+                type="button"
+                onClick={handleResetFilters}
+                className="inline-flex items-center gap-1 text-violet-300 hover:text-violet-200 text-xs font-medium cursor-pointer ml-auto"
+              >
+                <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+                Reset
+              </button>
+            )}
+          </div>
+        </div>
       </div>
 
       {/* Skill Cards Grid */}
       {filteredSkills.length === 0 ? (
-        <div className="rounded-xl border border-[#1e293b] bg-[#0c121e] py-14 px-6 text-center space-y-3">
+        <div className="rounded-2xl border border-slate-800/80 bg-[#0b101b] py-14 px-6 text-center space-y-3">
           <BookOpen className="w-8 h-8 text-slate-500 mx-auto" aria-hidden="true" />
           <h2 className="text-base font-semibold text-white">No matching UI/UX skills found</h2>
           <p className="text-sm text-slate-400 max-w-md mx-auto">
@@ -334,7 +324,7 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
           <button
             type="button"
             onClick={handleResetFilters}
-            className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-sky-500 text-slate-950 font-semibold text-sm hover:bg-sky-400 transition-colors cursor-pointer"
+            className="mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-violet-500 text-white font-semibold text-sm hover:bg-violet-400 transition-colors cursor-pointer"
           >
             <RotateCcw className="w-4 h-4" aria-hidden="true" />
             Reset all filters
@@ -354,40 +344,37 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
             return (
               <article
                 key={skill.id}
-                className="flex flex-col justify-between rounded-xl border border-[#1e293b] bg-[#0c121e] hover:border-sky-500/40 transition-colors p-5 gap-4"
+                className="group flex flex-col justify-between rounded-2xl border border-slate-800/80 bg-[#0b101b] hover:bg-[#111827] hover:border-violet-500/45 transition-all p-5 gap-4 shadow-sm hover:shadow-lg hover:shadow-violet-500/5"
               >
-                <div className="space-y-2.5 min-w-0">
-                  {/* Unboxed clean metadata header */}
+                <button
+                  type="button"
+                  onClick={() => onSelectSkill(skill)}
+                  className="space-y-2.5 min-w-0 text-left cursor-pointer rounded-lg"
+                >
                   <div className="flex items-center justify-between gap-2 text-[11px] font-mono">
-                    <span className="text-slate-400 truncate">
+                    <span className="text-violet-300/90 truncate">
                       {skill.domainLabel} · {skill.subdomain}
                     </span>
-                    <span className={`shrink-0 font-semibold ${DIFFICULTY_TEXT_CLASS[diff]}`}>
+                    <span className={`shrink-0 px-2 py-0.5 rounded-md border text-[10px] font-semibold ${DIFFICULTY_BADGE_CLASS[diff]}`}>
                       {diff}
                     </span>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => onSelectSkill(skill)}
-                    className="text-left block w-full group cursor-pointer focus:outline-none focus-visible:underline"
-                  >
-                    <h2 className="text-[15px] font-semibold text-slate-100 group-hover:text-sky-400 transition-colors leading-snug">
-                      {skill.title || skill.name}
-                    </h2>
-                  </button>
+                  <h2 className="text-[15px] font-semibold text-slate-100 group-hover:text-violet-300 transition-colors leading-snug">
+                    {skill.title || skill.name}
+                  </h2>
 
                   <p className="text-xs text-slate-400 leading-relaxed line-clamp-3">
                     {skill.description}
                   </p>
-                </div>
+                </button>
 
-                <div className="space-y-3 pt-3 border-t border-[#1e293b]/80">
+                <div className="space-y-3 pt-3 border-t border-slate-800/80">
                   <div className="flex items-center justify-between gap-2 text-[11px] text-slate-500 font-mono">
                     <span className="truncate" title={primaryStandard || skill.id}>
                       {primaryStandard || skill.id}
                     </span>
-                    <span className="shrink-0 text-slate-400">
+                    <span className="shrink-0 text-slate-400 tabular-nums">
                       {skill.pitfalls?.length || 0} pitfalls
                     </span>
                   </div>
@@ -395,17 +382,8 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
                   <div className="flex items-center justify-between gap-2">
                     <button
                       type="button"
-                      onClick={() => onSelectSkill(skill)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 text-sky-300 text-xs font-medium transition-colors cursor-pointer"
-                    >
-                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                      Inspect
-                    </button>
-
-                    <button
-                      type="button"
                       onClick={() => handleCopySkill(skill)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#1e293b] hover:border-slate-600 text-slate-300 hover:text-white text-xs font-medium transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-400 hover:text-violet-300 transition-colors cursor-pointer"
                     >
                       {copied ? (
                         <>
@@ -418,6 +396,14 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
                           <span>Copy SKILL.md</span>
                         </>
                       )}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => onSelectSkill(skill)}
+                      className="inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-violet-300 hover:text-violet-200 transition-colors cursor-pointer"
+                    >
+                      Inspect <ArrowRight className="w-3 h-3" aria-hidden="true" />
                     </button>
                   </div>
                 </div>
@@ -433,14 +419,14 @@ export const UiUxSkillsView: React.FC<UiUxSkillsViewProps> = ({
           <button
             type="button"
             onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
-            className="px-5 py-2.5 rounded-lg bg-[#0f172a] hover:bg-[#1e293b] border border-slate-700 text-sm font-medium text-slate-100 transition-colors cursor-pointer"
+            className="px-5 py-2.5 rounded-xl bg-[#0b101b] hover:bg-[#111827] border border-slate-700 text-sm font-medium text-slate-100 transition-colors cursor-pointer"
           >
             Load {Math.min(PAGE_SIZE, filteredSkills.length - visibleSkills.length)} more skills
           </button>
           <button
             type="button"
             onClick={() => setVisibleCount(filteredSkills.length)}
-            className="px-4 py-2.5 rounded-lg text-xs font-medium text-slate-400 hover:text-sky-400 transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-xl text-xs font-medium text-slate-400 hover:text-violet-300 transition-colors cursor-pointer"
           >
             Show all {filteredSkills.length}
           </button>

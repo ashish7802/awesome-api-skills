@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+﻿import React, { useState, useMemo } from 'react';
 import { GraphNode, GraphEdge, RecommendedStack, LearningPath } from '../types';
 import { Network, Layers, Compass, ArrowRight, Search, GitBranch } from 'lucide-react';
 
@@ -81,15 +81,15 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
 
       {/* Graph Statistics Cards */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
+        <div className="p-4 rounded-xl bg-[#0b101b] border border-slate-800/80">
           <span className="text-xs font-mono uppercase text-slate-400 block">Graph Nodes</span>
           <span className="text-2xl font-mono font-black text-sky-400 mt-1 block">{nodes.length}</span>
         </div>
-        <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
+        <div className="p-4 rounded-xl bg-[#0b101b] border border-slate-800/80">
           <span className="text-xs font-mono uppercase text-slate-400 block">Directed Edges</span>
           <span className="text-2xl font-mono font-black text-blue-400 mt-1 block">{edges.length}</span>
         </div>
-        <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
+        <div className="p-4 rounded-xl bg-[#0b101b] border border-slate-800/80">
           <span className="text-xs font-mono uppercase text-slate-400 block">Avg Edges / Skill</span>
           <span className="text-2xl font-mono font-black text-emerald-400 mt-1 block">
             {String(
@@ -98,7 +98,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
             )}
           </span>
         </div>
-        <div className="p-4 rounded-xl bg-[#0f172a] border border-[#1e293b]">
+        <div className="p-4 rounded-xl bg-[#0b101b] border border-slate-800/80">
           <span className="text-xs font-mono uppercase text-slate-400 block">Recommended Stacks</span>
           <span className="text-2xl font-mono font-black text-purple-400 mt-1 block">{stacks.length}</span>
         </div>
@@ -114,7 +114,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
           {stacks.map((st, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-sky-500/40 transition-all space-y-3"
+              className="p-5 rounded-xl bg-[#0b101b] border border-slate-800/80 hover:border-sky-500/40 transition-all space-y-3"
             >
               <div className="flex items-center justify-between">
                 <h3 className="font-bold text-white text-sm">{st.name}</h3>
@@ -128,7 +128,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onSelectSkillById(nodeId)}
-                      className="px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-[#131d33] hover:bg-sky-500/20 text-sky-300 border border-[#1e293b] hover:border-sky-400 transition-all"
+                      className="px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-[#111827] hover:bg-sky-500/20 text-sky-300 border border-slate-800/80 hover:border-sky-400 transition-all"
                     >
                       {nodeId}
                     </button>
@@ -153,7 +153,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
           {learningPaths.map((lp, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-xl bg-[#0f172a] border border-[#1e293b] space-y-3"
+              className="p-5 rounded-xl bg-[#0b101b] border border-slate-800/80 space-y-3"
             >
               <div className="flex items-center justify-between">
                 <span className="font-bold text-white text-sm">{lp.name}</span>
@@ -165,7 +165,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onSelectSkillById(id)}
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#090d16] hover:bg-emerald-500/15 text-slate-200 hover:text-emerald-300 border border-[#1e293b] text-xs font-mono transition-colors"
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#060911] hover:bg-emerald-500/15 text-slate-200 hover:text-emerald-300 border border-slate-800/80 text-xs font-mono transition-colors"
                     >
                       <span className="w-4 h-4 rounded-full bg-[#1e293b] text-[10px] flex items-center justify-center text-slate-400">
                         {stepIdx + 1}
@@ -199,7 +199,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
               value={edgeSearch}
               onChange={(e) => setEdgeSearch(e.target.value)}
               placeholder="Filter edges by skill (e.g. nextjs, stripe)..."
-              className="w-full pl-9 pr-3 py-1.5 rounded-lg bg-[#0f172a] border border-[#1e293b] focus:border-sky-400 text-xs text-white outline-none"
+              className="w-full pl-9 pr-3 py-1.5 rounded-lg bg-[#0b101b] border border-slate-800/80 focus:border-sky-400 text-xs text-white outline-none"
             />
           </div>
         </div>
@@ -211,7 +211,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
             className={`px-3 py-1 rounded-full text-xs font-mono border shrink-0 transition-all ${
               selectedEdgeType === 'All'
                 ? 'bg-sky-500/15 text-sky-400 border-sky-400 font-semibold'
-                : 'bg-[#0f172a] text-slate-400 border-[#1e293b] hover:text-white'
+                : 'bg-[#0b101b] text-slate-400 border-slate-800/80 hover:text-white'
             }`}
           >
             All Relationships ({edges.length})
@@ -223,7 +223,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
               className={`px-3 py-1 rounded-full text-xs font-mono border shrink-0 transition-all ${
                 selectedEdgeType === et.type
                   ? 'bg-sky-500/15 text-sky-400 border-sky-400 font-semibold'
-                  : 'bg-[#0f172a] text-slate-400 border-[#1e293b] hover:text-white'
+                  : 'bg-[#0b101b] text-slate-400 border-slate-800/80 hover:text-white'
               }`}
             >
               {et.type.replace(/_/g, ' ')} ({et.count})
@@ -233,7 +233,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
 
         {/* Edges Grid */}
         {filteredEdges.length === 0 ? (
-          <div className="p-10 text-center rounded-xl bg-[#0f172a] border border-[#1e293b] space-y-3">
+          <div className="p-10 text-center rounded-xl bg-[#0b101b] border border-slate-800/80 space-y-3">
             <p className="text-sm font-semibold text-white">No matching relationships found</p>
             <p className="text-xs text-slate-400">
               Try a different skill name or switch back to all relationship types.
@@ -254,7 +254,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
             {filteredEdges.map((edge, idx) => (
               <div
                 key={`${edge.source}-${edge.target}-${edge.type}-${idx}`}
-                className="flex items-center justify-between p-3 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-slate-700 text-xs font-mono"
+                className="flex items-center justify-between p-3 rounded-xl bg-[#0b101b] border border-slate-800/80 hover:border-slate-700 text-xs font-mono"
               >
                 <button
                   type="button"
@@ -284,14 +284,14 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
       </div>
 
       {/* Edge Semantics Legend Table */}
-      <div className="rounded-xl bg-[#0f172a] border border-[#1e293b] overflow-hidden">
-        <div className="px-5 py-3.5 bg-[#131d33] border-b border-[#1e293b] font-bold text-sm text-white">
+      <div className="rounded-xl bg-[#0b101b] border border-slate-800/80 overflow-hidden">
+        <div className="px-5 py-3.5 bg-[#111827] border-b border-slate-800/80 font-bold text-sm text-white">
           How to Read Graph Edges
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
             <thead>
-              <tr className="border-b border-[#1e293b] text-slate-400 font-mono">
+              <tr className="border-b border-slate-800/80 text-slate-400 font-mono">
                 <th className="py-3 px-4">Edge Type</th>
                 <th className="py-3 px-4">Meaning</th>
                 <th className="py-3 px-4">Example</th>

@@ -251,7 +251,7 @@ export class SkillMarkdownStructureRule implements ValidationRule {
       });
     }
 
-    if (!/```[\w-]*\n[\s\S]{10,}?```/.test(content)) {
+    if (!/```[\w-]*\r?\n[\s\S]{10,}?```/.test(content)) {
       diagnostics.push({
         id: 'WARN-NO-CODE-BLOCK',
         severity: 'warning',
