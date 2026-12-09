@@ -1,15 +1,16 @@
 <div align="center">
 
-![Awesome API Skills — Visual Overview](https://raw.githubusercontent.com/ashish7802/awesome-api-skills/master/media/banner.png)
+![Awesome API Skills — Visual Overview](https://raw.githubusercontent.com/ashish7802/awesome-api-skills/main/media/banner.png)
 
 # Awesome API Skills
 
-### Structured, strictly schema-validated `SKILL.md` context specifications for AI coding agents — with transparent verification tiers, security hygiene checks, and an interconnected API knowledge graph.
+### Structured, strictly schema-validated `SKILL.md` context specifications for AI coding agents — covering **141 API skills**, **555 UI/UX engineering skills**, transparent verification tiers, and an interconnected knowledge graph.
 
 <p>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/skills-141%20schema--validated-38bdf8?style=flat-square" alt="141 schema-validated skills">
-  <img src="https://img.shields.io/badge/graph-288%20edges-818cf8?style=flat-square" alt="288 graph edges">
+  <img src="https://img.shields.io/badge/API%20skills-141%20schema--validated-38bdf8?style=flat-square" alt="141 schema-validated API skills">
+  <img src="https://img.shields.io/badge/UI%2FUX%20skills-555%20across%208%20domains-a78bfa?style=flat-square" alt="555 UI/UX skills across 8 domains">
+  <img src="https://img.shields.io/badge/graph-323%20edges-818cf8?style=flat-square" alt="323 graph edges">
   <img src="https://img.shields.io/badge/tests-225%20passing%20(18%20suites)-10b981?style=flat-square" alt="225 passing tests across 18 suites">
 </p>
 
@@ -35,7 +36,7 @@ When AI coding agents (**Claude Code**, **Cursor**, **Cline**, **Continue**, **W
 * ❌ **Unbatched HTTP Loops**: Executing individual `send()` calls instead of chunked batch requests (e.g., Resend `batch.send()` with max 100 emails per request).
 * ❌ **Missing Connection Pooling & Bounded Execution**: Spawning unpooled database connections in serverless functions (Neon, Supabase, PostgreSQL) or omitting retry/idempotency handling.
 
-`awesome-api-skills` provides **141 strictly schema-validated `SKILL.md` context specifications** with explicit **verification tiers**, documented AI pitfalls, production checklists, and a synchronized 288-edge knowledge graph.
+`awesome-api-skills` provides **141 strictly schema-validated API `SKILL.md` specifications** (`skills/`) and **555 UI/UX & frontend engineering skills** (`ui-ux-skills/` across 8 domains) with explicit **verification tiers**, documented AI pitfalls, production checklists, and a synchronized **323-edge** knowledge graph.
 
 ---
 
@@ -143,16 +144,33 @@ npm run benchmark
 | **Observability & Analytics** | `datadog`, `sentry`, `prometheus`, `grafana`, `loki`, `jaeger`, `opentelemetry`, `mixpanel`, `posthog` |
 | **Dev Tools & Testing** | `eslint`, `prettier`, `biome`, `vitest`, `playwright`, `git` |
 
-> 🌐 **Browse the searchable interactive application via `npm run dev`.**
+> 🌐 **Browse the searchable interactive application (`API Catalog`, `UI/UX Skills`, `SKILL.md Studio`, `Knowledge Graph`, `CLI Simulator`, and `Docs`) via `npm run dev`.**
+
+---
+
+## 🎨 UI/UX Engineering & Design Skills (555 Skills · 8 Domains)
+
+In addition to the 141 API skills, [`ui-ux-skills/`](./ui-ux-skills/README.md) ships **555 standards-grounded UI/UX specifications** across **8 domains** and **96 subdomains**:
+
+* Design laws & visual hierarchy, typography, and color systems (OKLCH, contrast, dark mode)
+* Modern CSS layouts, container queries, subgrid, and responsive patterns
+* GPU-accelerated motion, micro-interactions, and reduced-motion ergonomics
+* WCAG 2.2 accessibility, ARIA patterns, focus management, and keyboard navigation
+* Design tokens, component architecture, and UX research systems
+
+---
 
 ---
 
 ## 🏗️ Monorepo Architecture
 
 ```
-├── skills/                     # 141 SKILL.md specs, metadata.json contracts & examples
+├── skills/                     # 141 API SKILL.md specs, metadata.json contracts & examples
+├── ui-ux-skills/               # 555 UI/UX & frontend engineering skills across 8 domains
+├── curated-skills/             # 95 curated general-purpose SKILL.md specs & installation report
 ├── reports/                    # Independent audit, verification & benchmark reports
-├── src/                        # Interactive React + Vite + Tailwind CSS application
+├── snapshots/                  # Golden dogfooding snapshots (registry, manifest, search-index)
+├── src/                        # Interactive React + Vite + Tailwind CSS v4 web application
 ├── api/                        # Vercel Serverless Functions (/api/skills, /api/search, /api/validate)
 ├── packages/
 │   ├── cli/                    # CLI binary (search, validate, doctor, install, update, benchmark)
@@ -176,7 +194,7 @@ All figures below are independently measured on this repository (Node `v22.23.2`
 
 1. **Strict Schema & Hygiene Validation**: **141/141 skills pass with 0 errors** under strict zero-backfill rules `V-001`–`V-008` (`V-009` transparently emits 24 warnings for legacy stub-only `examples/` folders).
 2. **Automated Test Suite**: **225 tests across 18 Vitest suites** pass (including CLI path-traversal security tests, strict validator regression tests, inverted-index search tests, SemVer checks, offline contract/HMAC tests for all 16 new skills, and full 141-skill catalog validation).
-3. **Synchronized Knowledge Graph**: **141 nodes and 288 directed edges** (`0` broken edges, `0` duplicate edges).
+3. **Synchronized Knowledge Graph**: **141 nodes and 323 directed edges** (`0` broken edges, `0` duplicate edges, `0` isolated nodes).
 4. **Reproducible Local Benchmarks (`npm run benchmark`)**:
    - Workspace parse (141 skills): `11.42 ms` cold / `5.64 ms` warm median (`9.68 ms` p95)
    - Inverted-index multi-term search (867 tokens): **`0.359 ms` median** (`0.671 ms` p95), `8/8` top-5 relevance hits
@@ -200,6 +218,8 @@ We welcome contributions of new API skills and improvements to existing document
    ```bash
    node scripts/dev/build-knowledge-graph.js
    node scripts/dev/build-react-data.js
+   node scripts/dev/build-ui-ux-data.js
+   npx tsx scripts/dev/dogfood.ts --update-snapshots
    npm run validate:skills
    npm test
    npm run lint
