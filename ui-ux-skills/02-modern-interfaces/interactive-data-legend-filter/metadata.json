@@ -1,0 +1,51 @@
+{
+  "id": "interactive-data-legend-filter",
+  "name": "Interactive Chart Legend & Series Toggle",
+  "title": "Interactive Chart Legend & Series Toggle",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Intermediate",
+  "description": "Turn chart legends into focusable toggle buttons so users isolate or compare individual series cleanly without cluttering the visualization.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "Data Visualization Accessibility"
+  ],
+  "tags": [
+    "charts",
+    "legend",
+    "filtering",
+    "data-viz"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/images/complex/"
+  },
+  "pitfalls": [
+    "Using 12 nearly identical shades of blue across chart series makes legend matching impossible",
+    "Placing legends far from the chart forces constant back-and-forth eye travel"
+  ],
+  "checklist": [
+    "Disabled series strike through text and dim swatch cleanly",
+    "Direct end-of-line labels are preferred when charting <= 4 lines"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/interactive-data-legend-filter/SKILL.md"
+}

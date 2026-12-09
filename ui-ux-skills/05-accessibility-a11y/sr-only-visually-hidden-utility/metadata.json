@@ -1,0 +1,52 @@
+{
+  "id": "sr-only-visually-hidden-utility",
+  "name": "Accessible Visually Hidden (`.sr-only`) Utility Pattern",
+  "title": "Accessible Visually Hidden (`.sr-only`) Utility Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Foundational",
+  "description": "Hide text visually while keeping it fully accessible to screen readers using clip-path/1px clipping rather than `display: none` or `visibility: hidden`.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WCAG 2.2",
+    "Screen Reader Engineering"
+  ],
+  "tags": [
+    "sr-only",
+    "visually-hidden",
+    "screen-readers",
+    "css"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.a11yproject.com/posts/how-to-hide-content/"
+  },
+  "pitfalls": [
+    "Using `display: none`, `visibility: hidden`, or `aria-hidden=\"true\"` hides the label from screen readers too",
+    "Using `position: fixed` or leaving `white-space: normal` can cause single-character line breaks that screen readers spell awkwardly"
+  ],
+  "checklist": [
+    "Uses `.sr-only` for screen-reader-only headings, skip links, and icon context",
+    "Never puts `.sr-only` on interactive buttons without revealing them on `:focus` (`.focus:not-sr-only`)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/sr-only-visually-hidden-utility/SKILL.md"
+}

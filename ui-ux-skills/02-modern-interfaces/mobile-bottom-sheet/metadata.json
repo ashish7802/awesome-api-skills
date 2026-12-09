@@ -1,0 +1,52 @@
+{
+  "id": "mobile-bottom-sheet",
+  "name": "Mobile Bottom Sheet Drawer Pattern",
+  "title": "Mobile Bottom Sheet Drawer Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Intermediate",
+  "description": "Present mobile menus, filter selectors, and share actions in a thumb-reachable bottom sheet with a drag handle, rounded top corners, and safe-area padding.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "Material Design 3 Bottom Sheets",
+    "Apple HIG Sheets"
+  ],
+  "tags": [
+    "bottom-sheet",
+    "mobile-ui",
+    "drawer",
+    "thumb-zone"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/bottom-sheets/overview"
+  },
+  "pitfalls": [
+    "Forgetting `overscroll-behavior: contain` causes background page scroll chaining when scrolling inside the sheet",
+    "Omitting a visible Close button for users who cannot perform swipe-down gestures"
+  ],
+  "checklist": [
+    "Bottom sheet caps height at <= 85dvh so top backdrop tap-to-close remains reachable",
+    "Bottom padding honors `env(safe-area-inset-bottom)` on gesture-bar phones"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/mobile-bottom-sheet/SKILL.md"
+}

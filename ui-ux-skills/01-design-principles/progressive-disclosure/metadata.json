@@ -1,0 +1,52 @@
+{
+  "id": "progressive-disclosure",
+  "name": "Progressive Disclosure Architecture",
+  "title": "Progressive Disclosure Architecture",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Information Architecture",
+  "difficulty": "Foundational",
+  "description": "Reveal essential information first and defer advanced options or secondary details behind explicit disclosure controls.",
+  "categories": [
+    "Design Principles",
+    "Information Architecture"
+  ],
+  "standards": [
+    "NN/g",
+    "WAI-ARIA APG"
+  ],
+  "tags": [
+    "progressive-disclosure",
+    "cognitive-load",
+    "details",
+    "complexity"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/progressive-disclosure/"
+  },
+  "pitfalls": [
+    "Hiding required form fields inside collapsed accordions so users hit mysterious validation errors",
+    "Nesting more than 2 levels of progressive disclosure causes users to lose orientation"
+  ],
+  "checklist": [
+    "All mandatory inputs are visible by default without expanding disclosures",
+    "Disclosure triggers clearly state what hidden controls they reveal"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/progressive-disclosure/SKILL.md"
+}

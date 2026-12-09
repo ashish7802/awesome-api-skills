@@ -1,0 +1,51 @@
+{
+  "id": "cwv-cls-zero-layout-shift",
+  "name": "Cumulative Layout Shift (CLS < 0.1) Zero-Jolt Engineering",
+  "title": "Cumulative Layout Shift (CLS < 0.1) Zero-Jolt Engineering",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Core Web Vitals",
+  "difficulty": "Foundational",
+  "description": "Eliminate unexpected content jumps by reserving exact space for async banners, images, skeletons, ads, and dynamically loaded fonts via explicit `aspect-ratio`, `min-height`, and metric-matched font fallbacks.",
+  "categories": [
+    "Advanced Frontend",
+    "Core Web Vitals"
+  ],
+  "standards": [
+    "Web Vitals — CLS Specification"
+  ],
+  "tags": [
+    "cls",
+    "layout-shift",
+    "aspect-ratio",
+    "skeleton-sizing"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/optimize-cls"
+  },
+  "pitfalls": [
+    "Injecting cookie notices or promo bars above existing page content after initial hydration shifts the entire page down while users are clicking",
+    "Rendering skeletons that are half the height of the final loaded cards triggers a large layout shift on data arrival"
+  ],
+  "checklist": [
+    "All `<img>`, `<video>`, and chart containers reserve explicit dimensions or `aspect-ratio`",
+    "Zero late-injected banners above existing interactive controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/cwv-cls-zero-layout-shift/SKILL.md"
+}

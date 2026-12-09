@@ -1,0 +1,51 @@
+{
+  "id": "css-mask-image-scroll-fades",
+  "name": "Background-Agnostic Scroll Fades with CSS `mask-image`",
+  "title": "Background-Agnostic Scroll Fades with CSS `mask-image`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Visual Effects Engineering",
+  "difficulty": "Intermediate",
+  "description": "Fade overflowing horizontal pill bars, tickers, and code strips transparently into ANY background gradient or texture using `mask-image: linear-gradient(...)` instead of brittle solid-color overlay divs.",
+  "categories": [
+    "Advanced Frontend",
+    "Visual Effects Engineering"
+  ],
+  "standards": [
+    "CSS Masking Module Level 1"
+  ],
+  "tags": [
+    "mask-image",
+    "scroll-fade",
+    "alpha-mask",
+    "overflow"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/mask-image"
+  },
+  "pitfalls": [
+    "Overlaying fake solid-color gradient `<div>`s over scroll edges leaves visible seams whenever the parent background changes theme or uses a subtle radial glow",
+    "Using a static two-sided mask even when scrolled all the way to the start clips the first visible character slightly—pad inline edges by `20px`"
+  ],
+  "checklist": [
+    "Adds matching inline padding so first and last items clear the fade zone when scrolled to edges",
+    "Works identically across light, dark, and gradient surfaces"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-mask-image-scroll-fades/SKILL.md"
+}

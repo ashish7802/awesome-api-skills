@@ -1,0 +1,52 @@
+{
+  "id": "virtualized-high-volume-list",
+  "name": "Virtualized List & Table Windowing UI",
+  "title": "Virtualized List & Table Windowing UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Advanced",
+  "description": "Render only the visible viewport slice plus small overscan buffer for 1,000+ row lists so initial paint and scrolling remain locked at 60fps.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "DOM Performance",
+    "WAI-ARIA Feed / Table"
+  ],
+  "tags": [
+    "virtualization",
+    "windowing",
+    "performance",
+    "large-lists"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/virtualize-long-lists-react-window"
+  },
+  "pitfalls": [
+    "Breaking browser native `Ctrl+F` find-in-page without offering an in-app filter/search bar",
+    "Omitting `aria-rowcount` and `aria-rowindex` on virtualized tables causes screen readers to report wrong row counts"
+  ],
+  "checklist": [
+    "Virtualized containers expose an explicit search/filter input",
+    "Rendered rows include `aria-rowindex` or `aria-posinset` / `aria-setsize` metadata"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/virtualized-high-volume-list/SKILL.md"
+}

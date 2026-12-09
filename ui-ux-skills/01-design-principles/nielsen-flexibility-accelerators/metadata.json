@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-flexibility-accelerators",
+  "name": "Heuristic #7: Flexibility & Efficiency of Use",
+  "title": "Heuristic #7: Flexibility & Efficiency of Use",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Intermediate",
+  "description": "Pair clean discoverable mouse flows for novices with keyboard shortcuts, bulk actions, and command palettes for expert speed.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "accelerators",
+    "shortcuts",
+    "power-users"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/flexibility-efficiency-heuristic/"
+  },
+  "pitfalls": [
+    "Binding single-key shortcuts globally without ignoring focused `<input>`, `<textarea>`, and `contentEditable` elements",
+    "Overriding browser-critical shortcuts like Cmd+L, Cmd+T, or Cmd+R"
+  ],
+  "checklist": [
+    "Single-letter shortcuts automatically suspend when text inputs have focus",
+    "All accelerators remain optional and mirror visible UI controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-flexibility-accelerators/SKILL.md"
+}

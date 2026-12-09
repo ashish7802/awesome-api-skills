@@ -1532,6 +1532,21 @@
       "type": "works_well_with"
     },
     {
+      "source": "braintree",
+      "target": "stripe",
+      "type": "alternative_to"
+    },
+    {
+      "source": "braintree",
+      "target": "paddle",
+      "type": "alternative_to"
+    },
+    {
+      "source": "braintree",
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
       "source": "bullmq",
       "target": "redis",
       "type": "depends_on"
@@ -1642,6 +1657,21 @@
       "type": "integrates_with"
     },
     {
+      "source": "cohere",
+      "target": "pinecone",
+      "type": "works_well_with"
+    },
+    {
+      "source": "cohere",
+      "target": "qdrant",
+      "type": "works_well_with"
+    },
+    {
+      "source": "cohere",
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
       "source": "convex",
       "target": "clerk",
       "type": "related_to"
@@ -1664,6 +1694,21 @@
     {
       "source": "deepgram",
       "target": "twilio",
+      "type": "integrates_with"
+    },
+    {
+      "source": "deepseek",
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "source": "deepseek",
+      "target": "anthropic",
+      "type": "alternative_to"
+    },
+    {
+      "source": "deepseek",
+      "target": "openrouter",
       "type": "integrates_with"
     },
     {
@@ -1877,6 +1922,21 @@
       "type": "alternative_to"
     },
     {
+      "source": "groq",
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "source": "groq",
+      "target": "deepgram",
+      "type": "works_well_with"
+    },
+    {
+      "source": "groq",
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
       "source": "helm",
       "target": "kubernetes",
       "type": "depends_on"
@@ -1894,6 +1954,21 @@
     {
       "source": "hono",
       "target": "cloudflare",
+      "type": "deploys_to"
+    },
+    {
+      "source": "inngest",
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
+      "source": "inngest",
+      "target": "trigger-dev",
+      "type": "alternative_to"
+    },
+    {
+      "source": "inngest",
+      "target": "vercel",
       "type": "deploys_to"
     },
     {
@@ -2072,6 +2147,21 @@
       "type": "related_to"
     },
     {
+      "source": "mistral",
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "source": "mistral",
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
+      "source": "mistral",
+      "target": "langchain",
+      "type": "integrates_with"
+    },
+    {
       "source": "mixpanel",
       "target": "posthog",
       "type": "related_to"
@@ -2180,6 +2270,21 @@
       "source": "notion",
       "target": "github",
       "type": "works_well_with"
+    },
+    {
+      "source": "novu",
+      "target": "resend",
+      "type": "integrates_with"
+    },
+    {
+      "source": "novu",
+      "target": "twilio",
+      "type": "integrates_with"
+    },
+    {
+      "source": "novu",
+      "target": "slack",
+      "type": "integrates_with"
     },
     {
       "source": "nuxt",
@@ -2392,6 +2497,16 @@
       "type": "related_to"
     },
     {
+      "source": "postmark",
+      "target": "resend",
+      "type": "alternative_to"
+    },
+    {
+      "source": "postmark",
+      "target": "sendgrid",
+      "type": "alternative_to"
+    },
+    {
       "source": "prettier",
       "target": "eslint",
       "type": "works_well_with"
@@ -2510,6 +2625,21 @@
       "source": "render",
       "target": "fly",
       "type": "related_to"
+    },
+    {
+      "source": "replicate",
+      "target": "aws-s3",
+      "type": "works_well_with"
+    },
+    {
+      "source": "replicate",
+      "target": "cloudflare-r2",
+      "type": "works_well_with"
+    },
+    {
+      "source": "replicate",
+      "target": "nextjs",
+      "type": "integrates_with"
     },
     {
       "source": "resend",
@@ -2637,6 +2767,21 @@
       "type": "alternative_to"
     },
     {
+      "source": "trigger-dev",
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
+      "source": "trigger-dev",
+      "target": "inngest",
+      "type": "alternative_to"
+    },
+    {
+      "source": "trigger-dev",
+      "target": "bullmq",
+      "type": "alternative_to"
+    },
+    {
       "source": "trpc",
       "target": "nextjs",
       "type": "works_well_with"
@@ -2680,6 +2825,21 @@
       "source": "typesense",
       "target": "algolia",
       "type": "related_to"
+    },
+    {
+      "source": "unkey",
+      "target": "upstash-ratelimit",
+      "type": "alternative_to"
+    },
+    {
+      "source": "unkey",
+      "target": "cloudflare-workers",
+      "type": "works_well_with"
+    },
+    {
+      "source": "unkey",
+      "target": "hono",
+      "type": "integrates_with"
     },
     {
       "source": "upstash",
@@ -2765,6 +2925,21 @@
       "source": "vue",
       "target": "supabase",
       "type": "works_well_with"
+    },
+    {
+      "source": "weaviate",
+      "target": "pinecone",
+      "type": "alternative_to"
+    },
+    {
+      "source": "weaviate",
+      "target": "qdrant",
+      "type": "alternative_to"
+    },
+    {
+      "source": "weaviate",
+      "target": "openai",
+      "type": "integrates_with"
     },
     {
       "source": "whatsapp-cloud-api",

@@ -1,0 +1,52 @@
+{
+  "id": "tactile-button-press-feedback",
+  "name": "Tactile Button Press Micro-Compression",
+  "title": "Tactile Button Press Micro-Compression",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Deliver immediate physical press feedback using a crisp `scale(0.97–0.98)` active transform that releases smoothly without delaying click execution.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "Apple HIG",
+    "CSS Transforms"
+  ],
+  "tags": [
+    "tactile",
+    "button-press",
+    "scale",
+    "micro-interaction"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.apple.com/design/human-interface-guidelines/buttons"
+  },
+  "pitfalls": [
+    "Scaling large full-width cards down to `0.90` on click feels spongy and shifts cursor hits off inner buttons",
+    "Applying `:active` transform to disabled buttons gives misleading press feedback"
+  ],
+  "checklist": [
+    "Compression is subtle (`0.97–0.985`) and scoped to `:not(:disabled)`",
+    "Never delays click handler invocation waiting for animation completion"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/tactile-button-press-feedback/SKILL.md"
+}

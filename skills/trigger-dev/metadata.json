@@ -58,5 +58,19 @@
     "queues",
     "observability",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
+      "target": "inngest",
+      "type": "alternative_to"
+    },
+    {
+      "target": "bullmq",
+      "type": "alternative_to"
+    }
   ]
 }

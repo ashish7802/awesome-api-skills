@@ -1,0 +1,51 @@
+{
+  "id": "compound-component-composition",
+  "name": "Composable Compound Component APIs Over Prop Explosion",
+  "title": "Composable Compound Component APIs Over Prop Explosion",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Component Architecture",
+  "difficulty": "Intermediate",
+  "description": "Replace rigid mega-components burdened with 25 boolean props (`showHeaderIcon`, `footerAlignRight`, `subtitleClassName`) with clean composable compound parts (`<Card><Card.Header>...</Card.Header><Card.Body>...</Card.Body></Card>`).",
+  "categories": [
+    "UX Research & Systems",
+    "Component Architecture"
+  ],
+  "standards": [
+    "React Composition Patterns"
+  ],
+  "tags": [
+    "compound-components",
+    "component-api",
+    "composition",
+    "react"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children"
+  },
+  "pitfalls": [
+    "Adding a new `leftBadgeExtraSubtext` prop for every product request turns shared components into unmaintainable monoliths",
+    "Requiring rigid direct-child inspection via `React.Children.map` breaks whenever consumers wrap a child in a tooltip or fragment—use React Context instead"
+  ],
+  "checklist": [
+    "Shares state between compound sub-components via Context, never brittle `React.Children` cloning",
+    "Throws a clear developer error if a sub-component is rendered outside its parent root"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/compound-component-composition/SKILL.md"
+}

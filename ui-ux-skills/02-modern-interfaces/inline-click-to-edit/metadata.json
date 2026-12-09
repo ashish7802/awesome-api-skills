@@ -1,0 +1,52 @@
+{
+  "id": "inline-click-to-edit",
+  "name": "Inline Click-to-Edit Fields",
+  "title": "Inline Click-to-Edit Fields",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Allow rapid editing of titles, notes, or table cells directly in place with Enter to save, Escape to revert, and blur commit.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "Enterprise UX",
+    "Keyboard Accessibility"
+  ],
+  "tags": [
+    "inline-edit",
+    "rename",
+    "tables",
+    "productivity"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/inline-editing/"
+  },
+  "pitfalls": [
+    "Giving zero hover/edit icon affordance so users never discover that text is editable",
+    "Failing to cancel cleanly on Escape leaves accidental half-typed edits saved"
+  ],
+  "checklist": [
+    "Enter commits, Escape reverts to previous value, and keyboard users can activate edit via a focusable button",
+    "Input width preserves surrounding layout geometry without jumping neighboring elements"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-click-to-edit/SKILL.md"
+}

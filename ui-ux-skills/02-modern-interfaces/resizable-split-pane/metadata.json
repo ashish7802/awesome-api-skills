@@ -1,0 +1,51 @@
+{
+  "id": "resizable-split-pane",
+  "name": "Keyboard-Accessible Resizable Split Panes",
+  "title": "Keyboard-Accessible Resizable Split Panes",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Advanced",
+  "description": "Allow users to adjust side-by-side IDE/studio panel widths via pointer drag and Left/Right arrow keys on a `role=\"separator\"` handle.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "WAI-ARIA Window Splitter APG"
+  ],
+  "tags": [
+    "split-pane",
+    "resizable",
+    "separator",
+    "studio-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/windowsplitter/"
+  },
+  "pitfalls": [
+    "Allowing users to drag a panel down to 0px with no `min-width` guard makes the panel disappear permanently",
+    "Making the drag divider 1px wide without a generous 8-12px invisible hit zone frustrates pointer acquisition"
+  ],
+  "checklist": [
+    "Splitter enforces safe min/max bounds (e.g., 25%-75%) and double-click resets to 50%",
+    "Supports keyboard resizing with Arrow keys and exposes `aria-valuenow`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/resizable-split-pane/SKILL.md"
+}

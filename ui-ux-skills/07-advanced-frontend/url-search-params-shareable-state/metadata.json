@@ -1,0 +1,52 @@
+{
+  "id": "url-search-params-shareable-state",
+  "name": "Deep-Linkable Filter & View State via `URLSearchParams`",
+  "title": "Deep-Linkable Filter & View State via `URLSearchParams`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Frontend Architecture",
+  "difficulty": "Foundational",
+  "description": "Synchronize active search queries, category tabs, sort orders, and pagination with URL query parameters via `history.replaceState` so users can refresh, bookmark, or share exact filtered views.",
+  "categories": [
+    "Advanced Frontend",
+    "Frontend Architecture"
+  ],
+  "standards": [
+    "WHATWG URL Standard",
+    "History API"
+  ],
+  "tags": [
+    "url-state",
+    "URLSearchParams",
+    "deep-linking",
+    "ux"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams"
+  },
+  "pitfalls": [
+    "Calling `history.pushState` on every keystroke inside a search box pollutes the browser Back button with 20 partial query entries—use `replaceState` for live typing",
+    "Trusting URL parameters without validating against allowed enum values can break filters or select boxes"
+  ],
+  "checklist": [
+    "Uses `replaceState` for incremental typing and `pushState` for distinct view transitions",
+    "Sanitizes and validates URL parameters against known filter options on mount"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/url-search-params-shareable-state/SKILL.md"
+}

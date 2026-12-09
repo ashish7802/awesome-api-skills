@@ -1,0 +1,52 @@
+{
+  "id": "tooltip-hover-delay-choreography",
+  "name": "Warm-Up & Instant-Follow Tooltip Timing",
+  "title": "Warm-Up & Instant-Follow Tooltip Timing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Intermediate",
+  "description": "Delay the first tooltip by ~300ms to prevent accidental flicker during cursor travel, then reveal sibling toolbar tooltips instantaneously within a 400ms warm-up window.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.13",
+    "Radix Tooltip Pattern"
+  ],
+  "tags": [
+    "tooltip-delay",
+    "warmup",
+    "toolbar",
+    "choreography"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.radix-ui.com/primitives/docs/components/tooltip"
+  },
+  "pitfalls": [
+    "Using 0ms delay on every tooltip causes flickering popups every time a user moves their mouse across a toolbar",
+    "Using 600ms delay on every adjacent icon makes scanning a 6-icon toolbar painfully slow"
+  ],
+  "checklist": [
+    "Initial hover waits ~250–350ms; consecutive sibling hovers open immediately",
+    "Keyboard `:focus-visible` opens the tooltip immediately without artificial hover delay"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/tooltip-hover-delay-choreography/SKILL.md"
+}

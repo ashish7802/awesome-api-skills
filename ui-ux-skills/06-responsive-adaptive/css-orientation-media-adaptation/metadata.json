@@ -1,0 +1,51 @@
+{
+  "id": "css-orientation-media-adaptation",
+  "name": "Landscape & Portrait Media Query Adaptation (`orientation`)",
+  "title": "Landscape & Portrait Media Query Adaptation (`orientation`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Intermediate",
+  "description": "Adapt short-height landscape mobile viewports (e.g., phones rotated sideways or split-screen tablets) using `@media (orientation: landscape) and (max-height: 500px)` so modals and headers never consume the entire screen.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "CSS Media Queries Level 4"
+  ],
+  "tags": [
+    "orientation",
+    "landscape",
+    "short-viewport",
+    "mobile"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation"
+  },
+  "pitfalls": [
+    "Using `(orientation: landscape)` alone matches desktop monitors as well as rotated phones; always combine with a `max-height` or `pointer: coarse` constraint",
+    "Keeping tall fixed sticky headers in phone landscape leaves less than 200px for actual scrollable content"
+  ],
+  "checklist": [
+    "Combines `orientation: landscape` with `max-height` when targeting rotated handsets",
+    "Verifies fixed headers and dialogs remain usable at 844x390 landscape dimensions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-orientation-media-adaptation/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "marquee-seamless-infinite-loop",
+  "name": "Seamless GPU Marquee with Hover/Focus Pause",
+  "title": "Seamless GPU Marquee with Hover/Focus Pause",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Intermediate",
+  "description": "Duplicate a track once and translate from `0%` to `-50%` cleanly on the compositor while pausing automatically on `:hover`, `:focus-within`, and `prefers-reduced-motion`.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.2.2 Pause, Stop, Hide"
+  ],
+  "tags": [
+    "marquee",
+    "infinite-scroll",
+    "wcag-2-2-2",
+    "gpu"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html"
+  },
+  "pitfalls": [
+    "Omitting a pause mechanism on auto-scrolling content moving longer than 5 seconds fails WCAG 2.2 SC 2.2.2",
+    "Exposing duplicated marquee items to screen readers repeats every logo twice—mark the cloned set `aria-hidden=\"true\"`"
+  ],
+  "checklist": [
+    "Duplicated track carries `aria-hidden=\"true\"` and removes interactive links from tab order (`inert`)",
+    "Pauses on hover, focus-within, or explicit Pause button and stops under reduced motion"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/marquee-seamless-infinite-loop/SKILL.md"
+}

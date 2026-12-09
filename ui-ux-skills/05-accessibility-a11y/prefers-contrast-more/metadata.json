@@ -1,0 +1,51 @@
+{
+  "id": "prefers-contrast-more",
+  "name": "Enhanced Contrast Mode (`@media (prefers-contrast: more)`)",
+  "title": "Enhanced Contrast Mode (`@media (prefers-contrast: more)`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Visual Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Boost border visibility, muted ink lightness, and link underlines automatically for users who enable OS Increase Contrast.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Visual Accessibility"
+  ],
+  "standards": [
+    "CSS Media Queries Level 5"
+  ],
+  "tags": [
+    "prefers-contrast",
+    "high-contrast",
+    "tokens",
+    "a11y"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-contrast"
+  },
+  "pitfalls": [
+    "Relying on `prefers-contrast: more` as an excuse to ship unreadable <4.5:1 muted text in the default theme",
+    "Ignoring muted placeholder and secondary caption colors in high-contrast overrides"
+  ],
+  "checklist": [
+    "Default theme already passes WCAG 2.2 AA; `prefers-contrast: more` elevates toward AAA clarity",
+    "Subtle hairline borders strengthen clearly when higher contrast is requested"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/prefers-contrast-more/SKILL.md"
+}

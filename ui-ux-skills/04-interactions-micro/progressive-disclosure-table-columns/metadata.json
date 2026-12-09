@@ -1,0 +1,51 @@
+{
+  "id": "progressive-disclosure-table-columns",
+  "name": "Column Visibility Picker for Dense Operational Tables",
+  "title": "Column Visibility Picker for Dense Operational Tables",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Productivity UX",
+  "difficulty": "Intermediate",
+  "description": "Let users show/hide optional table columns via a compact checkbox popover persisted per table ID, keeping primary identifier columns locked visible.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Productivity UX"
+  ],
+  "standards": [
+    "Enterprise Table UX"
+  ],
+  "tags": [
+    "column-picker",
+    "tables",
+    "customization",
+    "persistence"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/data-tables/"
+  },
+  "pitfalls": [
+    "Allowing users to uncheck every single column produces a broken 0-column empty table",
+    "Resetting custom column choices every time the user refreshes the page"
+  ],
+  "checklist": [
+    "Primary identifying column is locked visible and offers a \"Reset to defaults\" button",
+    "Column preferences persist cleanly in `localStorage`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/progressive-disclosure-table-columns/SKILL.md"
+}

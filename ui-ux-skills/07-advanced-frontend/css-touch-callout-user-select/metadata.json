@@ -1,0 +1,51 @@
+{
+  "id": "css-touch-callout-user-select",
+  "name": "Intentional Text Selection Boundaries (`user-select`)",
+  "title": "Intentional Text Selection Boundaries (`user-select`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Apply `user-select: none` selectively to drag handles, icon buttons, and interactive tabs so double-clicking controls never highlights ugly random chrome—while keeping code blocks, error messages, IDs, and docs 100% selectable.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Basic User Interface Module Level 4"
+  ],
+  "tags": [
+    "user-select",
+    "copy-paste",
+    "micro-polish",
+    "ux"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/user-select"
+  },
+  "pitfalls": [
+    "Setting `user-select: none` globally on `body` prevents users from copying error messages, order numbers, or quotes to search or share with support",
+    "Applying `user-select: all` to multi-line code blocks prevents users from selecting a single line"
+  ],
+  "checklist": [
+    "All prose, tables, error codes, and IDs remain freely selectable",
+    "Uses `user-select: all` sparingly on short single-token strings like API slugs or CLI commands"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-touch-callout-user-select/SKILL.md"
+}

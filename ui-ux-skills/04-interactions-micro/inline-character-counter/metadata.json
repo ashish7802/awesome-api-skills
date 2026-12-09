@@ -1,0 +1,52 @@
+{
+  "id": "inline-character-counter",
+  "name": "Polite Character Limit Counter (Soft Warning Approach)",
+  "title": "Polite Character Limit Counter (Soft Warning Approach)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Allow users to paste and edit text freely past soft limits (rather than silently truncating via `maxlength`) while showing remaining count and clear inline validation.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "GOV.UK Design System Character Count",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "character-count",
+    "textarea",
+    "forms",
+    "microcopy"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://design-system.service.gov.uk/components/character-count/"
+  },
+  "pitfalls": [
+    "Hard `maxlength` silently chops off pasted paragraphs mid-sentence without notifying the user",
+    "Putting `aria-live=\"assertive\"` on a character counter interrupts screen readers on every single keystroke"
+  ],
+  "checklist": [
+    "Let users paste full text and trim cleanly with visible over-limit feedback",
+    "Debounces or uses `aria-live=\"polite\"` near threshold so screen readers stay calm"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/inline-character-counter/SKILL.md"
+}

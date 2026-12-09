@@ -1,0 +1,51 @@
+{
+  "id": "wcag-non-text-contrast",
+  "name": "WCAG 2.2 Non-Text Contrast (3:1 for UI Controls & Charts)",
+  "title": "WCAG 2.2 Non-Text Contrast (3:1 for UI Controls & Charts)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Visual Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Ensure input borders, toggle tracks, checkboxes, focus rings, standalone icons, and meaningful chart graphics maintain >= 3:1 contrast against adjacent backgrounds.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Visual Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.11 Non-text Contrast"
+  ],
+  "tags": [
+    "non-text-contrast",
+    "wcag-1-4-11",
+    "inputs",
+    "borders"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  },
+  "pitfalls": [
+    "Drawing ultra-faint `#e5e7eb` input borders on `#ffffff` backgrounds makes text fields nearly invisible to low-vision users (~1.2:1 contrast)",
+    "Making inactive checkbox borders blend invisibly into dark card surfaces"
+  ],
+  "checklist": [
+    "Interactive form boundaries (inputs, checkboxes, switches, focus rings) pass >= 3:1 contrast",
+    "Active tab underlines and selected indicator dots clearly stand out at >= 3:1"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-non-text-contrast/SKILL.md"
+}

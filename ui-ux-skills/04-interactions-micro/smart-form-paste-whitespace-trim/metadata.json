@@ -1,0 +1,52 @@
+{
+  "id": "smart-form-paste-whitespace-trim",
+  "name": "Automatic Whitespace Normalization on Email, Slug & Key Inputs",
+  "title": "Automatic Whitespace Normalization on Email, Slug & Key Inputs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Trim leading and trailing spaces automatically on blur/submit for emails, URLs, slugs, and API tokens so accidental copy-paste spaces never cause mysterious validation rejections.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Postel Law",
+    "Form UX"
+  ],
+  "tags": [
+    "trim",
+    "normalization",
+    "paste",
+    "forms"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/postels-law/"
+  },
+  "pitfalls": [
+    "Trimming spaces on `onChange` inside a full-name input prevents users from typing a space between first and last name!",
+    "Leaving trailing spaces in pasted API keys causes cryptic 401 auth errors"
+  ],
+  "checklist": [
+    "Trims on `onBlur` and before submission rather than fighting mid-typing spaces",
+    "Never alters user password characters silently"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/smart-form-paste-whitespace-trim/SKILL.md"
+}

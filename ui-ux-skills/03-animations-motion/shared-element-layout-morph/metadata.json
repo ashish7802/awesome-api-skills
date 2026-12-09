@@ -1,0 +1,51 @@
+{
+  "id": "shared-element-layout-morph",
+  "name": "Shared-Element Active Indicator Morph (Sliding Tab Pill)",
+  "title": "Shared-Element Active Indicator Morph (Sliding Tab Pill)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Layout Motion",
+  "difficulty": "Intermediate",
+  "description": "Slide a single underline or pill indicator smoothly between active tabs using `offsetLeft`/`offsetWidth` transforms or Framer Motion `layoutId`.",
+  "categories": [
+    "Animations & Motion",
+    "Layout Motion"
+  ],
+  "standards": [
+    "Motion Choreography"
+  ],
+  "tags": [
+    "shared-element",
+    "sliding-tabs",
+    "layout-id",
+    "indicator"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://motion.dev/docs/react-layout-animations"
+  },
+  "pitfalls": [
+    "Measuring tab offsets only once on mount breaks indicator alignment when viewport resizes or web fonts finish loading",
+    "Reusing the same `layoutId` across two separate tab bars on screen causes the pill to fly across the page"
+  ],
+  "checklist": [
+    "Recomputes indicator geometry via `ResizeObserver` and font load completion",
+    "Uses compositor-only `translateX` + `scaleX` rather than `left` + `width`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/shared-element-layout-morph/SKILL.md"
+}

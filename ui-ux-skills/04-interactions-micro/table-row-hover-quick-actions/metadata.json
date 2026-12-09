@@ -1,0 +1,52 @@
+{
+  "id": "table-row-hover-quick-actions",
+  "name": "Keyboard-Accessible Row Reveal Actions",
+  "title": "Keyboard-Accessible Row Reveal Actions",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Productivity UX",
+  "difficulty": "Intermediate",
+  "description": "Reveal secondary row action icons cleanly on both `:hover` AND `:focus-within` (never hover-only!) so dense tables stay calm while remaining 100% keyboard operable.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Productivity UX"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.1",
+    "CSS Focus-Within"
+  ],
+  "tags": [
+    "focus-within",
+    "row-actions",
+    "tables",
+    "keyboard"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-within"
+  },
+  "pitfalls": [
+    "Hiding row actions with `display: none` until `:hover` makes them completely unreachable via Tab key",
+    "Hiding row actions on touch screens (`hover: none`) leaves mobile users with no way to trigger them"
+  ],
+  "checklist": [
+    "Uses `opacity: 0` + `:focus-within` rather than `display: none`",
+    "Always visible by default on touch devices (`@media (hover: none)`)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/table-row-hover-quick-actions/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "scroll-to-top-threshold-button",
+  "name": "Threshold-Revealed Back-to-Top Control",
+  "title": "Threshold-Revealed Back-to-Top Control",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Foundational",
+  "description": "Appear cleanly only after scrolling > 2 viewport heights on long catalogs or docs, returning users smoothly to top and moving focus safely if triggered via keyboard.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "IntersectionObserver",
+    "Keyboard UX"
+  ],
+  "tags": [
+    "back-to-top",
+    "scroll",
+    "long-pages",
+    "navigation"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/back-to-top/"
+  },
+  "pitfalls": [
+    "Showing a floating Back-to-Top button on short 1-screen pages or overlapping floating chat/action bars",
+    "Using scroll listener without throttling instead of observing a sentinel element"
+  ],
+  "checklist": [
+    "Appears only on genuinely long scrollable pages (> 2x viewport height)",
+    "Clears safe-area insets and never overlaps primary action buttons"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/scroll-to-top-threshold-button/SKILL.md"
+}

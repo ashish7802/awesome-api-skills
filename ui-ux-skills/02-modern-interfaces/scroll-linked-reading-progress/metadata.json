@@ -1,0 +1,51 @@
+{
+  "id": "scroll-linked-reading-progress",
+  "name": "Subtle Reading Progress Bar for Long Documentation",
+  "title": "Subtle Reading Progress Bar for Long Documentation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Document & Export UI",
+  "difficulty": "Foundational",
+  "description": "Place a crisp 2–3px progress hairline along the bottom edge of the sticky header so readers gauge remaining length on long technical articles.",
+  "categories": [
+    "Modern Interfaces",
+    "Document & Export UI"
+  ],
+  "standards": [
+    "CSS Scroll-Driven Animations"
+  ],
+  "tags": [
+    "reading-progress",
+    "documentation",
+    "scroll",
+    "indicator"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline/scroll"
+  },
+  "pitfalls": [
+    "Animating `width` on JS `scroll` events causes layout thrashing—use GPU `scaleX()` or CSS `animation-timeline: scroll()`",
+    "Adding reading progress bars to short dashboard screens adds pointless visual clutter"
+  ],
+  "checklist": [
+    "Uses compositor-only `scaleX` transform with `pointer-events: none`",
+    "Hidden or static when content does not exceed viewport height"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/scroll-linked-reading-progress/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "aspect-ratio-cls-prevention",
+  "name": "Zero-CLS Embedded Video, Map & Card Containers (`aspect-ratio`)",
+  "title": "Zero-CLS Embedded Video, Map & Card Containers (`aspect-ratio`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Foundational",
+  "description": "Reserve exact bounding boxes for iframes, thumbnails, and video embeds via CSS `aspect-ratio: 16 / 9` before media payloads resolve.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "CSS Box Sizing Level 4",
+    "Core Web Vitals CLS"
+  ],
+  "tags": [
+    "aspect-ratio",
+    "cls",
+    "iframes",
+    "video-embed"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio"
+  },
+  "pitfalls": [
+    "Combining `aspect-ratio` with BOTH fixed `width` AND fixed `height` disables `aspect-ratio` automatically",
+    "Allowing dynamic text overlays inside an `aspect-ratio` box to overflow on narrow mobile screens without `min-height` or responsive padding"
+  ],
+  "checklist": [
+    "Zero layout shift occurs while embedded media or images load",
+    "Uses modern CSS `aspect-ratio` instead of legacy `padding-bottom: 56.25%` hacks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/aspect-ratio-cls-prevention/SKILL.md"
+}

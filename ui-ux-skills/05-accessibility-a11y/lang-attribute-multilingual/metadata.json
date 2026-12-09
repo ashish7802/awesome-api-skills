@@ -1,0 +1,52 @@
+{
+  "id": "lang-attribute-multilingual",
+  "name": "Document & Inline Language Declarations (`lang` Attribute)",
+  "title": "Document & Inline Language Declarations (`lang` Attribute)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Foundational",
+  "description": "Declare `<html lang=\"en\">` on the document root and tag foreign-language phrases inline with `lang=\"fr\"`/`lang=\"ja\"` so screen readers switch pronunciation engines accurately.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.1.1",
+    "WCAG 2.2 SC 3.1.2"
+  ],
+  "tags": [
+    "lang",
+    "i18n",
+    "pronunciation",
+    "screen-readers"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html"
+  },
+  "pitfalls": [
+    "Omitting `<html lang=\"...\">` causes screen readers to read English pages using the user’s non-English OS default voice",
+    "Leaving invalid language codes instead of standard BCP 47 tags (`en`, `es`, `zh-Hans`)"
+  ],
+  "checklist": [
+    "Root `<html>` carries a valid BCP 47 `lang` attribute",
+    "Language switchers update `document.documentElement.lang` dynamically"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/lang-attribute-multilingual/SKILL.md"
+}

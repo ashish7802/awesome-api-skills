@@ -1,0 +1,52 @@
+{
+  "id": "navigation-labeling-consistency",
+  "name": "Navigation Label Consistency & Active Location Wayfinding",
+  "title": "Navigation Label Consistency & Active Location Wayfinding",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Foundational",
+  "description": "Match navbar tab labels verbatim to the destination page’s `<h1>` heading and `<title>`, mark the active tab clearly with `aria-current=\"page\"` and strong visual contrast, and keep top-level nav items to 5–7 concise single-line labels.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.2 & SC 2.4.8",
+    "NN/g Navigation Design"
+  ],
+  "tags": [
+    "wayfinding",
+    "navigation",
+    "aria-current",
+    "page-title"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/navigation-you-are-here/"
+  },
+  "pitfalls": [
+    "Clicking a tab labeled \"Studio\" and landing on a page titled \"Generator v2\" causes momentary disorientation",
+    "Letting a top-level navbar item wrap onto two vertical lines breaks header alignment and symmetry"
+  ],
+  "checklist": [
+    "Every nav label is concise (`1–2 words`), `whitespace-nowrap`, and matches its destination heading",
+    "Updates `document.title` and sets `aria-current=\"page\"` on active view changes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/navigation-labeling-consistency/SKILL.md"
+}

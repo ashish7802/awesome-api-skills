@@ -1,0 +1,53 @@
+{
+  "id": "thumb-zone-mobile-ergonomics",
+  "name": "One-Handed Mobile Thumb-Zone Navigation Ergonomics",
+  "title": "One-Handed Mobile Thumb-Zone Navigation Ergonomics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Touch Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Position frequent mobile actions, primary tabs, and filter triggers in the easy-to-reach lower half of the viewport rather than burying primary triggers in the top-left corner.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Touch Ergonomics"
+  ],
+  "standards": [
+    "Steven Hoober Mobile Ergonomics",
+    "Apple HIG",
+    "Material Design 3"
+  ],
+  "tags": [
+    "thumb-zone",
+    "bottom-nav",
+    "mobile-ux",
+    "ergonomics"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/navigation-bar/overview"
+  },
+  "pitfalls": [
+    "Packing 7 tiny icons into a mobile bottom tab bar breaks 44px touch targets—cap bottom navigation at 3–5 clear destinations",
+    "Placing destructive actions directly inside the natural thumb resting zone without confirmation"
+  ],
+  "checklist": [
+    "Mobile primary tab bar keeps 3–5 labeled destinations with >= 44px touch height",
+    "Active destination is clearly distinguished by icon fill, color, and label weight"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/thumb-zone-mobile-ergonomics/SKILL.md"
+}

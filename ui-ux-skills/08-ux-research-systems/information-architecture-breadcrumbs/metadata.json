@@ -1,0 +1,52 @@
+{
+  "id": "information-architecture-breadcrumbs",
+  "name": "Hierarchical Wayfinding with Accessible Breadcrumbs",
+  "title": "Hierarchical Wayfinding with Accessible Breadcrumbs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Foundational",
+  "description": "Provide semantic `<nav aria-label=\"Breadcrumb\"><ol>` trails on deep 3+ level hierarchies (Catalog → Domain → Subdomain → Skill) with `aria-current=\"page\"` on the current item so users can jump up levels in one click.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "WAI-ARIA APG Breadcrumb Pattern",
+    "NN/g Breadcrumbs"
+  ],
+  "tags": [
+    "breadcrumbs",
+    "wayfinding",
+    "aria-current",
+    "hierarchy"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/"
+  },
+  "pitfalls": [
+    "Making the slash `/` or chevron separator audible to screen readers—always mark visual separators `aria-hidden=\"true\"`",
+    "Using breadcrumbs to replace primary top-level navigation instead of complementing it"
+  ],
+  "checklist": [
+    "Uses `<nav aria-label=\"Breadcrumb\">` with ordered `<ol>` and `aria-current=\"page\"`",
+    "Hides decorative `/` separators from assistive tech via `aria-hidden=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/information-architecture-breadcrumbs/SKILL.md"
+}

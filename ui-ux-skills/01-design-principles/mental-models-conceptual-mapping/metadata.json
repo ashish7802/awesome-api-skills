@@ -1,0 +1,52 @@
+{
+  "id": "mental-models-conceptual-mapping",
+  "name": "Mental Models & Natural Control Mapping",
+  "title": "Mental Models & Natural Control Mapping",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Interaction Principles",
+  "difficulty": "Intermediate",
+  "description": "Align control layout and direction with physical and spatial intuition (e.g., slider right increases, left arrow goes back, card actions sit on the card).",
+  "categories": [
+    "Design Principles",
+    "Interaction Principles"
+  ],
+  "standards": [
+    "Don Norman Design Principles",
+    "NN/g"
+  ],
+  "tags": [
+    "mental-models",
+    "natural-mapping",
+    "controls",
+    "intuition"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/mental-models/"
+  },
+  "pitfalls": [
+    "Placing a \"Next\" button on the left side or putting a filter sidebar far away from the list it filters",
+    "Using a toggle switch that looks \"on\" when the feature is actually disabled"
+  ],
+  "checklist": [
+    "Directional controls match spatial reading direction (Back left, Forward right in LTR)",
+    "Controls sit directly adjacent to the specific object or panel they mutate"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/mental-models-conceptual-mapping/SKILL.md"
+}

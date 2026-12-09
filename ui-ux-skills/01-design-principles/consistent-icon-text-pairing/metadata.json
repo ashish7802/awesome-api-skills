@@ -1,0 +1,52 @@
+{
+  "id": "consistent-icon-text-pairing",
+  "name": "Icon + Label Pairing for Unambiguous Controls",
+  "title": "Icon + Label Pairing for Unambiguous Controls",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Interaction Principles",
+  "difficulty": "Foundational",
+  "description": "Pair icons with short visible text labels in primary navigation and toolbars—use icon-only buttons strictly for universally recognized controls (Close, Search) with `aria-label`.",
+  "categories": [
+    "Design Principles",
+    "Interaction Principles"
+  ],
+  "standards": [
+    "NN/g Icon Usability",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "icons",
+    "labels",
+    "usability",
+    "discoverability"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/icon-usability/"
+  },
+  "pitfalls": [
+    "Using abstract unlabeled icons for domain actions (\"Sync\", \"Graph\", \"Playground\") forces trial-and-error hovering",
+    "Omitting `aria-label` on icon-only Close (`×`) buttons renders them nameless to screen readers"
+  ],
+  "checklist": [
+    "Primary nav items and toolbar buttons display visible labels alongside icons",
+    "Every icon-only button has an explicit `aria-label` and tooltip"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/consistent-icon-text-pairing/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "master-detail-split-view",
+  "name": "Master-Detail Split Workspace",
+  "title": "Master-Detail Split Workspace",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Layout Patterns",
+  "difficulty": "Intermediate",
+  "description": "Display a scrollable index rail beside a live detail inspector on desktop while seamlessly transitioning to single-pane drill-down on mobile.",
+  "categories": [
+    "Modern Interfaces",
+    "Layout Patterns"
+  ],
+  "standards": [
+    "Responsive Layout Patterns",
+    "Apple HIG"
+  ],
+  "tags": [
+    "master-detail",
+    "split-view",
+    "inbox",
+    "inspector"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.apple.com/design/human-interface-guidelines/split-views"
+  },
+  "pitfalls": [
+    "Scrolling the entire document instead of independent panes loses the user’s position in the master list",
+    "Leaving the detail pane completely blank on desktop before selection feels broken—preselect the first item or show a clear overview"
+  ],
+  "checklist": [
+    "Selected master item stays clearly highlighted with `aria-current=\"true\"`",
+    "Mobile view provides an explicit Back button from detail to master list"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/master-detail-split-view/SKILL.md"
+}

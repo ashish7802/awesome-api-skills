@@ -1,0 +1,51 @@
+{
+  "id": "motion-duration-scale-tokens",
+  "name": "Semantic Motion Duration Token Scale",
+  "title": "Semantic Motion Duration Token Scale",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Foundations",
+  "difficulty": "Foundational",
+  "description": "Standardize UI animation timing into a crisp 4-step duration scale (instant 100ms, fast 160ms, normal 240ms, slow 360ms) scaled proportionally to travel distance.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Foundations"
+  ],
+  "standards": [
+    "Material Design 3 Motion Tokens"
+  ],
+  "tags": [
+    "duration-tokens",
+    "timing",
+    "design-tokens",
+    "motion-system"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs"
+  },
+  "pitfalls": [
+    "Giving small hover buttons 500ms transitions makes the entire product feel muddy and unresponsive",
+    "Using identical 300ms duration for both a 16px checkbox and a full-viewport side sheet breaks physical proportionality"
+  ],
+  "checklist": [
+    "Micro-interactions stay <= 150ms; large panel transitions stay <= 320ms",
+    "All animations reference semantic duration tokens instead of ad-hoc magic numbers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/motion-duration-scale-tokens/SKILL.md"
+}

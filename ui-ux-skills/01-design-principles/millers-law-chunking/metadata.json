@@ -1,0 +1,52 @@
+{
+  "id": "millers-law-chunking",
+  "name": "Miller's Law & Cognitive Chunking",
+  "title": "Miller's Law & Cognitive Chunking",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Break dense data, forms, phone numbers, and dashboards into small semantic chunks so working memory is never overloaded.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "Cognitive Psychology"
+  ],
+  "tags": [
+    "millers-law",
+    "chunking",
+    "forms",
+    "readability"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/millers-law/"
+  },
+  "pitfalls": [
+    "Treating 7+/-2 as a rigid rule for menu length instead of focusing on meaningful semantic grouping",
+    "Displaying 16-digit card numbers, API keys, or long forms as unbroken walls of fields"
+  ],
+  "checklist": [
+    "Formatted identifiers (cards, OTPs, phone numbers) use visual spacing chunks",
+    "Long forms are grouped into 3-5 clearly titled thematic sections"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/millers-law-chunking/SKILL.md"
+}

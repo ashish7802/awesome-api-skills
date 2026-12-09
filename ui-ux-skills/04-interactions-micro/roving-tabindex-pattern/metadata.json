@@ -1,0 +1,51 @@
+{
+  "id": "roving-tabindex-pattern",
+  "name": "Roving `tabindex` Composite Widget Navigation",
+  "title": "Roving `tabindex` Composite Widget Navigation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Intermediate",
+  "description": "Keep composite controls (toolbars, tab lists, radio groups, grids) as a single Tab stop (`tabIndex={0}` on active item, `-1` on siblings) traversed via Arrow keys, Home, and End.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WAI-ARIA APG Keyboard Interface"
+  ],
+  "tags": [
+    "roving-tabindex",
+    "toolbar",
+    "tabs",
+    "arrow-keys"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/"
+  },
+  "pitfalls": [
+    "Leaving 20 toolbar buttons all at `tabIndex=\"0\"` forces keyboard users to press Tab 20 times just to reach main content",
+    "Forgetting `e.preventDefault()` on ArrowUp/ArrowDown scrolls the entire page behind the menu"
+  ],
+  "checklist": [
+    "Exactly one item in the composite group has `tabIndex={0}` at any time",
+    "Supports Arrow keys, Home, and End cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/roving-tabindex-pattern/SKILL.md"
+}

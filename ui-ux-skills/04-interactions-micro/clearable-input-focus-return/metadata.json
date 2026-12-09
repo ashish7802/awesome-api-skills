@@ -1,0 +1,51 @@
+{
+  "id": "clearable-input-focus-return",
+  "name": "Search Clear (`×`) Button with Immediate Input Re-Focus",
+  "title": "Search Clear (`×`) Button with Immediate Input Re-Focus",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Foundational",
+  "description": "When clicking a search field’s Clear button, empty the query and immediately return focus to the text input so the user can start typing a new query without a second click.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "Search UX Ergonomics"
+  ],
+  "tags": [
+    "search-input",
+    "clear-button",
+    "focus",
+    "ergonomics"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/search-interface-20-things/"
+  },
+  "pitfalls": [
+    "Unmounting the Clear button on click without re-focusing the input drops focus to `document.body`",
+    "Forgetting `type=\"button\"` causes the Clear button inside a `<form>` to submit the form unexpectedly"
+  ],
+  "checklist": [
+    "Returns focus straight to the search `<input>` on clear",
+    "Has explicit `type=\"button\"` and `aria-label=\"Clear search\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/clearable-input-focus-return/SKILL.md"
+}

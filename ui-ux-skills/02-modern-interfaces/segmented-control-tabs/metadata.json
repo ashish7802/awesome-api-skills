@@ -1,0 +1,51 @@
+{
+  "id": "segmented-control-tabs",
+  "name": "Segmented Control & Adaptive View Switcher",
+  "title": "Segmented Control & Adaptive View Switcher",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Foundational",
+  "description": "Use compact segmented controls for mutually exclusive view modes (Grid/List, Day/Week/Month) keeping 2–5 short single-line labels.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "Apple HIG Segmented Controls",
+    "WAI-ARIA Radiogroup"
+  ],
+  "tags": [
+    "segmented-control",
+    "view-switcher",
+    "toggle-group"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.apple.com/design/human-interface-guidelines/segmented-controls"
+  },
+  "pitfalls": [
+    "Cramming 7 long multi-word labels into a segmented control forces ugly wrapping on mobile",
+    "Using segmented controls for page-level route navigation instead of view-mode switching"
+  ],
+  "checklist": [
+    "All segments stay single-line (`whitespace-nowrap`) with equal or balanced padding",
+    "Active segment exposes `aria-checked=\"true\"` or `aria-pressed=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/segmented-control-tabs/SKILL.md"
+}

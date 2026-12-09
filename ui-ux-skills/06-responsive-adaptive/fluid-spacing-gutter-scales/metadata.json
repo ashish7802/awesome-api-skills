@@ -1,0 +1,51 @@
+{
+  "id": "fluid-spacing-gutter-scales",
+  "name": "Fluid Section Spacing & Container Padding (`clamp()`)",
+  "title": "Fluid Section Spacing & Container Padding (`clamp()`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Fluid Scales",
+  "difficulty": "Foundational",
+  "description": "Replace stepped padding media queries with smooth `clamp()` spacing tokens so mobile screens maximize content width while desktops enjoy generous editorial breathing room.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Fluid Scales"
+  ],
+  "standards": [
+    "CSS Values Level 4"
+  ],
+  "tags": [
+    "fluid-spacing",
+    "gutters",
+    "clamp",
+    "responsive"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://utopia.fyi/space/calculator/"
+  },
+  "pitfalls": [
+    "Keeping 64px horizontal page padding on a 375px phone crushes content into an awkward 247px strip",
+    "Over-scaling vertical padding with `15vh` creates huge empty canyons on tall 4K monitors"
+  ],
+  "checklist": [
+    "Container uses `min(100% - 2 * var(--gutter), maxW)` for crisp consistent edge clearance",
+    "Mobile horizontal padding stays compact (16px) while desktop opens cleanly (24–32px)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/fluid-spacing-gutter-scales/SKILL.md"
+}

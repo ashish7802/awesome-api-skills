@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-common-region",
+  "name": "Gestalt Law of Common Region",
+  "title": "Gestalt Law of Common Region",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Enclose distinct multi-part units inside a subtle shared surface or hairline border when proximity alone cannot disambiguate membership.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "Laws of UX"
+  ],
+  "tags": [
+    "gestalt",
+    "common-region",
+    "cards",
+    "surfaces"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/law-of-common-region/"
+  },
+  "pitfalls": [
+    "Nesting more than two bordered containers inside one another creates claustrophobic \"card-in-a-card\" clutter",
+    "High-contrast borders around every cell compete with the content inside"
+  ],
+  "checklist": [
+    "Surface contrast between page canvas and card region is subtle (3-6% lightness shift)",
+    "Cards are used only when items contain multiple heterogeneous data points or actions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-common-region/SKILL.md"
+}

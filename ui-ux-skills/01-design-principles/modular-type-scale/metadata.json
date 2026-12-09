@@ -1,0 +1,52 @@
+{
+  "id": "modular-type-scale",
+  "name": "Modular Type Scale Systems",
+  "title": "Modular Type Scale Systems",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Foundational",
+  "description": "Generate harmonious heading and body sizes from a deliberate mathematical ratio (Minor Third 1.2 or Major Third 1.25) tailored to UI density.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "Typography",
+    "CSS Custom Properties"
+  ],
+  "tags": [
+    "type-scale",
+    "modular-scale",
+    "typography",
+    "rhythm"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/typography"
+  },
+  "pitfalls": [
+    "Using a wide editorial scale (1.5 Perfect Fifth) inside dense SaaS dashboards creates oversized awkward headings",
+    "Inventing arbitrary one-off sizes (15px, 17px, 19px, 21px) destroys visual consistency"
+  ],
+  "checklist": [
+    "UI uses tighter ratios (1.125-1.25) while marketing pages use wider ratios (1.25-1.414)",
+    "Every text element maps strictly to a named scale token"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/modular-type-scale/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sparklines-micro-charts",
+  "name": "Inline Sparklines & Micro-Charts",
+  "title": "Inline Sparklines & Micro-Charts",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Intermediate",
+  "description": "Embed lightweight word-sized SVG trend lines inside table rows and KPI tiles to show trajectory without full chart axes.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "Edward Tufte Sparklines",
+    "SVG"
+  ],
+  "tags": [
+    "sparkline",
+    "svg",
+    "trends",
+    "micro-charts"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element/polyline"
+  },
+  "pitfalls": [
+    "Truncating Y-axes aggressively on volatile metrics can exaggerate tiny 0.1% noise into scary spikes",
+    "Rendering sparklines without an `aria-label` summary leaves screen reader users missing trend direction"
+  ],
+  "checklist": [
+    "Sparkline uses crisp `viewBox` coordinates and smooth stroke caps",
+    "Includes concise `aria-label` summarizing start, end, and trend direction"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/sparklines-micro-charts/SKILL.md"
+}

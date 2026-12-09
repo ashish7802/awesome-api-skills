@@ -1,0 +1,52 @@
+{
+  "id": "animation-choreography-hierarchy",
+  "name": "Directional Continuity & Spatial Origin Mapping",
+  "title": "Directional Continuity & Spatial Origin Mapping",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Foundational",
+  "description": "Anchor every popover, menu, and drawer to the spatial edge or trigger that spawned it (`transform-origin`) so users maintain mental continuity.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "Material Design 3 Spatial Motion",
+    "Apple HIG"
+  ],
+  "tags": [
+    "transform-origin",
+    "spatial-continuity",
+    "menus",
+    "choreography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/motion/overview"
+  },
+  "pitfalls": [
+    "Opening a top-right account menu from `transform-origin: center` makes it feel detached from the avatar button that triggered it",
+    "Sliding a \"Previous Step\" wizard panel in from the right instead of the left confuses directional progress"
+  ],
+  "checklist": [
+    "Dropdowns set `transform-origin` matching their anchor corner",
+    "Wizard/carousel transitions slide directionally matching forward vs backward navigation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/animation-choreography-hierarchy/SKILL.md"
+}

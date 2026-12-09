@@ -1,0 +1,52 @@
+{
+  "id": "cubic-bezier-easing-curves",
+  "name": "Purposeful Easing Curves (Decelerate, Accelerate, Standard)",
+  "title": "Purposeful Easing Curves (Decelerate, Accelerate, Standard)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Foundations",
+  "difficulty": "Foundational",
+  "description": "Use ease-out curves for entering elements (fast response, gentle landing), ease-in for exits, and asymmetric ease-in-out for on-screen state moves.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Foundations"
+  ],
+  "standards": [
+    "Material Design 3 Motion",
+    "CSS Easing Functions"
+  ],
+  "tags": [
+    "easing",
+    "cubic-bezier",
+    "timing",
+    "choreography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs"
+  },
+  "pitfalls": [
+    "Using `linear` easing on UI drawers and modals makes motion feel robotic and abrupt",
+    "Using `ease-in` on entering dialogs makes them feel sluggish and unresponsive on click"
+  ],
+  "checklist": [
+    "Entering elements always use an ease-out curve; exits use faster ease-in curves",
+    "Linear easing is reserved exclusively for continuous spinners, progress sweeps, and marquees"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/cubic-bezier-easing-curves/SKILL.md"
+}

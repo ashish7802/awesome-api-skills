@@ -1,0 +1,51 @@
+{
+  "id": "css-scroll-snap-momentum",
+  "name": "Natural Carousel Momentum with CSS Scroll Snap",
+  "title": "Natural Carousel Momentum with CSS Scroll Snap",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Foundational",
+  "description": "Build buttery 60fps touch/trackpad carousels with native `scroll-snap-type: x mandatory` and `scroll-padding-inline` instead of fighting OS gestures in JS.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "CSS Scroll Snap Module Level 1"
+  ],
+  "tags": [
+    "scroll-snap",
+    "carousel",
+    "momentum",
+    "touch"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap"
+  },
+  "pitfalls": [
+    "Using `mandatory` snap on tall vertical full-page sections traps users unable to read mid-section content on small screens—prefer `proximity` or horizontal card tracks",
+    "Omitting Previous/Next buttons makes horizontal scroll-snap tracks hard to operate with a desktop mouse wheel"
+  ],
+  "checklist": [
+    "Pairs native horizontal scroll-snap with accessible Previous/Next buttons",
+    "Uses `scroll-padding-inline` matching container gutter so snapped cards align cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-scroll-snap-momentum/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-10-usability-heuristics",
+  "name": "Structured Heuristic Evaluation (Nielsen’s 10 Usability Heuristics)",
+  "title": "Structured Heuristic Evaluation (Nielsen’s 10 Usability Heuristics)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Evaluation",
+  "difficulty": "Foundational",
+  "description": "Audit interfaces systematically against Jakob Nielsen’s 10 heuristics—Visibility of System Status, Match with Real World, User Control & Freedom, Consistency, Error Prevention, Recognition over Recall, Flexibility, Aesthetic Minimalism, Error Recovery, and Help—scored by severity (0–4).",
+  "categories": [
+    "UX Research & Systems",
+    "UX Evaluation"
+  ],
+  "standards": [
+    "Nielsen Norman Group 10 Usability Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "usability-audit",
+    "nng",
+    "severity-rating"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+  },
+  "pitfalls": [
+    "Conducting a heuristic review with only 1 evaluator misses ~65% of usability issues—3 to 5 independent evaluators uncover ~75%+",
+    "Treating heuristic evaluation as a substitute for testing with real end users"
+  ],
+  "checklist": [
+    "Scores each finding on a 0–4 severity scale (frequency, impact, persistence) to prioritize fixes",
+    "Links every critique to a concrete observable heuristic violation and actionable fix"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/nielsen-10-usability-heuristics/SKILL.md"
+}

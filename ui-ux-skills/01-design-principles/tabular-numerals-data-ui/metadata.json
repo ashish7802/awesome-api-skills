@@ -1,0 +1,52 @@
+{
+  "id": "tabular-numerals-data-ui",
+  "name": "Tabular Numerals (`tabular-nums`) for Data UI",
+  "title": "Tabular Numerals (`tabular-nums`) for Data UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Foundational",
+  "description": "Apply `font-variant-numeric: tabular-nums` to tables, counters, prices, timers, and KPIs so digits align vertically without jitter.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "OpenType Features",
+    "CSS Fonts Module"
+  ],
+  "tags": [
+    "tabular-nums",
+    "tables",
+    "kpis",
+    "numbers"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric"
+  },
+  "pitfalls": [
+    "Using proportional digits in live countdown timers or financial tables causes horizontal jitter and misaligned decimal points",
+    "Forgetting to right-align numeric columns makes magnitude comparison slow"
+  ],
+  "checklist": [
+    "All financial amounts, latency numbers, and counters enable `tabular-nums`",
+    "Numeric table columns are right-aligned along with their column headers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/tabular-numerals-data-ui/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "keyboard-only-qa-audit-protocol",
+  "name": "Manual Keyboard-Only QA Audit Protocol",
+  "title": "Manual Keyboard-Only QA Audit Protocol",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessibility Testing",
+  "difficulty": "Foundational",
+  "description": "Unplug the mouse and complete every core user journey using only Tab, Shift+Tab, Enter, Space, Arrow keys, and Escape to expose traps, missing focus rings, and dead controls.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessibility Testing"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.1 Keyboard",
+    "WCAG 2.2 SC 2.1.2 No Keyboard Trap"
+  ],
+  "tags": [
+    "keyboard-testing",
+    "qa",
+    "no-keyboard-trap",
+    "audit"
+  ],
+  "languages": [
+    "md"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html"
+  },
+  "pitfalls": [
+    "Testing only mouse hover/click hides completely broken clickable `<div>` cards and missing Escape handlers",
+    "Forgetting to test `Shift+Tab` backward navigation exposes focus-obscured sticky header bugs"
+  ],
+  "checklist": [
+    "100% of interactive controls are reachable and operable via keyboard alone",
+    "Zero keyboard traps exist across modals, editors, and embedded widgets"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/keyboard-only-qa-audit-protocol/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "wcag-audio-video-captions",
+  "name": "Accessible Media Players (Captions, Transcripts & Audio Controls)",
+  "title": "Accessible Media Players (Captions, Transcripts & Audio Controls)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Media & Graphics",
+  "difficulty": "Foundational",
+  "description": "Attach WebVTT `<track kind=\"captions\">` to every video with speech, provide text transcripts for audio, and never auto-play audio unmuted.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Media & Graphics"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.2.2 Captions",
+    "WCAG 2.2 SC 1.4.2 Audio Control"
+  ],
+  "tags": [
+    "captions",
+    "webvtt",
+    "video",
+    "transcripts"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/media/av/captions/"
+  },
+  "pitfalls": [
+    "Auto-playing video with sound drowns out screen reader speech immediately on page load",
+    "Using silent animated demo videos without a brief text summary or pause button"
+  ],
+  "checklist": [
+    "Spoken media includes accurate WebVTT captions and accessible transcript",
+    "Auto-playing decorative loops are muted, paused under reduced motion, and expose a Pause button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-audio-video-captions/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-similarity",
+  "name": "Gestalt Law of Similarity",
+  "title": "Gestalt Law of Similarity",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Signal shared function and hierarchy by giving equivalent interactive elements consistent shape, color, typography, and elevation.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "NN/g"
+  ],
+  "tags": [
+    "gestalt",
+    "similarity",
+    "consistency",
+    "affordance"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/gestalt-similarity/"
+  },
+  "pitfalls": [
+    "Styling non-clickable status labels identically to interactive buttons causes false affordances",
+    "Using the primary brand color for both primary CTAs and static decorative icons dilutes action recognition"
+  ],
+  "checklist": [
+    "All interactive links and buttons share a consistent visual treatment across views",
+    "Non-interactive metadata labels are clearly distinct from clickable controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-similarity/SKILL.md"
+}

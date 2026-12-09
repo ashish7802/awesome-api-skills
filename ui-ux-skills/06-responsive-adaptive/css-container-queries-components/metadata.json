@@ -1,0 +1,51 @@
+{
+  "id": "css-container-queries-components",
+  "name": "Component-Driven CSS Container Queries (`@container`)",
+  "title": "Component-Driven CSS Container Queries (`@container`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Container Queries",
+  "difficulty": "Intermediate",
+  "description": "Make reusable cards, KPI tiles, and sidebars adapt to their parent container’s actual inline width rather than global viewport width using `container-type: inline-size`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Container Queries"
+  ],
+  "standards": [
+    "CSS Containment Module Level 3"
+  ],
+  "tags": [
+    "container-queries",
+    "at-container",
+    "modular-css",
+    "components"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries"
+  },
+  "pitfalls": [
+    "Setting `container-type: size` (instead of `inline-size`) collapses container height to 0 unless an explicit block height is given",
+    "Querying the same element that declares `container-type` fails—a container query always styles descendants of the container"
+  ],
+  "checklist": [
+    "Always prefers `container-type: inline-size` for fluid-height UI cards",
+    "Names containers (`container-name`) so nested container queries never collide"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-container-queries-components/SKILL.md"
+}

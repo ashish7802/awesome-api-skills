@@ -1,0 +1,52 @@
+{
+  "id": "date-range-picker-ux",
+  "name": "Date Range Picker with Quick Presets",
+  "title": "Date Range Picker with Quick Presets",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Advanced",
+  "description": "Pair calendar range selection with one-click relative presets (\"Last 7 days\", \"Last 30 days\", \"This quarter\") and direct typed ISO date input.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "WAI-ARIA Grid",
+    "Intl.DateTimeFormat"
+  ],
+  "tags": [
+    "date-picker",
+    "date-range",
+    "calendar",
+    "analytics"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/"
+  },
+  "pitfalls": [
+    "Forcing users to click backward 360 months in a calendar widget to pick a birth date instead of allowing direct typing",
+    "Ambiguous `03/04/2026` formatting confuses US (MM/DD) and international (DD/MM) audiences—display month names (\"Mar 4, 2026\")"
+  ],
+  "checklist": [
+    "Selected start, end, and in-range dates have distinct accessible states",
+    "Keyboard arrow keys navigate calendar days and PageUp/PageDown switch months"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/date-range-picker-ux/SKILL.md"
+}

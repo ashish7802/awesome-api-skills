@@ -1,0 +1,52 @@
+{
+  "id": "paste-magic-structured-parsing",
+  "name": "Smart Paste Parsing (Env Vars, Comma Tags, URLs)",
+  "title": "Smart Paste Parsing (Env Vars, Comma Tags, URLs)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Productivity UX",
+  "difficulty": "Intermediate",
+  "description": "Detect structured paste payloads (e.g., `.env` `KEY=VALUE` lines or comma-separated emails) and distribute them cleanly into individual fields automatically.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Productivity UX"
+  ],
+  "standards": [
+    "Clipboard API",
+    "Developer Tool UX"
+  ],
+  "tags": [
+    "smart-paste",
+    "env-vars",
+    "emails",
+    "productivity"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Element/paste_event"
+  },
+  "pitfalls": [
+    "Splitting on `=` with `.split(\"=\")` corrupts base64 secrets containing `=` padding—always split on `indexOf(\"=\")`",
+    "Silently dropping lines without showing how many variables were parsed"
+  ],
+  "checklist": [
+    "Preserves `=` inside values and strips surrounding quotes safely",
+    "Confirms parsed item count immediately in UI feedback"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/paste-magic-structured-parsing/SKILL.md"
+}

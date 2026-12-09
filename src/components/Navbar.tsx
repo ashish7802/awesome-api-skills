@@ -1,11 +1,12 @@
 import React from 'react';
-import { Sparkles, Terminal, Compass, Network, BookOpen, Search } from 'lucide-react';
+import { Sparkles, Terminal, Compass, Network, BookOpen, Search, Layers } from 'lucide-react';
 
 interface NavbarProps {
   activeTab: string;
   setActiveTab: (tab: string) => void;
   onOpenSearch: () => void;
   skillCount: number;
+  uiUxCount: number;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -13,13 +14,28 @@ export const Navbar: React.FC<NavbarProps> = ({
   setActiveTab,
   onOpenSearch,
   skillCount,
+  uiUxCount,
 }) => {
+  const navItems = [
+    { id: 'home', label: 'Overview', mobileLabel: 'Home', icon: null },
+    { id: 'catalog', label: 'API Skills', mobileLabel: 'API', icon: Compass },
+    { id: 'uiux', label: 'UI/UX Skills', mobileLabel: 'UI/UX', icon: Layers },
+    { id: 'playground', label: 'Studio', mobileLabel: 'Studio', icon: Sparkles },
+    { id: 'graph', label: 'Graph', mobileLabel: 'Graph', icon: Network },
+    { id: 'terminal', label: 'CLI', mobileLabel: 'CLI', icon: Terminal },
+    { id: 'docs', label: 'Docs', mobileLabel: 'Docs', icon: BookOpen },
+  ];
+
   return (
     <header className="sticky top-0 z-40 w-full border-b border-[#1e293b] bg-[#090d16]/90 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
         {/* Logo and Brand */}
-        <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveTab('home')}>
-          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-400 via-blue-600 to-indigo-600 p-[1px] shadow-lg shadow-sky-500/20">
+        <button
+          type="button"
+          onClick={() => setActiveTab('home')}
+          className="flex items-center gap-3 text-left shrink-0 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+        >
+          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-400 via-blue-600 to-indigo-600 p-[1px] shadow-lg shadow-sky-500/20 shrink-0">
             <div className="w-full h-full bg-[#090d16] rounded-lg flex items-center justify-center">
               <svg className="w-5 h-5 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                 <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" strokeLinecap="round" strokeLinejoin="round" />
@@ -28,104 +44,62 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="font-extrabold text-base tracking-tight text-white font-sans">
+              <span className="font-extrabold text-base tracking-tight text-white font-sans whitespace-nowrap">
                 Awesome <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-400">API Skills</span>
               </span>
               <span className="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
                 v1.0.0
               </span>
             </div>
-            <p className="text-[11px] text-slate-400 font-mono hidden lg:block whitespace-nowrap">
-              {skillCount} schema-validated SKILL.md specs
+            <p className="text-[11px] text-slate-400 font-mono hidden xl:block whitespace-nowrap">
+              {skillCount} API · {uiUxCount} UI/UX verified skills
             </p>
           </div>
-        </div>
+        </button>
 
         {/* Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 text-sm font-medium whitespace-nowrap">
-          <button
-            type="button"
-            onClick={() => setActiveTab('home')}
-            className={`px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'home'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            Overview
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('catalog')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'catalog'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            <Compass className="w-4 h-4 shrink-0" />
-            Skills Catalog
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('playground')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'playground'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            <Sparkles className="w-4 h-4 text-sky-400 shrink-0" />
-            Skill Studio
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('graph')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'graph'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            <Network className="w-4 h-4 shrink-0" />
-            Knowledge Graph
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('terminal')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'terminal'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            <Terminal className="w-4 h-4 shrink-0" />
-            CLI Terminal
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('docs')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
-              activeTab === 'docs'
-                ? 'text-sky-400 bg-sky-500/10 font-semibold'
-                : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
-            }`}
-          >
-            <BookOpen className="w-4 h-4 shrink-0" />
-            Documentation
-          </button>
+        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-1 text-sm font-medium whitespace-nowrap">
+          {navItems.map((item) => {
+            const Icon = item.icon;
+            const isActive = activeTab === item.id;
+            const isUiUx = item.id === 'uiux';
+            return (
+              <button
+                key={item.id}
+                type="button"
+                aria-current={isActive ? 'page' : undefined}
+                onClick={() => setActiveTab(item.id)}
+                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-1.5 rounded-md transition-colors whitespace-nowrap shrink-0 ${
+                  isActive
+                    ? isUiUx
+                      ? 'text-violet-300 bg-violet-500/15 font-semibold'
+                      : 'text-sky-400 bg-sky-500/10 font-semibold'
+                    : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
+                }`}
+              >
+                {Icon && (
+                  <Icon
+                    className={`w-4 h-4 shrink-0 ${
+                      isUiUx ? 'text-violet-400' : item.id === 'playground' ? 'text-sky-400' : ''
+                    }`}
+                  />
+                )}
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
         </nav>
 
         {/* Right Actions */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2 shrink-0">
           <button
             type="button"
             onClick={onOpenSearch}
-            className="flex items-center gap-2 px-3 py-1.5 text-xs text-slate-400 bg-[#0f172a] hover:bg-[#131d33] border border-[#1e293b] hover:border-sky-500/50 rounded-lg transition-all shadow-sm"
+            className="flex items-center gap-2 px-3 py-1.5 text-xs text-slate-400 bg-[#0f172a] hover:bg-[#131d33] border border-[#1e293b] hover:border-sky-500/50 rounded-lg transition-all shadow-sm whitespace-nowrap"
             title="Search skills (Cmd+K)"
           >
-            <Search className="w-3.5 h-3.5 text-slate-400" />
-            <span className="hidden sm:inline">Search skills...</span>
+            <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+            <span className="hidden sm:inline">Search...</span>
             <kbd className="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono bg-[#1e293b] text-slate-300 rounded border border-slate-700">
               ⌘K
             </kbd>
@@ -146,44 +120,31 @@ export const Navbar: React.FC<NavbarProps> = ({
       </div>
 
       {/* Mobile navigation bar */}
-      <div className="md:hidden flex items-center justify-around border-t border-[#1e293b] bg-[#0c121e] px-2 py-2 overflow-x-auto text-xs font-medium">
-        <button
-          onClick={() => setActiveTab('home')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'home' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          Home
-        </button>
-        <button
-          onClick={() => setActiveTab('catalog')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'catalog' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          Catalog
-        </button>
-        <button
-          onClick={() => setActiveTab('playground')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'playground' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          Playground
-        </button>
-        <button
-          onClick={() => setActiveTab('graph')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'graph' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          Graph
-        </button>
-        <button
-          onClick={() => setActiveTab('terminal')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'terminal' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          CLI
-        </button>
-        <button
-          onClick={() => setActiveTab('docs')}
-          className={`px-2.5 py-1 rounded ${activeTab === 'docs' ? 'text-sky-400 font-bold bg-sky-500/15' : 'text-slate-400'}`}
-        >
-          Docs
-        </button>
-      </div>
+      <nav
+        aria-label="Mobile navigation"
+        className="md:hidden flex items-center justify-between gap-1 border-t border-[#1e293b] bg-[#0c121e] px-2 py-2 overflow-x-auto text-xs font-medium no-scrollbar"
+      >
+        {navItems.map((item) => {
+          const isActive = activeTab === item.id;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              aria-current={isActive ? 'page' : undefined}
+              onClick={() => setActiveTab(item.id)}
+              className={`px-2.5 py-1 rounded whitespace-nowrap shrink-0 ${
+                isActive
+                  ? item.id === 'uiux'
+                    ? 'text-violet-300 font-bold bg-violet-500/15'
+                    : 'text-sky-400 font-bold bg-sky-500/15'
+                  : 'text-slate-400'
+              }`}
+            >
+              {item.mobileLabel}
+            </button>
+          );
+        })}
+      </nav>
     </header>
   );
 };

@@ -1,0 +1,51 @@
+{
+  "id": "multi-panel-focus-landmarks",
+  "name": "Skip-to-Content & Landmark Jump Shortcuts",
+  "title": "Skip-to-Content & Landmark Jump Shortcuts",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Foundational",
+  "description": "Place a visually hidden \"Skip to main content\" link as the first focusable element in `<body>` that slides crisply into view on `:focus-visible`.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.1 Bypass Blocks"
+  ],
+  "tags": [
+    "skip-link",
+    "keyboard",
+    "landmarks",
+    "wcag-2-4-1"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html"
+  },
+  "pitfalls": [
+    "Forgetting `tabindex=\"-1\"` on `<main id=\"main-content\">` prevents older browsers from moving sequential keyboard focus cleanly into the main landmark",
+    "Hiding the skip link with `display: none` makes it unreachable by Tab"
+  ],
+  "checklist": [
+    "First Tab press on page load reveals a high-contrast Skip to main content button",
+    "Pressing Enter jumps focus directly past navigation into `<main>`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/multi-panel-focus-landmarks/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "masonry-media-gallery",
+  "name": "Balanced Media & Card Gallery Layout",
+  "title": "Balanced Media & Card Gallery Layout",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Layout Patterns",
+  "difficulty": "Intermediate",
+  "description": "Present variable-height imagery or inspiration cards cleanly with consistent horizontal gaps, preserved aspect ratios, and logical left-to-right reading order.",
+  "categories": [
+    "Modern Interfaces",
+    "Layout Patterns"
+  ],
+  "standards": [
+    "CSS Grid",
+    "CSS Multi-Column"
+  ],
+  "tags": [
+    "masonry",
+    "gallery",
+    "media-grid",
+    "cards"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout"
+  },
+  "pitfalls": [
+    "Using CSS `columns` for interactive forms or sequential articles scrambles top-to-bottom tab order across columns",
+    "Omitting `break-inside: avoid` slices cards awkwardly across column boundaries"
+  ],
+  "checklist": [
+    "Use `columns` masonry strictly for non-sequential visual galleries; use CSS Grid for interactive catalogs",
+    "Every gallery image declares `width` and `height` or `aspect-ratio` to eliminate CLS"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/masonry-media-gallery/SKILL.md"
+}

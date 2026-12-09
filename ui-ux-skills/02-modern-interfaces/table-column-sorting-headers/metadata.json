@@ -1,0 +1,51 @@
+{
+  "id": "table-column-sorting-headers",
+  "name": "Accessible Sortable Table Column Headers",
+  "title": "Accessible Sortable Table Column Headers",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Place `<button type=\"button\">` inside `<th aria-sort=\"ascending|descending|none\">` so column sorting works reliably via keyboard and announces sort direction.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "WAI-ARIA APG Table Sort"
+  ],
+  "tags": [
+    "tables",
+    "sorting",
+    "aria-sort",
+    "headers"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/"
+  },
+  "pitfalls": [
+    "Attaching `onClick` directly to `<th>` instead of an inner `<button>` makes sorting unreachable via Tab key",
+    "Omitting `aria-sort` leaves screen reader users unsure whether the column is sorted ascending or descending"
+  ],
+  "checklist": [
+    "Sortable headers contain a native `<button>` inside `<th aria-sort=...>`",
+    "Active sort column clearly highlights direction with an unambiguous arrow icon"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/table-column-sorting-headers/SKILL.md"
+}

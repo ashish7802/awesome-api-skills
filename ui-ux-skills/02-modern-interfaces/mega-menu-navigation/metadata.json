@@ -1,0 +1,51 @@
+{
+  "id": "mega-menu-navigation",
+  "name": "Structured Mega Menu with Safe Hover & Keyboard Support",
+  "title": "Structured Mega Menu with Safe Hover & Keyboard Support",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Organize large multi-category sites into scannable 2–3 column mega-menu panels triggered reliably via click/Enter and safe pointer intent.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA Disclosure Navigation"
+  ],
+  "tags": [
+    "mega-menu",
+    "navigation",
+    "disclosure",
+    "ia"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/"
+  },
+  "pitfalls": [
+    "Triggering mega menus purely on CSS `:hover` makes them impossible for keyboard and touch users to open cleanly",
+    "Closing the menu instantaneously on a 1px mouse wobble across the gap between trigger and panel"
+  ],
+  "checklist": [
+    "Disclosure button toggles `aria-expanded` on click/Enter/Space and closes on Escape",
+    "Panel columns stay clean (2-3 groups) without horizontal overflow"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/mega-menu-navigation/SKILL.md"
+}

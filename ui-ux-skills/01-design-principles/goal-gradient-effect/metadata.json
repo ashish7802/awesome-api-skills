@@ -1,0 +1,51 @@
+{
+  "id": "goal-gradient-effect",
+  "name": "Goal-Gradient Effect in Multi-Step Flows",
+  "title": "Goal-Gradient Effect in Multi-Step Flows",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Communicate proximity to completion in wizards, uploads, and checkouts because user motivation accelerates as the goal nears.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX"
+  ],
+  "tags": [
+    "goal-gradient",
+    "steppers",
+    "checkout",
+    "progress"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/goal-gradient-effect/"
+  },
+  "pitfalls": [
+    "Hiding the total step count (\"Step 2 of ?\") creates anxiety and abandonment",
+    "Adding surprise extra steps after a button labeled \"Finish\" breaks user trust"
+  ],
+  "checklist": [
+    "Multi-step flows show exact current step and total steps up front",
+    "Final CTA clearly names the irreversible outcome (e.g., \"Pay $29\" instead of \"Next\")"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/goal-gradient-effect/SKILL.md"
+}

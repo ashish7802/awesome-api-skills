@@ -1,0 +1,51 @@
+{
+  "id": "aria-current-navigation-state",
+  "name": "Communicating Active Location with `aria-current`",
+  "title": "Communicating Active Location with `aria-current`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Foundational",
+  "description": "Mark active navigation items with `aria-current=\"page\"`, wizard steps with `aria-current=\"step\"`, and TOC headings with `aria-current=\"location\"`.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA 1.2 aria-current"
+  ],
+  "tags": [
+    "aria-current",
+    "navigation",
+    "stepper",
+    "breadcrumbs"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-current"
+  },
+  "pitfalls": [
+    "Indicating the active tab solely through a blue CSS class gives screen reader users zero indication which page they are currently viewing",
+    "Confusing `aria-selected` (for tabs/listbox options) with `aria-current=\"page\"` (for navigation items)"
+  ],
+  "checklist": [
+    "Active navbar item sets `aria-current=\"page\"`",
+    "Active wizard step sets `aria-current=\"step\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-current-navigation-state/SKILL.md"
+}

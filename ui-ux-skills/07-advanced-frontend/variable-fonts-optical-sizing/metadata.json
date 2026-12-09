@@ -1,0 +1,52 @@
+{
+  "id": "variable-fonts-optical-sizing",
+  "name": "Variable Fonts & Optical Sizing (`font-optical-sizing`, `wght`)",
+  "title": "Variable Fonts & Optical Sizing (`font-optical-sizing`, `wght`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Intermediate",
+  "description": "Replace 5 separate static font files with a single variable WOFF2 font supporting continuous `font-weight: 100 900` and `font-optical-sizing: auto` so small captions gain sturdier strokes while large display titles stay crisp.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Fonts Module Level 4",
+    "OpenType Variable Fonts"
+  ],
+  "tags": [
+    "variable-fonts",
+    "optical-sizing",
+    "woff2",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/variable-fonts"
+  },
+  "pitfalls": [
+    "Animating `font-weight` continuously on hover shifts adjacent word widths and causes neighboring nav links to jitter—reserve width or animate `color`/`opacity` instead",
+    "Using `font-variation-settings` when high-level properties (`font-weight`, `font-optical-sizing`) exist overrides inherited axes unexpectedly"
+  ],
+  "checklist": [
+    "Declares weight range (`font-weight: 100 900`) in `@font-face` rather than a single weight",
+    "Prefers high-level CSS properties over raw `font-variation-settings` for standard axes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/variable-fonts-optical-sizing/SKILL.md"
+}

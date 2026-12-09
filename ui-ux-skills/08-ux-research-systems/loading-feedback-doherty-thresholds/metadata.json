@@ -1,0 +1,52 @@
+{
+  "id": "loading-feedback-doherty-thresholds",
+  "name": "Perceived Performance Thresholds (100ms / 400ms / 1s / 10s)",
+  "title": "Perceived Performance Thresholds (100ms / 400ms / 1s / 10s)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Foundational",
+  "description": "Align loading feedback to human perception timing (Nielsen & Doherty Threshold): `< 100ms` feels instant (show no spinner), `100ms–400ms` hold or show subtle inline state, `> 400ms` display layout-matched skeletons, and `> 5s` show determinate progress plus a Cancel control.",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "NN/g Response Time Limits",
+    "Doherty Threshold"
+  ],
+  "tags": [
+    "perceived-performance",
+    "response-times",
+    "skeletons",
+    "doherty-threshold"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/response-times-3-important-limits/"
+  },
+  "pitfalls": [
+    "Flashing a full-screen spinner for 60ms on cached local fetches makes a fast app *feel* slower than showing nothing",
+    "Showing an endless looping spinner for a 30-second export without progress percentage or cancel option"
+  ],
+  "checklist": [
+    "Delays spinners ~150–250ms to prevent flicker on fast responses",
+    "Long operations (`> 5s`) provide progress updates and cancellation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/loading-feedback-doherty-thresholds/SKILL.md"
+}

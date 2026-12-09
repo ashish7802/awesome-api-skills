@@ -1,0 +1,51 @@
+{
+  "id": "css-is-where-specificity-control",
+  "name": "Zero-Specificity Component Defaults with `:where()` and `:is()`",
+  "title": "Zero-Specificity Component Defaults with `:where()` and `:is()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Wrap base design-system selectors in `:where(...)` to reduce their specificity to `(0,0,0)` so consumer utility classes can override them cleanly, while using `:is(...)` to deduplicate complex selector lists.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "Selectors Level 4"
+  ],
+  "tags": [
+    "where-selector",
+    "is-selector",
+    "specificity",
+    "design-systems"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:where"
+  },
+  "pitfalls": [
+    "Using `:is(#header, .nav)` raises the specificity of `.nav` to match `#header` (highest argument wins)",
+    "Confusing `:where()` (always 0 specificity) with `:is()` (takes highest specificity in its list)"
+  ],
+  "checklist": [
+    "Design-system reset and base defaults use `:where()` for effortless overrides",
+    "Avoids mixing ID selectors inside `:is()` lists"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-is-where-specificity-control/SKILL.md"
+}

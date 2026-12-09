@@ -1,0 +1,51 @@
+{
+  "id": "raf-delta-time-loop",
+  "name": "Frame-Rate Independent `requestAnimationFrame` Delta Loop",
+  "title": "Frame-Rate Independent `requestAnimationFrame` Delta Loop",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Canvas & JS Motion",
+  "difficulty": "Intermediate",
+  "description": "Scale physics and procedural animations by clamped elapsed `dt` milliseconds so motion runs identically across 60Hz, 120Hz ProMotion, and 144Hz monitors.",
+  "categories": [
+    "Animations & Motion",
+    "Canvas & JS Motion"
+  ],
+  "standards": [
+    "HTML Timing API"
+  ],
+  "tags": [
+    "raf",
+    "delta-time",
+    "120fps",
+    "animation-loop"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame"
+  },
+  "pitfalls": [
+    "Incrementing `x += 4` per frame runs twice as fast on 120Hz displays compared to 60Hz displays",
+    "Not clamping `dt` causes physics objects to teleport wildly when users return from a backgrounded browser tab"
+  ],
+  "checklist": [
+    "Delta time is clamped (`<= 50ms`) and `cancelAnimationFrame(rafId)` runs cleanly on unmount",
+    "Loop pauses automatically when tab visibility changes (`document.hidden`) or element leaves viewport"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/raf-delta-time-loop/SKILL.md"
+}

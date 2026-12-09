@@ -1,0 +1,51 @@
+{
+  "id": "css-backdrop-filter-performance",
+  "name": "GPU-Efficient Frosted Glass Surfaces (`backdrop-filter`)",
+  "title": "GPU-Efficient Frosted Glass Surfaces (`backdrop-filter`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Visual Effects Engineering",
+  "difficulty": "Intermediate",
+  "description": "Implement translucent navigation headers and modal backdrops with `backdrop-filter: blur(12px) saturate(140%)`, an opaque fallback for `@supports not (backdrop-filter: blur(1px))`, and conservative blur radii to preserve 60fps scrolling.",
+  "categories": [
+    "Advanced Frontend",
+    "Visual Effects Engineering"
+  ],
+  "standards": [
+    "Filter Effects Module Level 2"
+  ],
+  "tags": [
+    "backdrop-filter",
+    "glassmorphism",
+    "gpu-perf",
+    "contrast"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter"
+  },
+  "pitfalls": [
+    "Stacking `backdrop-filter: blur(40px)` on 30 scrolling cards collapses frame rate on mobile GPUs and laptops",
+    "Using 0.25 background opacity behind frosted glass lets scrolling bright text ruin foreground link contrast"
+  ],
+  "checklist": [
+    "Limits `backdrop-filter` to 1–2 persistent chrome surfaces (sticky header, active modal) at `8px–16px` blur",
+    "Maintains `>= 0.78` surface tint opacity so text contrast never drops below 4.5:1 over busy scroll content"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-backdrop-filter-performance/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "css-field-sizing-content",
+  "name": "Zero-JS Auto-Growing Inputs & Textareas (`field-sizing: content`)",
+  "title": "Zero-JS Auto-Growing Inputs & Textareas (`field-sizing: content`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Let `<textarea>` and `<input>` fields expand naturally to fit user text using `field-sizing: content` paired with sensible `min-height` and `max-height` bounds—replacing fragile scrollHeight JS hacks.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "CSS Basic User Interface Module Level 4"
+  ],
+  "tags": [
+    "field-sizing",
+    "auto-grow",
+    "textarea",
+    "forms"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/field-sizing"
+  },
+  "pitfalls": [
+    "Omitting `min-width` on an `<input>` with `field-sizing: content` collapses empty inputs to 1 character wide",
+    "Omitting `max-height` allows pasted 500-line logs to push the submit button miles below the fold"
+  ],
+  "checklist": [
+    "Always declares both `min-height`/`min-width` and `max-height` guardrails",
+    "Degrades gracefully to a normal scrollable textarea in browsers without `field-sizing`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-field-sizing-content/SKILL.md"
+}

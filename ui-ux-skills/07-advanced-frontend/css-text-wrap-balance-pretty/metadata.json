@@ -1,0 +1,51 @@
+{
+  "id": "css-text-wrap-balance-pretty",
+  "name": "Balanced Headings & Orphan-Free Paragraphs (`text-wrap`)",
+  "title": "Balanced Headings & Orphan-Free Paragraphs (`text-wrap`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Foundational",
+  "description": "Eliminate awkward single-word orphans at the end of headings and body copy using `text-wrap: balance` on multi-line titles (<= 6 lines) and `text-wrap: pretty` on body paragraphs.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Text Module Level 4"
+  ],
+  "tags": [
+    "text-wrap",
+    "balance",
+    "pretty",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-wrap"
+  },
+  "pitfalls": [
+    "Applying `text-wrap: balance` to long multi-paragraph body text wastes layout CPU and hits browser line-count caps (~6 lines)",
+    "Expecting `text-wrap: balance` to shrink the element’s box width—it balances line breaks inside the existing box without changing its computed inline width"
+  ],
+  "checklist": [
+    "Restricts `text-wrap: balance` to headings, captions, and short callouts",
+    "Applies `text-wrap: pretty` to readable body copy blocks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-text-wrap-balance-pretty/SKILL.md"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "visual-hierarchy-scale",
+  "name": "Visual Hierarchy & Typographic Scale",
+  "title": "Visual Hierarchy & Typographic Scale",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Hierarchy",
+  "difficulty": "Foundational",
+  "description": "Establish clear primary, secondary, and tertiary scanning order using size ratio, weight contrast, and color luminance rather than borders.",
+  "categories": [
+    "Design Principles",
+    "Visual Hierarchy"
+  ],
+  "standards": [
+    "Typography",
+    "Material Design 3",
+    "CSS"
+  ],
+  "tags": [
+    "hierarchy",
+    "typography",
+    "scannability",
+    "scale"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/typography/overview"
+  },
+  "pitfalls": [
+    "Using more than 4 competing type sizes on a single viewport flattens visual hierarchy",
+    "Relying solely on color hue without weight or scale contrast fails in monochrome and low-vision viewing"
+  ],
+  "checklist": [
+    "Primary heading is at least 1.75x the body font size on desktop viewports",
+    "Distinct foreground luminance steps separate headings, body copy, and secondary metadata"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/visual-hierarchy-scale/SKILL.md"
+}

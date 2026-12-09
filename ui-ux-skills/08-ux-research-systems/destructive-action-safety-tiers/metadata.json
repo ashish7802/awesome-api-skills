@@ -1,0 +1,51 @@
+{
+  "id": "destructive-action-safety-tiers",
+  "name": "Proportionate Destructive Action Friction (Undo vs Confirm vs Type-to-Delete)",
+  "title": "Proportionate Destructive Action Friction (Undo vs Confirm vs Type-to-Delete)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Intermediate",
+  "description": "Calibrate friction strictly to blast radius: low-impact reversible actions use immediate Undo toast (no modal), medium deletions use a clear verb-specific confirm dialog, and catastrophic permanent actions (deleting a workspace/database) require typing the resource name.",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "NN/g Confirmation Dialogs & Undo"
+  ],
+  "tags": [
+    "destructive-actions",
+    "undo",
+    "confirmation",
+    "safety"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/confirmation-dialog/"
+  },
+  "pitfalls": [
+    "Putting a \"Are you sure?\" modal on every minor click trains users into muscle-memory clicking \"Yes\" without reading (habituation)",
+    "Auto-focusing the red \"Delete Forever\" button inside a confirmation modal lets an accidental Enter press destroy data"
+  ],
+  "checklist": [
+    "Default focus in destructive modals lands on the safe Cancel/Close button, never Delete",
+    "Reversible actions favor instant execution + Undo over nagging dialogs"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/destructive-action-safety-tiers/SKILL.md"
+}

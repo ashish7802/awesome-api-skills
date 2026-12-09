@@ -1,0 +1,52 @@
+{
+  "id": "polymorphic-aschild-slot-pattern",
+  "name": "Clean Semantic Delegation with the `Slot` / `asChild` Pattern",
+  "title": "Clean Semantic Delegation with the `Slot` / `asChild` Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Component Architecture",
+  "difficulty": "Advanced",
+  "description": "Allow design-system buttons, triggers, and links to merge their styles, refs, and ARIA handlers directly onto a child `<a>` or router `<Link>` without rendering invalid nested `<button><a>` DOM elements.",
+  "categories": [
+    "UX Research & Systems",
+    "Component Architecture"
+  ],
+  "standards": [
+    "HTML Content Model",
+    "Radix Slot Composition Pattern"
+  ],
+  "tags": [
+    "asChild",
+    "slot",
+    "polymorphic",
+    "semantic-html"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.radix-ui.com/primitives/docs/utilities/slot"
+  },
+  "pitfalls": [
+    "Nesting an `<a>` inside a `<button>` (or vice versa) violates the HTML specification and breaks screen readers and keyboard focus",
+    "Using overly complex TypeScript generic `as` polymorphic props often slows IDE typechecking across large apps"
+  ],
+  "checklist": [
+    "Zero nested interactive elements (`<button><a>`, `<a><button>`) in rendered DOM",
+    "Merges `className`, `ref`, and event handlers safely when delegating to child elements"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/polymorphic-aschild-slot-pattern/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "css-user-valid-invalid-forms",
+  "name": "Post-Interaction Native Validation Styling (`:user-invalid`)",
+  "title": "Post-Interaction Native Validation Styling (`:user-invalid`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Style invalid inputs strictly after the user has interacted with them using `:user-invalid` and `:user-valid` instead of `:invalid`, eliminating premature red borders on freshly loaded empty forms.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "Selectors Level 4"
+  ],
+  "tags": [
+    "user-invalid",
+    "form-validation",
+    "css-pseudo-class",
+    "ux"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid"
+  },
+  "pitfalls": [
+    "Using `:invalid` flags every `required` field bright red the millisecond the page renders",
+    "Relying on red border color alone without an adjacent text message fails color-blind users"
+  ],
+  "checklist": [
+    "Freshly loaded required inputs appear neutral until blurred or submitted",
+    "Pairs `:user-invalid` visual styling with explicit `aria-describedby` error copy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-user-valid-invalid-forms/SKILL.md"
+}

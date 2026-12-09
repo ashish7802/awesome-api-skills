@@ -1,0 +1,51 @@
+{
+  "id": "css-view-transitions-spa",
+  "name": "Same-Document View Transitions API (`startViewTransition`)",
+  "title": "Same-Document View Transitions API (`startViewTransition`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Smoothly cross-fade and morph shared elements across SPA route or tab switches using `document.startViewTransition()` with progressive fallback.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "CSS View Transitions Module Level 1"
+  ],
+  "tags": [
+    "view-transitions",
+    "morph",
+    "spa",
+    "native-api"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
+  },
+  "pitfalls": [
+    "Assigning duplicate `view-transition-name` values to two visible elements simultaneously aborts the entire view transition",
+    "Forgetting feature detection (`if (!document.startViewTransition)`) breaks state updates in unsupported browsers"
+  ],
+  "checklist": [
+    "Every `view-transition-name` is strictly unique on screen during the snapshot phase",
+    "Degrades immediately to synchronous state updates when unsupported or reduced-motion is enabled"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-view-transitions-spa/SKILL.md"
+}

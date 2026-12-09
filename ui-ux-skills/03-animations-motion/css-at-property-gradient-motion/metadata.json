@@ -1,0 +1,51 @@
+{
+  "id": "css-at-property-gradient-motion",
+  "name": "Animating Custom Properties with CSS `@property`",
+  "title": "Animating Custom Properties with CSS `@property`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Register typed CSS custom properties (`<angle>`, `<color>`, `<percentage>`) via `@property` to smoothly transition gradient stops, conic borders, and ring gauges.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "CSS Properties and Values API Level 1"
+  ],
+  "tags": [
+    "at-property",
+    "houdini",
+    "gradients",
+    "css-variables"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@property"
+  },
+  "pitfalls": [
+    "Omitting `initial-value` or mismatching the `syntax` type invalidates the entire `@property` rule silently",
+    "Setting `inherits: true` unnecessarily on root-level animated variables forces style recalculation across the entire DOM tree"
+  ],
+  "checklist": [
+    "Always set `inherits: false` on animated `@property` tokens to keep style invalidation localized",
+    "Provides sensible static fallback styling for browsers without `@property`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-at-property-gradient-motion/SKILL.md"
+}

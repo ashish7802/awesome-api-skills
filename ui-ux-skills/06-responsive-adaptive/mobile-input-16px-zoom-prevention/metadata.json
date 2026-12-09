@@ -1,0 +1,51 @@
+{
+  "id": "mobile-input-16px-zoom-prevention",
+  "name": "16px Minimum Mobile Input Font Size (Avoiding iOS Auto-Zoom)",
+  "title": "16px Minimum Mobile Input Font Size (Avoiding iOS Auto-Zoom)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Touch Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Set form `<input>`, `<select>`, and `<textarea>` font sizes to at least `16px` (`1rem`) on mobile viewports so iOS Safari never jolts the viewport with unwanted automatic zoom on focus.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Touch Ergonomics"
+  ],
+  "standards": [
+    "iOS Safari Mobile Web Behavior"
+  ],
+  "tags": [
+    "ios-zoom",
+    "input-font-size",
+    "mobile-forms",
+    "16px"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/mobile-forms-best-practices"
+  },
+  "pitfalls": [
+    "Using `text-xs` (`12px`) or `text-sm` (`14px`) on mobile search boxes causes iOS Safari to zoom in aggressively every time the user taps search, requiring manual pinch-out afterward",
+    "Attempting to fix iOS zoom via `user-scalable=no` violates WCAG accessibility—use `16px` font size instead!"
+  ],
+  "checklist": [
+    "All mobile form inputs render at `>= 16px` (`text-base md:text-sm`)",
+    "Never disables user viewport scaling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/mobile-input-16px-zoom-prevention/SKILL.md"
+}

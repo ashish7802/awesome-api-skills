@@ -1,0 +1,51 @@
+{
+  "id": "css-mix-blend-mode-isolation",
+  "name": "Controlled Compositing with `mix-blend-mode`",
+  "title": "Controlled Compositing with `mix-blend-mode`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Visual Effects Engineering",
+  "difficulty": "Intermediate",
+  "description": "Use `mix-blend-mode: screen` or `multiply` for luminous dark-mode accents and print-style overlays inside an `isolation: isolate` wrapper so blending never bleeds into the root canvas unexpectedly.",
+  "categories": [
+    "Advanced Frontend",
+    "Visual Effects Engineering"
+  ],
+  "standards": [
+    "Compositing and Blending Level 1"
+  ],
+  "tags": [
+    "mix-blend-mode",
+    "compositing",
+    "visual-effects",
+    "isolation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode"
+  },
+  "pitfalls": [
+    "Using `mix-blend-mode: difference` on navigation text over colorful hero photography routinely produces unreadable mid-gray contrast zones",
+    "Forgetting `pointer-events: none` on blended decorative overlays blocks clicks on underlying buttons"
+  ],
+  "checklist": [
+    "Isolates blended visual groups with `isolation: isolate`",
+    "Marks decorative blended layers `pointer-events: none` and `aria-hidden=\"true\""
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-mix-blend-mode-isolation/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "optimal-measure-line-length",
+  "name": "Optimal Reading Measure (45–75ch)",
+  "title": "Optimal Reading Measure (45–75ch)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Foundational",
+  "description": "Constrain long-form prose containers to 60–75 characters per line using `ch` units so eyes track effortlessly from line to line.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.8",
+    "Typography"
+  ],
+  "tags": [
+    "measure",
+    "line-length",
+    "readability",
+    "prose"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html"
+  },
+  "pitfalls": [
+    "Stretching documentation paragraphs across a full 1440px monitor forces exhausting head movement and line-skipping",
+    "Narrow columns under 35ch create ragged line breaks and awkward word wrapping"
+  ],
+  "checklist": [
+    "Body paragraphs cap width between 55ch and 75ch",
+    "Wide tables and code blocks can break out wider than prose columns when needed"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/optimal-measure-line-length/SKILL.md"
+}

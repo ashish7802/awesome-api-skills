@@ -1,0 +1,52 @@
+{
+  "id": "disabled-button-explanation-pattern",
+  "name": "Explaining Disabled Actions (`aria-disabled` + Inline Reason)",
+  "title": "Explaining Disabled Actions (`aria-disabled` + Inline Reason)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Instead of muting a Submit button silently with zero clue why it is disabled, display concise helper guidance right beside it or validate inline on click.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Inclusive Design",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "disabled-buttons",
+    "aria-disabled",
+    "forms",
+    "clarity"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.smashingmagazine.com/2021/08/frustrating-design-patterns-disabled-buttons/"
+  },
+  "pitfalls": [
+    "Disabling a Submit button on a 15-field form with no indication which field is incomplete leaves users hunting blindly",
+    "Putting tooltips on `disabled` HTML buttons fails in browsers because disabled buttons suppress pointer events"
+  ],
+  "checklist": [
+    "Prefers allowing submit to highlight exact missing fields over silent disabled buttons on long forms",
+    "When disabled is genuinely required (e.g., empty selection or typed delete confirmation), states the exact condition nearby"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/disabled-button-explanation-pattern/SKILL.md"
+}

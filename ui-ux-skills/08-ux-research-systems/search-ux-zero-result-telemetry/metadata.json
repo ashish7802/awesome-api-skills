@@ -1,0 +1,51 @@
+{
+  "id": "search-ux-zero-result-telemetry",
+  "name": "Zero-Result Search Query Analysis & Synonym Mapping",
+  "title": "Zero-Result Search Query Analysis & Synonym Mapping",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Intermediate",
+  "description": "Analyze frequent zero-result queries and expand search indexes with natural user synonyms (e.g., mapping `\"a11y\"` → accessibility, `\"dark mode\"` → theming, `\"modal\"` → dialog) so users find answers using their own vocabulary.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "Baymard Site Search UX Guidelines"
+  ],
+  "tags": [
+    "search-ux",
+    "synonyms",
+    "zero-results",
+    "findability"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/search-log-analysis/"
+  },
+  "pitfalls": [
+    "Matching only the exact title string causes searches for `\"a11y\"` or `\"tab order\"` to return 0 results even when 50 relevant accessibility skills exist",
+    "Ignoring search query typos and pluralization"
+  ],
+  "checklist": [
+    "Indexes title, ID, summary, tags, domain, subdomain, and standards together",
+    "Provides helpful suggestions or one-click filter reset on zero-result states"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/search-ux-zero-result-telemetry/SKILL.md"
+}

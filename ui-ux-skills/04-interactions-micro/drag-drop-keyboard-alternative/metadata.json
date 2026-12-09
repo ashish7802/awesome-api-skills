@@ -1,0 +1,51 @@
+{
+  "id": "drag-drop-keyboard-alternative",
+  "name": "Single-Pointer & Keyboard Alternative to Drag-and-Drop",
+  "title": "Single-Pointer & Keyboard Alternative to Drag-and-Drop",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Intermediate",
+  "description": "Satisfy WCAG 2.2 SC 2.5.7 by pairing every drag-and-drop list, slider, or Kanban board with simple single-click Move Up / Move Down / Move To controls.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.5.7 Dragging Movements"
+  ],
+  "tags": [
+    "dragging-movements",
+    "wcag-2-5-7",
+    "reorder",
+    "keyboard"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  "pitfalls": [
+    "Shipping a drag-only sortable list fails WCAG 2.2 AA and frustrates trackpad/voice/switch-control users",
+    "Moving an item via button click without announcing the new position in an `aria-live=\"polite\"` region"
+  ],
+  "checklist": [
+    "Every drag operation can be completed with single clicks/taps and keyboard arrows",
+    "Reordering preserves focus on the moved control and announces its new position"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/drag-drop-keyboard-alternative/SKILL.md"
+}

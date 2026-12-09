@@ -1,0 +1,51 @@
+{
+  "id": "empathy-mapping-alignment",
+  "name": "Shared Team Alignment via Evidence-Based Empathy Maps",
+  "title": "Shared Team Alignment via Evidence-Based Empathy Maps",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Foundational",
+  "description": "Synthesize interview transcripts into four concrete quadrants—Says (direct quotes), Thinks (inner worries/goals), Does (observed behaviors), and Feels (emotional highs/frustrations)—to align design, product, and engineering on user reality.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "NN/g Empathy Mapping Guide"
+  ],
+  "tags": [
+    "empathy-map",
+    "research-synthesis",
+    "alignment",
+    "ux-research"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/empathy-mapping/"
+  },
+  "pitfalls": [
+    "Filling in empathy maps from pure team imagination (\"assumption mapping\") without labeling hypotheses vs interview evidence",
+    "Ignoring contradictions between what a user *Says* and what they actually *Do*"
+  ],
+  "checklist": [
+    "Highlights Says-vs-Does contradictions as prime research insights",
+    "Clearly distinguishes verified quotes from team assumptions needing validation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/empathy-mapping-alignment/SKILL.md"
+}

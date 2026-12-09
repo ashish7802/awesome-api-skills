@@ -1,0 +1,52 @@
+{
+  "id": "button-verb-specificity",
+  "name": "Unambiguous Action Verbs on Buttons & Confirmation Dialogs",
+  "title": "Unambiguous Action Verbs on Buttons & Confirmation Dialogs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Foundational",
+  "description": "Label primary and destructive buttons with specific `Verb + Object` pairs (\"Delete Webhook\", \"Discard Draft\", \"Keep Editing\") rather than vague `\"OK\"` / `\"Yes\"` / `\"Cancel\"` pairs that trigger accidental clicks.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "Apple HIG Buttons",
+    "NN/g Confirmation Dialogs"
+  ],
+  "tags": [
+    "button-copy",
+    "microcopy",
+    "confirmations",
+    "ux-writing"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/confirmation-dialog/"
+  },
+  "pitfalls": [
+    "Presenting \"Cancel subscription? [Cancel] [OK]\" leaves users guessing whether \"Cancel\" cancels the subscription or cancels the modal!",
+    "Writing 7-word sentences inside buttons wraps awkwardly on mobile screens"
+  ],
+  "checklist": [
+    "Zero `\"OK\"` / `\"Yes\"` / `\"Submit\"` generic buttons in destructive or branching dialogs",
+    "Keep button labels concise (1–3 words, `Verb` or `Verb + Noun`)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/button-verb-specificity/SKILL.md"
+}

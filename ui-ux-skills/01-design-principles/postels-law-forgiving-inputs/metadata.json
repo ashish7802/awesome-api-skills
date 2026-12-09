@@ -1,0 +1,52 @@
+{
+  "id": "postels-law-forgiving-inputs",
+  "name": "Postel's Law (Forgiving User Inputs)",
+  "title": "Postel's Law (Forgiving User Inputs)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Accept flexible human input formats (spaces, dashes, case, leading/trailing whitespace) and normalize cleanly before submission.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "HTML Living Standard"
+  ],
+  "tags": [
+    "postels-law",
+    "forms",
+    "normalization",
+    "resilience"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/postels-law/"
+  },
+  "pitfalls": [
+    "Rejecting phone numbers or postal codes solely because the user typed hyphens or spaces",
+    "Throwing validation errors on trailing spaces pasted into an email or API key input"
+  ],
+  "checklist": [
+    "Inputs trim leading/trailing whitespace automatically on blur or submit",
+    "Structured inputs accept common human separators and normalize deterministically"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/postels-law-forgiving-inputs/SKILL.md"
+}

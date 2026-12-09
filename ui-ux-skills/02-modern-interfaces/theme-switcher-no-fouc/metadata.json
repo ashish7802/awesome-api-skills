@@ -1,0 +1,52 @@
+{
+  "id": "theme-switcher-no-fouc",
+  "name": "Zero-FOUC Theme Switcher (Light / Dark / System)",
+  "title": "Zero-FOUC Theme Switcher (Light / Dark / System)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Visual Surface Patterns",
+  "difficulty": "Intermediate",
+  "description": "Resolve stored or `prefers-color-scheme` theme synchronously in a tiny blocking `<head>` script before first paint to eliminate light/dark flash.",
+  "categories": [
+    "Modern Interfaces",
+    "Visual Surface Patterns"
+  ],
+  "standards": [
+    "CSS Color Scheme",
+    "prefers-color-scheme"
+  ],
+  "tags": [
+    "dark-mode",
+    "theme-switcher",
+    "fouc",
+    "color-scheme"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme"
+  },
+  "pitfalls": [
+    "Reading `localStorage` inside a React `useEffect` causes a bright white flash on every reload for dark-mode users",
+    "Forgetting CSS `color-scheme: dark` leaves native scrollbars and `<select>` menus bright white on dark pages"
+  ],
+  "checklist": [
+    "Sets `color-scheme` alongside theme class/attribute before first paint",
+    "Offers System, Light, and Dark choices and listens to OS `matchMedia` changes when set to System"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/theme-switcher-no-fouc/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "card-hover-elevation-restraint",
+  "name": "Restrained Hover Lift & Border Illumination",
+  "title": "Restrained Hover Lift & Border Illumination",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Signal interactive cards with a subtle `-2px` vertical lift, crisp border contrast shift, and hover-gated transitions scoped to `@media (hover: hover)`.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "CSS Media Queries Level 4"
+  ],
+  "tags": [
+    "hover-lift",
+    "cards",
+    "pointer",
+    "micro-interaction"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/hover"
+  },
+  "pitfalls": [
+    "Applying hover lifts globally causes \"sticky hover\" states on iOS/Android after tapping a card",
+    "Lifting cards by `-10px` causes the card bottom edge to leave the pointer and flicker endlessly"
+  ],
+  "checklist": [
+    "Hover lifts stay subtle (1–3px) and are gated behind `@media (hover: hover)`",
+    "Keyboard `:focus-visible` receives equally prominent border/ring elevation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/card-hover-elevation-restraint/SKILL.md"
+}

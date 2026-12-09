@@ -1,0 +1,52 @@
+{
+  "id": "css-image-set-resolution-switching",
+  "name": "High-DPI CSS Background Switching with `image-set()`",
+  "title": "High-DPI CSS Background Switching with `image-set()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Intermediate",
+  "description": "Serve crisp retina backgrounds and modern AVIF/WebP formats inside CSS properties via standard `image-set()` so 1x displays never waste bandwidth downloading 2x assets.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "CSS Images Module Level 4"
+  ],
+  "tags": [
+    "image-set",
+    "retina",
+    "avif",
+    "webp",
+    "responsive-media"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/image/image-set"
+  },
+  "pitfalls": [
+    "Putting content-critical images (like product photos) in CSS `background-image` strips alt text, native `loading=\"lazy\"`, and `fetchpriority=\"high\"`",
+    "Forgetting a plain `url()` fallback before `image-set()` breaks legacy environments"
+  ],
+  "checklist": [
+    "Reserves `image-set()` for decorative textures/backdrops; uses `<img srcset>` for meaningful visuals",
+    "Includes both resolution descriptors (`1x`/`2x`) and format MIME types"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-image-set-resolution-switching/SKILL.md"
+}

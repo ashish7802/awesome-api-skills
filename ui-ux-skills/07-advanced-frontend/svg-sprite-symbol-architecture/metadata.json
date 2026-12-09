@@ -1,0 +1,51 @@
+{
+  "id": "svg-sprite-symbol-architecture",
+  "name": "Zero-Bloat Icon Systems with SVG `<symbol>` & `<use>`",
+  "title": "Zero-Bloat Icon Systems with SVG `<symbol>` & `<use>`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Graphics & Spatial UI",
+  "difficulty": "Intermediate",
+  "description": "Eliminate duplicate inline SVG path bytes in repetitive tables and card grids by referencing shared `<symbol>` definitions via `<svg><use href=\"#icon-check\" /></svg>` styled cleanly with `currentColor`.",
+  "categories": [
+    "Advanced Frontend",
+    "Graphics & Spatial UI"
+  ],
+  "standards": [
+    "SVG 2 Specification"
+  ],
+  "tags": [
+    "svg-sprite",
+    "icons",
+    "dom-size",
+    "currentColor"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use"
+  },
+  "pitfalls": [
+    "Rendering 500 complex inline SVGs directly in a catalog grid bloats DOM node count by 3,000+ nodes and slows style recalculation",
+    "Hardcoding `fill=\"#38bdf8\"` inside `<symbol>` paths prevents `currentColor` inheritance from parent buttons"
+  ],
+  "checklist": [
+    "Strips hardcoded fill/stroke colors in favor of `currentColor` for UI icons",
+    "Marks decorative icons `aria-hidden=\"true\"` and `focusable=\"false\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/svg-sprite-symbol-architecture/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "progressive-form-conditional-fields",
+  "name": "Conditional Form Fields Without State Loss",
+  "title": "Conditional Form Fields Without State Loss",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Reveal dependent fields cleanly inline directly beneath their controlling radio/checkbox while preserving draft values if the user briefly toggles back and forth.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "GOV.UK Conditional Reveal",
+    "Form UX"
+  ],
+  "tags": [
+    "conditional-fields",
+    "forms",
+    "progressive-disclosure"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://design-system.service.gov.uk/components/radios/#conditionally-revealing-a-related-question"
+  },
+  "pitfalls": [
+    "Clearing the hidden field’s typed text the instant the user accidentally clicks the other radio option",
+    "Submitting stale values from hidden conditional fields—strip inactive branch values only at submit serialization time"
+  ],
+  "checklist": [
+    "Visually indents conditional fields under the controlling option with a clear left rail",
+    "Strips inactive conditional fields cleanly during payload serialization"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/progressive-form-conditional-fields/SKILL.md"
+}

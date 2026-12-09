@@ -1,0 +1,52 @@
+{
+  "id": "information-scent-link-clarity",
+  "name": "High Information Scent in Navigation & Card Summaries",
+  "title": "High Information Scent in Navigation & Card Summaries",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Foundational",
+  "description": "Give every link, navigation tab, and catalog card clear \"information scent\"—specific nouns, domain tags, and concrete outcome summaries—so users accurately predict what lies behind a click before committing.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "Information Foraging Theory (Pirolli & Card)",
+    "NN/g Information Scent"
+  ],
+  "tags": [
+    "information-scent",
+    "navigation",
+    "links",
+    "discoverability"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/information-scent/"
+  },
+  "pitfalls": [
+    "Grouping unrelated features under vague catch-all tabs like \"More\", \"Hub\", or \"Resources\" kills discoverability",
+    "Using clever brand-invented jargon in primary navigation instead of familiar industry terms"
+  ],
+  "checklist": [
+    "Every link and tab label clearly predicts its destination content without needing a tooltip",
+    "Avoids generic `\"Click here\"` or `\"Learn more\"` anchor text"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/information-scent-link-clarity/SKILL.md"
+}

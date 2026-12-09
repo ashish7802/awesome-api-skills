@@ -1,0 +1,52 @@
+{
+  "id": "contextual-bulk-action-bar",
+  "name": "Contextual Bulk Selection & Floating Action Bar",
+  "title": "Contextual Bulk Selection & Floating Action Bar",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Intermediate",
+  "description": "Reveal a sleek bottom or top contextual toolbar as soon as one or more table/grid items are selected, with count, select-all, and batch operations.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "Enterprise UX",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "bulk-actions",
+    "selection",
+    "toolbar",
+    "tables"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/top-app-bar/guidelines"
+  },
+  "pitfalls": [
+    "Making the bulk action bar jump layout rows up and down every time the first checkbox is toggled",
+    "Ambiguity between \"Select all 25 on this page\" vs \"Select all 4,200 matching items\""
+  ],
+  "checklist": [
+    "Contextual bar clearly displays exact selected count and an instant Clear button",
+    "Header checkbox properly renders `indeterminate = true` for partial selection"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/contextual-bulk-action-bar/SKILL.md"
+}

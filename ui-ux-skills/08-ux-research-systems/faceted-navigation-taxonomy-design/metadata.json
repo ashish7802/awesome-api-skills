@@ -1,0 +1,52 @@
+{
+  "id": "faceted-navigation-taxonomy-design",
+  "name": "Orthogonal Faceted Search & Filter Taxonomy Design",
+  "title": "Orthogonal Faceted Search & Filter Taxonomy Design",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Intermediate",
+  "description": "Structure multi-dimensional catalogs (such as 500+ skills) using mutually exclusive, collectively exhaustive (MECE) primary Domains paired with orthogonal secondary facets (Subdomain, Difficulty, Standard) and live result counts.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "Baymard Faceted Filtering Guidelines",
+    "NN/g Filters vs Facets"
+  ],
+  "tags": [
+    "faceted-search",
+    "filtering",
+    "taxonomy",
+    "catalog-ux"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/filters-vs-facets/"
+  },
+  "pitfalls": [
+    "Mixing orthogonal attributes (like \"Advanced\" and \"CSS Grid\" and \"WCAG\") into one flat category dropdown forces impossible categorization choices",
+    "Hiding active filter chips or forgetting a one-click \"Clear all filters\" control traps users in 0-result views"
+  ],
+  "checklist": [
+    "Displays live item counts per primary domain and clear \"Showing X of Y\" feedback",
+    "Resets pagination cleanly whenever any filter or search token changes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/faceted-navigation-taxonomy-design/SKILL.md"
+}

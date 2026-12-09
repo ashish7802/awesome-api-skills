@@ -1,0 +1,51 @@
+{
+  "id": "css-starting-style-entry",
+  "name": "CSS `@starting-style` Entry Animations from `display: none`",
+  "title": "CSS `@starting-style` Entry Animations from `display: none`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Animate native `<dialog>`, `[popover]`, and newly mounted elements directly from `display: none` into view using `@starting-style` and `transition-behavior: allow-discrete`.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "CSS Transitions Level 2"
+  ],
+  "tags": [
+    "starting-style",
+    "allow-discrete",
+    "dialog",
+    "popover"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@starting-style"
+  },
+  "pitfalls": [
+    "Omitting `overlay 180ms allow-discrete` causes top-layer dialogs/popovers to vanish immediately before their exit fade finishes",
+    "Placing `@starting-style` before the open-state rule loses specificity order"
+  ],
+  "checklist": [
+    "Includes `transition-behavior: allow-discrete` (or shorthand `allow-discrete`) on `display` and `overlay`",
+    "Works cleanly even in browsers without `@starting-style` (snaps open without breaking)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-starting-style-entry/SKILL.md"
+}

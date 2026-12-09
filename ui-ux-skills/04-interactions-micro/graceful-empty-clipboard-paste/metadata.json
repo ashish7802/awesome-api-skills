@@ -1,0 +1,52 @@
+{
+  "id": "graceful-empty-clipboard-paste",
+  "name": "Clear Paste & Drop Validation Feedback",
+  "title": "Clear Paste & Drop Validation Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Validate pasted tokens, JSON schemas, or dropped files immediately and explain exact format expectations inline when invalid content is supplied.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Form UX",
+    "Error Recovery"
+  ],
+  "tags": [
+    "paste-validation",
+    "json-editor",
+    "file-validation",
+    "feedback"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/error-message-guidelines/"
+  },
+  "pitfalls": [
+    "Silently ignoring a dropped unsupported `.exe` or oversized `.mov` file leaves users thinking drag-and-drop is broken",
+    "Showing raw byte counts like `15728640 bytes` instead of human-readable `15.0 MB`"
+  ],
+  "checklist": [
+    "Rejects invalid files immediately with human-readable sizes and allowed extensions",
+    "Valid files in a mixed batch still proceed while only rejected files flag inline errors"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/graceful-empty-clipboard-paste/SKILL.md"
+}

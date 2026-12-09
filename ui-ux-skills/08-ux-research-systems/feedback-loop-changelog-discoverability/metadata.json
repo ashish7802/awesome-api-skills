@@ -1,0 +1,51 @@
+{
+  "id": "feedback-loop-changelog-discoverability",
+  "name": "Contextual What’s-New & Non-Blocking Feature Discovery",
+  "title": "Contextual What’s-New & Non-Blocking Feature Discovery",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Product UX",
+  "difficulty": "Foundational",
+  "description": "Surface major new capabilities (like newly added skill domains or keyboard shortcuts) via a subtle dismissible header chip or inline What’s New drawer rather than intrusive modal popups that interrupt returning users mid-task.",
+  "categories": [
+    "UX Research & Systems",
+    "Product UX"
+  ],
+  "standards": [
+    "Product-Led UX Discovery Patterns"
+  ],
+  "tags": [
+    "feature-discovery",
+    "changelog",
+    "non-blocking",
+    "retention"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/popups/"
+  },
+  "pitfalls": [
+    "Stacking a cookie banner, newsletter popup, chat bubble, and \"What’s New\" modal simultaneously on load drives immediate exits",
+    "Leaving \"NEW\" badges permanently on features shipped 18 months ago"
+  ],
+  "checklist": [
+    "Announcements never block primary workspace interactions",
+    "Includes clear expiration or persistent user dismissal"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/feedback-loop-changelog-discoverability/SKILL.md"
+}

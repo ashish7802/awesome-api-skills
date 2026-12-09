@@ -1,16 +1,21 @@
 import React, { useState, useMemo } from 'react';
 import { Diagnostic } from '../types';
+import { safeCopyText } from '../utils/skillFilters';
 import { Sparkles, Check, Copy, CheckCircle2, FileCode, Search } from 'lucide-react';
 
 const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> = {
   stripe: {
     label: 'Stripe (Payments)',
     data: {
+      id: 'stripe',
       name: 'stripe',
       version: '1.0.0',
       description: 'Financial infrastructure platform for online payments, billing, and webhooks.',
       categories: ['Payments', 'Commerce'],
+      tags: ['stripe', 'payments', 'webhooks', 'billing'],
       languages: ['typescript', 'python'],
+      sdkLanguages: ['typescript', 'python'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://stripe.com/docs/api' },
@@ -37,11 +42,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   'vercel-ai-sdk': {
     label: 'Vercel AI SDK (v4+)',
     data: {
+      id: 'vercel-ai-sdk',
       name: 'vercel-ai-sdk',
       version: '1.0.0',
       description: 'TypeScript toolkit for building AI applications with streamText, generateObject, and multi-provider routing.',
       categories: ['AI', 'Developer Tools'],
+      tags: ['vercel-ai-sdk', 'streaming', 'llm', 'structured-outputs'],
       languages: ['typescript'],
+      sdkLanguages: ['typescript'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'Apache-2.0',
       links: { 'API Reference': 'https://sdk.vercel.ai/docs' },
@@ -68,11 +77,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   langgraph: {
     label: 'LangGraph (Agent Workflows)',
     data: {
+      id: 'langgraph',
       name: 'langgraph',
       version: '1.0.0',
       description: 'Stateful, multi-actor agent orchestration framework with cycles, persistence, and human-in-the-loop control.',
       categories: ['AI', 'Workflows', 'Developer Tools'],
+      tags: ['langgraph', 'agents', 'workflows', 'stateful'],
       languages: ['typescript', 'python'],
+      sdkLanguages: ['typescript', 'python'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://langchain-ai.github.io/langgraph/' },
@@ -99,11 +112,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   'cloudflare-d1': {
     label: 'Cloudflare D1 (Edge SQL)',
     data: {
+      id: 'cloudflare-d1',
       name: 'cloudflare-d1',
       version: '1.0.0',
       description: "Cloudflare's native serverless SQLite edge database with read replication and batch transactions.",
       categories: ['Databases', 'Cloud', 'Serverless'],
+      tags: ['cloudflare', 'd1', 'sqlite', 'edge'],
       languages: ['typescript', 'sql'],
+      sdkLanguages: ['typescript', 'sql'],
+      authType: 'bearer_token',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://developers.cloudflare.com/d1/' },
@@ -130,11 +147,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   supabase: {
     label: 'Supabase (Database & Auth)',
     data: {
+      id: 'supabase',
       name: 'supabase',
       version: '1.0.0',
       description: 'Open source Firebase alternative providing Postgres database, Auth, and Storage.',
       categories: ['Databases', 'Authentication', 'Storage'],
+      tags: ['supabase', 'postgres', 'auth', 'rls'],
       languages: ['typescript', 'python', 'sql'],
+      sdkLanguages: ['typescript', 'python', 'sql'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://supabase.com/docs/reference/javascript/introduction' },
@@ -161,11 +182,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   openai: {
     label: 'OpenAI (LLM & Embeddings)',
     data: {
+      id: 'openai',
       name: 'openai',
       version: '1.0.0',
       description: 'Frontier AI models for natural language generation, reasoning, embeddings, and vision.',
       categories: ['AI', 'Machine Learning'],
+      tags: ['openai', 'llm', 'embeddings', 'streaming'],
       languages: ['typescript', 'python'],
+      sdkLanguages: ['typescript', 'python'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://platform.openai.com/docs/api-reference' },
@@ -192,11 +217,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   deepseek: {
     label: 'DeepSeek (R1 Reasoning & V3)',
     data: {
+      id: 'deepseek',
       name: 'deepseek',
       version: '1.0.0',
       description: 'DeepSeek frontier reasoning (R1) and general chat (V3) models with OpenAI-compatible API endpoints.',
       categories: ['AI', 'Machine Learning'],
+      tags: ['deepseek', 'reasoning', 'llm', 'openai-compatible'],
       languages: ['typescript', 'python'],
+      sdkLanguages: ['typescript', 'python'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://platform.deepseek.com/api-docs' },
@@ -223,11 +252,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   qdrant: {
     label: 'Qdrant (Vector DB & RAG)',
     data: {
+      id: 'qdrant',
       name: 'qdrant',
       version: '1.0.0',
       description: 'Vector similarity search engine and database for production AI embeddings and RAG pipelines.',
       categories: ['AI', 'Databases', 'Search'],
+      tags: ['qdrant', 'vector-db', 'rag', 'embeddings'],
       languages: ['typescript', 'python', 'rust'],
+      sdkLanguages: ['typescript', 'python', 'rust'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'Apache-2.0',
       links: { 'API Reference': 'https://qdrant.tech/documentation/' },
@@ -254,11 +287,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   clerk: {
     label: 'Clerk (Authentication)',
     data: {
+      id: 'clerk',
       name: 'clerk',
       version: '1.0.0',
       description: 'Comprehensive authentication, user management, and session middleware for modern web frameworks.',
       categories: ['Authentication', 'Security'],
+      tags: ['clerk', 'auth', 'sessions', 'middleware'],
       languages: ['typescript'],
+      sdkLanguages: ['typescript'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'MIT',
       links: { 'API Reference': 'https://clerk.com/docs' },
@@ -285,11 +322,15 @@ const PRESETS: Record<string, { label: string; data: Record<string, unknown> }> 
   inngest: {
     label: 'Inngest (Durable Workflows)',
     data: {
+      id: 'inngest',
       name: 'inngest',
       version: '1.0.0',
       description: 'Event-driven durable execution engine for background jobs, workflows, and step functions without queues.',
       categories: ['Developer Tools', 'Serverless', 'Workflows'],
+      tags: ['inngest', 'workflows', 'background-jobs', 'durable-execution'],
       languages: ['typescript', 'python'],
+      sdkLanguages: ['typescript', 'python'],
+      authType: 'api_key',
       author: 'Awesome API Skills Team',
       license: 'Apache-2.0',
       links: { 'API Reference': 'https://www.inngest.com/docs' },
@@ -333,11 +374,15 @@ export const PlaygroundView: React.FC = () => {
       setMetadataText(
         JSON.stringify(
           {
+            id: 'custom-skill',
             name: 'custom-skill',
             version: '1.0.0',
             description: 'A custom verified API skill specification.',
             categories: ['Developer Tools'],
+            tags: ['custom', 'api'],
             languages: ['typescript'],
+            sdkLanguages: ['typescript'],
+            authType: 'api_key',
             author: 'Skill Author',
             license: 'MIT',
             links: { 'API Reference': 'https://example.com/docs' },
@@ -449,7 +494,7 @@ export const PlaygroundView: React.FC = () => {
     }
 
     // V-005: Agent Compatibility
-    const validAgents = ['cursor', 'claude-code', 'cline', 'continue', 'codex', 'gemini-cli'];
+    const validAgents = ['cursor', 'claude-code', 'cline', 'continue', 'codex-cli', 'gemini-cli'];
     if (!Array.isArray(m.supportedAgents) || m.supportedAgents.length === 0) {
       diagnostics.push({
         rule: 'V-005',
@@ -651,12 +696,14 @@ ${checklistItems}
     };
   }, [parsedMetadata, searchQuery]);
 
-  const copyToClipboard = (content: unknown, targetId: string) => {
+  const copyToClipboard = async (content: unknown, targetId: string) => {
     if (!content) return;
     const str = typeof content === 'string' ? content : JSON.stringify(content, null, 2);
-    navigator.clipboard.writeText(str);
-    setCopiedTarget(targetId);
-    setTimeout(() => setCopiedTarget(''), 2000);
+    const ok = await safeCopyText(str);
+    if (ok) {
+      setCopiedTarget(targetId);
+      setTimeout(() => setCopiedTarget((curr) => (curr === targetId ? '' : curr)), 2000);
+    }
   };
 
   return (
@@ -765,7 +812,7 @@ ${checklistItems}
             >
               <span>Validator</span>
               {errorCount > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full bg-rose-500 text-white text-[10px] font-bold">
+                <span className="px-1.5 py-0.5 rounded-full bg-rose-500 text-white text-[10px] font-bold">
                   {errorCount}
                 </span>
               )}

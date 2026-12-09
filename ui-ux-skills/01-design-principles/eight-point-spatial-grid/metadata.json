@@ -1,0 +1,52 @@
+{
+  "id": "eight-point-spatial-grid",
+  "name": "8pt Spatial Grid System (with 4pt Half-Steps)",
+  "title": "8pt Spatial Grid System (with 4pt Half-Steps)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Layout & Grids",
+  "difficulty": "Foundational",
+  "description": "Derive all padding, gaps, margins, and component heights from an 8px rhythm (4, 8, 12, 16, 24, 32, 48, 64) for effortless visual harmony.",
+  "categories": [
+    "Design Principles",
+    "Layout & Grids"
+  ],
+  "standards": [
+    "Material Design 3",
+    "Design Systems"
+  ],
+  "tags": [
+    "8pt-grid",
+    "spacing-scale",
+    "layout",
+    "rhythm"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/foundations/layout/understanding-layout/spacing"
+  },
+  "pitfalls": [
+    "Using arbitrary pixel spacing like 13px, 19px, and 27px across sibling cards creates subtle misalignment",
+    "Forcing icons or line-heights onto rigid 8px boxes when 4px half-steps are needed for optical centering"
+  ],
+  "checklist": [
+    "Spacing scale uses consistent multiples of 4px/8px expressed in `rem` units",
+    "Section gaps are visibly larger than card gaps, which are larger than internal element gaps"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/eight-point-spatial-grid/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "drag-file-window-overlay",
+  "name": "Full-Window File Drop Overlay Feedback",
+  "title": "Full-Window File Drop Overlay Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Track balanced `dragenter`/`dragleave` depth counters across the window so dragging a file anywhere over the workspace displays a crisp drop target without flickering over child elements.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "HTML Drag and Drop API"
+  ],
+  "tags": [
+    "drag-enter",
+    "file-drop",
+    "counter",
+    "flicker-fix"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API"
+  },
+  "pitfalls": [
+    "Toggling a boolean directly on `dragenter`/`dragleave` causes violent flickering every time the pointer crosses child element borders",
+    "Activating the file upload overlay when the user merely drags highlighted text inside the page—check `types.includes(\"Files\")`"
+  ],
+  "checklist": [
+    "Uses an integer `dragDepth` counter and resets to `0` on `drop`",
+    "Checks `e.dataTransfer?.types.includes(\"Files\")` before showing drop overlay"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/drag-file-window-overlay/SKILL.md"
+}

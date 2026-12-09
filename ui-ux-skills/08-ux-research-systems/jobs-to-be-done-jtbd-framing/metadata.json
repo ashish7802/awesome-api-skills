@@ -1,0 +1,51 @@
+{
+  "id": "jobs-to-be-done-jtbd-framing",
+  "name": "Outcome-Driven Product Design with Jobs-to-be-Done (JTBD)",
+  "title": "Outcome-Driven Product Design with Jobs-to-be-Done (JTBD)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Foundational",
+  "description": "Frame features around situational user progress (\"When [situation], I want to [motivation], so I can [expected outcome]\") rather than demographic stereotypes, keeping workflows tightly aligned to real user triggers.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "Jobs-to-be-Done (Christensen / Klement)"
+  ],
+  "tags": [
+    "jtbd",
+    "job-stories",
+    "product-discovery",
+    "ux-strategy"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/jobs-to-be-done/"
+  },
+  "pitfalls": [
+    "Writing solution-prescribing job stories (\"I want a floating purple dropdown\") instead of outcome-focused motivations",
+    "Inventing job stories in a conference room without interviewing real users about recent switches or frustrations"
+  ],
+  "checklist": [
+    "Focuses on situational context (`When...`) and measurable progress (`So I can...`)",
+    "Grounded in direct user interviews rather than internal assumptions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/jobs-to-be-done-jtbd-framing/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "prevent-accidental-form-submit-enter",
+  "name": "Explicit `type=\"button\"` Discipline Inside Forms",
+  "title": "Explicit `type=\"button\"` Discipline Inside Forms",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Always specify `type=\"button\"` on non-submit buttons (Cancel, Clear, Toggle, Add Row) because HTML `<button>` defaults to `type=\"submit\"` inside any `<form>`.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "HTML Living Standard"
+  ],
+  "tags": [
+    "button-type",
+    "forms",
+    "bug-prevention",
+    "html"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button"
+  },
+  "pitfalls": [
+    "Omitting `type=\"button\"` on a \"Show password\" or \"Remove tag\" button causes clicking it—or pressing Enter in an input—to accidentally submit the form",
+    "Using `<div>` instead of `<button type=\"button\">` to dodge submit behavior breaks keyboard accessibility"
+  ],
+  "checklist": [
+    "Every non-submit `<button>` explicitly declares `type=\"button\"`",
+    "Pressing Enter inside a single-line input triggers the intended primary `type=\"submit\"` action"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/prevent-accidental-form-submit-enter/SKILL.md"
+}

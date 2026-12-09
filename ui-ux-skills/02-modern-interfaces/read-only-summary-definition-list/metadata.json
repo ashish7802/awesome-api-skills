@@ -1,0 +1,51 @@
+{
+  "id": "read-only-summary-definition-list",
+  "name": "Structured Key-Value Inspector (`<dl>` Grid)",
+  "title": "Structured Key-Value Inspector (`<dl>` Grid)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Render entity metadata (owner, timestamps, region, protocol, version) using semantic `<dl>`, `<dt>`, and `<dd>` elements laid out in a crisp responsive grid.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "HTML Living Standard"
+  ],
+  "tags": [
+    "definition-list",
+    "metadata",
+    "inspector",
+    "semantics"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl"
+  },
+  "pitfalls": [
+    "Using bare nested `<div><span>` pairs loses programmatic term-to-value association for screen readers",
+    "Leaving empty values completely blank instead of displaying a clear em-dash (`—`) or \"Not configured\""
+  ],
+  "checklist": [
+    "Pairs every `<dt>` and `<dd>` inside a grouping `<div>` (valid HTML5) for clean CSS Grid alignment",
+    "Empty values render a consistent fallback placeholder"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/read-only-summary-definition-list/SKILL.md"
+}

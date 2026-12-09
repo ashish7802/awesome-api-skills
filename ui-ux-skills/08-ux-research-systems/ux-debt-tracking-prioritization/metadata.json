@@ -1,0 +1,51 @@
+{
+  "id": "ux-debt-tracking-prioritization",
+  "name": "Systematic UX Debt Register & Impact-vs-Effort Triage",
+  "title": "Systematic UX Debt Register & Impact-vs-Effort Triage",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Ops",
+  "difficulty": "Intermediate",
+  "description": "Log visual inconsistencies, broken responsive breakpoints, missing focus states, and copy papercuts in a dedicated UX Debt backlog scored by User Severity × Traffic Frequency vs Fix Effort—allocating 15–20% of sprint capacity to polish.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Ops"
+  ],
+  "standards": [
+    "NN/g UX Debt Management"
+  ],
+  "tags": [
+    "ux-debt",
+    "quality",
+    "triage",
+    "design-ops"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/ux-debt/"
+  },
+  "pitfalls": [
+    "Letting dozens of \"minor\" polish bugs accumulate silently until the product feels untrustworthy and fragile",
+    "Bundling UX fixes exclusively into giant annual \"redesigns\" instead of continuous weekly remediation"
+  ],
+  "checklist": [
+    "Accessibility and functional blockers (Severity 3–4) are prioritized alongside P1 engineering bugs",
+    "Tracks verified resolution via automated tests so fixed UX debt never regresses"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/ux-debt-tracking-prioritization/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "pagination-vs-load-more",
+  "name": "Pagination vs Load-More Catalog Navigation",
+  "title": "Pagination vs Load-More Catalog Navigation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Search & Filtering",
+  "difficulty": "Intermediate",
+  "description": "Use numbered pagination or explicit \"Load more\" buttons (with total count display) for large catalogs so users can reach the footer and keep stable back-button history.",
+  "categories": [
+    "Modern Interfaces",
+    "Search & Filtering"
+  ],
+  "standards": [
+    "NN/g Pagination Research"
+  ],
+  "tags": [
+    "pagination",
+    "load-more",
+    "catalog",
+    "navigation"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/infinite-scrolling-tips/"
+  },
+  "pitfalls": [
+    "Using infinite scroll on catalog pages with a footer makes the footer permanently unreachable",
+    "Rendering 500+ complex DOM cards simultaneously on first mount degrades INP and scroll frame rate"
+  ],
+  "checklist": [
+    "Shows exact visible vs total count (\"Showing 36 of 466\")",
+    "Resets pagination cleanly whenever search or filter criteria change"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/pagination-vs-load-more/SKILL.md"
+}

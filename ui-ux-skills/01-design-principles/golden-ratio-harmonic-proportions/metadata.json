@@ -1,0 +1,51 @@
+{
+  "id": "golden-ratio-harmonic-proportions",
+  "name": "Harmonic Layout Proportions (2:1, 3:2, Golden Split)",
+  "title": "Harmonic Layout Proportions (2:1, 3:2, Golden Split)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Layout & Grids",
+  "difficulty": "Intermediate",
+  "description": "Balance primary workspaces and supporting sidebars using stable proportions (e.g., 8:4, 7:5, or ~62:38) rather than awkward 50:50 splits when roles differ.",
+  "categories": [
+    "Design Principles",
+    "Layout & Grids"
+  ],
+  "standards": [
+    "Layout Composition"
+  ],
+  "tags": [
+    "proportions",
+    "split-layout",
+    "sidebar",
+    "composition"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/macro-layouts"
+  },
+  "pitfalls": [
+    "Giving a secondary metadata sidebar 50% width starves the main content canvas",
+    "Forgetting a minimum width on sidebars crushes controls on mid-size laptop screens"
+  ],
+  "checklist": [
+    "Primary content receives dominant visual proportion over inspector or metadata rails",
+    "Multi-column proportions collapse cleanly into a single stack below tablet width"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/golden-ratio-harmonic-proportions/SKILL.md"
+}

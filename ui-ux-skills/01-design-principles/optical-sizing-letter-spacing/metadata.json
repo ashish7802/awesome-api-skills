@@ -1,0 +1,52 @@
+{
+  "id": "optical-sizing-letter-spacing",
+  "name": "Optical Sizing & Dynamic Tracking (`letter-spacing`)",
+  "title": "Optical Sizing & Dynamic Tracking (`letter-spacing`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Intermediate",
+  "description": "Tighten tracking slightly on large display headlines, keep body tracking neutral, and open tracking on small uppercase micro-labels.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "CSS Fonts Level 4",
+    "Typography"
+  ],
+  "tags": [
+    "tracking",
+    "letter-spacing",
+    "optical-sizing",
+    "uppercase"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-optical-sizing"
+  },
+  "pitfalls": [
+    "Setting uppercase labels at 11px with 0 letter-spacing makes letters visually blur together",
+    "Applying negative letter-spacing to small body copy destroys legibility"
+  ],
+  "checklist": [
+    "Small all-caps labels include +0.06em to +0.1em letter-spacing",
+    "Display sizes >= 32px use subtle negative tracking (-0.02em to -0.03em)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/optical-sizing-letter-spacing/SKILL.md"
+}

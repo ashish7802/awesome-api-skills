@@ -1,0 +1,52 @@
+{
+  "id": "responsive-mobile-bottom-sheet",
+  "name": "Adaptive Mobile Bottom Sheet to Desktop Popover",
+  "title": "Adaptive Mobile Bottom Sheet to Desktop Popover",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Render contextual filters and action menus as an anchored popover on pointer-fine desktop screens and automatically adapt them into a thumb-friendly bottom sheet on compact mobile viewports.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Apple HIG Sheets",
+    "Material 3 Bottom Sheets"
+  ],
+  "tags": [
+    "bottom-sheet",
+    "adaptive-ui",
+    "mobile-ux",
+    "popover"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/bottom-sheets/overview"
+  },
+  "pitfalls": [
+    "Omitting `env(safe-area-inset-bottom)` places primary sheet action buttons directly under the iOS home indicator bar",
+    "Allowing a bottom sheet to expand to 100dvh without a visible close button traps mobile users"
+  ],
+  "checklist": [
+    "Provides an explicit close button and Escape/backdrop dismissal in both mobile and desktop modes",
+    "Caps mobile sheet height at `<= 85dvh` with internal `overflow-y: auto` scrolling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-mobile-bottom-sheet/SKILL.md"
+}

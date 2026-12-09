@@ -1,0 +1,52 @@
+{
+  "id": "dyslexia-cognitive-readability",
+  "name": "Cognitive & Dyslexia-Friendly Typography Hygiene",
+  "title": "Cognitive & Dyslexia-Friendly Typography Hygiene",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Cognitive Accessibility",
+  "difficulty": "Foundational",
+  "description": "Left-align multi-line body copy (never full `text-align: justify`), avoid long blocks of all-caps or italics, keep paragraphs short, and ensure generous letter/line spacing.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Cognitive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.8",
+    "WCAG 2.2 SC 1.4.12"
+  ],
+  "tags": [
+    "dyslexia",
+    "cognitive",
+    "readability",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html"
+  },
+  "pitfalls": [
+    "Using `text-align: justify` on web copy creates uneven word spacing rivers that hinder dyslexic and low-vision readers",
+    "Setting entire warning paragraphs in ALL CAPS and italics slows reading speed dramatically"
+  ],
+  "checklist": [
+    "Multi-line prose is start-aligned with >= 1.5 line height and <= 75ch measure",
+    "Layout survives WCAG 1.4.12 text-spacing bookmarklet overrides without clipping"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/dyslexia-cognitive-readability/SKILL.md"
+}

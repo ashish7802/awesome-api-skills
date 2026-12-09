@@ -1,0 +1,51 @@
+{
+  "id": "unified-pointer-events-handling",
+  "name": "Unified Pointer Events (`pointerdown` / `setPointerCapture`)",
+  "title": "Unified Pointer Events (`pointerdown` / `setPointerCapture`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Handle mouse, touch, and stylus uniformly through Pointer Events with `setPointerCapture` so dragging sliders, splitters, or canvas nodes never drops outside element bounds.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "W3C Pointer Events Level 3"
+  ],
+  "tags": [
+    "pointer-events",
+    "set-pointer-capture",
+    "touch",
+    "drag"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Element/setPointerCapture"
+  },
+  "pitfalls": [
+    "Listening to both `mousedown` and `touchstart` without guards fires double handlers on hybrid touch laptops",
+    "Forgetting `touch-action: none` on custom drag handles causes mobile browsers to scroll the page and fire `pointercancel`"
+  ],
+  "checklist": [
+    "Custom drag surfaces set `touch-action: none` (or `pan-y` for horizontal-only sliders)",
+    "Handles both `pointerup` and `pointercancel` to clean up drag state reliably"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/unified-pointer-events-handling/SKILL.md"
+}

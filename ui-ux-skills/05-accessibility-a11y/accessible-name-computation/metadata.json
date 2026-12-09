@@ -1,0 +1,52 @@
+{
+  "id": "accessible-name-computation",
+  "name": "Accessible Name Computation & Visible-Label Match",
+  "title": "Accessible Name Computation & Visible-Label Match",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Intermediate",
+  "description": "Ensure every control’s programmatic accessible name contains its visible text label (`WCAG 2.5.3 Label in Name`) so voice-control users (Dragon, Voice Control) can activate buttons by speaking what they see.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.5.3 Label in Name",
+    "AccName 1.2"
+  ],
+  "tags": [
+    "label-in-name",
+    "voice-control",
+    "aria-label",
+    "accname"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html"
+  },
+  "pitfalls": [
+    "Putting `aria-label=\"Open settings modal\"` on a button whose visible text says `\"Preferences\"` breaks voice commands (\"Click Preferences\")",
+    "Forgetting that `aria-label` completely overwrites visible button text in the accessibility tree"
+  ],
+  "checklist": [
+    "Whenever `aria-label` expands a short visible label, it begins with the exact visible text string",
+    "Verified in Chrome DevTools Accessibility Inspector (\"Computed Properties → Name\")"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-name-computation/SKILL.md"
+}

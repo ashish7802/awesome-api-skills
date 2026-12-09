@@ -1,0 +1,51 @@
+{
+  "id": "accessible-modal-scroll-keyboard",
+  "name": "Keyboard Scrollable Modal Content Regions",
+  "title": "Keyboard Scrollable Modal Content Regions",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Keyboard & Focus",
+  "difficulty": "Foundational",
+  "description": "Give long scrollable modal bodies `tabIndex={0}` or ensure focus starts inside the scrollable region so keyboard users can scroll long guides with ArrowDown/PageDown.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Keyboard & Focus"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.1"
+  ],
+  "tags": [
+    "modal-scroll",
+    "keyboard",
+    "scrollable-region",
+    "a11y"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable"
+  },
+  "pitfalls": [
+    "A long read-only Terms or SKILL.md modal with no focusable elements inside the body makes it impossible for keyboard users to scroll down",
+    "Setting `overflow: hidden` on the modal container without `flex-1 min-h-0` on the inner body cuts off content permanently on small laptop screens"
+  ],
+  "checklist": [
+    "Long scrollable modal body scrolls smoothly with ArrowDown/PageDown via keyboard",
+    "Footer Close button stays anchored and reachable without scrolling 10 screens"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-modal-scroll-keyboard/SKILL.md"
+}

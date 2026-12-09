@@ -1,0 +1,51 @@
+{
+  "id": "css-math-round-mod-rem",
+  "name": "Grid-Snapped Calculations with CSS `round()`, `mod()`, `rem()`",
+  "title": "Grid-Snapped Calculations with CSS `round()`, `mod()`, `rem()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Advanced",
+  "description": "Snap dynamic layout widths, font sizes, or repeating tile counts cleanly to exact design-grid increments using native CSS stepped math functions like `round(down, 100%, 240px)`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Values and Units Module Level 4"
+  ],
+  "tags": [
+    "css-math",
+    "round",
+    "mod",
+    "grid-snapping"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/round"
+  },
+  "pitfalls": [
+    "Providing incompatible unit types to `round(value, step)` (e.g., `px` and unitless) makes the declaration invalid",
+    "Forgetting a baseline `width: 100%` declaration immediately prior for older browser engines"
+  ],
+  "checklist": [
+    "Pairs stepped math values with a compatible baseline fallback declaration",
+    "Matches unit dimensions between dividend and modulus/step interval"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-math-round-mod-rem/SKILL.md"
+}

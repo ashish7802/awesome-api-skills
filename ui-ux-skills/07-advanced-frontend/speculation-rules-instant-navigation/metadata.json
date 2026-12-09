@@ -1,0 +1,51 @@
+{
+  "id": "speculation-rules-instant-navigation",
+  "name": "Near-Instant Page Navigations with Speculation Rules API",
+  "title": "Near-Instant Page Navigations with Speculation Rules API",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Advanced",
+  "description": "Prefetch or prerender high-probability next-page navigations conservatively on hover/pointerdown (`eagerness: \"moderate\"`) using `<script type=\"speculationrules\">` while respecting Save-Data and avoiding state-mutating URLs.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "WICG Speculation Rules API"
+  ],
+  "tags": [
+    "speculation-rules",
+    "prerender",
+    "prefetch",
+    "navigation-perf"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API"
+  },
+  "pitfalls": [
+    "Prerendering logout, checkout, or analytics-triggering URLs causes unintended side effects before the user clicks",
+    "Using `eagerness: \"immediate\"` on every link in a 200-link directory wastes user bandwidth and server capacity"
+  ],
+  "checklist": [
+    "Excludes destructive/auth endpoints (`/logout`, `/delete`) via `\"not\"` match rules",
+    "Uses `\"moderate\"` or `\"conservative\"` eagerness for directory links"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/speculation-rules-instant-navigation/SKILL.md"
+}

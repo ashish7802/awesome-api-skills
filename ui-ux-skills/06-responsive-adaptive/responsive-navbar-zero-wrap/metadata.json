@@ -1,0 +1,51 @@
+{
+  "id": "responsive-navbar-zero-wrap",
+  "name": "Single-Line Responsive Navigation Bar (Zero Wrap / Clean Mobile Bar)",
+  "title": "Single-Line Responsive Navigation Bar (Zero Wrap / Clean Mobile Bar)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Foundational",
+  "description": "Keep desktop navigation labels strictly single-line (`whitespace-nowrap shrink-0`) with tuned gap scaling and transition cleanly to a dedicated compact mobile bar or accessible drawer.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Responsive Navigation UX"
+  ],
+  "tags": [
+    "navbar",
+    "responsive-nav",
+    "single-line",
+    "mobile-menu"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/navigation"
+  },
+  "pitfalls": [
+    "Letting 2-word navbar items like `\"Skills Catalog\"` wrap onto 2 stacked lines at 1024px breaks header height alignment",
+    "Allowing right-side search + GitHub buttons to collide with center navigation at `768px–1024px` tablet widths"
+  ],
+  "checklist": [
+    "Zero nav items wrap to two lines across 768px, 1024px, 1280px, and 1440px",
+    "Mobile nav bar remains cleanly scrollable or opens an accessible drawer with zero horizontal page overflow"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-navbar-zero-wrap/SKILL.md"
+}

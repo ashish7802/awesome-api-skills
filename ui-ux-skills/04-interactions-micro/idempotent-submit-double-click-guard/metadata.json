@@ -1,0 +1,52 @@
+{
+  "id": "idempotent-submit-double-click-guard",
+  "name": "Double-Click Submit Protection & Button Width Lock",
+  "title": "Double-Click Submit Protection & Button Width Lock",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Prevent duplicate API requests by locking submission state during in-flight promises while preserving exact button width so surrounding controls never shift.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Form UX",
+    "API Idempotency"
+  ],
+  "tags": [
+    "double-submit",
+    "loading-button",
+    "idempotency",
+    "forms"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+  },
+  "pitfalls": [
+    "Using `disabled` during loading without keeping the button in a readable busy state can drop focus on click—alternatively use `aria-disabled=\"true\"` and early-return in `onSubmit`",
+    "Swapping a wide label for a tiny 16px spinner shrinks the button and shifts the entire footer bar"
+  ],
+  "checklist": [
+    "Button width stays locked when transitioning to loading state",
+    "Early-returns on `if (submitting) return;` inside submit handler to guarantee single flight"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/idempotent-submit-double-click-guard/SKILL.md"
+}

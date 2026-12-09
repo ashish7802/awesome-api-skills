@@ -1,0 +1,51 @@
+{
+  "id": "shneiderman-eight-golden-rules",
+  "name": "Shneiderman's Eight Golden Rules of UI",
+  "title": "Shneiderman's Eight Golden Rules of UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Intermediate",
+  "description": "Apply Shneiderman’s classic interaction principles: consistency, universal usability, informative feedback, closure dialogs, error prevention, easy reversal, internal locus of control, and reduced memory load.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "HCI / Shneiderman"
+  ],
+  "tags": [
+    "shneiderman",
+    "hci",
+    "heuristics",
+    "interaction-design"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.cs.umd.edu/users/ben/goldenrules.html"
+  },
+  "pitfalls": [
+    "Triggering unexpected automatic page reloads or modal popups that strip away the user’s sense of control",
+    "Failing to give explicit closure after multi-step workflows complete"
+  ],
+  "checklist": [
+    "Users initiate state transitions rather than being surprised by unrequested auto-navigations",
+    "Destructive or bulk edits support reversal via Undo or history stack"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/shneiderman-eight-golden-rules/SKILL.md"
+}

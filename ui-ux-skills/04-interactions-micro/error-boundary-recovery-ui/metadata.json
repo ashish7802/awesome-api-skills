@@ -1,0 +1,52 @@
+{
+  "id": "error-boundary-recovery-ui",
+  "name": "Graceful React Error Boundary Fallback & Recovery Action",
+  "title": "Graceful React Error Boundary Fallback & Recovery Action",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "Isolate widget or route crashes inside granular Error Boundaries that preserve top-level navigation and offer a clean \"Retry View\" reset action.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "React Error Boundaries",
+    "Resilient UI"
+  ],
+  "tags": [
+    "error-boundary",
+    "recovery",
+    "resilience",
+    "react"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary"
+  },
+  "pitfalls": [
+    "Letting one malformed chart payload white-screen the entire application including the navigation bar",
+    "Showing a broken Retry button that does not actually reset component error state"
+  ],
+  "checklist": [
+    "Navbar remains functional even if an inner panel fails",
+    "Fallback UI provides a genuine recovery button and plain-language explanation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/error-boundary-recovery-ui/SKILL.md"
+}

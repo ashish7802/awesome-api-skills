@@ -1,0 +1,51 @@
+{
+  "id": "preloading-critical-resources",
+  "name": "Resource Hints Discipline (`preconnect`, `preload`, `modulepreload`)",
+  "title": "Resource Hints Discipline (`preconnect`, `preload`, `modulepreload`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Core Web Vitals",
+  "difficulty": "Intermediate",
+  "description": "Accelerate critical fonts, hero imagery, and API origins with targeted `<link rel=\"preconnect\">` and `<link rel=\"preload\">`, strictly capping hints to 2–4 above-the-fold essentials so they never starve main scripts.",
+  "categories": [
+    "Advanced Frontend",
+    "Core Web Vitals"
+  ],
+  "standards": [
+    "W3C Resource Hints Specification"
+  ],
+  "tags": [
+    "preconnect",
+    "preload",
+    "resource-hints",
+    "lcp"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/preconnect-and-dns-prefetch"
+  },
+  "pitfalls": [
+    "Adding 15 `<link rel=\"preload\">` tags for below-the-fold images and secondary tabs causes bandwidth contention and makes LCP worse",
+    "Forgetting `crossorigin` on `fonts.gstatic.com` preconnect opens an unused non-CORS connection while fonts open a second CORS connection"
+  ],
+  "checklist": [
+    "Limits `<link rel=\"preconnect\">` to 2–3 critical third-party origins used above the fold",
+    "Zero Chrome DevTools warnings about unused preloaded resources"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/preloading-critical-resources/SKILL.md"
+}

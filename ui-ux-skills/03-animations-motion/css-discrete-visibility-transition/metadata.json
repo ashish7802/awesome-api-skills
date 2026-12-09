@@ -1,0 +1,51 @@
+{
+  "id": "css-discrete-visibility-transition",
+  "name": "Clean `visibility` + `opacity` Fade Without Ghost Clicks",
+  "title": "Clean `visibility` + `opacity` Fade Without Ghost Clicks",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Foundations",
+  "difficulty": "Foundational",
+  "description": "Pair `opacity` with delayed `visibility` transitions (or `allow-discrete`) so faded-out tooltips and menus never intercept accidental mouse clicks or trap focus.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Foundations"
+  ],
+  "standards": [
+    "CSS Transitions"
+  ],
+  "tags": [
+    "visibility",
+    "opacity",
+    "pointer-events",
+    "fade"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/visibility"
+  },
+  "pitfalls": [
+    "Fading a panel to `opacity: 0` without `visibility: hidden` or `pointer-events: none` leaves an invisible wall blocking clicks underneath",
+    "Putting `visibility: hidden` immediately on close cuts off the fade-out animation abruptly"
+  ],
+  "checklist": [
+    "Delay `visibility: hidden` until fade-out finishes; set `visibility: visible` immediately on open",
+    "Hidden elements never accept Tab focus or pointer clicks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-discrete-visibility-transition/SKILL.md"
+}

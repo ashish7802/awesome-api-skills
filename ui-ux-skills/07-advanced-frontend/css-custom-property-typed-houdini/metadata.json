@@ -1,0 +1,51 @@
+{
+  "id": "css-custom-property-typed-houdini",
+  "name": "Animatable Typed Tokens with CSS `@property`",
+  "title": "Animatable Typed Tokens with CSS `@property`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Advanced",
+  "description": "Register CSS custom properties with explicit types (`<color>`, `<percentage>`, `<angle>`) via `@property` so browsers can interpolate gradients, radial progress rings, and theme transitions smoothly and validate fallbacks.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Properties and Values API Level 1"
+  ],
+  "tags": [
+    "at-property",
+    "houdini",
+    "custom-properties",
+    "gradients"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@property"
+  },
+  "pitfalls": [
+    "Omitting `inherits` or `initial-value` when `syntax` is not `*` invalidates the entire `@property` rule silently",
+    "Setting `inherits: true` on a rapidly animated `--progress` variable forces style recalculation on every descendant node"
+  ],
+  "checklist": [
+    "Sets `inherits: false` on animated custom properties to keep style recalc scoped",
+    "Provides a valid `initial-value` matching the declared `syntax` type"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-custom-property-typed-houdini/SKILL.md"
+}

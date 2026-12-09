@@ -1,0 +1,52 @@
+{
+  "id": "react-use-id-accessible-aria",
+  "name": "Collision-Free Accessible IDs with React `useId`",
+  "title": "Collision-Free Accessible IDs with React `useId`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "React Concurrent UI",
+  "difficulty": "Foundational",
+  "description": "Generate SSR-safe, globally unique IDs via `useId()` to wire `<label htmlFor>`, `aria-describedby`, `aria-controls`, and SVG `<linearGradient>` IDs cleanly when components render multiple times on the same page.",
+  "categories": [
+    "Advanced Frontend",
+    "React Concurrent UI"
+  ],
+  "standards": [
+    "React 18/19 Hooks",
+    "WAI-ARIA 1.2"
+  ],
+  "tags": [
+    "useId",
+    "react",
+    "aria",
+    "ssr-safe"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/useId"
+  },
+  "pitfalls": [
+    "Using `useId()` as a React list `key` prop—keys must come from stable domain data IDs",
+    "Hardcoding static IDs like `id=\"search-input\"` breaks label association when two instances mount simultaneously"
+  ],
+  "checklist": [
+    "Every reusable form input, dialog title, and error hint uses `useId()` prefixes",
+    "Zero duplicate `id` attributes in the rendered DOM"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/react-use-id-accessible-aria/SKILL.md"
+}

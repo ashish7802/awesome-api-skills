@@ -1,0 +1,51 @@
+{
+  "id": "css-linear-spring-easing",
+  "name": "CSS `linear()` Multi-Point Spring & Bounce Easing",
+  "title": "CSS `linear()` Multi-Point Spring & Bounce Easing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Foundations",
+  "difficulty": "Intermediate",
+  "description": "Express authentic damped spring curves natively in pure CSS via the `linear()` easing function without shipping a JavaScript physics runtime.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Foundations"
+  ],
+  "standards": [
+    "CSS Easing Functions Level 2"
+  ],
+  "tags": [
+    "linear-easing",
+    "spring",
+    "css-motion",
+    "zero-js"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function/linear"
+  },
+  "pitfalls": [
+    "Using overly bouncy under-damped springs on utilitarian enterprise dropdowns feels cartoonish",
+    "Forgetting a graceful `cubic-bezier` fallback declaration before `linear()` for older browsers"
+  ],
+  "checklist": [
+    "Includes a standard `cubic-bezier` fallback prior to `linear()`",
+    "Spring overshoot stays subtle (<= 4%) for everyday productivity controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-linear-spring-easing/SKILL.md"
+}

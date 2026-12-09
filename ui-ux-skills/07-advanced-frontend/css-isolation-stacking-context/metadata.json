@@ -1,0 +1,51 @@
+{
+  "id": "css-isolation-stacking-context",
+  "name": "Bug-Free Stacking Contexts with `isolation: isolate`",
+  "title": "Bug-Free Stacking Contexts with `isolation: isolate`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Create a clean, predictable stacking context on component roots with `isolation: isolate` so internal `z-index` layers and `mix-blend-mode` effects stay trapped inside the component without needing arbitrary `z-index: 1`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "Compositing and Blending Level 1"
+  ],
+  "tags": [
+    "isolation",
+    "stacking-context",
+    "z-index",
+    "blend-mode"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/isolation"
+  },
+  "pitfalls": [
+    "Setting `z-index: -1` without an isolated parent sends the element behind the root page background where it disappears completely",
+    "Using `opacity: 0.99` or `transform: translateZ(0)` just to create a stacking context creates unnecessary GPU layers and breaks fixed descendants"
+  ],
+  "checklist": [
+    "Uses `isolation: isolate` on self-contained components with internal negative or local `z-index` layers",
+    "Keeps global `z-index` tokens small and documented (e.g., dropdown 20, sticky 30, modal 50)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-isolation-stacking-context/SKILL.md"
+}

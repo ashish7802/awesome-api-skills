@@ -1,0 +1,52 @@
+{
+  "id": "deep-linkable-url-filter-state",
+  "name": "Shareable URL Query-Param State Sync",
+  "title": "Shareable URL Query-Param State Sync",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Intermediate",
+  "description": "Sync active tabs, search queries, filters, and sort orders to URL query parameters (`URLSearchParams`) using `replaceState` so links are shareable and Back works naturally.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "URLSearchParams API",
+    "History API"
+  ],
+  "tags": [
+    "url-state",
+    "deep-linking",
+    "filters",
+    "history"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams"
+  },
+  "pitfalls": [
+    "Calling `history.pushState` on every search keystroke pollutes browser history with 20 broken Back entries",
+    "Leaving default `\"All\"` or empty params in URLs creates messy links"
+  ],
+  "checklist": [
+    "Uses `replaceState` for live typing/filters and `pushState` for distinct view transitions",
+    "Reloading or pasting a filtered URL restores the exact view cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/deep-linkable-url-filter-state/SKILL.md"
+}

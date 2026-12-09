@@ -1,0 +1,51 @@
+{
+  "id": "css-color-scheme-native-controls",
+  "name": "Dark-Aware Native Controls & Scrollbars via `color-scheme`",
+  "title": "Dark-Aware Native Controls & Scrollbars via `color-scheme`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Foundational",
+  "description": "Set `color-scheme: dark` (or `light dark`) on `:root` so browser-painted scrollbars, `<select>` dropdowns, date pickers, checkboxes, and initial paint canvas match the app theme with zero white flash.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Color Adjustment Module Level 1"
+  ],
+  "tags": [
+    "color-scheme",
+    "native-controls",
+    "scrollbars",
+    "dark-mode"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme"
+  },
+  "pitfalls": [
+    "Styling a dark page without `color-scheme: dark` leaves bright white native scrollbars and glaring white `<option>` menus on Windows/Linux",
+    "Adding `color-scheme` only inside a JS-injected class instead of the initial `<meta name=\"color-scheme\">` causes a white FOUC flash"
+  ],
+  "checklist": [
+    "Includes `<meta name=\"color-scheme\" content=\"dark\">` or matching CSS `:root { color-scheme }`",
+    "Native `<select>`, `<input type=\"date\">`, and scrollbars blend seamlessly with the UI surface"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-color-scheme-native-controls/SKILL.md"
+}

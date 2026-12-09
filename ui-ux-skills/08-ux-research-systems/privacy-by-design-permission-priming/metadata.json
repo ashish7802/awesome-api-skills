@@ -1,0 +1,52 @@
+{
+  "id": "privacy-by-design-permission-priming",
+  "name": "Contextual Permission Priming & Privacy-Respecting Prompts",
+  "title": "Contextual Permission Priming & Privacy-Respecting Prompts",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Ethical & Inclusive UX",
+  "difficulty": "Foundational",
+  "description": "Never fire OS browser permission prompts (Notifications, Geolocation, Clipboard, Camera) on initial page load—wait until the user initiates a relevant action, explain the clear user benefit first, and respect \"Not now\" gracefully.",
+  "categories": [
+    "UX Research & Systems",
+    "Ethical & Inclusive UX"
+  ],
+  "standards": [
+    "Chrome Permissions UX Guidelines",
+    "Apple HIG Requesting Permission"
+  ],
+  "tags": [
+    "permissions",
+    "privacy-ux",
+    "notifications",
+    "trust"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/permission-ux"
+  },
+  "pitfalls": [
+    "Triggering `Notification.requestPermission()` 2 seconds after landing leads to > 90% permanent browser blocks and triggers Chrome Quiet UI throttling",
+    "Dead-ending the app when a user declines an optional permission instead of offering manual input"
+  ],
+  "checklist": [
+    "Zero unsolicited OS permission prompts on initial page load",
+    "Always offers a clean manual fallback if permission is denied"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/privacy-by-design-permission-priming/SKILL.md"
+}

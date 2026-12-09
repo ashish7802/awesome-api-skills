@@ -1,0 +1,52 @@
+{
+  "id": "route-transition-scroll-restoration",
+  "name": "Coordinated View Transition & Scroll-to-Top Restoration",
+  "title": "Coordinated View Transition & Scroll-to-Top Restoration",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Intermediate",
+  "description": "Synchronize SPA view switches with clean scroll restoration so new top-level views open at `y = 0` without mid-transition jump artifacts.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "History API",
+    "View Transitions API"
+  ],
+  "tags": [
+    "route-transition",
+    "scroll-restoration",
+    "spa",
+    "navigation"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/History/scrollRestoration"
+  },
+  "pitfalls": [
+    "Switching from the bottom of a long catalog to Docs without resetting scroll leaves the user staring at the footer of the new view",
+    "Using `behavior: \"smooth\"` on page navigation causes a dizzying high-speed vertical flyback across 4,000px"
+  ],
+  "checklist": [
+    "Top-level view switches reset scroll position immediately (`behavior: \"instant\"`)",
+    "In-page anchor jumps respect `prefers-reduced-motion` before enabling smooth scroll"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/route-transition-scroll-restoration/SKILL.md"
+}

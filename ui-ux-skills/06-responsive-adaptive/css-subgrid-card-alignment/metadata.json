@@ -1,0 +1,51 @@
+{
+  "id": "css-subgrid-card-alignment",
+  "name": "CSS Subgrid Cross-Card Row Alignment",
+  "title": "CSS Subgrid Cross-Card Row Alignment",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Intrinsic Layouts",
+  "difficulty": "Intermediate",
+  "description": "Align headers, descriptions, metadata strips, and action footers horizontally across neighboring grid cards regardless of title wrap length using `grid-template-rows: subgrid`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Intrinsic Layouts"
+  ],
+  "standards": [
+    "CSS Grid Layout Level 2 (Subgrid)"
+  ],
+  "tags": [
+    "subgrid",
+    "card-alignment",
+    "css-grid",
+    "polish"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Subgrid"
+  },
+  "pitfalls": [
+    "Forgetting `grid-row: span N` matching the exact number of inner bands collapses all subgrid children into a single overlapping row",
+    "Forgetting to reset `row-gap` on the subgrid card inherits the outer grid’s huge card-to-card gap between internal title and paragraph"
+  ],
+  "checklist": [
+    "Span count matches inner band count (e.g., Header, Body, Footer = `span 3`)",
+    "Sets a tight internal `row-gap` distinct from the outer grid gap"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-subgrid-card-alignment/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "status-indicators-semantic-cues",
+  "name": "Semantic Status Badges with Icon + Text Cues",
+  "title": "Semantic Status Badges with Icon + Text Cues",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Communicate operational health (Healthy, Degraded, Failed, Pending) using distinct shapes/icons paired with concise single-word labels and soft tinted backgrounds.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.1"
+  ],
+  "tags": [
+    "status",
+    "badges",
+    "health",
+    "indicators"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  },
+  "pitfalls": [
+    "Pulsing animated dots on every static \"Active\" row distracts users—reserve pulse strictly for live in-progress streams",
+    "Using bright saturated neon text on dark pills that fails 4.5:1 text contrast"
+  ],
+  "checklist": [
+    "Each status pairs distinct shape/icon + clear label + high-contrast text color",
+    "Pulse animations are disabled under `prefers-reduced-motion`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/status-indicators-semantic-cues/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "rive-interactive-state-machines",
+  "name": "Rive Interactive State Machine Integration",
+  "title": "Rive Interactive State Machine Integration",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "SVG & Vector Motion",
+  "difficulty": "Advanced",
+  "description": "Drive lightweight binary `.riv` state machines directly from UI state inputs (hover, loading, success, error) instead of chaining disjointed video or GIF clips.",
+  "categories": [
+    "Animations & Motion",
+    "SVG & Vector Motion"
+  ],
+  "standards": [
+    "Rive Runtime"
+  ],
+  "tags": [
+    "rive",
+    "state-machine",
+    "interactive-vector",
+    "canvas"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://rive.app/docs/runtimes/web/web-js"
+  },
+  "pitfalls": [
+    "Rendering a Rive canvas without calling `resizeDrawingSurfaceToCanvas()` produces blurry vector edges on Retina displays",
+    "Not cleaning up `.cleanup()` on React unmount leaks WebGL/Canvas contexts"
+  ],
+  "checklist": [
+    "Resizes canvas buffer for `devicePixelRatio` and calls cleanup on unmount",
+    "Provides a clear `aria-label` or hides purely decorative canvases with `aria-hidden=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/rive-interactive-state-machines/SKILL.md"
+}

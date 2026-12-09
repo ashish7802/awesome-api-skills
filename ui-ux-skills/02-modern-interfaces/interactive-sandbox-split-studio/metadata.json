@@ -1,0 +1,51 @@
+{
+  "id": "interactive-sandbox-split-studio",
+  "name": "Live Editor + Tabbed Preview Workbench UI",
+  "title": "Live Editor + Tabbed Preview Workbench UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Intermediate",
+  "description": "Pair a schema/code editor pane with real-time diagnostic, preview, and output tabs plus curated one-click presets so users evaluate tooling in seconds.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "Developer Tool UX"
+  ],
+  "tags": [
+    "playground",
+    "studio",
+    "live-preview",
+    "workbench"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/direct-manipulation/"
+  },
+  "pitfalls": [
+    "Crashing the entire preview pane on a single intermediate JSON syntax keystroke instead of displaying a clear inline diagnostic banner",
+    "Forgetting `spellCheck={false}` on code `<textarea>` covers JSON keys in distracting red squiggles"
+  ],
+  "checklist": [
+    "Malformed input degrades gracefully into inline parse diagnostics with zero unhandled exceptions",
+    "Includes real one-click presets and stacks vertically cleanly on mobile"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/interactive-sandbox-split-studio/SKILL.md"
+}

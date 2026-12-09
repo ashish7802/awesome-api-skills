@@ -1,0 +1,52 @@
+{
+  "id": "hicks-law-choice-reduction",
+  "name": "Hick's Law & Decision Complexity Control",
+  "title": "Hick's Law & Decision Complexity Control",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Minimize top-level choices, group related options, and highlight recommended defaults so reaction time stays fast.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "NN/g"
+  ],
+  "tags": [
+    "hicks-law",
+    "navigation",
+    "decision-fatigue",
+    "defaults"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/hicks-law/"
+  },
+  "pitfalls": [
+    "Dumping 18 ungrouped filter checkboxes or top-nav links overwhelms first-time users",
+    "Over-nesting options into 4+ submenu levels hides common tasks while pretending to simplify"
+  ],
+  "checklist": [
+    "Top navigation holds 5-7 clear items without wrapping to a second row",
+    "Pricing plans or configuration wizards highlight one clearly recommended default"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/hicks-law-choice-reduction/SKILL.md"
+}

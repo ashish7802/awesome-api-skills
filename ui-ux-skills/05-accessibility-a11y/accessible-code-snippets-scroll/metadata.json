@@ -1,0 +1,51 @@
+{
+  "id": "accessible-code-snippets-scroll",
+  "name": "Keyboard-Scrollable Code Blocks & Copy Context",
+  "title": "Keyboard-Scrollable Code Blocks & Copy Context",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessible Forms",
+  "difficulty": "Foundational",
+  "description": "Make horizontally scrollable `<pre>` code blocks keyboard-focusable (`tabIndex={0}`) with a concise `aria-label` so keyboard users can scroll long lines via Left/Right arrows.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessible Forms"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.1 Keyboard"
+  ],
+  "tags": [
+    "code-blocks",
+    "scroll-region",
+    "keyboard",
+    "a11y"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable"
+  },
+  "pitfalls": [
+    "Overflowing `<pre>` boxes without `tabindex=\"0\"` trigger `scrollable-region-focusable` violations in axe-core",
+    "Putting 10 identical buttons labeled simply `\"Copy\"` on one page without context (`aria-label=\"Copy example.ts\"`)"
+  ],
+  "checklist": [
+    "Scrollable `<pre>` blocks accept focus via `tabIndex={0}` with a clear focus ring",
+    "Multiple Copy buttons on one screen include distinct `aria-label` identifying what they copy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-code-snippets-scroll/SKILL.md"
+}

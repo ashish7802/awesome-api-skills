@@ -1,0 +1,52 @@
+{
+  "id": "sticky-footer-form-actions",
+  "name": "Sticky Action Footer for Long Editors & Drawers",
+  "title": "Sticky Action Footer for Long Editors & Drawers",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Foundational",
+  "description": "Pin Save/Cancel controls cleanly at the bottom of scrollable side drawers or long configuration screens with a subtle top border and dirty-state cue.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "Form UX",
+    "CSS Position Sticky"
+  ],
+  "tags": [
+    "sticky-footer",
+    "forms",
+    "drawers",
+    "save-bar"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+  },
+  "pitfalls": [
+    "Making the entire drawer scroll as one container hides the Save button until users scroll to the bottom",
+    "Allowing the Save button to remain ambiguously active when no changes were made or during in-flight submission"
+  ],
+  "checklist": [
+    "Drawer body scrolls independently between fixed header and fixed footer",
+    "Footer indicates unsaved changes cleanly and disables submit while saving"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/sticky-footer-form-actions/SKILL.md"
+}

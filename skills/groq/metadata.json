@@ -57,5 +57,19 @@
     "streaming",
     "queues",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "target": "deepgram",
+      "type": "works_well_with"
+    },
+    {
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    }
   ]
 }

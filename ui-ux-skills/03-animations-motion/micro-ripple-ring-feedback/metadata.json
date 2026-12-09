@@ -1,0 +1,52 @@
+{
+  "id": "micro-ripple-ring-feedback",
+  "name": "Restrained Radial Focus/Click Halo Pulse",
+  "title": "Restrained Radial Focus/Click Halo Pulse",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Use a single quick expanding ring (`scale(0.8→1.4)` + `opacity: 0.4→0`) strictly for live confirmation beacons or primary canvas actions without distracting continuous loops.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "CSS Animations",
+    "Compositor Performance"
+  ],
+  "tags": [
+    "pulse",
+    "halo",
+    "feedback",
+    "micro-animation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count"
+  },
+  "pitfalls": [
+    "Running infinite pulsing halos on 10 static CTA buttons creates overwhelming visual anxiety",
+    "Leaving `pointer-events: auto` on pseudo-element rings intercepts neighboring clicks"
+  ],
+  "checklist": [
+    "One-shot confirmations run once (`animation-iteration-count: 1`) with `pointer-events: none`",
+    "Disabled cleanly under `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/micro-ripple-ring-feedback/SKILL.md"
+}

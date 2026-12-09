@@ -1,0 +1,52 @@
+{
+  "id": "side-by-side-diff-viewer",
+  "name": "Unified & Split Code/Text Diff Viewer UI",
+  "title": "Unified & Split Code/Text Diff Viewer UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Intermediate",
+  "description": "Present additions and removals using semantic `<ins>`/`<del>` cues, explicit `+`/`-` prefixes (not color alone), line numbers, and hunk collapse controls.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.1",
+    "Developer Tool UX"
+  ],
+  "tags": [
+    "diff-viewer",
+    "code-review",
+    "developer-ui",
+    "ins-del"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ins"
+  },
+  "pitfalls": [
+    "Distinguishing added vs removed lines purely by red/green background without `+` / `-` markers fails red-green color blindness",
+    "Making line numbers user-selectable causes copy-pasting code from a diff to include line numbers"
+  ],
+  "checklist": [
+    "Line numbers apply `user-select: none` so copied code stays clean",
+    "Switch between Unified (mobile default) and Split (wide desktop) layouts seamlessly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/side-by-side-diff-viewer/SKILL.md"
+}

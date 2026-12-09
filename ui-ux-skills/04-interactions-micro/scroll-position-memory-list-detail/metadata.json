@@ -1,0 +1,52 @@
+{
+  "id": "scroll-position-memory-list-detail",
+  "name": "Scroll Position Preservation on Back Navigation",
+  "title": "Scroll Position Preservation on Back Navigation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Intermediate",
+  "description": "Restore the user’s exact catalog scroll offset and loaded page count when closing an inspector or returning from a detail route so they never lose their place.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "History API",
+    "Catalog UX"
+  ],
+  "tags": [
+    "scroll-restoration",
+    "back-navigation",
+    "catalog",
+    "ux"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/infinite-scrolling-tips/"
+  },
+  "pitfalls": [
+    "Resetting a 400-item catalog back to card #1 after inspecting card #180 forces infuriating re-scrolling",
+    "Restoring scroll offset before async list items finish rendering clamps scroll to 0"
+  ],
+  "checklist": [
+    "Closing a detail modal keeps the exact underlying scroll position untouched",
+    "Returning from detail routes restores both loaded slice count and scroll offset"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/scroll-position-memory-list-detail/SKILL.md"
+}

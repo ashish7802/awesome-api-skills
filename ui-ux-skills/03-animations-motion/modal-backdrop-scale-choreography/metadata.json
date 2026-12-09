@@ -1,0 +1,51 @@
+{
+  "id": "modal-backdrop-scale-choreography",
+  "name": "Modal Backdrop Fade + Surface Scale Choreography",
+  "title": "Modal Backdrop Fade + Surface Scale Choreography",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Foundational",
+  "description": "Pair a quick 150ms backdrop opacity fade with a subtle 0.96→1.0 scale + 8px vertical rise on the dialog panel so overlays feel anchored rather than jarring.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "Material Design 3 Dialog Motion"
+  ],
+  "tags": [
+    "modal-animation",
+    "overlay",
+    "scale",
+    "fade"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/dialogs/guidelines"
+  },
+  "pitfalls": [
+    "Zooming modals in from `scale(0.5)` or spinning them in feels slow and triggers vestibular discomfort",
+    "Delaying focus transfer until after a 400ms entrance animation breaks fast keyboard workflows"
+  ],
+  "checklist": [
+    "Entrance completes in <= 200ms with small scale delta (0.96–0.98 to 1.0)",
+    "Exit animation is slightly faster (~140ms) than entrance"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/modal-backdrop-scale-choreography/SKILL.md"
+}

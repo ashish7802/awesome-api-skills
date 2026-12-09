@@ -1,0 +1,51 @@
+{
+  "id": "swipe-to-dismiss-velocity",
+  "name": "Velocity-Aware Swipe-to-Dismiss Gesture Physics",
+  "title": "Velocity-Aware Swipe-to-Dismiss Gesture Physics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Physics Motion",
+  "difficulty": "Advanced",
+  "description": "Dismiss toasts, drawers, or mobile sheets when drag distance exceeds 35% width OR flick velocity exceeds a fast threshold, otherwise spring crisply back to origin.",
+  "categories": [
+    "Animations & Motion",
+    "Physics Motion"
+  ],
+  "standards": [
+    "Pointer Events Level 3"
+  ],
+  "tags": [
+    "swipe-to-dismiss",
+    "velocity",
+    "gestures",
+    "pointer-events"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events"
+  },
+  "pitfalls": [
+    "Evaluating only total pixel distance forces users to drag slowly all the way across the screen instead of honoring a quick flick",
+    "Not calling `setPointerCapture(e.pointerId)` drops the drag if the pointer leaves the element bounds"
+  ],
+  "checklist": [
+    "Always pairs swipe-to-dismiss with a visible Close button for single-pointer/keyboard accessibility",
+    "Fades opacity proportionally with drag progress for clear commit affordance"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/swipe-to-dismiss-velocity/SKILL.md"
+}

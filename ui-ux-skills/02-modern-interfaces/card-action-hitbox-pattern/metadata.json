@@ -1,0 +1,52 @@
+{
+  "id": "card-action-hitbox-pattern",
+  "name": "Accessible Clickable Card with Nested Secondary Actions",
+  "title": "Accessible Clickable Card with Nested Secondary Actions",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Layout Patterns",
+  "difficulty": "Intermediate",
+  "description": "Avoid invalid nested `<button>` inside `<button>` or clickable `<div>` anti-patterns by scoping primary card clicks to a dedicated heading link/button alongside sibling footer actions.",
+  "categories": [
+    "Modern Interfaces",
+    "Layout Patterns"
+  ],
+  "standards": [
+    "HTML Living Standard",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "cards",
+    "nested-buttons",
+    "semantics",
+    "accessibility"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://inclusive-components.design/cards/"
+  },
+  "pitfalls": [
+    "Nesting a `<button>` inside an outer clickable `<button>` or `<a>` is invalid HTML and breaks screen readers",
+    "Using `<div onClick={...}>` without keyboard handlers locks out Tab/Enter users completely"
+  ],
+  "checklist": [
+    "Card uses semantic `<article>` with zero nested interactive elements",
+    "Both primary inspection and secondary copy actions are independently keyboard focusable"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/card-action-hitbox-pattern/SKILL.md"
+}

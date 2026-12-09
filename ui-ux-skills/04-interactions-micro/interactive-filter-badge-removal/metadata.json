@@ -1,0 +1,51 @@
+{
+  "id": "interactive-filter-badge-removal",
+  "name": "One-Click Active Filter Chips with Focus Continuity",
+  "title": "One-Click Active Filter Chips with Focus Continuity",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Foundational",
+  "description": "When a user dismisses an active filter chip via keyboard, shift focus smoothly to the next remaining chip or the search input so focus never drops to `<body>`.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "Keyboard UX"
+  ],
+  "tags": [
+    "filter-chips",
+    "focus-continuity",
+    "search",
+    "keyboard"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/"
+  },
+  "pitfalls": [
+    "Deleting the currently focused button from the DOM without relocating focus forces keyboard users to Tab from the top of the page again",
+    "Omitting filter dimension names (\"Remove Advanced\" vs \"Remove Difficulty: Advanced\") causes ambiguity"
+  ],
+  "checklist": [
+    "Removing a filter chip moves focus cleanly to the neighbor chip or search bar",
+    "Each dismiss chip has a clear `aria-label=\"Remove <dimension>: <value>\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/interactive-filter-badge-removal/SKILL.md"
+}

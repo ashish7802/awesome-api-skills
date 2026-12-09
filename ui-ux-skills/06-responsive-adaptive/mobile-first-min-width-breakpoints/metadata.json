@@ -1,0 +1,51 @@
+{
+  "id": "mobile-first-min-width-breakpoints",
+  "name": "Mobile-First Progressive `min-width` Breakpoints",
+  "title": "Mobile-First Progressive `min-width` Breakpoints",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Foundational",
+  "description": "Author single-column mobile styles as the clean default and layer multi-column enhancements via ascending `min-width` media queries aligned to content needs.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "CSS Media Queries Level 4"
+  ],
+  "tags": [
+    "mobile-first",
+    "breakpoints",
+    "min-width",
+    "responsive"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/media-queries"
+  },
+  "pitfalls": [
+    "Writing desktop-first `max-width` overrides forces mobile devices to download and undo complex multi-column rules",
+    "Hardcoding breakpoints to specific phone brand pixel widths instead of where the content genuinely needs more room"
+  ],
+  "checklist": [
+    "Layout renders cleanly with zero horizontal overflow at 320px, 390px, 768px, 1024px, and 1440px",
+    "Uses `em`/`rem` or consistent Tailwind breakpoint tokens uniformly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/mobile-first-min-width-breakpoints/SKILL.md"
+}

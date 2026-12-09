@@ -1,0 +1,52 @@
+{
+  "id": "prefers-reduced-motion-fallback",
+  "name": "Accessible `prefers-reduced-motion` Choreography",
+  "title": "Accessible `prefers-reduced-motion` Choreography",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Accessibility",
+  "difficulty": "Foundational",
+  "description": "Respect vestibular comfort by replacing large translations, parallax, and zooms with instant state updates or subtle short opacity cross-fades under `prefers-reduced-motion: reduce`.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.3.3",
+    "CSS Media Queries Level 5"
+  ],
+  "tags": [
+    "reduced-motion",
+    "vestibular",
+    "a11y",
+    "media-query"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion"
+  },
+  "pitfalls": [
+    "Using `transition-duration: 0ms` prevents `transitionend` JS listeners from firing—use `0.01ms` or check `matchMedia` in JS",
+    "Disabling essential progress indicators completely instead of swapping sweeping movement for calm opacity or static text"
+  ],
+  "checklist": [
+    "Parallax, auto-playing marquees, and large spatial slides disable under `prefers-reduced-motion: reduce`",
+    "JavaScript motion hooks subscribe to `matchMedia(\"(prefers-reduced-motion: reduce)\")`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/prefers-reduced-motion-fallback/SKILL.md"
+}

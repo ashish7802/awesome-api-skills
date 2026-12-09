@@ -3,10 +3,15 @@ import { BookOpen, Terminal, Code, Database, ShieldCheck, Cpu, FileSpreadsheet }
 
 interface DocumentationViewProps {
   skillCount: number;
+  uiUxCount?: number;
   edgeCount: number;
 }
 
-export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount, edgeCount }) => {
+export const DocumentationView: React.FC<DocumentationViewProps> = ({
+  skillCount,
+  uiUxCount = 0,
+  edgeCount,
+}) => {
   const [activeDoc, setActiveDoc] = useState<string>('overview');
 
   const docs = [
@@ -35,6 +40,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
                 return (
                   <button
                     key={doc.id}
+                    type="button"
                     onClick={() => setActiveDoc(doc.id)}
                     className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all shrink-0 border ${
                       isActive
@@ -59,21 +65,25 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
                 Overview
               </h1>
               <p>
-                Stop AI from guessing APIs. This repository ships <strong className="text-white">{skillCount} schema-validated skills</strong> — deterministic markdown packages with explicit verification tiers that your coding agent reads to reduce SDK hallucinations, deprecated method calls, and missing security checks.
+                Stop AI from guessing APIs and frontend standards. This repository ships{' '}
+                <strong className="text-white">{skillCount} schema-validated API skills</strong> in{' '}
+                <code className="text-sky-400">/skills</code> and{' '}
+                <strong className="text-violet-300">{uiUxCount} authentic UI/UX skills</strong> in{' '}
+                <code className="text-violet-300">/ui-ux-skills</code> — deterministic markdown packages that coding agents ingest directly to avoid deprecated APIs, inaccessible markup, and layout regressions.
               </p>
 
-              <h2 className="text-xl font-bold text-white pt-2">Why API Skills?</h2>
+              <h2 className="text-xl font-bold text-white pt-2">Why Structured Skills?</h2>
               <p>
-                LLMs are regularly trained on outdated API documentation. When asking an agent to write code for modern SDKs (such as Vercel AI SDK v4+, Stripe webhooks, Clerk v5+, Next.js App Router, or Supabase SSR), models frequently invent deprecated parameters or hallucinate methods.
+                LLMs are regularly trained on outdated API documentation and legacy CSS patterns. When asking an agent to write code for modern SDKs or WCAG 2.2 AA interfaces, models frequently invent deprecated parameters or skip focus management and responsive edge cases.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                 <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
                   <h4 className="font-bold text-sky-400 text-sm mb-1">Exact Signatures</h4>
-                  <p className="text-xs text-slate-400">Up-to-date import paths, method signatures, and environment variable names.</p>
+                  <p className="text-xs text-slate-400">Up-to-date import paths, CSS specs, ARIA patterns, and environment variable names.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
                   <h4 className="font-bold text-rose-400 text-sm mb-1">Critical AI Pitfalls</h4>
-                  <p className="text-xs text-slate-400">Explicit warnings against known LLM hallucinations and breaking SDK patterns.</p>
+                  <p className="text-xs text-slate-400">Explicit warnings against known LLM hallucinations and breaking production patterns.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-[#090d16] border border-[#1e293b]">
                   <h4 className="font-bold text-emerald-400 text-sm mb-1">Production Checklists</h4>
@@ -97,7 +107,7 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
                 SKILL.md v1.0 Specification
               </h1>
               <p>
-                Every skill in this repository follows the open <code className="text-sky-400">SKILL.md v1.0</code> specification.
+                Every skill in this repository follows the open <code className="text-sky-400">SKILL.md v1.0</code> specification across both the API catalog (<code className="text-sky-400">skills/</code>) and the dedicated UI/UX directory (<code className="text-violet-300">ui-ux-skills/</code>).
               </p>
 
               <h2 className="text-xl font-bold text-white">Directory Layout</h2>
@@ -106,7 +116,17 @@ export const DocumentationView: React.FC<DocumentationViewProps> = ({ skillCount
 ├── SKILL.md       # Primary agent context and implementation patterns
 ├── metadata.json  # Machine-readable schema metadata
 ├── examples/      # Tested TypeScript, Python, and Go snippets
-└── prompts/       # Agent system prompt templates`}
+└── prompts/       # Agent system prompt templates
+
+ui-ux-skills/
+├── 01-design-principles/    # Gestalt, Laws of UX, Typography, Color, Grids
+├── 02-modern-interfaces/    # Bento, Command Palettes, Tables, Modals, States
+├── 03-animations-motion/    # GPU Transforms, View Transitions, Scroll-Driven, FLIP
+├── 04-interactions-micro/   # Keyboard UX, Forms, Optimistic UI, Gestures
+├── 05-accessibility-a11y/   # WCAG 2.2 AA/AAA, WAI-ARIA APG, Screen Readers
+├── 06-responsive-adaptive/  # Container Queries, Fluid Scales, Safe Areas, RTL
+├── 07-advanced-frontend/    # @layer, :has(), Anchor Positioning, CWV, Concurrent UI
+└── 08-ux-research-systems/  # W3C Design Tokens, Component APIs, Testing, UX Metrics`}
               </pre>
 
               <h2 className="text-xl font-bold text-white">Required Metadata Schema</h2>

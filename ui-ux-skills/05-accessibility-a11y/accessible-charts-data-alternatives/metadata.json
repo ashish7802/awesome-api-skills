@@ -1,0 +1,52 @@
+{
+  "id": "accessible-charts-data-alternatives",
+  "name": "Accessible Charts & Data Visualization Alternatives",
+  "title": "Accessible Charts & Data Visualization Alternatives",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Media & Graphics",
+  "difficulty": "Intermediate",
+  "description": "Provide a concise summary caption (`aria-label`), keyboard-navigable data points or toggleable HTML `<table>` view, and color-blind safe patterns for every chart.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Media & Graphics"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.1.1",
+    "WCAG 2.2 SC 1.4.1"
+  ],
+  "tags": [
+    "charts-a11y",
+    "data-viz",
+    "alt-text",
+    "table-toggle"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/images/complex/"
+  },
+  "pitfalls": [
+    "Rendering a `<canvas>` or `<svg>` chart with zero text summary or underlying data table makes trends invisible to blind users",
+    "Hover-only chart tooltips cannot be inspected by keyboard or screen-reader users"
+  ],
+  "checklist": [
+    "Every complex chart states key takeaway in caption and offers an accessible data table view",
+    "Series are distinguishable by label/pattern/shape as well as color"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-charts-data-alternatives/SKILL.md"
+}

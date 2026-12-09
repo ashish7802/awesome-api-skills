@@ -1,0 +1,52 @@
+{
+  "id": "headless-ui-architecture",
+  "name": "Headless UI Behavioral Primitives Separation",
+  "title": "Headless UI Behavioral Primitives Separation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Component Architecture",
+  "difficulty": "Advanced",
+  "description": "Decouple complex WAI-ARIA state machines, keyboard navigation, focus trapping, and pointer dismissal (headless hooks/primitives) from visual presentation so teams can restyle products freely without re-implementing accessibility.",
+  "categories": [
+    "UX Research & Systems",
+    "Component Architecture"
+  ],
+  "standards": [
+    "WAI-ARIA APG",
+    "Headless Component Pattern"
+  ],
+  "tags": [
+    "headless-ui",
+    "aria-primitives",
+    "design-systems",
+    "separation-of-concerns"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/"
+  },
+  "pitfalls": [
+    "Coupling Tailwind classes tightly inside complex combobox/listbox logic forces teams to fork accessibility code every time brand styling changes",
+    "Exposing headless hooks that do not merge user `onClick`/`onKeyDown` handlers silently breaks consumer callbacks"
+  ],
+  "checklist": [
+    "Behavioral hooks compose consumer event handlers rather than overwriting them",
+    "Keyboard and ARIA contracts are unit-tested independently of CSS styling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/headless-ui-architecture/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "localization-ux-content-readiness",
+  "name": "Localization-Ready UX Copy & Plurals (`ICU MessageFormat` Discipline)",
+  "title": "Localization-Ready UX Copy & Plurals (`ICU MessageFormat` Discipline)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Intermediate",
+  "description": "Never concatenate translated sentence fragments or hardcode English `count === 1 ? \"\" : \"s\"` plural logic—structure UX copy as complete self-contained strings supporting variable word order, gender/plural rules, and 35% German/French text expansion.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "Unicode CLDR Plural Rules",
+    "W3C Internationalization Best Practices"
+  ],
+  "tags": [
+    "l10n",
+    "i18n",
+    "plurals",
+    "content-design"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/International/questions/qa-personal-names"
+  },
+  "pitfalls": [
+    "Building strings via `\"Showing \" + count + \" of \" + total + \" results\"` breaks languages like Japanese or German where verb and noun positions invert",
+    "Assuming fixed 80px pill widths fit translated words (English `\"Edit\"` is 4 chars; German `\"Bearbeiten\"` is 10 chars)"
+  ],
+  "checklist": [
+    "Zero concatenated mid-sentence strings in UI copy",
+    "Buttons and navigation tabs accommodate +35% horizontal text expansion cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/localization-ux-content-readiness/SKILL.md"
+}

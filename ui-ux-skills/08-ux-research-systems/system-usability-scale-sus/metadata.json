@@ -1,0 +1,51 @@
+{
+  "id": "system-usability-scale-sus",
+  "name": "Standardized Usability Benchmarking with SUS (0–100)",
+  "title": "Standardized Usability Benchmarking with SUS (0–100)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Metrics",
+  "difficulty": "Intermediate",
+  "description": "Measure perceived usability consistently across releases using John Brooke’s validated 10-item System Usability Scale (SUS) where odd items score `(rating - 1)`, even items score `(5 - rating)`, and the sum multiplies by `2.5` (industry average = 68).",
+  "categories": [
+    "UX Research & Systems",
+    "UX Metrics"
+  ],
+  "standards": [
+    "System Usability Scale (John Brooke, 1986)"
+  ],
+  "tags": [
+    "sus",
+    "ux-metrics",
+    "benchmarking",
+    "survey"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.usability.gov/how-to-and-tools/methods/system-usability-scale.html"
+  },
+  "pitfalls": [
+    "Treating a SUS score of 68 as a \"68% failure\"—SUS is NOT a percentage; 68 is the 50th percentile average and 80.3+ represents top-decile Grade A usability",
+    "Rewriting the wording of the 10 items invalidates comparison against published SUS benchmarks"
+  ],
+  "checklist": [
+    "Administers SUS immediately after users complete real tasks (never before using the app)",
+    "Pairs SUS score with objective Task Success Rate and Error Rate"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/system-usability-scale-sus/SKILL.md"
+}

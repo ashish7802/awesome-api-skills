@@ -1,0 +1,51 @@
+{
+  "id": "ux-benchmark-competitive-teardown",
+  "name": "Criteria-Based Competitive UX Teardown & Gap Matrix",
+  "title": "Criteria-Based Competitive UX Teardown & Gap Matrix",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Intermediate",
+  "description": "Benchmark 3–5 competing products across concrete, task-driven UX criteria (Onboarding TTFV, Search Speed, Keyboard Ergonomics, Mobile Accessibility, Error Clarity) with annotated screenshots to uncover genuine product differentiation rather than copying surface aesthetics.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "NN/g Competitive Usability Evaluations"
+  ],
+  "tags": [
+    "competitive-analysis",
+    "benchmarking",
+    "ux-strategy",
+    "teardown"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/competitive-usability-evaluations/"
+  },
+  "pitfalls": [
+    "Copying a market leader’s UI pattern blindly often copies their legacy UX debt along with it",
+    "Evaluating only marketing homepages instead of signing up and testing real end-to-end workflows"
+  ],
+  "checklist": [
+    "Evaluates hands-on end-to-end user tasks across both desktop and mobile",
+    "Separates table-stakes expectations from genuine differentiators"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/ux-benchmark-competitive-teardown/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "progressive-onboarding-time-to-value",
+  "name": "Activation-Focused Onboarding & Time-to-First-Value (TTFV)",
+  "title": "Activation-Focused Onboarding & Time-to-First-Value (TTFV)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Product UX",
+  "difficulty": "Intermediate",
+  "description": "Replace 6-slide blocking feature carousels (which ~80% of users dismiss unread) with immediate access to real interactive templates, sample data, and a dismissible 3-step contextual checklist leading to the first \"Aha!\" moment.",
+  "categories": [
+    "UX Research & Systems",
+    "Product UX"
+  ],
+  "standards": [
+    "NN/g Mobile & Web Onboarding Guidelines"
+  ],
+  "tags": [
+    "onboarding",
+    "ttfv",
+    "activation",
+    "checklists"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/onboarding-tutorials/"
+  },
+  "pitfalls": [
+    "Forcing an unskippable 9-step tooltip coachmark tour before letting users click anything spikes Day-0 abandonment",
+    "Asking for 12 profile questions before demonstrating product value"
+  ],
+  "checklist": [
+    "Users can experience core product value within 30 seconds of landing",
+    "All onboarding tips are non-blocking and permanently dismissible"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/progressive-onboarding-time-to-value/SKILL.md"
+}

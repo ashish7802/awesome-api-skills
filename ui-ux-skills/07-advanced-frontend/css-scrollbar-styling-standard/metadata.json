@@ -1,0 +1,51 @@
+{
+  "id": "css-scrollbar-styling-standard",
+  "name": "Standards-Based Scrollbar Styling (`scrollbar-width` & `scrollbar-color`)",
+  "title": "Standards-Based Scrollbar Styling (`scrollbar-width` & `scrollbar-color`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Style scrollable code panes, sidebars, and modal bodies consistently across Chrome, Firefox, and Safari using standard `scrollbar-width: thin` and `scrollbar-color` instead of fragile non-standard `::-webkit-scrollbar` pseudo-elements.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Scrollbars Styling Module Level 1"
+  ],
+  "tags": [
+    "scrollbar-color",
+    "scrollbar-width",
+    "scrollbars",
+    "cross-browser"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scrollbars_styling"
+  },
+  "pitfalls": [
+    "Setting `scrollbar-width: none` on primary overflow panels hides scrolling affordance from mouse-wheel and Windows trackpad users",
+    "Combining `scrollbar-color` with `::-webkit-scrollbar` on the same element overrides the standard property inconsistently across Chromium versions"
+  ],
+  "checklist": [
+    "Preserves sufficient thumb contrast (`>= 3:1`) against the scroll track",
+    "Never hides scrollbars on desktop panels that require drag-scrolling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-scrollbar-styling-standard/SKILL.md"
+}

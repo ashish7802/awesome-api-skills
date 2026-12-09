@@ -1,0 +1,51 @@
+{
+  "id": "intersection-observer-lazy-reveal",
+  "name": "Viewport-Aware Loading & Sticky Sentinels with `IntersectionObserver`",
+  "title": "Viewport-Aware Loading & Sticky Sentinels with `IntersectionObserver`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Browser Observer APIs",
+  "difficulty": "Foundational",
+  "description": "Drive infinite-scroll pagination, scrollspy table-of-contents highlights, and deferred chart hydration using `IntersectionObserver` with generous `rootMargin` instead of scroll event listeners.",
+  "categories": [
+    "Advanced Frontend",
+    "Browser Observer APIs"
+  ],
+  "standards": [
+    "W3C Intersection Observer Specification"
+  ],
+  "tags": [
+    "IntersectionObserver",
+    "scrollspy",
+    "lazy-loading",
+    "observers"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver"
+  },
+  "pitfalls": [
+    "Attaching `window.addEventListener(\"scroll\", ...)` and calling `getBoundingClientRect()` on every pixel scrolled tanks mobile battery and INP",
+    "Using `threshold: 1.0` on tall elements taller than the viewport means the callback NEVER fires"
+  ],
+  "checklist": [
+    "Uses `rootMargin: \"200px 0px\"` or larger so assets prefetch just before entering view",
+    "Disconnects observers on unmount or after one-shot reveal triggers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/intersection-observer-lazy-reveal/SKILL.md"
+}

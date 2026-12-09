@@ -1,0 +1,51 @@
+{
+  "id": "css-motion-path-offset",
+  "name": "CSS Motion Path (`offset-path` & `offset-distance`)",
+  "title": "CSS Motion Path (`offset-path` & `offset-distance`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "SVG & Vector Motion",
+  "difficulty": "Advanced",
+  "description": "Guide indicators, data packets, or diagram nodes smoothly along curved SVG trajectories natively in CSS using `offset-path: path(...)` and `offset-distance`.",
+  "categories": [
+    "Animations & Motion",
+    "SVG & Vector Motion"
+  ],
+  "standards": [
+    "CSS Motion Path Module Level 1"
+  ],
+  "tags": [
+    "offset-path",
+    "motion-path",
+    "diagrams",
+    "css"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/offset-path"
+  },
+  "pitfalls": [
+    "Hardcoding pixel `path()` coordinates inside a fluidly scaled container causes the dot to drift off the visual line",
+    "Running decorative path animations continuously without pausing under `prefers-reduced-motion`"
+  ],
+  "checklist": [
+    "Matches coordinate space cleanly with its diagram container or SVG viewBox",
+    "Pauses when off-screen or when reduced motion is preferred"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-motion-path-offset/SKILL.md"
+}

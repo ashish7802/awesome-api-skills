@@ -1,0 +1,51 @@
+{
+  "id": "web-animations-api-interruptible",
+  "name": "Controllable Programmatic Motion with the Web Animations API (WAAPI)",
+  "title": "Controllable Programmatic Motion with the Web Animations API (WAAPI)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Advanced",
+  "description": "Orchestrate cancelable, reversible, and speed-adjustable compositor animations in JavaScript using `element.animate()` (`playbackRate`, `.reverse()`, `.cancel()`, `.finished`) without third-party runtime bloat.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "W3C Web Animations Level 1"
+  ],
+  "tags": [
+    "waapi",
+    "element-animate",
+    "animations",
+    "compositor"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API"
+  },
+  "pitfalls": [
+    "Leaving `fill: \"forwards\"` indefinitely without calling `anim.commitStyles()` + `anim.cancel()` keeps animations in memory and overrides later CSS class hover styles",
+    "Forgetting to check `matchMedia(\"(prefers-reduced-motion: reduce)\").matches` before calling `element.animate()`"
+  ],
+  "checklist": [
+    "Respects `prefers-reduced-motion` by setting `duration: 0` or skipping transforms",
+    "Cancels in-flight animations cleanly when reversing direction mid-flight"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/web-animations-api-interruptible/SKILL.md"
+}

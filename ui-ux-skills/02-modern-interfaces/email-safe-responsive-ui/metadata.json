@@ -1,0 +1,51 @@
+{
+  "id": "email-safe-responsive-ui",
+  "name": "Transactional Email Responsive UI Architecture",
+  "title": "Transactional Email Responsive UI Architecture",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Document & Export UI",
+  "difficulty": "Intermediate",
+  "description": "Design high-deliverability transactional emails (receipts, OTPs, alerts) using single-column <=600px max width, bulletproof CTA buttons, system fonts, and dark-mode contrast guards.",
+  "categories": [
+    "Modern Interfaces",
+    "Document & Export UI"
+  ],
+  "standards": [
+    "Email Client Rendering Standards"
+  ],
+  "tags": [
+    "email-ui",
+    "transactional",
+    "responsive",
+    "bulletproof-buttons"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.caniemail.com/"
+  },
+  "pitfalls": [
+    "Relying on CSS Grid or Flexbox in HTML emails breaks layout completely in Outlook desktop clients",
+    "Sending transparent dark logos without a light container makes them vanish in Apple Mail/Gmail dark mode"
+  ],
+  "checklist": [
+    "Includes plain-text fallback URL beneath primary CTA button",
+    "Tested across light and dark email client color inversions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/email-safe-responsive-ui/SKILL.md"
+}

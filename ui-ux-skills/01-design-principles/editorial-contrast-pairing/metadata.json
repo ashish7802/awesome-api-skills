@@ -1,0 +1,51 @@
+{
+  "id": "editorial-contrast-pairing",
+  "name": "Editorial Accent Restraint & Focal Framing",
+  "title": "Editorial Accent Restraint & Focal Framing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Hierarchy",
+  "difficulty": "Intermediate",
+  "description": "Anchor high-impact hero and section compositions with generous negative space, crisp typographic contrast, and one purposeful accent voice.",
+  "categories": [
+    "Design Principles",
+    "Visual Hierarchy"
+  ],
+  "standards": [
+    "Visual Composition"
+  ],
+  "tags": [
+    "editorial",
+    "hero",
+    "restraint",
+    "composition"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/typography"
+  },
+  "pitfalls": [
+    "Applying rainbow multi-stop gradients to every heading and card border cheapens visual authority",
+    "Centering long 4-sentence hero descriptions reduces reading speed compared to tight 2-line leads"
+  ],
+  "checklist": [
+    "Hero headings use `text-wrap: balance` and crisp line-height (1.05-1.15)",
+    "Above-the-fold composition communicates core value and primary CTA immediately without scrolling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/editorial-contrast-pairing/SKILL.md"
+}

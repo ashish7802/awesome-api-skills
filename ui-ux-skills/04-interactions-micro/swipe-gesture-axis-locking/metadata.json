@@ -1,0 +1,51 @@
+{
+  "id": "swipe-gesture-axis-locking",
+  "name": "Swipe Gesture Axis Locking (Horizontal vs Vertical Scroll)",
+  "title": "Swipe Gesture Axis Locking (Horizontal vs Vertical Scroll)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Advanced",
+  "description": "Lock gesture direction on the first 8–12px of pointer delta so vertical page scrolling never triggers accidental horizontal swipe-to-delete row gestures.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "Touch Ergonomics"
+  ],
+  "tags": [
+    "axis-locking",
+    "swipe",
+    "scroll-conflict",
+    "touch"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/touch-action"
+  },
+  "pitfalls": [
+    "Intercepting diagonal 45-degree thumb scrolls as horizontal swipes makes vertical lists feel sticky and broken",
+    "Calling `e.preventDefault()` on passive touch listeners throws console errors—use CSS `touch-action: pan-y`"
+  ],
+  "checklist": [
+    "Sets `touch-action: pan-y` on horizontally swipeable rows",
+    "Requires clear horizontal dominance (`|dx| > |dy| * 1.25`) before engaging swipe"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/swipe-gesture-axis-locking/SKILL.md"
+}

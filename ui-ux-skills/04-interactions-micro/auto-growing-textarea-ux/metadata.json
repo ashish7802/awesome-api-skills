@@ -1,0 +1,51 @@
+{
+  "id": "auto-growing-textarea-ux",
+  "name": "Auto-Expanding Textarea (`field-sizing: content`)",
+  "title": "Auto-Expanding Textarea (`field-sizing: content`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Let comment boxes and prompt inputs grow smoothly with user content up to a comfortable `max-height` using native CSS `field-sizing: content` with JS fallback.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "CSS Basic UI Module Level 4"
+  ],
+  "tags": [
+    "field-sizing",
+    "textarea",
+    "auto-grow",
+    "chat-input"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/field-sizing"
+  },
+  "pitfalls": [
+    "Omitting `max-block-size` allows a pasted 200-line log to push the Submit button far off the viewport",
+    "Forgetting `min-block-size` collapses empty `field-sizing: content` inputs to 1 tiny line"
+  ],
+  "checklist": [
+    "Sets explicit `min-block-size` and `max-block-size` using `lh` or `rem` units",
+    "Allows clean Enter vs Shift+Enter ergonomics in chat/comment inputs"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/auto-growing-textarea-ux/SKILL.md"
+}

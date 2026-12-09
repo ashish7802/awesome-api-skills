@@ -1,0 +1,51 @@
+{
+  "id": "css-writing-mode-international-layouts",
+  "name": "Vertical & Multi-Script Layout Adaptation (`writing-mode`)",
+  "title": "Vertical & Multi-Script Layout Adaptation (`writing-mode`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Internationalization",
+  "difficulty": "Advanced",
+  "description": "Build layouts that respect `writing-mode` and logical flow (`inline-size`, `block-size`, `margin-block`) for CJK vertical typesetting, decorative rotated axis labels, and RTL scripts without layout breakage.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Internationalization"
+  ],
+  "standards": [
+    "CSS Writing Modes Level 4"
+  ],
+  "tags": [
+    "writing-mode",
+    "i18n",
+    "cjk",
+    "logical-properties"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode"
+  },
+  "pitfalls": [
+    "Using CSS `transform: rotate(-90deg)` instead of `writing-mode` does not update the element’s layout box, causing text to overlap neighboring columns",
+    "Mixing physical `width`/`height` properties with vertical writing modes breaks sizing"
+  ],
+  "checklist": [
+    "Uses `writing-mode` for vertical labels so layout flow reserves accurate space",
+    "Pairs with logical sizing (`inline-size`, `block-size`) for script-independent alignment"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-writing-mode-international-layouts/SKILL.md"
+}

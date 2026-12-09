@@ -1,0 +1,51 @@
+{
+  "id": "autosave-dirty-state-guard",
+  "name": "Debounced Autosave & Unsaved Changes Navigation Guard",
+  "title": "Debounced Autosave & Unsaved Changes Navigation Guard",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Persist document edits automatically after brief idle pause (600–1000ms) with a live status indicator, and warn via `beforeunload` only when dirty unsaved edits exist.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "HTML beforeunload Event"
+  ],
+  "tags": [
+    "autosave",
+    "dirty-state",
+    "beforeunload",
+    "data-loss"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event"
+  },
+  "pitfalls": [
+    "Leaving a `beforeunload` listener registered unconditionally disables browser back-forward cache (bfcache) and annoys users leaving clean pages",
+    "Auto-saving on every keystroke without debouncing floods API endpoints and races older responses against newer edits"
+  ],
+  "checklist": [
+    "Registers `beforeunload` strictly when `isDirty === true` and unregisters immediately on save",
+    "Displays clear Saving / Saved / Save Failed status indicator"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/autosave-dirty-state-guard/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "css-light-dark-function",
+  "name": "Single-Declaration Dual-Theme Tokens with `light-dark()`",
+  "title": "Single-Declaration Dual-Theme Tokens with `light-dark()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Intermediate",
+  "description": "Define light and dark color pairs inline inside semantic CSS custom properties with `light-dark(#0f172a, #f8fafc)` driven by `color-scheme: light dark`, eliminating duplicated theme blocks.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Color Module Level 5"
+  ],
+  "tags": [
+    "light-dark",
+    "color-scheme",
+    "theming",
+    "dark-mode"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/light-dark"
+  },
+  "pitfalls": [
+    "Using `light-dark()` without declaring `color-scheme: light dark` causes every `light-dark()` value to lock permanently to the light branch",
+    "Passing non-color values like shadows or images to `light-dark()` is invalid CSS—only `<color>` values are accepted"
+  ],
+  "checklist": [
+    "Declares `color-scheme: light dark` on `:root` and overrides `color-scheme` on manual theme switches",
+    "Uses `light-dark()` strictly for `<color>` tokens"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-light-dark-function/SKILL.md"
+}

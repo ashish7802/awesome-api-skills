@@ -53,5 +53,19 @@
     "developer-tools",
     "embeddings",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
+      "target": "langchain",
+      "type": "integrates_with"
+    }
   ]
 }

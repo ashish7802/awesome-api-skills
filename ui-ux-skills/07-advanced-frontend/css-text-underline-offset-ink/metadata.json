@@ -1,0 +1,51 @@
+{
+  "id": "css-text-underline-offset-ink",
+  "name": "Crisp Link Underlines (`text-underline-offset` & `text-decoration-skip-ink`)",
+  "title": "Crisp Link Underlines (`text-underline-offset` & `text-decoration-skip-ink`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Foundational",
+  "description": "Improve inline link readability by offsetting underlines cleanly below descenders (`text-underline-offset: 0.2em; text-decoration-thickness: 1.5px; text-decoration-skip-ink: auto`) instead of using brittle `border-bottom` hacks.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Text Decoration Module Level 4"
+  ],
+  "tags": [
+    "text-underline-offset",
+    "links",
+    "typography",
+    "readability"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-underline-offset"
+  },
+  "pitfalls": [
+    "Using `border-bottom` for inline link underlines breaks across multi-line wrapped links and slices straight through descenders (`g`, `j`, `p`, `y`)",
+    "Removing underlines on body links completely without a 3:1 contrast difference against surrounding body text fails WCAG 2.2 SC 1.4.1"
+  ],
+  "checklist": [
+    "Uses native `text-underline-offset` and `text-decoration-thickness` for multi-line inline links",
+    "Ensures inline links stay distinguishable without relying on color alone"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-text-underline-offset-ink/SKILL.md"
+}

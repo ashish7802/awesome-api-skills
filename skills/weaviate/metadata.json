@@ -60,5 +60,19 @@
     "rag",
     "graphql",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "pinecone",
+      "type": "alternative_to"
+    },
+    {
+      "target": "qdrant",
+      "type": "alternative_to"
+    },
+    {
+      "target": "openai",
+      "type": "integrates_with"
+    }
   ]
 }

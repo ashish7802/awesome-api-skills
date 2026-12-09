@@ -54,5 +54,19 @@
     "sql",
     "streaming",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "openai",
+      "type": "alternative_to"
+    },
+    {
+      "target": "anthropic",
+      "type": "alternative_to"
+    },
+    {
+      "target": "openrouter",
+      "type": "integrates_with"
+    }
   ]
 }

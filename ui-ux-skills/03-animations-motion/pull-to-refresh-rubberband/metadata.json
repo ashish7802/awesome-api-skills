@@ -1,0 +1,52 @@
+{
+  "id": "pull-to-refresh-rubberband",
+  "name": "Damped Rubber-Band Overscroll & Pull-to-Refresh",
+  "title": "Damped Rubber-Band Overscroll & Pull-to-Refresh",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Physics Motion",
+  "difficulty": "Advanced",
+  "description": "Apply logarithmic resistance to pull distance beyond `scrollTop === 0`, trigger refresh past threshold with haptic/visual lock, and settle smoothly on completion.",
+  "categories": [
+    "Animations & Motion",
+    "Physics Motion"
+  ],
+  "standards": [
+    "Touch Ergonomics",
+    "CSS Overscroll Behavior"
+  ],
+  "tags": [
+    "pull-to-refresh",
+    "rubberband",
+    "mobile-motion",
+    "overscroll"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior"
+  },
+  "pitfalls": [
+    "Forgetting `overscroll-behavior-y: contain` causes custom pull-to-refresh to collide with Chrome/Safari native browser reload",
+    "Triggering pull-to-refresh when the user is mid-scroll (`scrollTop > 0`) ruins upward scrolling"
+  ],
+  "checklist": [
+    "Activates strictly when scroll container is at `scrollTop === 0`",
+    "Provides a standard Refresh button alternative for desktop and assistive tech"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/pull-to-refresh-rubberband/SKILL.md"
+}

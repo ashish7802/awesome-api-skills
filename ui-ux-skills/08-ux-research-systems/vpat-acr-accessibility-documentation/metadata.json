@@ -1,0 +1,51 @@
+{
+  "id": "vpat-acr-accessibility-documentation",
+  "name": "Enterprise Accessibility Conformance Reporting (VPAT 2.5 / ACR)",
+  "title": "Enterprise Accessibility Conformance Reporting (VPAT 2.5 / ACR)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Ethical & Inclusive UX",
+  "difficulty": "Advanced",
+  "description": "Maintain an honest, evidence-backed Accessibility Conformance Report (ACR) using the ITI VPAT 2.5 WCAG template detailing Supports / Partially Supports / Does Not Support per WCAG 2.2 AA criterion with remediation timelines.",
+  "categories": [
+    "UX Research & Systems",
+    "Ethical & Inclusive UX"
+  ],
+  "standards": [
+    "ITI VPAT 2.5 (WCAG 2.2 / Section 508 / EN 301 549)"
+  ],
+  "tags": [
+    "vpat",
+    "acr",
+    "wcag-compliance",
+    "enterprise"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.itic.org/policy/accessibility/vpat"
+  },
+  "pitfalls": [
+    "Claiming \"100% Supports\" based purely on an automated Lighthouse score—automated tools only catch ~30–40% of WCAG issues; manual keyboard + screen-reader testing is mandatory",
+    "Publishing a stale 3-year-old VPAT that no longer reflects current application views"
+  ],
+  "checklist": [
+    "Combines automated axe-core audits with manual keyboard, zoom (200%/400%), and VoiceOver/NVDA testing",
+    "Updates the ACR whenever major UI architecture changes ship"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/vpat-acr-accessibility-documentation/SKILL.md"
+}

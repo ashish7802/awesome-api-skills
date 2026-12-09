@@ -1,0 +1,52 @@
+{
+  "id": "accessible-drag-handle-instructions",
+  "name": "Accessible Sortable List Instructions & Live Reorder Feedback",
+  "title": "Accessible Sortable List Instructions & Live Reorder Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Advanced",
+  "description": "Pair drag handles with `aria-roledescription=\"sortable\"`, concise keyboard usage instructions via `aria-describedby`, and `aria-live=\"assertive\"` move announcements.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.5.7",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "sortable",
+    "drag-a11y",
+    "aria-roledescription",
+    "live-region"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  "pitfalls": [
+    "Overusing `aria-roledescription` on standard buttons confuses users—reserve it strictly for genuine custom sortable handles",
+    "Moving an item in DOM order without announcing its new 1-based index (\"Moved to position 3 of 8\")"
+  ],
+  "checklist": [
+    "Provides single-click Move Up/Down controls alongside Space+Arrow keyboard drag",
+    "Announces pick-up, move position, drop, and Escape cancel cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-drag-handle-instructions/SKILL.md"
+}

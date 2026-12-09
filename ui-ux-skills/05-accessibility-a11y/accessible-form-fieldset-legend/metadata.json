@@ -1,0 +1,52 @@
+{
+  "id": "accessible-form-fieldset-legend",
+  "name": "Grouping Radio, Checkbox & Address Sets (`<fieldset>` & `<legend>`)",
+  "title": "Grouping Radio, Checkbox & Address Sets (`<fieldset>` & `<legend>`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessible Forms",
+  "difficulty": "Foundational",
+  "description": "Wrap related radio buttons, multi-checkbox questions, and composite date/address fields in `<fieldset>` with a concise `<legend>` so screen readers announce the question context on every option.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessible Forms"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.3.1",
+    "HTML Forms"
+  ],
+  "tags": [
+    "fieldset",
+    "legend",
+    "radios",
+    "checkboxes"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/forms/grouping/"
+  },
+  "pitfalls": [
+    "Rendering 3 radio buttons beneath an unassociated `<p>Select plan</p>` leaves screen reader users hearing only \"Pro, radio button 2 of 3\" with no question context",
+    "Forgetting `<label for=\"...\">` or wrapping `<input>` cleanly inside `<label>` shrinks clickable hit area to a tiny 13px dot"
+  ],
+  "checklist": [
+    "Every radio/checkbox group uses `<fieldset>` + `<legend>` (or `role=\"radiogroup\"` + `aria-labelledby`)",
+    "Clicking the label text toggles its associated checkbox or radio button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-form-fieldset-legend/SKILL.md"
+}

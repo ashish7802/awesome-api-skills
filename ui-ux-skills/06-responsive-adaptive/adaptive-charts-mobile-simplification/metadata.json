@@ -1,0 +1,51 @@
+{
+  "id": "adaptive-charts-mobile-simplification",
+  "name": "Responsive Chart Simplification on Small Viewports",
+  "title": "Responsive Chart Simplification on Small Viewports",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Reduce X-axis tick density, move side legends above/below the plot, and format large numbers compactly (`12.4k` via `Intl.NumberFormat` compact notation) on narrow screens.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Data Visualization Responsive UX"
+  ],
+  "tags": [
+    "responsive-charts",
+    "compact-numbers",
+    "mobile-data",
+    "intl"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat"
+  },
+  "pitfalls": [
+    "Drawing 30 overlapping tilted date labels along a 320px chart X-axis turns the axis into an unreadable smudge",
+    "Placing a 180px right-hand legend beside a 360px chart crushes the actual chart plot to 140px"
+  ],
+  "checklist": [
+    "Moves legends horizontally above or below charts on mobile widths",
+    "Uses compact number formatting and reduced tick count on narrow viewports"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/adaptive-charts-mobile-simplification/SKILL.md"
+}

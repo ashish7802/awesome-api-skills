@@ -1,0 +1,52 @@
+{
+  "id": "stepper-numeric-quantity-control",
+  "name": "Accessible Numeric Quantity Stepper Control",
+  "title": "Accessible Numeric Quantity Stepper Control",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Foundational",
+  "description": "Combine decrement (`-`), direct numeric input, and increment (`+`) buttons with `min`/`max` disabling for fast cart and quota adjustments.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "Form UX",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "quantity",
+    "stepper",
+    "number-input",
+    "ecommerce"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/input-steppers/"
+  },
+  "pitfalls": [
+    "Forcing users to click `+` 45 times instead of allowing direct typing in the middle input",
+    "Forgetting `aria-label` on `-` and `+` buttons leaves them ambiguous out of context"
+  ],
+  "checklist": [
+    "Buttons disable cleanly at `min` and `max` boundaries",
+    "Supports both direct typed input and single-click increments"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/stepper-numeric-quantity-control/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "floating-contextual-toolbar",
+  "name": "Floating Contextual Formatting Toolbar",
+  "title": "Floating Contextual Formatting Toolbar",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Workspace Patterns",
+  "difficulty": "Advanced",
+  "description": "Anchor a compact formatting or action bar near highlighted text or selected canvas objects without obscuring the selection itself.",
+  "categories": [
+    "Modern Interfaces",
+    "Workspace Patterns"
+  ],
+  "standards": [
+    "Selection API",
+    "CSS Anchor Positioning"
+  ],
+  "tags": [
+    "floating-toolbar",
+    "rich-text",
+    "selection",
+    "editor"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/getSelection"
+  },
+  "pitfalls": [
+    "Positioning the floating toolbar off-screen when selected text is near the top or right viewport edge",
+    "Stealing focus on `mousedown` clears the user’s text selection before the Bold/Link command runs"
+  ],
+  "checklist": [
+    "Toolbar clamps within viewport bounds and flips below selection if near top edge",
+    "Buttons prevent default mousedown focus theft when operating on text selections"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/floating-contextual-toolbar/SKILL.md"
+}

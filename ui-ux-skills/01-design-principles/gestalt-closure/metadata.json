@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-closure",
+  "name": "Gestalt Law of Closure",
+  "title": "Gestalt Law of Closure",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Intermediate",
+  "description": "Leverage the brain’s tendency to complete partial shapes for minimal iconography, circular progress rings, and clean open tables.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "SVG"
+  ],
+  "tags": [
+    "gestalt",
+    "closure",
+    "icons",
+    "minimalism"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.interaction-design.org/literature/topics/gestalt-principles"
+  },
+  "pitfalls": [
+    "Over-abstracting icons past recognizable silhouette thresholds forces users to guess meaning",
+    "Omitting subtle track backgrounds behind progress arcs makes percentage completion hard to gauge"
+  ],
+  "checklist": [
+    "Minimal icons remain recognizable at 16px and 20px sizes",
+    "Partial progress indicators include an accessible numeric label or aria-valuenow"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-closure/SKILL.md"
+}

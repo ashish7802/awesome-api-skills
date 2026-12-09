@@ -1,0 +1,51 @@
+{
+  "id": "inline-callout-admonitions",
+  "name": "Semantic Documentation Callouts (Note, Tip, Warning, Danger)",
+  "title": "Semantic Documentation Callouts (Note, Tip, Warning, Danger)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Document & Export UI",
+  "difficulty": "Foundational",
+  "description": "Frame critical technical caveats in left-accented callout blocks combining an unmistakable icon, explicit severity heading, and tinted surface.",
+  "categories": [
+    "Modern Interfaces",
+    "Document & Export UI"
+  ],
+  "standards": [
+    "Technical Documentation UX"
+  ],
+  "tags": [
+    "callout",
+    "admonition",
+    "warning",
+    "docs"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  },
+  "pitfalls": [
+    "Wrapping every normal paragraph in callout boxes numbs readers to real security warnings",
+    "Using only a left border color without a bold severity title (\"Warning:\", \"Tip:\")"
+  ],
+  "checklist": [
+    "Every callout has an explicit text label (\"Note\", \"Warning\", \"Danger\") alongside color and icon",
+    "Text contrast inside tinted surfaces exceeds 4.5:1"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-callout-admonitions/SKILL.md"
+}

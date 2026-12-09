@@ -1,0 +1,51 @@
+{
+  "id": "contextual-inquiry-field-research",
+  "name": "Contextual Inquiry (Master–Apprentice Observation in Real Environments)",
+  "title": "Contextual Inquiry (Master–Apprentice Observation in Real Environments)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Intermediate",
+  "description": "Observe users performing real work inside their authentic environment (actual monitors, noisy environments, messy spreadsheets, sticky notes, workarounds) to uncover tacit habits users forget to mention in interviews.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "Contextual Design (Beyer & Holtzblatt)"
+  ],
+  "tags": [
+    "contextual-inquiry",
+    "field-research",
+    "ethnography",
+    "discovery"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/contextual-inquiry/"
+  },
+  "pitfalls": [
+    "Asking users \"How do you usually do X?\" in a conference room elicits idealized summaries instead of actual messy workarounds",
+    "Jumping in to teach shortcuts during observation destroys insight into why the UI wasn’t self-evident"
+  ],
+  "checklist": [
+    "Captures environmental artifacts (dual monitors, browser tabs, copy-paste tools, interruptions)",
+    "Synthesizes observations within 24 hours via affinity diagramming"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/contextual-inquiry-field-research/SKILL.md"
+}

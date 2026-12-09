@@ -1,0 +1,51 @@
+{
+  "id": "passive-event-listeners-scroll-perf",
+  "name": "Zero-Jank Touch & Wheel Handling with Passive Event Listeners",
+  "title": "Zero-Jank Touch & Wheel Handling with Passive Event Listeners",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Foundational",
+  "description": "Pass `{ passive: true }` to `scroll`, `wheel`, and `touchstart`/`touchmove` listeners whenever `preventDefault()` is not required so the browser compositor can scroll immediately without waiting on JavaScript.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "WHATWG DOM Standard — AddEventListenerOptions"
+  ],
+  "tags": [
+    "passive-listeners",
+    "scroll-performance",
+    "compositor",
+    "touch"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.chrome.com/docs/lighthouse/best-practices/uses-passive-event-listeners"
+  },
+  "pitfalls": [
+    "Attaching non-passive `wheel` or `touchmove` listeners on `window` stalls every scroll frame by waiting for the main thread to respond",
+    "Calling `e.preventDefault()` inside a passive listener logs console warnings and has no effect"
+  ],
+  "checklist": [
+    "All read-only `scroll`, `wheel`, and `touch*` listeners specify `{ passive: true }`",
+    "Prefer `IntersectionObserver` over `scroll` listeners whenever detecting sticky elevation or reveal"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/passive-event-listeners-scroll-perf/SKILL.md"
+}

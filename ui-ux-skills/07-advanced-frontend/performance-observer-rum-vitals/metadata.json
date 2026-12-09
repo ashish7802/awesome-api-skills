@@ -1,0 +1,52 @@
+{
+  "id": "performance-observer-rum-vitals",
+  "name": "Real-User Bottleneck Telemetry with `PerformanceObserver`",
+  "title": "Real-User Bottleneck Telemetry with `PerformanceObserver`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Core Web Vitals",
+  "difficulty": "Advanced",
+  "description": "Capture Long Animation Frames (`long-animation-frame`), LCP, and layout-shift entries in production using `PerformanceObserver({ buffered: true })` to diagnose real-world UI jank.",
+  "categories": [
+    "Advanced Frontend",
+    "Core Web Vitals"
+  ],
+  "standards": [
+    "W3C Performance Timeline Level 2",
+    "LoAF API"
+  ],
+  "tags": [
+    "PerformanceObserver",
+    "loaf",
+    "rum",
+    "web-vitals"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver"
+  },
+  "pitfalls": [
+    "Forgetting `try/catch` around newer entry types like `long-animation-frame` throws a TypeError in unsupported browsers",
+    "Sending individual network beacons on every layout shift floods the backend—batch and send on `visibilitychange` via `navigator.sendBeacon`"
+  ],
+  "checklist": [
+    "Checks `PerformanceObserver.supportedEntryTypes` or wraps `.observe()` in `try/catch`",
+    "Flushes metrics asynchronously with `navigator.sendBeacon` on `pagehide`/`visibilitychange`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/performance-observer-rum-vitals/SKILL.md"
+}

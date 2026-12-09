@@ -1,0 +1,52 @@
+{
+  "id": "spring-drag-reorder-feedback",
+  "name": "Tactile Drag-and-Drop Lift, Shadow & Drop-Slot Preview",
+  "title": "Tactile Drag-and-Drop Lift, Shadow & Drop-Slot Preview",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Physics Motion",
+  "difficulty": "Intermediate",
+  "description": "Elevate dragged items with subtle `scale(1.02)`, elevated shadow, and a crisp placeholder slot showing exact insertion geometry before drop.",
+  "categories": [
+    "Animations & Motion",
+    "Physics Motion"
+  ],
+  "standards": [
+    "Pointer Events",
+    "WCAG 2.2 SC 2.5.7"
+  ],
+  "tags": [
+    "drag-and-drop",
+    "reorder",
+    "lift",
+    "drop-slot"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  "pitfalls": [
+    "Rotating dragged cards wildly (`rotate(8deg)`) makes text unreadable and obscures drop targets",
+    "Providing drag-only reordering with no Up/Down keyboard reorder buttons violates WCAG 2.2 SC 2.5.7"
+  ],
+  "checklist": [
+    "Clear drop target slot highlights before release and snaps cleanly on drop",
+    "Full keyboard reordering works with live screen-reader announcements (\"Moved item 2 to position 4\")"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/spring-drag-reorder-feedback/SKILL.md"
+}

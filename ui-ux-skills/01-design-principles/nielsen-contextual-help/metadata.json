@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-contextual-help",
+  "name": "Heuristic #10: Contextual Help & Documentation",
+  "title": "Heuristic #10: Contextual Help & Documentation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Intermediate",
+  "description": "Deliver concise, searchable, task-focused help right at the point of need via inline hints, popovers, and example snippets.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "help",
+    "documentation",
+    "inline-hints"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/help-and-documentation/"
+  },
+  "pitfalls": [
+    "Stuffing multi-paragraph instructions inside hover-only tooltips that vanish on touch devices",
+    "Sending users away from an active form to an unindexed 50-page manual"
+  ],
+  "checklist": [
+    "Complex syntax fields show live human-readable previews right beneath the input",
+    "Help links open concise task-oriented examples rather than marketing homepages"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-contextual-help/SKILL.md"
+}

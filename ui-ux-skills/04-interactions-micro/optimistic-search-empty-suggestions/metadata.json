@@ -1,0 +1,52 @@
+{
+  "id": "optimistic-search-empty-suggestions",
+  "name": "Zero-State Recent Searches & Suggested Queries",
+  "title": "Zero-State Recent Searches & Suggested Queries",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Foundational",
+  "description": "Populate an empty search modal with recent queries, popular tags, or quick-jump actions so clicking Search is immediately productive even before typing.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "Nielsen Heuristic #6",
+    "Search UX"
+  ],
+  "tags": [
+    "search-ux",
+    "recent-searches",
+    "suggestions",
+    "empty-query"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/site-search-suggestions/"
+  },
+  "pitfalls": [
+    "Showing a blank void inside `Cmd+K` until the user types 3 characters wastes valuable discovery space",
+    "Storing sensitive passwords or raw tokens in `localStorage` recent search lists"
+  ],
+  "checklist": [
+    "Empty search state shows curated quick-start suggestions or recent queries with a Clear option",
+    "Recent history deduplicates case-insensitively and caps at 5–6 entries"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/optimistic-search-empty-suggestions/SKILL.md"
+}

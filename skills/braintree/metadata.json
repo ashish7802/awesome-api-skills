@@ -55,5 +55,19 @@
     "commerce",
     "webhooks",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "stripe",
+      "type": "alternative_to"
+    },
+    {
+      "target": "paddle",
+      "type": "alternative_to"
+    },
+    {
+      "target": "nextjs",
+      "type": "integrates_with"
+    }
   ]
 }

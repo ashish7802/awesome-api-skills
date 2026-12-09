@@ -1,0 +1,51 @@
+{
+  "id": "container-query-length-units",
+  "name": "Container Query Units (`cqi`, `cqb`, `cqw`) for Fluid Components",
+  "title": "Container Query Units (`cqi`, `cqb`, `cqw`) for Fluid Components",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Container Queries",
+  "difficulty": "Intermediate",
+  "description": "Scale internal card headings, padding, and badges proportionally to their own container width via `clamp(..., 4cqi, ...)` so one component works inside both narrow sidebars and wide hero slots.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Container Queries"
+  ],
+  "standards": [
+    "CSS Containment Module Level 3"
+  ],
+  "tags": [
+    "cqi",
+    "container-units",
+    "fluid-components",
+    "clamp"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries#container_query_length_units"
+  },
+  "pitfalls": [
+    "Using raw `8cqi` without `clamp()` lets text shrink unreadably tiny in narrow rails or balloon absurdly wide on ultrawide monitors",
+    "Using `cqi` without an ancestor declaring `container-type: inline-size` falls back to the small viewport width unexpectedly"
+  ],
+  "checklist": [
+    "Always wraps `cqi` expressions inside `clamp(minRem, preferredCqi, maxRem)`",
+    "Verifies component legibility inside both 240px sidebars and 800px main panes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/container-query-length-units/SKILL.md"
+}

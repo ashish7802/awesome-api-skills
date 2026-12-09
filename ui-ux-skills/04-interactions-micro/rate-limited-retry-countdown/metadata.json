@@ -1,0 +1,52 @@
+{
+  "id": "rate-limited-retry-countdown",
+  "name": "Actionable Retry with Exponential Backoff / Countdown",
+  "title": "Actionable Retry with Exponential Backoff / Countdown",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "When OTP resend or rate-limited API actions require a cooldown, display a live numeric countdown (\"Resend code in 24s\") and re-enable cleanly at zero.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "Rate Limit UX",
+    "Tabular Numerals"
+  ],
+  "tags": [
+    "cooldown",
+    "countdown",
+    "retry",
+    "otp"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Retry-After"
+  },
+  "pitfalls": [
+    "Disabling a Resend button with no explanation makes users think the form froze",
+    "Not honoring server `Retry-After` headers causes repeated 429 failures"
+  ],
+  "checklist": [
+    "Uses `tabular-nums` so button text doesn’t jitter every second",
+    "Re-enables automatically and cleans up `setInterval` on unmount"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/rate-limited-retry-countdown/SKILL.md"
+}

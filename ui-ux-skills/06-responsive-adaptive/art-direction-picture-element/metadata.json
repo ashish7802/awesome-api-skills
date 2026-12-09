@@ -1,0 +1,51 @@
+{
+  "id": "art-direction-picture-element",
+  "name": "Art Direction Cropping with `<picture>` & `<source media>`",
+  "title": "Art Direction Cropping with `<picture>` & `<source media>`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Intermediate",
+  "description": "Swap landscape desktop hero compositions for tightly framed portrait/square mobile crops via `<picture>` so the key visual subject stays sharp and legible on narrow screens.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "HTML Picture Element"
+  ],
+  "tags": [
+    "picture",
+    "art-direction",
+    "responsive-images",
+    "cropping"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture"
+  },
+  "pitfalls": [
+    "Shrinking a wide 21:9 desktop UI screenshot down to 375px makes every label inside the screenshot microscopically unreadable",
+    "Forgetting `alt` on the fallback `<img>` inside `<picture>` (alt always lives on `<img>`, never `<source>`)"
+  ],
+  "checklist": [
+    "Each `<source>` matches its crop’s intrinsic `width`/`height`",
+    "Fallback `<img>` includes meaningful `alt` text"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/art-direction-picture-element/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-slider-spinbutton",
+  "name": "WAI-ARIA Slider & Spinbutton Keyboard Precision",
+  "title": "WAI-ARIA Slider & Spinbutton Keyboard Precision",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Intermediate",
+  "description": "Implement range sliders with `aria-valuemin`, `aria-valuemax`, `aria-valuenow`, human-readable `aria-valuetext` (e.g., \"120 milliseconds\"), plus Arrow/PageUp/Home/End keys.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Slider"
+  ],
+  "tags": [
+    "aria-slider",
+    "aria-valuetext",
+    "range",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/"
+  },
+  "pitfalls": [
+    "Omitting `aria-valuetext` on unit-based sliders (e.g., \"$500\", \"5 seconds\", \"High\") forces screen readers to announce bare meaningless numbers",
+    "Building a custom `<div>` slider without PageUp/PageDown/Home/End support when native `<input type=\"range\">` gives it free"
+  ],
+  "checklist": [
+    "Uses native `<input type=\"range\">` styled via CSS whenever single-thumb is sufficient",
+    "Provides meaningful `aria-valuetext` including units"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-slider-spinbutton/SKILL.md"
+}

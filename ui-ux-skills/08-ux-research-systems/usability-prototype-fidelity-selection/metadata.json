@@ -1,0 +1,51 @@
+{
+  "id": "usability-prototype-fidelity-selection",
+  "name": "Right-Sized Prototyping Fidelity (Paper → Lo-Fi → Code Prototype)",
+  "title": "Right-Sized Prototyping Fidelity (Paper → Lo-Fi → Code Prototype)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Foundational",
+  "description": "Match prototype fidelity strictly to the question being answered: use quick lo-fi wireframes to test navigation and concept flow (inviting candid structural feedback), and interactive HTML/React prototypes to test real keyboard, search, and motion ergonomics.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "NN/g Prototyping Fidelity Guidelines"
+  ],
+  "tags": [
+    "prototyping",
+    "fidelity",
+    "wireframes",
+    "validation"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/"
+  },
+  "pitfalls": [
+    "Spending 2 weeks polishing pixel-perfect Figma animations before verifying whether users even understand the workflow",
+    "Testing real keyboard navigation or responsive fluid grids inside static image slides instead of a real browser"
+  ],
+  "checklist": [
+    "Tests structural flows early with disposable low-fidelity layouts",
+    "Validates real responsive layout, focus rings, and typing latency in an actual browser"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/usability-prototype-fidelity-selection/SKILL.md"
+}

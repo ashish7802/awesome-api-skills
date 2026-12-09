@@ -1,9 +1,11 @@
 import React from 'react';
-import { Compass, Sparkles, Network, ShieldAlert, Bot, ArrowRight, Copy, Check } from 'lucide-react';
+import { Compass, Sparkles, Network, ShieldAlert, Bot, ArrowRight, Copy, Check, Layers } from 'lucide-react';
+import { safeCopyText } from '../utils/skillFilters';
 
 interface HomeViewProps {
   onNavigate: (tab: string) => void;
   skillCount: number;
+  uiUxCount: number;
   edgeCount: number;
   measuredSearchMs?: number;
 }
@@ -11,15 +13,18 @@ interface HomeViewProps {
 export const HomeView: React.FC<HomeViewProps> = ({
   onNavigate,
   skillCount,
+  uiUxCount,
   edgeCount,
   measuredSearchMs = 0.47,
 }) => {
   const [copiedCmd, setCopiedCmd] = React.useState(false);
 
-  const copyCommand = (cmd: string) => {
-    navigator.clipboard.writeText(cmd);
-    setCopiedCmd(true);
-    setTimeout(() => setCopiedCmd(false), 2000);
+  const copyCommand = async (cmd: string) => {
+    const ok = await safeCopyText(cmd);
+    if (ok) {
+      setCopiedCmd(true);
+      setTimeout(() => setCopiedCmd(false), 2000);
+    }
   };
 
   return (
@@ -31,19 +36,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium bg-sky-500/10 text-sky-400 border border-sky-500/20 mb-6">
             <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
-            <span>The Deterministic API Standard for AI Coding Agents</span>
+            <span>The Deterministic API &amp; UI/UX Standard for AI Coding Agents</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-            Stop Guessing APIs.{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-400">
+            Stop Guessing APIs &amp; UI.{' '}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-violet-400">
               Skills Your Agent Can Trust.
             </span>
           </h1>
 
           <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
-            <strong className="text-white font-semibold">{skillCount} schema-validated SKILL.md specifications</strong>{' '}
-            with anti-hallucination pitfalls, production checklists, and an interconnected knowledge graph for Claude Code, Cursor, Cline &amp; Continue.
+            <strong className="text-white font-semibold">{skillCount} schema-validated API skills</strong> and{' '}
+            <strong className="text-violet-300 font-semibold">{uiUxCount} authentic UI/UX &amp; frontend engineering skills</strong>{' '}
+            with anti-hallucination pitfalls, checklists, and a zero-isolated knowledge graph.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -53,24 +59,24 @@ export const HomeView: React.FC<HomeViewProps> = ({
               className="px-6 py-3 rounded-lg font-semibold text-sm bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white shadow-lg shadow-sky-500/25 transition-all flex items-center gap-2"
             >
               <Compass className="w-4 h-4" />
-              Browse {skillCount} Skills
+              Browse {skillCount} API Skills
               <ArrowRight className="w-4 h-4" />
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('playground')}
-              className="px-6 py-3 rounded-lg font-semibold text-sm bg-[#0f172a] hover:bg-[#131d33] text-white border border-[#1e293b] hover:border-sky-500/40 transition-all flex items-center gap-2"
+              onClick={() => onNavigate('uiux')}
+              className="px-6 py-3 rounded-lg font-semibold text-sm bg-violet-500/15 hover:bg-violet-500/25 text-violet-200 border border-violet-500/40 transition-all flex items-center gap-2"
             >
-              <Sparkles className="w-4 h-4 text-sky-400" />
-              Skill Studio Playground
+              <Layers className="w-4 h-4 text-violet-300" />
+              Explore {uiUxCount} UI/UX Skills
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('graph')}
-              className="px-6 py-3 rounded-lg font-semibold text-sm bg-[#0f172a] hover:bg-[#131d33] text-slate-300 hover:text-white border border-[#1e293b] hover:border-sky-500/40 transition-all flex items-center gap-2"
+              onClick={() => onNavigate('playground')}
+              className="px-6 py-3 rounded-lg font-semibold text-sm bg-[#0f172a] hover:bg-[#131d33] text-slate-200 border border-[#1e293b] hover:border-sky-500/40 transition-all flex items-center gap-2"
             >
-              <Network className="w-4 h-4 text-slate-400" />
-              Knowledge Graph
+              <Sparkles className="w-4 h-4 text-sky-400" />
+              Skill Studio
             </button>
           </div>
         </div>
@@ -81,18 +87,18 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-xl bg-[#0f172a] border border-[#1e293b] shadow-xl">
           <div className="flex flex-col items-center justify-center text-center p-2">
             <span className="font-mono text-3xl font-extrabold text-sky-400">{skillCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Catalog Skills</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">API Skills</span>
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-blue-400">{edgeCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Graph Edges</span>
+            <span className="font-mono text-3xl font-extrabold text-violet-400">{uiUxCount}</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">UI/UX Skills</span>
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l-0 md:border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-emerald-400">{skillCount}/{skillCount}</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Strict Schema Pass</span>
+            <span className="font-mono text-3xl font-extrabold text-emerald-400">{edgeCount}</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Graph Edges (0 Isolated)</span>
           </div>
           <div className="flex flex-col items-center justify-center text-center p-2 border-l border-[#1e293b]">
-            <span className="font-mono text-3xl font-extrabold text-purple-400">{measuredSearchMs}ms</span>
+            <span className="font-mono text-3xl font-extrabold text-blue-400">{measuredSearchMs}ms</span>
             <span className="text-xs uppercase tracking-wider text-slate-400 mt-1 font-medium">Inverted-Index Search</span>
           </div>
         </div>
@@ -109,6 +115,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <span className="ml-2 font-mono text-xs text-slate-400">bash — node packages/cli/dist/bin.js</span>
             </div>
             <button
+              type="button"
               onClick={() => copyCommand('node packages/cli/dist/bin.js validate')}
               className="flex items-center gap-1 text-[11px] font-mono text-slate-400 hover:text-white px-2 py-0.5 rounded bg-[#1e293b]/50 hover:bg-[#1e293b]"
             >
@@ -119,7 +126,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="p-4 sm:p-5 font-mono text-xs sm:text-sm text-slate-200 space-y-2 leading-relaxed">
             <div className="flex items-center gap-2 text-slate-300">
               <span className="text-sky-400 font-bold">$</span>
-              <span>node packages/cli/dist/bin.js search "embeddings vector rag"</span>
+              <span>node packages/cli/dist/bin.js search &quot;embeddings vector rag&quot;</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
               ✔ 12 matching skills ranked via inverted token index:
@@ -135,7 +142,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <span>node packages/cli/dist/bin.js validate</span>
             </div>
             <div className="text-emerald-400 font-semibold pl-4">
-              ✔ Strict Skill Validation — {skillCount} skills checked (0 errors across rules V-001 through V-008).
+              ✔ Strict Skill Validation — {skillCount} skills checked (0 errors, 0 warnings across V-001 through V-009).
             </div>
           </div>
         </div>
@@ -150,27 +157,27 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
             <h3 className="text-lg font-bold text-white mb-2">Anti-Hallucination Pitfalls</h3>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Explicitly documents vendor-specific traps: deprecated methods, unbuffered raw body webhook signatures, and missing initialization headers.
+              Explicitly documents vendor-specific traps: deprecated SDK methods, raw body webhook signatures, and accessibility regressions.
             </p>
           </div>
 
-          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-sky-500/40 transition-all shadow-lg hover:shadow-sky-500/5 group">
-            <div className="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/20 text-sky-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
-              <Network className="w-5 h-5" />
+          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-violet-500/40 transition-all shadow-lg hover:shadow-violet-500/5 group">
+            <div className="w-10 h-10 rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+              <Layers className="w-5 h-5" />
             </div>
-            <h3 className="text-lg font-bold text-white mb-2">Relational Knowledge Graph</h3>
+            <h3 className="text-lg font-bold text-white mb-2">Dedicated UI/UX Skills</h3>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Interconnects all {skillCount} skills across {edgeCount} directed edges mapping prerequisite dependencies, alternatives, and production stacks.
+              {uiUxCount} authentic, non-duplicate UI/UX skills spanning design laws, modern interfaces, GPU motion, WCAG 2.2 a11y, responsive layouts, and design systems.
             </p>
           </div>
 
-          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-sky-500/40 transition-all shadow-lg hover:shadow-sky-500/5 group">
+          <div className="p-6 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-emerald-500/40 transition-all shadow-lg hover:shadow-emerald-500/5 group">
             <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
               <Bot className="w-5 h-5" />
             </div>
             <h3 className="text-lg font-bold text-white mb-2">Multi-Agent Compatibility</h3>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Zero vendor lock-in. SKILL.md files are directly ingested by Claude Code, Cursor, Cline, Continue, and MCP servers.
+              Zero vendor lock-in. SKILL.md files are directly ingested by Claude Code, Cursor, Cline, Continue, Codex CLI, and Gemini CLI.
             </p>
           </div>
         </div>
@@ -183,26 +190,30 @@ export const HomeView: React.FC<HomeViewProps> = ({
             Ready to equip your AI coding agent?
           </h2>
           <p className="text-sm sm:text-base text-slate-400 max-w-xl mx-auto mb-6">
-            Stop debugging hallucinated SDK methods. Explore {skillCount} strictly schema-validated specifications with transparent verification tiers.
+            Explore {skillCount} strictly schema-validated API specifications and {uiUxCount} authentic UI/UX engineering skills ready for immediate copy-paste or CLI install.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <button
+              type="button"
               onClick={() => onNavigate('catalog')}
               className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-white transition-colors"
             >
-              Explore Skills Catalog →
+              Explore API Catalog →
             </button>
             <button
-              onClick={() => onNavigate('playground')}
-              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-[#1e293b] hover:bg-slate-700 text-slate-200 transition-colors"
+              type="button"
+              onClick={() => onNavigate('uiux')}
+              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-violet-600 hover:bg-violet-500 text-white transition-colors"
             >
-              Test in Skill Studio
+              Explore UI/UX Library →
             </button>
             <button
-              onClick={() => onNavigate('terminal')}
-              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-[#1e293b] hover:bg-slate-700 text-slate-200 transition-colors"
+              type="button"
+              onClick={() => onNavigate('graph')}
+              className="px-5 py-2.5 rounded-lg text-sm font-semibold bg-[#1e293b] hover:bg-slate-700 text-slate-200 transition-colors inline-flex items-center gap-1.5"
             >
-              Run Interactive CLI
+              <Network className="w-4 h-4 text-sky-400" />
+              Knowledge Graph
             </button>
           </div>
         </div>

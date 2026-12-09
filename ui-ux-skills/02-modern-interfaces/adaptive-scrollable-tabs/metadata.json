@@ -1,0 +1,51 @@
+{
+  "id": "adaptive-scrollable-tabs",
+  "name": "Adaptive Tab Bar with Horizontal Scroll & Overflow Indicators",
+  "title": "Adaptive Tab Bar with Horizontal Scroll & Overflow Indicators",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Keep tab strips cleanly single-line across desktop and mobile using horizontal scroll with subtle edge fade gradients and automatic `scrollIntoView` for active tabs.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA Tabs APG"
+  ],
+  "tags": [
+    "tabs",
+    "horizontal-scroll",
+    "overflow",
+    "mobile-ui"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"
+  },
+  "pitfalls": [
+    "Wrapping 6 tabs onto two uneven rows breaks the bottom active indicator border visually",
+    "Hiding overflow tabs off-screen with zero fade or peek cue leaves mobile users unaware more tabs exist"
+  ],
+  "checklist": [
+    "Tab labels stay strictly single-line (`whitespace-nowrap shrink-0`)",
+    "Implements ArrowLeft/ArrowRight keyboard tab switching and `aria-selected`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/adaptive-scrollable-tabs/SKILL.md"
+}

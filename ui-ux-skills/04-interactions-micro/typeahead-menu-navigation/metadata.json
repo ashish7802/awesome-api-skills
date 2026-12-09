@@ -1,0 +1,51 @@
+{
+  "id": "typeahead-menu-navigation",
+  "name": "Typeahead Character Navigation in Menus & Listboxes",
+  "title": "Typeahead Character Navigation in Menus & Listboxes",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Intermediate",
+  "description": "Let keyboard users jump straight to matching options in long select menus and listboxes by typing the first few letters within a 500ms buffer window.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WAI-ARIA APG Listbox"
+  ],
+  "tags": [
+    "typeahead",
+    "keyboard",
+    "listbox",
+    "menus"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/"
+  },
+  "pitfalls": [
+    "Not clearing the character buffer after ~500ms of silence makes typing `\"u\"` followed later by `\"s\"` search for `\"us\"` instead of `\"s\"`",
+    "Ignoring modifier keys (`e.metaKey || e.ctrlKey || e.altKey`) hijacks browser shortcuts"
+  ],
+  "checklist": [
+    "Buffer clears cleanly after 500ms idle",
+    "Repeating the same single letter cycles through all options starting with that letter"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/typeahead-menu-navigation/SKILL.md"
+}

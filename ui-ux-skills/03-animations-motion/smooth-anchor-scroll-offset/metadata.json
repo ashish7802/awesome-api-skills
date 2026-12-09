@@ -1,0 +1,52 @@
+{
+  "id": "smooth-anchor-scroll-offset",
+  "name": "Accessible Smooth Anchor Scrolling (`scroll-margin-top`)",
+  "title": "Accessible Smooth Anchor Scrolling (`scroll-margin-top`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Foundational",
+  "description": "Enable smooth in-page anchor navigation gated behind `prefers-reduced-motion: no-preference` paired with `scroll-margin-top` so sticky headers never cover target headings.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "CSS Scroll Snap",
+    "WCAG 2.2 SC 2.4.11"
+  ],
+  "tags": [
+    "smooth-scroll",
+    "scroll-margin-top",
+    "anchors",
+    "sticky-header"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin-top"
+  },
+  "pitfalls": [
+    "Setting `scroll-behavior: smooth` unconditionally overrides `prefers-reduced-motion` and makes browser `Ctrl+F` searches lag",
+    "Omitting `scroll-margin-top` hides anchor-linked headings and focused elements behind fixed 64px navbars (violates WCAG 2.2 SC 2.4.11 Focus Not Obscured)"
+  ],
+  "checklist": [
+    "Smooth scroll is strictly wrapped in `@media (prefers-reduced-motion: no-preference)`",
+    "All anchored sections and headings include `scroll-margin-top` >= sticky header height + 16px"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/smooth-anchor-scroll-offset/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "glassmorphism-accessible-scrim",
+  "name": "Accessible Translucent Surfaces (Glassmorphism with Contrast Scrim)",
+  "title": "Accessible Translucent Surfaces (Glassmorphism with Contrast Scrim)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Visual Surface Patterns",
+  "difficulty": "Intermediate",
+  "description": "Apply `backdrop-filter: blur()` over high-opacity tinted surfaces with subtle inner highlight borders while maintaining >= 4.5:1 text contrast regardless of scrolling content beneath.",
+  "categories": [
+    "Modern Interfaces",
+    "Visual Surface Patterns"
+  ],
+  "standards": [
+    "CSS Filter Effects Level 2",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "glassmorphism",
+    "backdrop-filter",
+    "sticky-header",
+    "contrast"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter"
+  },
+  "pitfalls": [
+    "Setting glass surface opacity below 65% lets busy scrolling text bleed through and destroys nav link contrast",
+    "Applying `backdrop-filter` to 20 scrolling cards on mobile tanks GPU frame rates"
+  ],
+  "checklist": [
+    "Translucent sticky headers maintain >= 82% background opacity and crisp fallback via `@supports`",
+    "Text legibility passes 4.5:1 even when bright content scrolls directly underneath"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/glassmorphism-accessible-scrim/SKILL.md"
+}

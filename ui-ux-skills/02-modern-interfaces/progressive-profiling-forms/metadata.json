@@ -1,0 +1,51 @@
+{
+  "id": "progressive-profiling-forms",
+  "name": "Progressive Profiling & Minimal Friction Signup",
+  "title": "Progressive Profiling & Minimal Friction Signup",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Onboarding UI",
+  "difficulty": "Intermediate",
+  "description": "Collect only essential fields up front (e.g., email) and defer optional workspace preferences until after the user experiences initial product value.",
+  "categories": [
+    "Modern Interfaces",
+    "Onboarding UI"
+  ],
+  "standards": [
+    "Form Conversion UX"
+  ],
+  "tags": [
+    "signup",
+    "progressive-profiling",
+    "forms",
+    "friction"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://baymard.com/blog/checkout-flow-average-form-fields"
+  },
+  "pitfalls": [
+    "Asking for company size, phone number, role, and billing address before letting someone even try a free workspace",
+    "Marking every optional field with \"(optional)\" inconsistently instead of clearly distinguishing optional vs required"
+  ],
+  "checklist": [
+    "Initial signup asks only fields strictly necessary to create the account",
+    "Every input includes proper `autocomplete` token for browser/password-manager autofill"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/progressive-profiling-forms/SKILL.md"
+}

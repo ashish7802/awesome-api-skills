@@ -1,0 +1,52 @@
+{
+  "id": "hover-intent-safe-triangle",
+  "name": "Safe Triangle & Hover-Intent Delay for Nested Submenus",
+  "title": "Safe Triangle & Hover-Intent Delay for Nested Submenus",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Advanced",
+  "description": "Prevent nested flyout menus from snapping closed when users move diagonally from a parent item toward a submenu item by applying a brief exit grace delay or geometric safe triangle.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "Pointer Ergonomics",
+    "HCI"
+  ],
+  "tags": [
+    "safe-triangle",
+    "hover-intent",
+    "submenu",
+    "menus"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://bjk5.com/post/44698559168/breaking-down-amazons-mega-dropdown"
+  },
+  "pitfalls": [
+    "Zero-tolerance `:hover` submenus force users to navigate strict 90-degree L-shaped mouse corridors",
+    "Relying exclusively on hover locks out touch-screen and keyboard users"
+  ],
+  "checklist": [
+    "Diagonal pointer travel from parent trigger into child submenu stays open reliably",
+    "Click and ArrowRight/Enter also open submenus cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/hover-intent-safe-triangle/SKILL.md"
+}

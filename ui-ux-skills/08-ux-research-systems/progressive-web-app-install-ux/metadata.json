@@ -1,0 +1,52 @@
+{
+  "id": "progressive-web-app-install-ux",
+  "name": "Non-Intrusive PWA Install & Offline-Ready UX",
+  "title": "Non-Intrusive PWA Install & Offline-Ready UX",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Product UX",
+  "difficulty": "Intermediate",
+  "description": "Offer PWA installation via a subtle, contextual \"Install App\" button inside the menu or settings after meaningful engagement (capturing `beforeinstallprompt`), and surface clear read-only cached indicators when `navigator.onLine` drops.",
+  "categories": [
+    "UX Research & Systems",
+    "Product UX"
+  ],
+  "standards": [
+    "W3C Web App Manifest",
+    "web.dev PWA Install Patterns"
+  ],
+  "tags": [
+    "pwa",
+    "offline-ux",
+    "install-prompt",
+    "resilience"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/promote-install"
+  },
+  "pitfalls": [
+    "Blocking first-time visitors with a giant full-screen \"Install Our App Now!\" modal drives immediate bounces",
+    "Letting users submit forms while offline without queuing or warning that the device has lost connectivity"
+  ],
+  "checklist": [
+    "Surfaces install affordance unobtrusively without blocking content",
+    "Provides honest offline status notice and preserves unsaved local drafts"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/progressive-web-app-install-ux/SKILL.md"
+}

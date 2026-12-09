@@ -1,0 +1,51 @@
+{
+  "id": "offscreencanvas-worker-rendering",
+  "name": "Main-Thread-Free Graphics with `OffscreenCanvas` in Web Workers",
+  "title": "Main-Thread-Free Graphics with `OffscreenCanvas` in Web Workers",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Graphics & Spatial UI",
+  "difficulty": "Advanced",
+  "description": "Transfer heavy data visualizations, waveform scrubbers, or procedural particle scenes to a Web Worker via `canvas.transferControlToOffscreen()` so 60fps graphics stay smooth even while React updates complex UI state.",
+  "categories": [
+    "Advanced Frontend",
+    "Graphics & Spatial UI"
+  ],
+  "standards": [
+    "HTML Living Standard — OffscreenCanvas"
+  ],
+  "tags": [
+    "OffscreenCanvas",
+    "web-worker",
+    "graphics",
+    "frame-rate"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas"
+  },
+  "pitfalls": [
+    "Calling `canvas.getContext()` on the main thread BEFORE `transferControlToOffscreen()` throws `InvalidStateError`",
+    "Forgetting that `transferControlToOffscreen()` can only be invoked once per `<canvas>` element—React StrictMode double-effects must guard against re-transfer"
+  ],
+  "checklist": [
+    "Never acquires a main-thread context on a canvas slated for worker transfer",
+    "Guards initialization cleanly against React StrictMode double invocation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/offscreencanvas-worker-rendering/SKILL.md"
+}

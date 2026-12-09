@@ -1,0 +1,51 @@
+{
+  "id": "safe-area-insets-notches",
+  "name": "Safe-Area Insets (`env(safe-area-inset-*)`) for Notches & Gesture Bars",
+  "title": "Safe-Area Insets (`env(safe-area-inset-*)`) for Notches & Gesture Bars",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Foundational",
+  "description": "Protect sticky headers, bottom tab bars, and full-bleed sheets from overlapping iPhone Dynamic Island, camera cutouts, and home gesture bars via `viewport-fit=cover` and `env(safe-area-inset-*)`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "CSS Environment Variables Module Level 1"
+  ],
+  "tags": [
+    "safe-area",
+    "notch",
+    "ios",
+    "mobile-nav"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/env"
+  },
+  "pitfalls": [
+    "Using `env(safe-area-inset-bottom)` without wrapping in `max(12px, ...)` leaves 0px padding on non-notched desktop/Android screens",
+    "Forgetting `safe-area-inset-left` and `right` clips content in landscape phone orientation"
+  ],
+  "checklist": [
+    "Fixed bottom navbars, sheets, and floating buttons apply `max(basePad, env(safe-area-inset-bottom))`",
+    "Verified cleanly in both portrait and landscape mobile orientations"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/safe-area-insets-notches/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "interactive-search-highlight-scroll",
+  "name": "Auto-Scrolling Highlighted Option into View (`scrollIntoView`)",
+  "title": "Auto-Scrolling Highlighted Option into View (`scrollIntoView`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Foundational",
+  "description": "Call `activeEl.scrollIntoView({ block: \"nearest\" })` during ArrowUp/ArrowDown menu navigation so long scrollable command palettes track keyboard selection smoothly.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "CSSOM View Module"
+  ],
+  "tags": [
+    "scroll-into-view",
+    "block-nearest",
+    "listbox",
+    "keyboard"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView"
+  },
+  "pitfalls": [
+    "Using `block: \"center\"` on every arrow press makes the list jump wildly even when the next item was already visible",
+    "Calling `scrollIntoView()` without checking container bounds can scroll the outer document on page load"
+  ],
+  "checklist": [
+    "Always passes `{ block: \"nearest\" }` for listbox/command-palette keyboard traversal",
+    "Only fires after keyboard navigation, never hijacking initial page load"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/interactive-search-highlight-scroll/SKILL.md"
+}

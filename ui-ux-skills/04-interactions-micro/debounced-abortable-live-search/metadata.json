@@ -1,0 +1,52 @@
+{
+  "id": "debounced-abortable-live-search",
+  "name": "Debounced Remote Search with `AbortController` Race Prevention",
+  "title": "Debounced Remote Search with `AbortController` Race Prevention",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Intermediate",
+  "description": "Debounce network search calls by 200–300ms and cancel superseded requests via `AbortController` so slow earlier responses never overwrite fresh query results.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "Fetch API",
+    "AbortController"
+  ],
+  "tags": [
+    "debounce",
+    "abort-controller",
+    "race-condition",
+    "live-search"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController"
+  },
+  "pitfalls": [
+    "Ignoring request ordering lets a slow 900ms response for `\"st\"` overwrite a fast 120ms response for `\"stripe\"`",
+    "Treating `AbortError` as a user-facing error flashes red error banners on normal typing"
+  ],
+  "checklist": [
+    "Cancels prior in-flight requests cleanly via `AbortController`",
+    "Silently ignores `AbortError` while surfacing genuine network errors"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/debounced-abortable-live-search/SKILL.md"
+}

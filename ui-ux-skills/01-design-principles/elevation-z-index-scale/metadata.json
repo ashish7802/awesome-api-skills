@@ -1,0 +1,52 @@
+{
+  "id": "elevation-z-index-scale",
+  "name": "Structured Elevation & Z-Index Layer Scale",
+  "title": "Structured Elevation & Z-Index Layer Scale",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Foundational",
+  "description": "Define a small, semantic z-index scale (base, sticky, dropdown, modal, toast) paired with proportional shadow and border elevation.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "Design Systems",
+    "CSS"
+  ],
+  "tags": [
+    "z-index",
+    "elevation",
+    "layers",
+    "shadows"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_positioned_layout/Understanding_z-index"
+  },
+  "pitfalls": [
+    "Escalating arbitrary `z-index: 999999` values causes dropdowns to appear over modals or behind sticky headers",
+    "Creating accidental stacking contexts via `transform` or `opacity` traps tooltips under sibling cards"
+  ],
+  "checklist": [
+    "All layered overlays pull from a single central z-index token scale (or native Top Layer)",
+    "Dropdowns and tooltips never clip under sticky headers or sibling containers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/elevation-z-index-scale/SKILL.md"
+}

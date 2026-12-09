@@ -1,0 +1,52 @@
+{
+  "id": "nielsen-error-recovery",
+  "name": "Heuristic #9: Diagnose and Recover from Errors",
+  "title": "Heuristic #9: Diagnose and Recover from Errors",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Foundational",
+  "description": "Write plain-language error messages that state what failed, why it happened, and provide an immediate one-click recovery path.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics",
+    "WCAG 2.2 SC 3.3.1"
+  ],
+  "tags": [
+    "heuristics",
+    "errors",
+    "recovery",
+    "microcopy"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/error-message-guidelines/"
+  },
+  "pitfalls": [
+    "Displaying vague \"Something went wrong\" alerts with no actionable retry or explanation",
+    "Clearing the entire form after a single field fails server validation"
+  ],
+  "checklist": [
+    "Error messages preserve all valid user input and pinpoint the exact invalid field",
+    "Transient network errors expose an immediate Retry button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-error-recovery/SKILL.md"
+}

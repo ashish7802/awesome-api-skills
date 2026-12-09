@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-proximity",
+  "name": "Gestalt Law of Proximity",
+  "title": "Gestalt Law of Proximity",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Group related controls and labels closer together than unrelated sections so users infer structure without extra divider lines.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "NN/g"
+  ],
+  "tags": [
+    "gestalt",
+    "proximity",
+    "spacing",
+    "grouping"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/gestalt-proximity/"
+  },
+  "pitfalls": [
+    "Equal margins above and below a heading detach it from the content it introduces",
+    "Wrapping every minor field group in boxes adds visual noise instead of relying on spacing ratios"
+  ],
+  "checklist": [
+    "Outer spacing between groups is at least 2x the inner spacing between related elements",
+    "Form labels sit measurably closer to their own input than to the preceding input"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-proximity/SKILL.md"
+}

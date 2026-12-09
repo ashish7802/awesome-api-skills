@@ -1,0 +1,51 @@
+{
+  "id": "inline-avatar-account-menu",
+  "name": "Workspace Switcher & Account Menu Pattern",
+  "title": "Workspace Switcher & Account Menu Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Unify profile details, workspace switching, theme toggle, and Sign Out inside a clearly sectioned menu button anchored to the header edge.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA Menu Button APG"
+  ],
+  "tags": [
+    "account-menu",
+    "workspace-switcher",
+    "dropdown",
+    "saas"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"
+  },
+  "pitfalls": [
+    "Long email addresses overflowing the fixed 220px menu box without `truncate`",
+    "Menu opening off the right edge of the viewport instead of right-aligning (`right-0`)"
+  ],
+  "checklist": [
+    "Separates destructive \"Sign out\" with a divider at the bottom",
+    "Supports Escape dismissal and returns focus to the avatar button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-avatar-account-menu/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "content-inventory-ia-audit",
+  "name": "Content Inventory & ROT (Redundant, Outdated, Trivial) IA Audit",
+  "title": "Content Inventory & ROT (Redundant, Outdated, Trivial) IA Audit",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Intermediate",
+  "description": "Catalog every page, route, skill entry, and help article with owner, freshness date, and usage metrics—pruning Redundant, Outdated, and Trivial (ROT) pages so search relevance and navigation clarity stay sharp.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "Information Architecture Practice (Rosenfeld & Morville)"
+  ],
+  "tags": [
+    "content-audit",
+    "rot-analysis",
+    "ia",
+    "navigation"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/content-inventory-spreadsheets/"
+  },
+  "pitfalls": [
+    "Continuously adding new docs and tabs without ever archiving outdated ones degrades internal search precision",
+    "Deleting old URLs without 301 redirects or helpful fallbacks breaks external bookmarks"
+  ],
+  "checklist": [
+    "Identifies duplicate or overlapping catalog entries and consolidates them cleanly",
+    "Assigns clear ownership and review cadence for living documentation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/content-inventory-ia-audit/SKILL.md"
+}

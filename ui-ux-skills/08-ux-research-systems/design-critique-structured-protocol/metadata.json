@@ -1,0 +1,51 @@
+{
+  "id": "design-critique-structured-protocol",
+  "name": "Objective, Goal-Anchored Design Critique Facilitation",
+  "title": "Objective, Goal-Anchored Design Critique Facilitation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Ops",
+  "difficulty": "Foundational",
+  "description": "Run productive 20-minute design critiques by stating the user goal, constraints, and stage (early wireframe vs final polish) upfront—framing feedback as observable questions (\"How will a first-time user know this card is clickable?\") rather than personal taste.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Ops"
+  ],
+  "standards": [
+    "NN/g Design Critiques Best Practices"
+  ],
+  "tags": [
+    "design-critique",
+    "collaboration",
+    "design-ops",
+    "feedback"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/design-critiques/"
+  },
+  "pitfalls": [
+    "Turning a critique into a live \"solutioning\" session (\"Make that button orange and 4px bigger\") instead of surfacing the underlying user problem",
+    "Critiquing pixel spacing during an early information-architecture wireframe review"
+  ],
+  "checklist": [
+    "Presenter states fidelity stage and target user goal before showing screens",
+    "Feedback ties directly to usability heuristics, accessibility, or product goals"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/design-critique-structured-protocol/SKILL.md"
+}

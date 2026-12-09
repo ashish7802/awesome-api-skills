@@ -199,6 +199,15 @@ const html = `<!doctype html>
       const searchInput = document.getElementById('search');
       const stats = document.getElementById('stats');
 
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
       function renderSkills(items) {
         stats.textContent = \`Showing \${items.length} of \${skills.length} skills\`;
         grid.innerHTML = items
@@ -206,14 +215,14 @@ const html = `<!doctype html>
             (s) => \`
         <div class="card">
           <div>
-            <h2 class="card-title"><a href="\${s.path}">\${s.name}</a></h2>
-            <p class="card-desc">\${s.description || 'Structured API skill context for AI coding agents.'}</p>
+            <h2 class="card-title"><a href="\${escapeHtml(s.path)}">\${escapeHtml(s.name)}</a></h2>
+            <p class="card-desc">\${escapeHtml(s.description || 'Structured API skill context for AI coding agents.')}</p>
           </div>
           <div>
             <div class="tags">
-              \${(s.categories || []).map((c) => \`<span class="tag">\${c}</span>\`).join('')}
+              \${(s.categories || []).map((c) => \`<span class="tag">\${escapeHtml(c)}</span>\`).join('')}
             </div>
-            <div class="verified-date">✓ Verified \${s.lastVerified}</div>
+            <div class="verified-date">✓ Verified \${escapeHtml(s.lastVerified)}</div>
           </div>
         </div>
       \`,

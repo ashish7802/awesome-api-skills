@@ -59,5 +59,19 @@
     "sql",
     "serverless",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "pinecone",
+      "type": "works_well_with"
+    },
+    {
+      "target": "qdrant",
+      "type": "works_well_with"
+    },
+    {
+      "target": "openai",
+      "type": "alternative_to"
+    }
   ]
 }

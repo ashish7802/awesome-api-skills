@@ -1,0 +1,52 @@
+{
+  "id": "zero-layout-shift-image-card",
+  "name": "Aspect-Ratio Locked Media Card with Caption Scrim",
+  "title": "Aspect-Ratio Locked Media Card with Caption Scrim",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Visual Surface Patterns",
+  "difficulty": "Foundational",
+  "description": "Lock card imagery to explicit `aspect-ratio` containers with `object-fit: cover` and lazy decoding so grids paint smoothly with zero layout shift.",
+  "categories": [
+    "Modern Interfaces",
+    "Visual Surface Patterns"
+  ],
+  "standards": [
+    "Core Web Vitals CLS",
+    "HTML Image Decoding"
+  ],
+  "tags": [
+    "media-card",
+    "aspect-ratio",
+    "cls",
+    "images"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/optimize-cls"
+  },
+  "pitfalls": [
+    "Omitting `aspect-ratio` or explicit dimensions causes cards to snap open asynchronously and jump the viewport",
+    "Applying `loading=\"lazy\"` to the primary above-the-fold LCP hero image delays initial paint"
+  ],
+  "checklist": [
+    "Above-the-fold hero images use eager loading + `fetchpriority=\"high\"`; below-the-fold images use `loading=\"lazy\"`",
+    "Overlay captions always sit on a dark gradient scrim ensuring >= 4.5:1 contrast"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/zero-layout-shift-image-card/SKILL.md"
+}

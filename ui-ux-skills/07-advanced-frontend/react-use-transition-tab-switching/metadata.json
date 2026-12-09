@@ -1,0 +1,51 @@
+{
+  "id": "react-use-transition-tab-switching",
+  "name": "Interruptible View & Filter Transitions with `useTransition`",
+  "title": "Interruptible View & Filter Transitions with `useTransition`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "React Concurrent UI",
+  "difficulty": "Intermediate",
+  "description": "Wrap expensive tab switches, domain filter clicks, and large table sorts in `startTransition` so React remains immediately interruptible if the user clicks a different tab mid-render.",
+  "categories": [
+    "Advanced Frontend",
+    "React Concurrent UI"
+  ],
+  "standards": [
+    "React 18/19 Concurrent Rendering"
+  ],
+  "tags": [
+    "useTransition",
+    "react",
+    "interruptible-ui",
+    "tabs"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/useTransition"
+  },
+  "pitfalls": [
+    "Wrapping controlled `<input value={val}>` state updates inside `startTransition` breaks cursor position and input responsiveness",
+    "Forgetting to surface `isPending` indicator on slow async/heavy transitions makes the UI appear frozen"
+  ],
+  "checklist": [
+    "Controlled text input state stays urgent; heavy list/tab switches run inside `startTransition`",
+    "Rapidly clicking between tabs never locks the browser UI"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/react-use-transition-tab-switching/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "pwa-standalone-display-adaptation",
+  "name": "PWA Standalone Display Mode Adaptation (`display-mode: standalone`)",
+  "title": "PWA Standalone Display Mode Adaptation (`display-mode: standalone`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Intermediate",
+  "description": "Detect installed PWA mode via `@media (display-mode: standalone)` to hide redundant browser install banners and render explicit in-app Back navigation where browser chrome is absent.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "Web App Manifest",
+    "CSS Media Queries Level 5"
+  ],
+  "tags": [
+    "pwa",
+    "standalone",
+    "display-mode",
+    "app-shell"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/display-mode"
+  },
+  "pitfalls": [
+    "Showing an \"Install App\" prompt inside the already-installed standalone PWA",
+    "Relying exclusively on the browser’s Back button on deep sub-pages when running in standalone mode"
+  ],
+  "checklist": [
+    "Hides install prompts in standalone mode and honors top/bottom safe-area insets",
+    "Provides explicit in-app navigation back from detail screens"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/pwa-standalone-display-adaptation/SKILL.md"
+}

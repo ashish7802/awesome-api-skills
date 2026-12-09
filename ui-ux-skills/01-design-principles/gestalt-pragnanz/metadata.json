@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-pragnanz",
+  "name": "Law of Prägnanz (Simplicity)",
+  "title": "Law of Prägnanz (Simplicity)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Reduce complex interface components to the simplest, most symmetrical geometric forms so cognitive interpretation is instantaneous.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Laws of UX",
+    "Gestalt Principles"
+  ],
+  "tags": [
+    "pragnanz",
+    "simplicity",
+    "clarity",
+    "reduction"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/law-of-pragnanz/"
+  },
+  "pitfalls": [
+    "Adding decorative corner brackets, nested gradients, and redundant dividers slows visual parsing",
+    "Irregular polygon or asymmetrical cards compete with data legibility"
+  ],
+  "checklist": [
+    "Every visual rule, shadow, and icon serves a concrete informational or interactive role",
+    "Complex visualizations simplify defaults and reveal secondary layers on demand"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-pragnanz/SKILL.md"
+}

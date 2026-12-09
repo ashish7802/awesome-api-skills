@@ -1,0 +1,51 @@
+{
+  "id": "scannability-f-z-patterns",
+  "name": "F-Pattern & Layer-Cake Scannability",
+  "title": "F-Pattern & Layer-Cake Scannability",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Hierarchy",
+  "difficulty": "Foundational",
+  "description": "Front-load meaningful keywords in headings, bullet leads, and table columns because web users scan in F-shaped and layer-cake patterns.",
+  "categories": [
+    "Design Principles",
+    "Visual Hierarchy"
+  ],
+  "standards": [
+    "NN/g Eye-Tracking Research"
+  ],
+  "tags": [
+    "scannability",
+    "f-pattern",
+    "layer-cake",
+    "headings"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/layer-cake-pattern-scanning/"
+  },
+  "pitfalls": [
+    "Starting every bullet point with identical filler words (\"How to...\", \"You can...\") hides differentiating keywords",
+    "Writing 8-line uninterrupted paragraphs with no subheadings or bold lead-ins"
+  ],
+  "checklist": [
+    "Headings and list items lead with the most informative 2-3 keywords",
+    "Paragraphs stay concise (2-4 lines) with clear descriptive subheadings"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/scannability-f-z-patterns/SKILL.md"
+}

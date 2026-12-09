@@ -1,0 +1,51 @@
+{
+  "id": "zeigarnik-effect-progress",
+  "name": "Zeigarnik Effect & Incomplete Task Momentum",
+  "title": "Zeigarnik Effect & Incomplete Task Momentum",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Display clear completion progress bars and checklists on multi-step onboarding and setup flows to motivate completion.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX"
+  ],
+  "tags": [
+    "zeigarnik",
+    "onboarding",
+    "progress",
+    "checklists"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/zeigarnik-effect/"
+  },
+  "pitfalls": [
+    "Using manipulative dark-pattern guilt copy or un-dismissible nagging banners",
+    "Starting a 12-step checklist at 0% with no quick win causes abandonment"
+  ],
+  "checklist": [
+    "Multi-step checklists pre-check already completed steps (e.g. Account Created)",
+    "Users can cleanly dismiss or defer optional onboarding checklists"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/zeigarnik-effect-progress/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "faceted-filter-bar",
+  "name": "Faceted Search & Multi-Attribute Filter Bar",
+  "title": "Faceted Search & Multi-Attribute Filter Bar",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Search & Filtering",
+  "difficulty": "Intermediate",
+  "description": "Combine instant keyword search with discrete facet filters, live item counts per option, active filter summary, and one-click Reset.",
+  "categories": [
+    "Modern Interfaces",
+    "Search & Filtering"
+  ],
+  "standards": [
+    "Information Architecture",
+    "NN/g"
+  ],
+  "tags": [
+    "faceted-search",
+    "filters",
+    "catalog",
+    "counts"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/filters-vs-facets/"
+  },
+  "pitfalls": [
+    "Allowing filter combinations that dead-end on 0 items without providing a prominent one-click Reset button",
+    "Hiding live matching counts forces users to guess how many results remain"
+  ],
+  "checklist": [
+    "Every active filter can be cleared individually or reset all at once",
+    "Result count updates live as users type or toggle facets"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/faceted-filter-bar/SKILL.md"
+}

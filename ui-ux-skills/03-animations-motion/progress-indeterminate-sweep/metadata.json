@@ -1,0 +1,51 @@
+{
+  "id": "progress-indeterminate-sweep",
+  "name": "Compositor Indeterminate Linear Progress Bar",
+  "title": "Compositor Indeterminate Linear Progress Bar",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Communicate unknown-duration background syncs cleanly along container top edges using a dual-transform `translateX` + `scaleX` sweep.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "Material Design 3 Progress Indicators"
+  ],
+  "tags": [
+    "progress-bar",
+    "indeterminate",
+    "loading",
+    "gpu"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/progress-indicators/overview"
+  },
+  "pitfalls": [
+    "Omitting `role=\"progressbar\"` and `aria-label` leaves screen readers oblivious to background loading",
+    "Using an indeterminate spinner when exact percentage progress is actually known (e.g., file upload bytes)"
+  ],
+  "checklist": [
+    "Uses indeterminate bar strictly when duration/total is unknown; switches to determinate as soon as total is known",
+    "Pauses or simplifies to a subtle steady pulse under `prefers-reduced-motion`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/progress-indeterminate-sweep/SKILL.md"
+}

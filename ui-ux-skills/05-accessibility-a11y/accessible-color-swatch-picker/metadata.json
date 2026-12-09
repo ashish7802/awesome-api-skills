@@ -1,0 +1,52 @@
+{
+  "id": "accessible-color-swatch-picker",
+  "name": "Accessible Color Swatch Picker (`radiogroup` + Color Names)",
+  "title": "Accessible Color Swatch Picker (`radiogroup` + Color Names)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessible Forms",
+  "difficulty": "Intermediate",
+  "description": "Give every color swatch a human-readable color name (\"Sky Blue\", \"Violet\") via `aria-label`, clear selected checkmark/ring contrast, and Arrow-key `radiogroup` traversal.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessible Forms"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.1",
+    "WAI-ARIA Radiogroup"
+  ],
+  "tags": [
+    "color-picker",
+    "swatches",
+    "radiogroup",
+    "a11y"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/"
+  },
+  "pitfalls": [
+    "Rendering unlabeled colored circles forces blind and color-blind users to guess between hex codes",
+    "Showing selection only via a subtle color border that fails 3:1 contrast against the swatch fill"
+  ],
+  "checklist": [
+    "Every swatch has a plain-English color name (`aria-label`)",
+    "Selected swatch displays a high-contrast inner checkmark or separated outer ring"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-color-swatch-picker/SKILL.md"
+}

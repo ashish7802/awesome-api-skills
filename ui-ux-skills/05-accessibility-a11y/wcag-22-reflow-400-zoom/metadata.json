@@ -1,0 +1,51 @@
+{
+  "id": "wcag-22-reflow-400-zoom",
+  "name": "WCAG 2.2 Reflow at 400% Zoom (320 CSS px Width)",
+  "title": "WCAG 2.2 Reflow at 400% Zoom (320 CSS px Width)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Responsive Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Verify the entire app reflows cleanly down to 320px CSS viewport width (1280px at 400% zoom) with zero horizontal scrolling or clipped controls.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Responsive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.10 Reflow"
+  ],
+  "tags": [
+    "reflow",
+    "wcag-1-4-10",
+    "zoom",
+    "320px"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+  },
+  "pitfalls": [
+    "Writing `minmax(340px, 1fr)` without `min(340px, 100%)` overflows a 320px screen horizontally",
+    "Setting fixed pixel widths (`width: 500px`) on modals or search inputs clips off-screen at 400% zoom"
+  ],
+  "checklist": [
+    "Zero unintended horizontal scrollbar at 320px width / 400% browser zoom",
+    "Code blocks and wide data tables scroll horizontally within their own container without pushing page width"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-reflow-400-zoom/SKILL.md"
+}

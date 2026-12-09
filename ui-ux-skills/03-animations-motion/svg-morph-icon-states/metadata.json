@@ -1,0 +1,52 @@
+{
+  "id": "svg-morph-icon-states",
+  "name": "Icon State Morphing (Menu↔Close, Play↔Pause)",
+  "title": "Icon State Morphing (Menu↔Close, Play↔Pause)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "SVG & Vector Motion",
+  "difficulty": "Intermediate",
+  "description": "Morph paired icon states smoothly using rotated SVG lines or point-matched path geometries so toggle state changes feel tactile and immediate.",
+  "categories": [
+    "Animations & Motion",
+    "SVG & Vector Motion"
+  ],
+  "standards": [
+    "SVG 2",
+    "CSS Transforms"
+  ],
+  "tags": [
+    "icon-morph",
+    "hamburger",
+    "micro-animation",
+    "svg"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/transform-box"
+  },
+  "pitfalls": [
+    "Forgetting `transform-box: fill-box` makes SVG children rotate around `(0, 0)` of the SVG viewport instead of their own center",
+    "Morphing paths with mismatched vertex counts causes jagged snapping glitches"
+  ],
+  "checklist": [
+    "Sets `transform-box: fill-box; transform-origin: center;` on transformed SVG primitives",
+    "Button updates `aria-expanded` or `aria-pressed` synchronously with icon state"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/svg-morph-icon-states/SKILL.md"
+}

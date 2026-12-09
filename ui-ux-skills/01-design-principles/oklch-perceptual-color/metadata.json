@@ -1,0 +1,51 @@
+{
+  "id": "oklch-perceptual-color",
+  "name": "OKLCH Perceptual Color Architecture",
+  "title": "OKLCH Perceptual Color Architecture",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Color Theory",
+  "difficulty": "Intermediate",
+  "description": "Author UI color ramps in OKLCH so lightness (L) and chroma (C) remain perceptually uniform across hues for predictable contrast.",
+  "categories": [
+    "Design Principles",
+    "Color Theory"
+  ],
+  "standards": [
+    "CSS Color Module Level 4"
+  ],
+  "tags": [
+    "oklch",
+    "color-space",
+    "contrast",
+    "palettes"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch"
+  },
+  "pitfalls": [
+    "Using HSL lightness (e.g. yellow hsl(60 100% 50%) vs blue hsl(240 100% 50%)) produces wildly inconsistent WCAG contrast",
+    "Pushing OKLCH chroma beyond sRGB gamut clips unpredictably on standard monitors without testing"
+  ],
+  "checklist": [
+    "Semantic hues at the same scale step share consistent OKLCH lightness values",
+    "Wide-gamut colors are checked for graceful sRGB fallback contrast"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/oklch-perceptual-color/SKILL.md"
+}

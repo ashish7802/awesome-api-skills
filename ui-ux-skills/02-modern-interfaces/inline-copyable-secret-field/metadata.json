@@ -1,0 +1,52 @@
+{
+  "id": "inline-copyable-secret-field",
+  "name": "Revealable & Copyable API Key / Token Display",
+  "title": "Revealable & Copyable API Key / Token Display",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Foundational",
+  "description": "Mask sensitive keys by default with fixed-width bullets, explicit Show/Hide toggle, one-click Copy confirmation, and clear one-time-display warnings.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "Developer Portal UX",
+    "Security UX"
+  ],
+  "tags": [
+    "api-key",
+    "secrets",
+    "copy",
+    "developer-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText"
+  },
+  "pitfalls": [
+    "Displaying full production secrets in plaintext by default risks shoulder-surfing during screen shares",
+    "Truncating the token string visually AND accidentally copying the truncated ellipsis string instead of the full value"
+  ],
+  "checklist": [
+    "Shows only a short non-sensitive prefix/suffix while masked",
+    "Copy always writes the full underlying value with clear confirmation feedback"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-copyable-secret-field/SKILL.md"
+}

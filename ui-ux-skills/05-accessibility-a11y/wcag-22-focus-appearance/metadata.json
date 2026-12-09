@@ -1,0 +1,52 @@
+{
+  "id": "wcag-22-focus-appearance",
+  "name": "WCAG 2.2 High-Visibility Focus Ring (`:focus-visible`)",
+  "title": "WCAG 2.2 High-Visibility Focus Ring (`:focus-visible`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Keyboard & Focus",
+  "difficulty": "Foundational",
+  "description": "Style `:focus-visible` with a solid >= 2px high-contrast ring offset cleanly outside the control—never `outline: none` without a stronger visible replacement.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Keyboard & Focus"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.7",
+    "WCAG 2.2 SC 2.4.13 Focus Appearance"
+  ],
+  "tags": [
+    "focus-visible",
+    "focus-ring",
+    "wcag-2-4-7",
+    "wcag-2-4-13"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html"
+  },
+  "pitfalls": [
+    "Applying `outline-none` across Tailwind buttons without adding `focus-visible:ring-2` destroys keyboard usability",
+    "Clipping focus outlines inside `overflow: hidden` parent wrappers"
+  ],
+  "checklist": [
+    "Every focusable element renders an unmistakable >= 2px ring when reached via Tab",
+    "Focus rings are never clipped by `overflow: hidden` ancestors"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-focus-appearance/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "animated-copy-icon-crossfade",
+  "name": "Copy-to-Check Icon Crossfade Confirmation",
+  "title": "Copy-to-Check Icon Crossfade Confirmation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Swap Copy icon to Checkmark with a crisp 140ms scale+opacity crossfade while preserving fixed button width so neighboring toolbar controls never shift.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "Micro-Interaction Craft"
+  ],
+  "tags": [
+    "copy-button",
+    "icon-swap",
+    "crossfade",
+    "stability"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText"
+  },
+  "pitfalls": [
+    "Changing button text from \"Copy\" to \"Copied to clipboard!\" without `min-width` pushes adjacent toolbar buttons sideways",
+    "Failing to clear previous timeout handles on rapid repeated clicks causes premature icon flicker"
+  ],
+  "checklist": [
+    "Button keeps stable horizontal footprint across idle and copied states",
+    "Clears active timer cleanly on repeated clicks and unmount"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/animated-copy-icon-crossfade/SKILL.md"
+}

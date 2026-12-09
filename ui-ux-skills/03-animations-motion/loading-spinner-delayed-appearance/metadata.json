@@ -1,0 +1,52 @@
+{
+  "id": "loading-spinner-delayed-appearance",
+  "name": "Delayed Spinner Appearance (Avoiding Sub-300ms Flash)",
+  "title": "Delayed Spinner Appearance (Avoiding Sub-300ms Flash)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Foundational",
+  "description": "Delay rendering loading spinners by 250–300ms so fast responses feel instantaneous without a disorienting single-frame spinner flash.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "Doherty Threshold",
+    "Perceived Performance"
+  ],
+  "tags": [
+    "spinner",
+    "loading-delay",
+    "perceived-speed",
+    "flash"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/progress-indicators/"
+  },
+  "pitfalls": [
+    "Showing a spinner for 80ms makes users consciously register a wait that felt instant otherwise",
+    "Removing a spinner immediately after 50ms of visibility causes an awkward flicker—if shown, keep visible for >= 250ms or smoothly cross-fade"
+  ],
+  "checklist": [
+    "Spinner waits ~250–300ms before fading in",
+    "Includes `role=\"status\"` and visually hidden loading text"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/loading-spinner-delayed-appearance/SKILL.md"
+}

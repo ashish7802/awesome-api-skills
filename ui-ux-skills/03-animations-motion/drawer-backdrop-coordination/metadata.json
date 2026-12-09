@@ -1,0 +1,52 @@
+{
+  "id": "drawer-backdrop-coordination",
+  "name": "Off-Canvas Drawer Slide & Background Isolation",
+  "title": "Off-Canvas Drawer Slide & Background Isolation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Intermediate",
+  "description": "Slide side drawers off-screen with `translateX(±100%)`, synchronize scrim fade, lock background scroll cleanly without layout shift, and mark background `inert`.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "HTML Inert Attribute",
+    "CSS Transforms"
+  ],
+  "tags": [
+    "drawer-motion",
+    "off-canvas",
+    "inert",
+    "scroll-lock"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert"
+  },
+  "pitfalls": [
+    "Setting `overflow: hidden` on `<body>` without `scrollbar-gutter: stable` makes the whole page shift sideways by 15px on Windows every time a drawer opens",
+    "Leaving closed off-canvas drawers focusable via Tab key"
+  ],
+  "checklist": [
+    "Closed drawer sets `inert` or `visibility: hidden` so Tab never enters off-screen links",
+    "Page does not jump horizontally when scroll lock engages"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/drawer-backdrop-coordination/SKILL.md"
+}

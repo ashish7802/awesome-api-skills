@@ -1,0 +1,51 @@
+{
+  "id": "svg-stroke-dashoffset-drawing",
+  "name": "SVG Path Drawing (`stroke-dasharray` / `stroke-dashoffset`)",
+  "title": "SVG Path Drawing (`stroke-dasharray` / `stroke-dashoffset`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "SVG & Vector Motion",
+  "difficulty": "Intermediate",
+  "description": "Animate vector checkmarks, signatures, and diagrams drawing smoothly using `pathLength=\"1\"` normalized stroke offsets.",
+  "categories": [
+    "Animations & Motion",
+    "SVG & Vector Motion"
+  ],
+  "standards": [
+    "SVG 2 Specification"
+  ],
+  "tags": [
+    "svg",
+    "stroke-dashoffset",
+    "path-length",
+    "checkmark"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/pathLength"
+  },
+  "pitfalls": [
+    "Hardcoding guessed pixel lengths instead of `pathLength=\"1\"` or `getTotalLength()` leaves broken partial strokes",
+    "Forgetting `stroke-linecap=\"round\"` creates harsh squared-off ends on drawn checkmarks"
+  ],
+  "checklist": [
+    "Uses `pathLength=\"1\"` for crisp resolution-independent dash math",
+    "Renders final drawn state immediately under `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/svg-stroke-dashoffset-drawing/SKILL.md"
+}

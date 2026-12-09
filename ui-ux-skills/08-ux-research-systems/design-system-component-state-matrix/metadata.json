@@ -1,0 +1,51 @@
+{
+  "id": "design-system-component-state-matrix",
+  "name": "Exhaustive UI State Matrix Specification (9 States)",
+  "title": "Exhaustive UI State Matrix Specification (9 States)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Systems",
+  "difficulty": "Foundational",
+  "description": "Specify every component across all 9 production states—Default, Hover, Focus-Visible, Active/Pressed, Disabled, Loading, Empty, Error, and Overflow/Long-Copy—before implementation begins so edge cases are never improvised.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Systems"
+  ],
+  "standards": [
+    "Design System Specification Practice"
+  ],
+  "tags": [
+    "state-matrix",
+    "edge-cases",
+    "handoff",
+    "design-spec"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/design-systems-101/"
+  },
+  "pitfalls": [
+    "Designing only the populated happy-path dashboard leaves engineering to improvise blank white screens for empty, loading, and network error states",
+    "Forgetting `focus-visible` and `disabled` contrast during visual design review"
+  ],
+  "checklist": [
+    "Every view and component defines explicit empty, loading, and error recovery states",
+    "Tests 2x longer localized labels and 0-item lists before sign-off"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/design-system-component-state-matrix/SKILL.md"
+}

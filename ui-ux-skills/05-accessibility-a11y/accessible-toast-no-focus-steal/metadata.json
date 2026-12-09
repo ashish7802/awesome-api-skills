@@ -1,0 +1,52 @@
+{
+  "id": "accessible-toast-no-focus-steal",
+  "name": "Non-Intrusive Status Toasts (Never Steal Keyboard Focus)",
+  "title": "Non-Intrusive Status Toasts (Never Steal Keyboard Focus)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Foundational",
+  "description": "Announce transient status toasts via `aria-live=\"polite\"` without yanking keyboard focus away from the form or table the user is actively operating.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WAI-ARIA Live Regions",
+    "WCAG 2.2 SC 3.2.2"
+  ],
+  "tags": [
+    "toast-a11y",
+    "focus-steal",
+    "aria-live",
+    "notifications"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/"
+  },
+  "pitfalls": [
+    "Calling `.focus()` on a toast popup rips keyboard focus out of the user’s active form field",
+    "Using `role=\"alert\"` for non-urgent success messages interrupts screen readers aggressively"
+  ],
+  "checklist": [
+    "Toasts never steal focus on appear",
+    "Actionable toasts (Undo) provide a dedicated keyboard shortcut or generous hover/focus-paused duration"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-toast-no-focus-steal/SKILL.md"
+}

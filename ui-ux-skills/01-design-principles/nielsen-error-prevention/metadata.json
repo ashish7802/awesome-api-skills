@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-error-prevention",
+  "name": "Heuristic #5: Error Prevention Over Error Messages",
+  "title": "Heuristic #5: Error Prevention Over Error Messages",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Intermediate",
+  "description": "Design constraints, input masks, sensible defaults, and pre-flight warnings that prevent mistakes before users can commit them.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "error-prevention",
+    "constraints",
+    "poka-yoke"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/slips/"
+  },
+  "pitfalls": [
+    "Letting users select unavailable past dates in a booking calendar only to reject them on Submit",
+    "Using identical button colors for \"Delete Workspace\" and \"Save Settings\""
+  ],
+  "checklist": [
+    "Input constraints (`min`, `max`, `inputmode`, disabled invalid ranges) block impossible selections",
+    "Destructive actions are visually isolated and clearly styled as danger"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-error-prevention/SKILL.md"
+}

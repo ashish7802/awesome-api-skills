@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-menu-menubar",
+  "name": "WAI-ARIA APG Action Menu Button Pattern",
+  "title": "WAI-ARIA APG Action Menu Button Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Intermediate",
+  "description": "Use `role=\"menu\"` and `role=\"menuitem\"` strictly for desktop-style action menus (Copy, Duplicate, Delete)—never for site navigation links—with ArrowUp/ArrowDown focus cycling.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Menu Button"
+  ],
+  "tags": [
+    "aria-menu",
+    "menuitem",
+    "dropdown",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"
+  },
+  "pitfalls": [
+    "Putting `role=\"menu\"` on a website’s main `<nav>` breaks standard screen reader link lists and expects complex arrow-key traversal",
+    "Forgetting `role=\"none\"` on `<li>` wrappers around `<button role=\"menuitem\">` causes invalid ARIA parent-child ownership"
+  ],
+  "checklist": [
+    "Uses `role=\"menu\"` strictly for action lists; uses disclosure links for site navigation",
+    "ArrowDown/ArrowUp/Home/End/Escape work seamlessly and Tab closes the menu"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-menu-menubar/SKILL.md"
+}

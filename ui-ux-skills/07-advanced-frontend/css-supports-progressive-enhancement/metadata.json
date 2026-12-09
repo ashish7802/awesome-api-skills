@@ -1,0 +1,51 @@
+{
+  "id": "css-supports-progressive-enhancement",
+  "name": "Feature-Gated Progressive Enhancement with `@supports`",
+  "title": "Feature-Gated Progressive Enhancement with `@supports`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Guard cutting-edge CSS features (`@supports (anchor-name: --a)`, `@supports selector(:has(*))`) cleanly so every browser receives a rock-solid baseline layout and modern engines unlock enhanced polish.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Conditional Rules Module Level 3/4"
+  ],
+  "tags": [
+    "at-supports",
+    "progressive-enhancement",
+    "feature-query",
+    "resilience"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@supports"
+  },
+  "pitfalls": [
+    "Using brittle `navigator.userAgent` sniffing in JavaScript instead of `@supports` or `CSS.supports()` breaks whenever browsers update UA strings",
+    "Forgetting to test the fallback branch (when the `@supports` condition is false)"
+  ],
+  "checklist": [
+    "Provides a complete functional baseline outside the `@supports` block",
+    "Uses `selector(...)` syntax inside `@supports` when testing pseudo-classes like `:has()`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-supports-progressive-enhancement/SKILL.md"
+}

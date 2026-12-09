@@ -1,0 +1,51 @@
+{
+  "id": "heart-framework-ux-metrics",
+  "name": "Product UX Telemetry with Google’s HEART Framework",
+  "title": "Product UX Telemetry with Google’s HEART Framework",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Metrics",
+  "difficulty": "Intermediate",
+  "description": "Translate abstract UX goals into measurable Goals → Signals → Metrics across Happiness, Engagement, Adoption, Retention, and Task Success so UI improvements tie directly to user outcomes rather than vanity clicks.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Metrics"
+  ],
+  "standards": [
+    "Google HEART Framework (Rodden, Hutchinson, Fu)"
+  ],
+  "tags": [
+    "heart-framework",
+    "ux-metrics",
+    "goals-signals-metrics",
+    "analytics"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/"
+  },
+  "pitfalls": [
+    "Tracking raw pageviews or \"time on page\" as Engagement when longer time on a documentation or checkout page actually signals confusion",
+    "Trying to force all 5 HEART dimensions onto a single micro-feature instead of picking the 2–3 relevant dimensions"
+  ],
+  "checklist": [
+    "Defines Goal and Signal before selecting the quantitative Metric",
+    "Balances Engagement/Adoption with Task Success and Happiness guardrails"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/heart-framework-ux-metrics/SKILL.md"
+}

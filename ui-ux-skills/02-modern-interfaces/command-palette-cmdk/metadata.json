@@ -1,0 +1,51 @@
+{
+  "id": "command-palette-cmdk",
+  "name": "Command Palette (Cmd+K / Ctrl+K)",
+  "title": "Command Palette (Cmd+K / Ctrl+K)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Provide a fast, keyboard-first search and action overlay with instant fuzzy/token ranking, arrow-key traversal, Enter execution, and Escape dismissal.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA Combobox / Dialog"
+  ],
+  "tags": [
+    "command-palette",
+    "cmdk",
+    "search",
+    "keyboard"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"
+  },
+  "pitfalls": [
+    "Attaching duplicate `Cmd+K` listeners in both parent and modal components causes open/close toggle conflicts",
+    "Forgetting to reset search query and active index when reopening leaves stale selections"
+  ],
+  "checklist": [
+    "Input auto-focuses on open and restores focus to trigger on close",
+    "ArrowUp, ArrowDown, Enter, Escape, and backdrop click all work deterministically"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/command-palette-cmdk/SKILL.md"
+}

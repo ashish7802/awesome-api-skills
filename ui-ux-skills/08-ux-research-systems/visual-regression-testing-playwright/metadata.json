@@ -1,0 +1,51 @@
+{
+  "id": "visual-regression-testing-playwright",
+  "name": "Automated Visual Regression Testing Across Viewports & States",
+  "title": "Automated Visual Regression Testing Across Viewports & States",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Quality Engineering",
+  "difficulty": "Intermediate",
+  "description": "Catch unintended CSS cascade regressions, overflow clipping, and alignment shifts automatically using Playwright `toHaveScreenshot()` across desktop (`1440px`) and mobile (`390px`) with animations paused.",
+  "categories": [
+    "UX Research & Systems",
+    "Quality Engineering"
+  ],
+  "standards": [
+    "Playwright Visual Comparisons"
+  ],
+  "tags": [
+    "visual-regression",
+    "playwright",
+    "screenshots",
+    "qa"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://playwright.dev/docs/test-snapshots"
+  },
+  "pitfalls": [
+    "Capturing visual baselines without freezing dates, dynamic timestamps, or pulsing animations produces flaky CI failures",
+    "Testing only `1440px` desktop misses broken mobile nav wraps and clipped modals"
+  ],
+  "checklist": [
+    "Runs visual checks at both desktop (`1440x900`) and mobile (`390x844`) viewports",
+    "Disables CSS transitions/animations and masks live timestamps during snapshot capture"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/visual-regression-testing-playwright/SKILL.md"
+}

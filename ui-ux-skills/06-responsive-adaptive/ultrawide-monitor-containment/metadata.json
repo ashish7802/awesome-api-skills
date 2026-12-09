@@ -1,0 +1,51 @@
+{
+  "id": "ultrawide-monitor-containment",
+  "name": "Ultrawide Monitor Restraint (`max-width` Rails & Centered Canvas)",
+  "title": "Ultrawide Monitor Restraint (`max-width` Rails & Centered Canvas)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Foundational",
+  "description": "Prevent content from stretching awkwardly across 2560px–3840px ultrawide displays by capping content rails (`max-w-7xl` / `80rem`) and prose measure (`65ch`) while letting full-bleed backgrounds breathe.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "Responsive Layout Systems"
+  ],
+  "tags": [
+    "ultrawide",
+    "max-width",
+    "container",
+    "desktop"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/macro-layouts"
+  },
+  "pitfalls": [
+    "Putting navbar logo at `left: 16px` and search button at `right: 16px` on a 3440px ultrawide monitor forces a 3,000px eye scan across empty space",
+    "Stretching a 2-column form across 2,400px turns text inputs into absurd 1,100px ribbons"
+  ],
+  "checklist": [
+    "Header, main sections, and footer share one centered `max-width` container rail",
+    "Forms and prose stay comfortably constrained regardless of monitor width"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/ultrawide-monitor-containment/SKILL.md"
+}

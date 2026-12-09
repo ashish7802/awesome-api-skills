@@ -1,0 +1,52 @@
+{
+  "id": "error-message-anatomy-what-why-fix",
+  "name": "Actionable Error Message Anatomy (What Happened + Why + How to Fix)",
+  "title": "Actionable Error Message Anatomy (What Happened + Why + How to Fix)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Foundational",
+  "description": "Craft every inline validation and system error message with three concise parts: plain-language statement of what went wrong, specific cause when helpful, and the exact next step to recover without losing entered data.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "NN/g Error-Message Guidelines",
+    "WCAG 2.2 SC 3.3.3"
+  ],
+  "tags": [
+    "error-messages",
+    "ux-writing",
+    "recovery",
+    "forms"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/error-message-guidelines/"
+  },
+  "pitfalls": [
+    "Saying \"Something went wrong\" with no retry button, cause, or support code leaves users completely stuck",
+    "Blaming the user (\"You entered an invalid date\") instead of stating the expected format neutrally"
+  ],
+  "checklist": [
+    "Every error explains how to resolve it in <= 2 scannable sentences",
+    "Preserves all user-entered form data so they never re-type from scratch"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/error-message-anatomy-what-why-fix/SKILL.md"
+}

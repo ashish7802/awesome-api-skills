@@ -1,0 +1,52 @@
+{
+  "id": "accordion-faq-disclosure",
+  "name": "Accessible Accordion & FAQ Disclosure List",
+  "title": "Accessible Accordion & FAQ Disclosure List",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Content Patterns",
+  "difficulty": "Foundational",
+  "description": "Structure collapsible FAQ and filter sections using headings wrapping `<button aria-expanded aria-controls>` or native `<details>` with rotating chevron cues.",
+  "categories": [
+    "Modern Interfaces",
+    "Content Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA APG Accordion",
+    "HTML Details"
+  ],
+  "tags": [
+    "accordion",
+    "faq",
+    "disclosure",
+    "aria-expanded"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"
+  },
+  "pitfalls": [
+    "Forcing auto-collapse of open sections when users open a second section can cause jarring scroll jumps on long panels",
+    "Using `<div>` triggers instead of `<button>` or `<summary>` breaks Space/Enter keyboard toggling"
+  ],
+  "checklist": [
+    "Triggers are native `<button>` or `<summary>` elements with clear expand/collapse rotation indicator",
+    "Hidden content stays searchable via `hidden=\"until-found\"` or native `<details>` in Chromium"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/accordion-faq-disclosure/SKILL.md"
+}

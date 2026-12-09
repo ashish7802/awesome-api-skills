@@ -1,0 +1,52 @@
+{
+  "id": "keyboard-accessible-tooltip-trigger",
+  "name": "Keyboard & Touch Accessible Info Trigger Pattern",
+  "title": "Keyboard & Touch Accessible Info Trigger Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Foundational",
+  "description": "Attach info tooltips/popovers strictly to real `<button type=\"button\">` elements—never to static `<span>` or `<svg>` icons—so keyboard and touch users can read every hint.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.1",
+    "WCAG 2.2 SC 1.4.13"
+  ],
+  "tags": [
+    "tooltip",
+    "keyboard-access",
+    "info-icon",
+    "wcag"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html"
+  },
+  "pitfalls": [
+    "Putting a hover tooltip on a non-focusable `<i>` or `<svg>` locks out keyboard users completely",
+    "Making the tooltip vanish when hovered fails WCAG 1.4.13 for screen-magnifier users"
+  ],
+  "checklist": [
+    "Trigger is always a native `<button type=\"button\">` with an accessible label",
+    "Tooltip activates on both `:hover` and `:focus-visible` and dismisses on Escape"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/keyboard-accessible-tooltip-trigger/SKILL.md"
+}

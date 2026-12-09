@@ -1,0 +1,51 @@
+{
+  "id": "responsive-pricing-plan-comparison",
+  "name": "Responsive Pricing & Feature Comparison Matrix",
+  "title": "Responsive Pricing & Feature Comparison Matrix",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Transform wide desktop multi-tier comparison tables into focused mobile tier tabs or stacked summary cards with sticky tier headers so users can compare plans without disorienting horizontal dragging.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Baymard Responsive Tables Research"
+  ],
+  "tags": [
+    "pricing-table",
+    "comparison-matrix",
+    "mobile-tabs",
+    "responsive"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://baymard.com/blog/mobile-comparison-tables"
+  },
+  "pitfalls": [
+    "Rendering a 5-column comparison table verbatim on a 375px phone forces horizontal scrolling where the feature label scrolls out of view",
+    "Hiding key plan limits on mobile causes users to abandon checkout due to missing information"
+  ],
+  "checklist": [
+    "Mobile users can inspect every plan tier and feature row without losing row labels",
+    "Desktop matrix keeps tier header and CTA sticky while scrolling long feature lists"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-pricing-plan-comparison/SKILL.md"
+}

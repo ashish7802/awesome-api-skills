@@ -1,0 +1,51 @@
+{
+  "id": "css-starting-style-entry-transitions",
+  "name": "Pure-CSS Mount & Top-Layer Entry Transitions (`@starting-style`)",
+  "title": "Pure-CSS Mount & Top-Layer Entry Transitions (`@starting-style`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Animate newly inserted elements, `<dialog>` modals, and `[popover]` panels smoothly from `display: none` without JavaScript double-`requestAnimationFrame` hacks using `@starting-style` and `transition-behavior: allow-discrete`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Transitions Level 2"
+  ],
+  "tags": [
+    "starting-style",
+    "allow-discrete",
+    "dialog",
+    "entry-animation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@starting-style"
+  },
+  "pitfalls": [
+    "Placing `@starting-style` BEFORE the open state rule gets overridden by cascade order—always place `@starting-style` AFTER the target rule or nested inside it",
+    "Omitting `overlay` and `display` with `allow-discrete` causes exit animations on `<dialog>` to vanish instantaneously"
+  ],
+  "checklist": [
+    "Places `@starting-style` after the active state declaration so cascade order works",
+    "Zero JS `setTimeout` mount-class hacks needed for native `<dialog>`/`popover` animations"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-starting-style-entry-transitions/SKILL.md"
+}

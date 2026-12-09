@@ -1,0 +1,52 @@
+{
+  "id": "twelve-column-swiss-grid",
+  "name": "12-Column Swiss Responsive Grid",
+  "title": "12-Column Swiss Responsive Grid",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Layout & Grids",
+  "difficulty": "Foundational",
+  "description": "Structure editorial and dashboard layouts on a 12-column grid (divisible by 2, 3, 4, and 6) with consistent gutters and max container width.",
+  "categories": [
+    "Design Principles",
+    "Layout & Grids"
+  ],
+  "standards": [
+    "Swiss International Typographic Style",
+    "CSS Grid"
+  ],
+  "tags": [
+    "12-column-grid",
+    "swiss-grid",
+    "layout",
+    "css-grid"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"
+  },
+  "pitfalls": [
+    "Using `1fr` instead of `minmax(0, 1fr)` allows long unbreakable strings or `<pre>` blocks to blow out column widths",
+    "Changing container padding inconsistently between header and page body breaks vertical alignment"
+  ],
+  "checklist": [
+    "Navbar, main content, and footer share the exact same max-width and horizontal gutter rail",
+    "Grid tracks use `minmax(0, 1fr)` to prevent horizontal overflow"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/twelve-column-swiss-grid/SKILL.md"
+}

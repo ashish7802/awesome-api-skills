@@ -1,0 +1,51 @@
+{
+  "id": "contenteditable-plaintext-only",
+  "name": "Safe Inline Editing with `contenteditable=\"plaintext-only\"`",
+  "title": "Safe Inline Editing with `contenteditable=\"plaintext-only\"`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Prevent users from accidentally pasting bloated Microsoft Word HTML, random fonts, and nested spans into inline-editable titles by using `contenteditable=\"plaintext-only\"` instead of `contenteditable=\"true\"`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "HTML Living Standard — contenteditable"
+  ],
+  "tags": [
+    "contenteditable",
+    "plaintext-only",
+    "inline-editing",
+    "sanitization"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/contenteditable"
+  },
+  "pitfalls": [
+    "Using `contenteditable=\"true\"` allows rich-text HTML pastes that break CSS typography and introduce unexpected DOM trees",
+    "Using `contenteditable` inside a React-controlled text node without suppressing hydration/reconciliation warnings causes cursor jumps"
+  ],
+  "checklist": [
+    "Trims newlines/whitespace on blur and validates max length cleanly",
+    "Supports Enter to commit and Escape to cancel edits"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/contenteditable-plaintext-only/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "css-counter-style-lists",
+  "name": "Accessible Custom List Markers with `@counter-style` & `::marker`",
+  "title": "Accessible Custom List Markers with `@counter-style` & `::marker`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Intermediate",
+  "description": "Customize ordered step lists and documentation callouts using native `@counter-style` and `::marker` with `speak-as` semantics rather than stripping `<ol>` roles or injecting fake unannounced spans.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Counter Styles Level 3"
+  ],
+  "tags": [
+    "counter-style",
+    "marker",
+    "ordered-lists",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@counter-style"
+  },
+  "pitfalls": [
+    "Setting `list-style: none` in Safari removes the implicit `list` role from VoiceOver unless `role=\"list\"` is explicitly restored",
+    "Using decorative emojis inside `::marker` without `speak-as` forces screen readers to read verbose emoji descriptions before every bullet"
+  ],
+  "checklist": [
+    "Preserves native `<ol>`/`<ul>` semantics and tabular-nums alignment on markers",
+    "Defines explicit `speak-as` or `alt` when using symbolic custom counters"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-counter-style-lists/SKILL.md"
+}

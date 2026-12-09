@@ -1,0 +1,51 @@
+{
+  "id": "von-restorff-isolation-effect",
+  "name": "Von Restorff Effect (Visual Isolation)",
+  "title": "Von Restorff Effect (Visual Isolation)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Make the single most important action or tier visually distinct from surrounding peers so attention locks onto it effortlessly.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX"
+  ],
+  "tags": [
+    "von-restorff",
+    "cta",
+    "emphasis",
+    "pricing"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/von-restorff-effect/"
+  },
+  "pitfalls": [
+    "Highlighting 3 different buttons on the same screen cancels out isolation completely",
+    "Relying only on color difference without a text label (\"Recommended\") fails color-blind users"
+  ],
+  "checklist": [
+    "Each screen or dialog has at most one primary high-emphasis CTA",
+    "Highlighted items combine visual accent with clear textual signifiers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/von-restorff-isolation-effect/SKILL.md"
+}

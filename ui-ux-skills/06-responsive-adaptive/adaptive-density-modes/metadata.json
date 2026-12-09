@@ -1,0 +1,52 @@
+{
+  "id": "adaptive-density-modes",
+  "name": "Adaptive UI Density Modes (Compact, Comfortable, Touch)",
+  "title": "Adaptive UI Density Modes (Compact, Comfortable, Touch)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Control row heights, control padding, and vertical rhythm through a single semantic `--density-scale` token that widens automatically on coarse touch devices while offering compact power-user tables on desktop.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.5.8",
+    "Material 3 Density Guidelines"
+  ],
+  "tags": [
+    "density",
+    "compact-mode",
+    "touch-ergonomics",
+    "tokens"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/foundations/layout/applying-layout/window-size-classes"
+  },
+  "pitfalls": [
+    "Forcing compact 28px table rows onto touchscreens violates 44px touch ergonomics and increases mis-taps",
+    "Scaling font size down below 12px to achieve compact density hurts readability"
+  ],
+  "checklist": [
+    "Coarse-pointer devices enforce `>= 44px` interactive row heights automatically",
+    "Density changes adjust spacing tokens rather than shrinking body typography below 13px"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/adaptive-density-modes/SKILL.md"
+}

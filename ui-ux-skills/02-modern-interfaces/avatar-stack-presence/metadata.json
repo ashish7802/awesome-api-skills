@@ -1,0 +1,52 @@
+{
+  "id": "avatar-stack-presence",
+  "name": "Overlapping Avatar Stack & Presence Indicators",
+  "title": "Overlapping Avatar Stack & Presence Indicators",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Collaboration UI",
+  "difficulty": "Foundational",
+  "description": "Display collaborator groups cleanly using overlapped circular avatars with crisp canvas ring cutouts, initials fallback, and a `+N` overflow counter.",
+  "categories": [
+    "Modern Interfaces",
+    "Collaboration UI"
+  ],
+  "standards": [
+    "Collaboration UI",
+    "CSS"
+  ],
+  "tags": [
+    "avatars",
+    "presence",
+    "collaboration",
+    "overlap"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img"
+  },
+  "pitfalls": [
+    "Failing to render clean initials fallback when user avatar images 404 leaves broken image icons",
+    "Omitting a ring cutout matching the parent background makes overlapping avatars visually mash together"
+  ],
+  "checklist": [
+    "Every avatar uses `object-fit: cover` and has deterministic initials fallback",
+    "Group wrapper or individual avatars expose collaborator names to assistive tech"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/avatar-stack-presence/SKILL.md"
+}

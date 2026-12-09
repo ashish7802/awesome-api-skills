@@ -1,0 +1,51 @@
+{
+  "id": "html-inert-attribute-isolation",
+  "name": "Background Isolation with Native `inert` Attribute",
+  "title": "Background Isolation with Native `inert` Attribute",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Keyboard & Focus",
+  "difficulty": "Foundational",
+  "description": "Apply the native HTML `inert` attribute to background app roots or closed off-canvas drawers to simultaneously block pointer events, keyboard Tab focus, and screen reader browsing.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Keyboard & Focus"
+  ],
+  "standards": [
+    "HTML Living Standard inert"
+  ],
+  "tags": [
+    "inert",
+    "modals",
+    "drawers",
+    "focus-isolation"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert"
+  },
+  "pitfalls": [
+    "Setting `inert={false}` in older React versions could serialize `\"false\"` string unless using `inert={isOpen || undefined}` or React 19 boolean support",
+    "Applying `inert` to an ancestor that ALSO contains the open modal locks out the modal itself!"
+  ],
+  "checklist": [
+    "Modal/drawer renders as a sibling outside the `inert` app container",
+    "Off-screen closed mobile drawers receive `inert` so hidden links cannot be Tabbed"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/html-inert-attribute-isolation/SKILL.md"
+}

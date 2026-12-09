@@ -1,0 +1,52 @@
+{
+  "id": "multi-step-wizard-stepper",
+  "name": "Multi-Step Wizard & Progress Stepper",
+  "title": "Multi-Step Wizard & Progress Stepper",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Split complex onboarding or checkout tasks into logical steps with clear progress state, Back/Next preservation, and per-step validation.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "WAI-ARIA",
+    "Form UX"
+  ],
+  "tags": [
+    "wizard",
+    "stepper",
+    "multi-step",
+    "forms"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/wizards/"
+  },
+  "pitfalls": [
+    "Wiping previously entered fields when the user clicks Back to revise an earlier step",
+    "Moving focus nowhere on step transition instead of shifting focus to the new step heading"
+  ],
+  "checklist": [
+    "Going Back preserves every entered value cleanly",
+    "Completed steps allow direct review before final submission"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/multi-step-wizard-stepper/SKILL.md"
+}

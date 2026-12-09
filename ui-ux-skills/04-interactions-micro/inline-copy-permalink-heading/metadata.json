@@ -1,0 +1,52 @@
+{
+  "id": "inline-copy-permalink-heading",
+  "name": "Heading Deep-Link Permalink Copy on Hover/Focus",
+  "title": "Heading Deep-Link Permalink Copy on Hover/Focus",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Productivity UX",
+  "difficulty": "Foundational",
+  "description": "Attach a subtle `#` link button beside documentation headings that reveals on hover/focus and copies the canonical section URL with confirmation.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Productivity UX"
+  ],
+  "standards": [
+    "Documentation UX",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "permalink",
+    "headings",
+    "anchor-links",
+    "docs"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://amberwilson.co.uk/blog/are-your-anchor-links-accessible/"
+  },
+  "pitfalls": [
+    "Nesting an unlabeled `<a href=\"#...\">#</a>` inside `<h2>` causes screen readers to read \"Heading level 2 Webhook Signing number sign\"",
+    "Hiding the `#` anchor permanently from keyboard focus"
+  ],
+  "checklist": [
+    "Places permalink anchor cleanly as a sibling or with an explicit `aria-label`",
+    "Visible on both `:hover` and `:focus`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/inline-copy-permalink-heading/SKILL.md"
+}

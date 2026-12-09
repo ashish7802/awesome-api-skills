@@ -1,0 +1,51 @@
+{
+  "id": "web-storage-quota-safe-persistence",
+  "name": "Quota-Safe & Private-Mode-Safe `localStorage` Persistence",
+  "title": "Quota-Safe & Private-Mode-Safe `localStorage` Persistence",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Frontend Architecture",
+  "difficulty": "Foundational",
+  "description": "Wrap `localStorage.getItem`/`setItem` in defensive `try/catch` helpers with schema version validation so Safari private browsing, sandboxed iframes, corrupted JSON, or quota limits never crash the app.",
+  "categories": [
+    "Advanced Frontend",
+    "Frontend Architecture"
+  ],
+  "standards": [
+    "HTML Living Standard — Web Storage API"
+  ],
+  "tags": [
+    "localStorage",
+    "persistence",
+    "error-handling",
+    "resilience"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
+  },
+  "pitfalls": [
+    "Calling `JSON.parse(localStorage.getItem(k)!)` without error handling white-screens returning users if a previous schema version stored incompatible data",
+    "Storing sensitive auth tokens or PII inside `localStorage` exposes them to any XSS vector"
+  ],
+  "checklist": [
+    "All `localStorage` reads/writes handle `SecurityError`, `QuotaExceededError`, and malformed JSON cleanly",
+    "Never stores secrets or sensitive credentials in `localStorage`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/web-storage-quota-safe-persistence/SKILL.md"
+}

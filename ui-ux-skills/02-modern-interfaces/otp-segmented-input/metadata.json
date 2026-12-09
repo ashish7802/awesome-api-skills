@@ -1,0 +1,52 @@
+{
+  "id": "otp-segmented-input",
+  "name": "One-Time Passcode (OTP) Segmented Input",
+  "title": "One-Time Passcode (OTP) Segmented Input",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Support 6-digit verification codes with `autocomplete=\"one-time-code\"`, `inputmode=\"numeric\"`, auto-advance, Backspace retreat, and full-code paste handling.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "HTML Autofill Spec",
+    "WebOTP API"
+  ],
+  "tags": [
+    "otp",
+    "2fa",
+    "verification",
+    "paste-handling"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/sms-otp-form"
+  },
+  "pitfalls": [
+    "Splitting OTP into 6 separate inputs without handling paste forces users to type digits manually one by one",
+    "Using `type=\"number\"` renders spinner arrows and breaks leading zeroes in some browsers"
+  ],
+  "checklist": [
+    "Pasting a full 6-digit code populates all slots immediately",
+    "Uses `inputMode=\"numeric\"`, `pattern=\"[0-9]*\"`, and `autoComplete=\"one-time-code\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/otp-segmented-input/SKILL.md"
+}

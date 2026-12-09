@@ -1,0 +1,51 @@
+{
+  "id": "accessible-loading-aria-busy",
+  "name": "Communicating Async Loading (`aria-busy` & Status Announcements)",
+  "title": "Communicating Async Loading (`aria-busy` & Status Announcements)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Foundational",
+  "description": "Set `aria-busy=\"true\"` on updating sections while skeletons load and announce completion count once results populate so screen reader users aren’t left in silence.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WAI-ARIA 1.2 aria-busy"
+  ],
+  "tags": [
+    "aria-busy",
+    "loading-a11y",
+    "skeletons",
+    "status"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-busy"
+  },
+  "pitfalls": [
+    "Rendering 12 identical `role=\"status\"` skeleton cards causes screen readers to announce \"Loading\" 12 times in a row",
+    "Forgetting to set `aria-busy=\"false\"` once loading resolves keeps assistive tech ignoring the updated section"
+  ],
+  "checklist": [
+    "Single `role=\"status\"` summarizes loading and resolved result count cleanly",
+    "Skeleton decorative blocks carry `aria-hidden=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-loading-aria-busy/SKILL.md"
+}

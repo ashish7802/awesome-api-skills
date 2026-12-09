@@ -1,0 +1,51 @@
+{
+  "id": "responsive-grid-orphan-prevention",
+  "name": "Balanced Grid Column Counts Across Breakpoints (1 → 2 → 3 → 4)",
+  "title": "Balanced Grid Column Counts Across Breakpoints (1 → 2 → 3 → 4)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Foundational",
+  "description": "Align grid column counts cleanly to item sets and viewport widths (`1 col` phone, `2 col` tablet, `3 col` laptop, `4 col` wide desktop) so cards maintain ideal 260–340px reading width.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "Responsive Grid Systems"
+  ],
+  "tags": [
+    "grid-columns",
+    "cards",
+    "breakpoints",
+    "balance"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/grid"
+  },
+  "pitfalls": [
+    "Jumping straight from 1 column on mobile to 4 columns at 768px crushes every card into an unreadable 165px sliver",
+    "Forgetting `minmax(0, 1fr)` allows a single wide `<code>` pill inside one card to widen its entire column unevenly"
+  ],
+  "checklist": [
+    "Card width stays comfortably between 240px and 380px across all standard breakpoints",
+    "No awkward horizontal overflow at 390px, 768px, 1024px, or 1440px"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-grid-orphan-prevention/SKILL.md"
+}

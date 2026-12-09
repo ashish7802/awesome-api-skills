@@ -1,0 +1,52 @@
+{
+  "id": "cwv-inp-main-thread-yielding",
+  "name": "Interaction to Next Paint (INP <= 200ms) & Main-Thread Yielding",
+  "title": "Interaction to Next Paint (INP <= 200ms) & Main-Thread Yielding",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Core Web Vitals",
+  "difficulty": "Advanced",
+  "description": "Keep clicks, keystrokes, and filter toggles snappy (< 200ms INP) by breaking long synchronous loops (> 50ms) with `scheduler.yield()` (with `setTimeout(0)` fallback) and deferring non-urgent rendering.",
+  "categories": [
+    "Advanced Frontend",
+    "Core Web Vitals"
+  ],
+  "standards": [
+    "Web Vitals — INP Specification",
+    "Prioritized Task Scheduling API"
+  ],
+  "tags": [
+    "inp",
+    "core-web-vitals",
+    "scheduler-yield",
+    "responsiveness"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/optimize-inp"
+  },
+  "pitfalls": [
+    "Running heavy synchronous search indexing, JSON parsing, or analytics flushes directly inside an `onClick` handler before React can paint button feedback",
+    "Using `requestAnimationFrame` for heavy work delays the frame paint instead of yielding after paint"
+  ],
+  "checklist": [
+    "Click and input handlers paint visual state feedback within one animation frame (< 16ms)",
+    "Chunked batch operations yield back to the browser main thread every ~30–50ms"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/cwv-inp-main-thread-yielding/SKILL.md"
+}

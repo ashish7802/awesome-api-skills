@@ -1,0 +1,52 @@
+{
+  "id": "notification-center-inbox",
+  "name": "Notification Center & Unread Inbox Popover",
+  "title": "Notification Center & Unread Inbox Popover",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Intermediate",
+  "description": "Consolidate system alerts into a scannable bell popover with Unread/All filter tabs, \"Mark all as read\", and clear visual unread indicators.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "WAI-ARIA",
+    "Notification UX"
+  ],
+  "tags": [
+    "notifications",
+    "inbox",
+    "unread",
+    "popover"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/indicators-validations-notifications/"
+  },
+  "pitfalls": [
+    "Displaying a glaring red badge \"99+\" that users cannot clear in one click causes notification fatigue",
+    "Marking every item read immediately on opening the popover before the user actually reads them"
+  ],
+  "checklist": [
+    "Bell trigger exposes exact unread count in its `aria-label`",
+    "Provides one-click \"Mark all as read\" and per-item read toggle"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/notification-center-inbox/SKILL.md"
+}

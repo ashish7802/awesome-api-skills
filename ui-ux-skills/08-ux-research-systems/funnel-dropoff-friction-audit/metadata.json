@@ -1,0 +1,51 @@
+{
+  "id": "funnel-dropoff-friction-audit",
+  "name": "Multi-Step Funnel & Micro-Conversion Drop-Off Analysis",
+  "title": "Multi-Step Funnel & Micro-Conversion Drop-Off Analysis",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Metrics",
+  "difficulty": "Intermediate",
+  "description": "Instrument every discrete step of onboarding, checkout, and setup wizards—plus field-level abandonment and validation error frequency—to pinpoint exact UI friction points instead of guessing why conversions dip.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Metrics"
+  ],
+  "standards": [
+    "Conversion & Funnel Analytics Best Practices"
+  ],
+  "tags": [
+    "funnel-analysis",
+    "drop-off",
+    "onboarding",
+    "form-analytics"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/analytics-reports-ux-strategists/"
+  },
+  "pitfalls": [
+    "Looking only at aggregate funnel drop-off without segmenting Mobile vs Desktop hides mobile-specific keyboard or layout blockers",
+    "Ignoring validation-error telemetry on individual form fields"
+  ],
+  "checklist": [
+    "Segments funnel drop-off by viewport class (mobile vs desktop) and entry source",
+    "Pairs quantitative drop-off steps with session replays or 5-user usability checks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/funnel-dropoff-friction-audit/SKILL.md"
+}

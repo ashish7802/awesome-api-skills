@@ -1,0 +1,51 @@
+{
+  "id": "css-color-mix-dynamic-ramps",
+  "name": "Perceptual Color Tints, Shades & Alpha via `color-mix()`",
+  "title": "Perceptual Color Tints, Shades & Alpha via `color-mix()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Intermediate",
+  "description": "Generate hover states, subtle borders, and translucent fills dynamically from a single brand token using `color-mix(in oklch, var(--accent) 85%, white)` without maintaining 12 hardcoded hex steps per theme.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Color Module Level 5"
+  ],
+  "tags": [
+    "color-mix",
+    "oklch",
+    "color-tokens",
+    "hover-states"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/color-mix"
+  },
+  "pitfalls": [
+    "Interpolating in `srgb` instead of `oklch` produces muddy desaturated midtones when mixing complementary colors",
+    "Mixing colors dynamically without verifying that resulting text/background pairings still pass WCAG 4.5:1 contrast"
+  ],
+  "checklist": [
+    "Interpolates in `in oklch` or `in oklab` for perceptually even lightness steps",
+    "Verifies contrast ratio on generated hover/tint tokens against foreground text"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-color-mix-dynamic-ramps/SKILL.md"
+}

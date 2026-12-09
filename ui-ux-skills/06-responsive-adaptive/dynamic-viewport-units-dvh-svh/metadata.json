@@ -1,0 +1,51 @@
+{
+  "id": "dynamic-viewport-units-dvh-svh",
+  "name": "Dynamic Viewport Units (`dvh`, `svh`, `lvh`) for Mobile Chrome",
+  "title": "Dynamic Viewport Units (`dvh`, `svh`, `lvh`) for Mobile Chrome",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Foundational",
+  "description": "Replace broken `100vh` full-height mobile layouts with `100dvh` (for dynamic full-screen drawers/apps) and `100svh` (for stable hero sections) so mobile browser address bars never clip footers.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "CSS Values and Units Level 4"
+  ],
+  "tags": [
+    "dvh",
+    "svh",
+    "mobile-safari",
+    "viewport-units"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/blog/viewport-units"
+  },
+  "pitfalls": [
+    "Using `100vh` on iOS Safari hides fixed bottom action bars underneath the floating URL toolbar",
+    "Using `100dvh` on scrolling editorial hero sections causes slight layout resizing every time the mobile URL bar collapses—use `svh` for scrolling heroes and `dvh` for fixed app shells"
+  ],
+  "checklist": [
+    "Fixed app shells and full-screen sheets use `100dvh` with `100vh` fallback",
+    "Scrolling hero sections use `svh` so page height stays rock steady during scroll"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/dynamic-viewport-units-dvh-svh/SKILL.md"
+}

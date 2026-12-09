@@ -1,0 +1,51 @@
+{
+  "id": "cmd-enter-form-submission",
+  "name": "Cmd/Ctrl+Enter Quick Submit in Multiline Editors",
+  "title": "Cmd/Ctrl+Enter Quick Submit in Multiline Editors",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Foundational",
+  "description": "Keep plain Enter inserting newlines inside `<textarea>` editors while enabling `Cmd+Enter` / `Ctrl+Enter` to submit immediately with a subtle hint next to the button.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "Productivity UX"
+  ],
+  "tags": [
+    "cmd-enter",
+    "textarea",
+    "shortcuts",
+    "forms"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent"
+  },
+  "pitfalls": [
+    "Binding plain `Enter` to submit a multiline issue description traps users who try to start a second paragraph",
+    "Failing to check `!e.isComposing` breaks IME input confirmation for CJK languages (Japanese, Chinese, Korean)"
+  ],
+  "checklist": [
+    "Checks `!e.nativeEvent.isComposing` before handling Enter submission",
+    "Displays platform-aware hint (`⌘↵` on macOS, `Ctrl+↵` elsewhere)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/cmd-enter-form-submission/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "automated-axe-playwright-a11y",
+  "name": "Automated Accessibility Testing with `axe-core` & Playwright",
+  "title": "Automated Accessibility Testing with `axe-core` & Playwright",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessibility Testing",
+  "difficulty": "Intermediate",
+  "description": "Integrate `@axe-core/playwright` checks across key routes and open modal states in CI to catch missing labels, contrast regressions, and invalid ARIA automatically.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessibility Testing"
+  ],
+  "standards": [
+    "WCAG 2.2 AA",
+    "Deque axe-core"
+  ],
+  "tags": [
+    "axe-core",
+    "playwright",
+    "automated-testing",
+    "ci"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://playwright.dev/docs/accessibility-testing"
+  },
+  "pitfalls": [
+    "Assuming 0 `axe-core` violations equals 100% WCAG compliance—automated tools catch ~30–50% of issues; manual keyboard and screen reader testing is still essential",
+    "Testing only the initial home screen while never opening modals, dropdowns, or error states"
+  ],
+  "checklist": [
+    "Runs axe checks against all major tabs, open dialogs, and form error states",
+    "Pairs automated CI checks with manual Tab/Shift+Tab/Escape walkthroughs"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/automated-axe-playwright-a11y/SKILL.md"
+}

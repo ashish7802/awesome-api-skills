@@ -1,0 +1,52 @@
+{
+  "id": "html-native-dialog-modal",
+  "name": "Accessible Top-Layer Modals with Native `<dialog>`",
+  "title": "Accessible Top-Layer Modals with Native `<dialog>`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Use `<dialog>` with `showModal()`, `::backdrop`, and `closedby=\"any\"` (or backdrop click handler) to get automatic top-layer rendering, inert background documents, Escape dismissal, and focus restoration.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "HTML Living Standard — dialog element"
+  ],
+  "tags": [
+    "dialog",
+    "modal",
+    "top-layer",
+    "backdrop",
+    "inert"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog"
+  },
+  "pitfalls": [
+    "Calling `dialog.show()` or setting the `open` attribute directly opens a non-modal dialog without backdrop, Escape close, or background inertness",
+    "Not syncing the native `onCancel`/`onClose` event back to React `open` state leaves the component out of sync after pressing Escape"
+  ],
+  "checklist": [
+    "Always invokes `showModal()` for modal dialogs and syncs `onClose` back to state",
+    "Styles `dialog::backdrop` with translucent dark scrim and supports Escape dismissal"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/html-native-dialog-modal/SKILL.md"
+}

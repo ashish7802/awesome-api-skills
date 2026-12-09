@@ -1,0 +1,51 @@
+{
+  "id": "structured-clone-immutable-state",
+  "name": "Safe Deep State Cloning with Native `structuredClone()`",
+  "title": "Safe Deep State Cloning with Native `structuredClone()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Frontend Architecture",
+  "difficulty": "Foundational",
+  "description": "Create deep immutable snapshots for undo/redo history stacks, form draft resets, and playground config editors using built-in `structuredClone()` without `JSON.parse(JSON.stringify())` data loss or lodash bloat.",
+  "categories": [
+    "Advanced Frontend",
+    "Frontend Architecture"
+  ],
+  "standards": [
+    "HTML Living Standard — Structured Clone Algorithm"
+  ],
+  "tags": [
+    "structuredClone",
+    "immutability",
+    "undo-redo",
+    "forms"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/structuredClone"
+  },
+  "pitfalls": [
+    "Passing objects containing functions, DOM nodes, or React elements into `structuredClone()` throws `DataCloneError`—clone pure serializable state data only",
+    "Mutating nested arrays inside React state without cloning breaks shallow equality checks and hides re-renders"
+  ],
+  "checklist": [
+    "Separates serializable UI draft state from class instances/callbacks before cloning",
+    "Caps undo/redo snapshot stacks to a bounded length (e.g., 30–50 entries)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/structured-clone-immutable-state/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "magnetic-hover-restraint",
+  "name": "Restrained Magnetic Pointer Micro-Attraction",
+  "title": "Restrained Magnetic Pointer Micro-Attraction",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Intermediate",
+  "description": "Subtly shift a hero CTA or floating icon by <= 4–6px toward the pointer on fine-pointer desktop devices (`(hover: hover) and (pointer: fine)`), springing smoothly back on leave.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "Interaction Media Features"
+  ],
+  "tags": [
+    "magnetic-button",
+    "hover",
+    "micro-interaction",
+    "pointer-fine"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer"
+  },
+  "pitfalls": [
+    "Shifting buttons by 25px+ causes the target to dodge away from the cursor or overlap neighboring elements",
+    "Running magnetic mousemove math on touch screens where hover events fire synthetically on tap"
+  ],
+  "checklist": [
+    "Gated strictly behind `(pointer: fine)` and `prefers-reduced-motion: no-preference`",
+    "Resets cleanly to `translate(0, 0)` on `pointerleave`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/magnetic-hover-restraint/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "responsive-code-playground-stacking",
+  "name": "Adaptive Split Studio (Side-by-Side Desktop → Tabbed/Stacked Mobile)",
+  "title": "Adaptive Split Studio (Side-by-Side Desktop → Tabbed/Stacked Mobile)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Render code editors and live previews side-by-side at `>= 1024px` (`lg:grid-cols-2`) and stack vertically with explicit comfortable heights below `1024px` so mobile coding stays usable.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Developer Tool Responsive UX"
+  ],
+  "tags": [
+    "split-view",
+    "playground",
+    "responsive-ide",
+    "stacking"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/design/macro-layouts"
+  },
+  "pitfalls": [
+    "Keeping `grid-cols-2` at 768px tablet portrait squishes JSON editors into unusable 340px columns",
+    "Applying `height: 680px; overflow: hidden;` on stacked mobile views clips the second pane completely"
+  ],
+  "checklist": [
+    "Stacks cleanly to 1 column below 1024px with generous independent heights",
+    "Both editor and preview panes remain smoothly scrollable on touch screens"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-code-playground-stacking/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aria-live-polite-vs-assertive",
+  "name": "WAI-ARIA Live Regions (`polite` vs `assertive` / `role=\"status\"` vs `role=\"alert\"`)",
+  "title": "WAI-ARIA Live Regions (`polite` vs `assertive` / `role=\"status\"` vs `role=\"alert\"`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Intermediate",
+  "description": "Mount live region containers early in the DOM and inject updates using `aria-live=\"polite\"` (`role=\"status\"`) for routine updates and `role=\"alert\"` strictly for urgent errors.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WAI-ARIA 1.2 Live Regions"
+  ],
+  "tags": [
+    "aria-live",
+    "role-status",
+    "role-alert",
+    "screen-readers"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions"
+  },
+  "pitfalls": [
+    "Conditionally mounting `<div aria-live=\"polite\">Saved!</div>` at the exact same tick as the text fails to announce in several screen reader / browser combinations—keep the region mounted beforehand",
+    "Overusing `aria-live=\"assertive\"` interrupts the screen reader mid-sentence for trivial notices"
+  ],
+  "checklist": [
+    "Live region node stays mounted in DOM before dynamic messages populate it",
+    "Uses `polite` for search counts and save confirmations; reserves `alert` for critical errors"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-live-polite-vs-assertive/SKILL.md"
+}

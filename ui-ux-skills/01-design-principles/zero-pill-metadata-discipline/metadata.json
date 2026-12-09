@@ -1,0 +1,51 @@
+{
+  "id": "zero-pill-metadata-discipline",
+  "name": "Clean Typographic Metadata (Anti-Badge Clutter)",
+  "title": "Clean Typographic Metadata (Anti-Badge Clutter)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Hierarchy",
+  "difficulty": "Intermediate",
+  "description": "Render secondary card metadata with clean inline middot separators and subtle color steps instead of wrapping every attribute in boxed pills.",
+  "categories": [
+    "Design Principles",
+    "Visual Hierarchy"
+  ],
+  "standards": [
+    "Editorial UI Design"
+  ],
+  "tags": [
+    "metadata",
+    "cards",
+    "clean-ui",
+    "typography"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/cards-component/"
+  },
+  "pitfalls": [
+    "Stacking 5+ colorful bordered pill chips inside every grid card creates visual static and buries the title",
+    "Using identical pill styling for both static tags and interactive filter toggles confuses users"
+  ],
+  "checklist": [
+    "Grid cards use at most 1 status pill and render secondary attributes as clean inline metadata",
+    "Interactive filter controls are visually differentiated from static item metadata"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/zero-pill-metadata-discipline/SKILL.md"
+}

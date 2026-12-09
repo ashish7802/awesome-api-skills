@@ -1,0 +1,51 @@
+{
+  "id": "design-system-governance-rfc",
+  "name": "Design System Contribution Model & Component RFC Process",
+  "title": "Design System Contribution Model & Component RFC Process",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Systems Governance",
+  "difficulty": "Intermediate",
+  "description": "Prevent design-system bloat and fragmentation with a lightweight 1-page Component RFC evaluating cross-product reuse (>= 3 teams), accessibility contract, token alignment, and maintenance ownership before adding new primitives.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Systems Governance"
+  ],
+  "standards": [
+    "Design Systems Governance Practice"
+  ],
+  "tags": [
+    "governance",
+    "rfc",
+    "contribution",
+    "design-systems"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/design-systems-governance/"
+  },
+  "pitfalls": [
+    "Accepting every one-off marketing widget into the core design system bloats bundle size and maintenance debt",
+    "Rejecting every team contribution with heavy bureaucracy pushes teams to build shadow component libraries"
+  ],
+  "checklist": [
+    "Distinguishes Core Shared Primitives from Domain-Specific Composite Patterns",
+    "Requires accessibility acceptance criteria on every RFC"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/design-system-governance-rfc/SKILL.md"
+}

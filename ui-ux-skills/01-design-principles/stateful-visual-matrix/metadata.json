@@ -1,0 +1,52 @@
+{
+  "id": "stateful-visual-matrix",
+  "name": "Complete Interactive State Matrix (Rest, Hover, Focus, Active, Disabled)",
+  "title": "Complete Interactive State Matrix (Rest, Hover, Focus, Active, Disabled)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Interaction Principles",
+  "difficulty": "Foundational",
+  "description": "Design explicit, distinguishable visual states for every interactive control: default, hover, focus-visible, active/pressed, selected, loading, and disabled.",
+  "categories": [
+    "Design Principles",
+    "Interaction Principles"
+  ],
+  "standards": [
+    "Material Design 3 State Layers",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "states",
+    "hover",
+    "focus-visible",
+    "disabled"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/foundations/interaction/states/overview"
+  },
+  "pitfalls": [
+    "Removing `:focus` outline without defining `:focus-visible` makes keyboard navigation invisible",
+    "Omitting `:active` feedback leaves touch users unsure whether their tap registered"
+  ],
+  "checklist": [
+    "All 5 core states (rest, hover, focus-visible, active, disabled) are visibly distinct",
+    "Disabled controls clearly communicate non-interactivity and never trigger hover lift effects"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/stateful-visual-matrix/SKILL.md"
+}

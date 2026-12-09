@@ -1,0 +1,52 @@
+{
+  "id": "progressive-visual-emphasis",
+  "name": "Three-Tier Action Emphasis Hierarchy",
+  "title": "Three-Tier Action Emphasis Hierarchy",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Hierarchy",
+  "difficulty": "Foundational",
+  "description": "Restrict button variants to three unambiguous tiers—Primary (filled), Secondary (outlined/tonal), and Tertiary (ghost/link)—so every view has one clear lead action.",
+  "categories": [
+    "Design Principles",
+    "Visual Hierarchy"
+  ],
+  "standards": [
+    "Material Design 3",
+    "Apple HIG"
+  ],
+  "tags": [
+    "buttons",
+    "hierarchy",
+    "cta",
+    "emphasis"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/buttons/guidelines"
+  },
+  "pitfalls": [
+    "Placing two filled primary-colored buttons side-by-side forces users to pause and decode which is primary",
+    "Styling a destructive action as a bright primary solid button next to a muted safe action"
+  ],
+  "checklist": [
+    "Every view or dialog has at most one Primary filled button",
+    "Secondary and Tertiary actions step down cleanly in visual weight"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/progressive-visual-emphasis/SKILL.md"
+}

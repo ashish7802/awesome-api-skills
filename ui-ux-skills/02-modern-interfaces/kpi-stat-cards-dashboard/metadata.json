@@ -1,0 +1,51 @@
+{
+  "id": "kpi-stat-cards-dashboard",
+  "name": "Dashboard KPI Stat Cards with Delta Context",
+  "title": "Dashboard KPI Stat Cards with Delta Context",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Present headline metrics using tabular numerals, clear unit labels, directional comparison deltas, and an explicit timeframe baseline.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "Data Visualization UX"
+  ],
+  "tags": [
+    "kpi",
+    "dashboard",
+    "metrics",
+    "tabular-nums"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/dashboards-preattentive/"
+  },
+  "pitfalls": [
+    "Showing \"+12%\" with zero timeframe (\"vs yesterday? vs last year?\") or polarity context (is +12% error rate good or bad?)",
+    "Using green exclusively for positive numbers when lower is better (e.g. latency, churn, errors)"
+  ],
+  "checklist": [
+    "Every KPI card states the metric name, value with unit, and comparison period",
+    "Delta indicators include directional arrow + text + semantic color (green for improvement, red for regression)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/kpi-stat-cards-dashboard/SKILL.md"
+}

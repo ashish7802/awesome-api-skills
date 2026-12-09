@@ -1,0 +1,51 @@
+{
+  "id": "css-scroll-snap-precision-rails",
+  "name": "Tactile Carousels & Horizontal Rails with CSS Scroll Snap",
+  "title": "Tactile Carousels & Horizontal Rails with CSS Scroll Snap",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Build silky native touch- and trackpad-friendly horizontal card rails with `scroll-snap-type: x proximity` (or `mandatory`) and `scroll-padding-inline` so cards snap cleanly with zero JavaScript drag-physics jitter.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Scroll Snap Module Level 1"
+  ],
+  "tags": [
+    "scroll-snap",
+    "carousel",
+    "horizontal-scroll",
+    "touch"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap"
+  },
+  "pitfalls": [
+    "Using `scroll-snap-type: y mandatory` on long-form text pages traps users if a section is taller than the viewport",
+    "Omitting keyboard prev/next buttons on desktop carousels forces mouse-wheel users without horizontal trackpads to drag tiny scrollbars"
+  ],
+  "checklist": [
+    "Includes `scroll-padding-inline` matching container padding so snapped cards align cleanly with page margins",
+    "Provides desktop Previous/Next controls alongside native touch/trackpad scrolling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-scroll-snap-precision-rails/SKILL.md"
+}

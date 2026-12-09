@@ -33,9 +33,14 @@ export interface SkillBenchmarks {
   examplesCount: number;
 }
 
+export type SkillSourceKind = 'api' | 'ui-ux';
+
+export type SkillDifficulty = 'Foundational' | 'Intermediate' | 'Advanced';
+
 export interface Skill {
   id: string;
   name: string;
+  title?: string;
   version?: string;
   description?: string;
   categories: string[];
@@ -68,6 +73,33 @@ export interface Skill {
   examples?: SkillExample[];
   prompts?: SkillPrompt[];
   benchmarks?: SkillBenchmarks;
+  // Optional UI/UX Skills Directory fields
+  sourceKind?: SkillSourceKind;
+  domain?: string;
+  domainLabel?: string;
+  subdomain?: string;
+  difficulty?: SkillDifficulty;
+  standards?: string[];
+  relativePath?: string;
+}
+
+export interface UiUxDomainSummary {
+  id: string;
+  label: string;
+  description: string;
+  count: number;
+  subdomains: string[];
+}
+
+export interface UiUxCatalogPayload {
+  skills: Skill[];
+  domains: UiUxDomainSummary[];
+  stats: {
+    totalSkills: number;
+    domainCount: number;
+    subdomainCount: number;
+    lastGenerated: string;
+  };
 }
 
 export interface GraphNode {

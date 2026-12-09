@@ -1,0 +1,51 @@
+{
+  "id": "aria-live-region-status-architecture",
+  "name": "Single Persistent Live Region Pattern for SPA Announcements",
+  "title": "Single Persistent Live Region Pattern for SPA Announcements",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Frontend Architecture",
+  "difficulty": "Intermediate",
+  "description": "Mount one persistent `role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"` announcer node in the app shell and update its text content cleanly on filter counts, copy confirmations, and route changes so screen readers never drop announcements.",
+  "categories": [
+    "Advanced Frontend",
+    "Frontend Architecture"
+  ],
+  "standards": [
+    "WAI-ARIA 1.2 Live Regions"
+  ],
+  "tags": [
+    "aria-live",
+    "spa-announcer",
+    "accessibility",
+    "react"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Live_Regions"
+  },
+  "pitfalls": [
+    "Conditionally mounting `<div aria-live=\"polite\">{msg}</div>` only when `msg` is truthy causes NVDA and VoiceOver to miss the announcement completely—the container must exist in the DOM BEFORE its text updates",
+    "Using `aria-live=\"assertive\"` for routine filter count updates interrupts screen readers aggressively"
+  ],
+  "checklist": [
+    "Live region element stays permanently mounted in the DOM",
+    "Uses `polite` for routine status updates and `assertive` strictly for urgent errors"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/aria-live-region-status-architecture/SKILL.md"
+}

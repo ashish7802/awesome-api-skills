@@ -1,0 +1,51 @@
+{
+  "id": "three-tier-design-token-taxonomy",
+  "name": "Three-Tier Token Architecture (Primitive → Semantic → Component)",
+  "title": "Three-Tier Token Architecture (Primitive → Semantic → Component)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Tokens",
+  "difficulty": "Intermediate",
+  "description": "Separate raw palette scales (`sky-400`), contextual intent (`surface-elevated`, `text-danger`), and component overrides (`button-primary-bg`) so rebranding or adding high-contrast/light themes requires zero component rewrites.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Tokens"
+  ],
+  "standards": [
+    "Design Systems Token Taxonomy"
+  ],
+  "tags": [
+    "token-taxonomy",
+    "semantic-tokens",
+    "theming",
+    "design-systems"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/foundations/design-tokens/overview"
+  },
+  "pitfalls": [
+    "Referencing Tier 1 primitives like `--gray-200` directly inside components breaks dark mode because `--gray-200` flips meaning between light and dark themes",
+    "Over-creating Tier 3 tokens for every single margin makes the token dictionary impossible to navigate"
+  ],
+  "checklist": [
+    "Components consume Tier 2 semantic tokens (and selective Tier 3 tokens), never raw hex values",
+    "Theme switching only swaps Tier 2 semantic mappings"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/three-tier-design-token-taxonomy/SKILL.md"
+}

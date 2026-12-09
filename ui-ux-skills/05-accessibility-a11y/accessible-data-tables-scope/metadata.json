@@ -1,0 +1,52 @@
+{
+  "id": "accessible-data-tables-scope",
+  "name": "Accessible HTML Data Tables (`<caption>`, `<th scope>`)",
+  "title": "Accessible HTML Data Tables (`<caption>`, `<th scope>`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Semantic HTML",
+  "difficulty": "Foundational",
+  "description": "Use native `<table>`, `<caption>`, `<thead>`, `<tbody>`, and `<th scope=\"col|row\">` so screen reader table mode announces column and row headers automatically on every cell.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Semantic HTML"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.3.1",
+    "HTML Tables"
+  ],
+  "tags": [
+    "tables-a11y",
+    "th-scope",
+    "caption",
+    "screen-readers"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/tables/"
+  },
+  "pitfalls": [
+    "Building tabular data grids out of nested `<div>` flexboxes strips away native Ctrl+Alt+Arrow screen reader cell navigation",
+    "Wrapping wide tables in `overflow-x-auto` without `tabindex=\"0\"` prevents keyboard-only users from scrolling the table horizontally"
+  ],
+  "checklist": [
+    "All column headers use `<th scope=\"col\">` and identifying row headers use `<th scope=\"row\">`",
+    "Scrollable table wrappers are keyboard-focusable (`tabindex=\"0\"`) with an accessible name"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-data-tables-scope/SKILL.md"
+}

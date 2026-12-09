@@ -1,0 +1,52 @@
+{
+  "id": "css-focus-ring-transition",
+  "name": "Crisp Focus-Visible Outline Appearance",
+  "title": "Crisp Focus-Visible Outline Appearance",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Keep keyboard focus rings instantaneous and unmistakable with crisp `outline-offset` spacing rather than slow fading rings that lag behind rapid Tab pressing.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.11",
+    "CSS Selectors Level 4"
+  ],
+  "tags": [
+    "focus-visible",
+    "outline",
+    "keyboard",
+    "responsiveness"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible"
+  },
+  "pitfalls": [
+    "Adding a 300ms `transition: all` on buttons makes keyboard focus rings blur and trail sluggishly behind fast Tabbing",
+    "Using `transition: all` accidentally animates unexpected properties like layout width or font size"
+  ],
+  "checklist": [
+    "Never use `transition: all`—always enumerate exact properties (`color, background-color, border-color, transform`)",
+    "Focus rings appear immediately and pass >= 3:1 contrast against adjacent backgrounds"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-focus-ring-transition/SKILL.md"
+}

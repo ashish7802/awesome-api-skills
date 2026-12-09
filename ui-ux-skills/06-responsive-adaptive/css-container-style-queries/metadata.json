@@ -1,0 +1,51 @@
+{
+  "id": "css-container-style-queries",
+  "name": "CSS Container Style Queries (`@container style(...)`)",
+  "title": "CSS Container Style Queries (`@container style(...)`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Container Queries",
+  "difficulty": "Advanced",
+  "description": "Theme or vary nested component surfaces cleanly based on an ancestor’s custom property value (`@container style(--variant: compact)`) without sprawling modifier class permutations.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Container Queries"
+  ],
+  "standards": [
+    "CSS Containment Module Level 3"
+  ],
+  "tags": [
+    "style-queries",
+    "custom-properties",
+    "theming",
+    "container-queries"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_size_and_style_queries"
+  },
+  "pitfalls": [
+    "Relying on style queries for essential core layout without progressive enhancement fallback in older browsers",
+    "Trying to style the container element itself instead of its descendants"
+  ],
+  "checklist": [
+    "Uses style queries as clean progressive enhancement paired with sensible defaults",
+    "Keeps custom property values discrete and well-documented"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-container-style-queries/SKILL.md"
+}

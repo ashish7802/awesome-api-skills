@@ -1,0 +1,51 @@
+{
+  "id": "web-crypto-random-uuid-keys",
+  "name": "Collision-Free Client IDs with `crypto.randomUUID()`",
+  "title": "Collision-Free Client IDs with `crypto.randomUUID()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Foundational",
+  "description": "Generate cryptographically unique client IDs for toast notifications, unsaved draft rows, and optimistic mutations using built-in `crypto.randomUUID()` instead of `Math.random().toString(36)` or installing `uuid`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "W3C Web Cryptography API"
+  ],
+  "tags": [
+    "crypto-randomUUID",
+    "react-keys",
+    "zero-dependency",
+    "web-api"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID"
+  },
+  "pitfalls": [
+    "Calling `crypto.randomUUID()` inside JSX `key={crypto.randomUUID()}` during render forces React to unmount and remount the entire subtree on every keystroke—always generate IDs once when the item is created",
+    "Assuming `crypto.randomUUID` exists on plain `http://` non-localhost LAN origins (it requires a Secure Context)—keep a safe fallback"
+  ],
+  "checklist": [
+    "Generates IDs once at item creation time, never inside the React render body",
+    "Includes a clean fallback for non-secure local network test contexts"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/web-crypto-random-uuid-keys/SKILL.md"
+}

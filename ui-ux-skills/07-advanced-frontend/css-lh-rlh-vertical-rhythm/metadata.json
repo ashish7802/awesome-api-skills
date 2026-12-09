@@ -1,0 +1,51 @@
+{
+  "id": "css-lh-rlh-vertical-rhythm",
+  "name": "Typographic Vertical Rhythm with `lh` and `rlh` Units",
+  "title": "Typographic Vertical Rhythm with `lh` and `rlh` Units",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Intermediate",
+  "description": "Tie paragraph spacing, list indentation, and inline badge heights directly to computed line-height using `1lh` and `1rlh` units so spacing stays mathematically locked to the reading rhythm.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Values and Units Module Level 4"
+  ],
+  "tags": [
+    "lh-unit",
+    "rlh-unit",
+    "vertical-rhythm",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/length#lh"
+  },
+  "pitfalls": [
+    "Using `lh` inside the `line-height` property itself creates a cyclic dependency that falls back to the parent’s line-height",
+    "Forgetting that `rlh` follows `:root` line-height while `lh` follows the current element’s computed line-height"
+  ],
+  "checklist": [
+    "Uses `1lh` to vertically center leading icons alongside multi-line wrapped list items",
+    "Maintains consistent baseline spacing across heading and body text scales"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-lh-rlh-vertical-rhythm/SKILL.md"
+}

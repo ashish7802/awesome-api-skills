@@ -1,0 +1,51 @@
+{
+  "id": "responsive-horizontal-scroll-affordance",
+  "name": "Mobile Horizontal Filter Rail Without Page Overflow",
+  "title": "Mobile Horizontal Filter Rail Without Page Overflow",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Foundational",
+  "description": "Contain wide category filter strips inside a clean `overflow-x: auto` inner rail with `max-w-full` and edge peek so chips scroll smoothly by thumb while `document.documentElement.scrollWidth` stays strictly `<= innerWidth`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "Mobile Responsive QA"
+  ],
+  "tags": [
+    "horizontal-scroll",
+    "filter-rail",
+    "overflow-x",
+    "mobile"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://ishadeed.com/article/defensive-css/"
+  },
+  "pitfalls": [
+    "Placing a flex row of 10 chips inside a grid item without `min-w-0` stretches the whole page wider than 390px",
+    "Cutting off the last visible chip cleanly right on its border hides the fact that the bar is scrollable"
+  ],
+  "checklist": [
+    "Inner rail scrolls horizontally while page root maintains zero horizontal overflow (`scrollWidth <= innerWidth`)",
+    "Buttons inside the rail set `shrink-0 whitespace-nowrap`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-horizontal-scroll-affordance/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "keyboard-modal-initial-focus",
+  "name": "Safe Initial Focus Placement in Dialogs",
+  "title": "Safe Initial Focus Placement in Dialogs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Foundational",
+  "description": "Place initial dialog focus thoughtfully: on the primary search input for Search dialogs, on the safe Cancel button for destructive confirmations, or on the dialog heading/container for reading modals.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "WAI-ARIA APG Dialog Modal"
+  ],
+  "tags": [
+    "initial-focus",
+    "dialog",
+    "safety",
+    "keyboard"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+  },
+  "pitfalls": [
+    "Auto-focusing the bottom Close button inside a tall scrollable modal scrolls the entire modal body straight to the bottom on open",
+    "Auto-focusing a red Delete button causes accidental Enter-key deletions"
+  ],
+  "checklist": [
+    "Tall informational modals focus the top heading (`tabIndex={-1}`) or close button so users start at the top",
+    "Destructive dialogs focus Cancel or confirmation input"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/keyboard-modal-initial-focus/SKILL.md"
+}

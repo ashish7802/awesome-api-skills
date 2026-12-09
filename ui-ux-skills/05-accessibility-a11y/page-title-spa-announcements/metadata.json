@@ -1,0 +1,51 @@
+{
+  "id": "page-title-spa-announcements",
+  "name": "Dynamic Document `<title>` & SPA Route Change Announcements",
+  "title": "Dynamic Document `<title>` & SPA Route Change Announcements",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Intermediate",
+  "description": "Update `document.title` accurately on every SPA view switch (\"UI/UX Skills — Awesome API Skills\") and shift focus or announce view changes cleanly for screen reader users.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.2 Page Titled"
+  ],
+  "tags": [
+    "document-title",
+    "spa-a11y",
+    "route-change",
+    "screen-readers"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html"
+  },
+  "pitfalls": [
+    "Keeping a static `document.title` across every view makes browser tabs, history, and screen reader window titles indistinguishable",
+    "Putting the brand name first on every tab (\"Awesome API Skills — ...\") hides the unique view name in narrow browser tabs"
+  ],
+  "checklist": [
+    "Specific view name comes first, followed by app name",
+    "Route/tab switches update `document.title` synchronously"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/page-title-spa-announcements/SKILL.md"
+}

@@ -56,5 +56,19 @@
     "webhooks",
     "streaming",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "aws-s3",
+      "type": "works_well_with"
+    },
+    {
+      "target": "cloudflare-r2",
+      "type": "works_well_with"
+    },
+    {
+      "target": "nextjs",
+      "type": "integrates_with"
+    }
   ]
 }

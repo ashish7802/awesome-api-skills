@@ -1,0 +1,51 @@
+{
+  "id": "combobox-autocomplete",
+  "name": "Accessible Combobox & Autocomplete Input",
+  "title": "Accessible Combobox & Autocomplete Input",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Advanced",
+  "description": "Build searchable select inputs with `role=\"combobox\"`, `aria-expanded`, `aria-controls`, `aria-activedescendant`, and highlighted substring matches.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "WAI-ARIA APG Combobox"
+  ],
+  "tags": [
+    "combobox",
+    "autocomplete",
+    "select",
+    "aria"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"
+  },
+  "pitfalls": [
+    "Stealing focus away from the text input onto `<li>` items prevents users from continuing to type",
+    "Closing the dropdown on `blur` before `click` fires on an option causes clicks to silently fail (use `onMouseDown` preventDefault or pointer tracking)"
+  ],
+  "checklist": [
+    "Focus stays on the input while ArrowUp/ArrowDown updates `aria-activedescendant`",
+    "Empty match state announces \"No options found\" inside the listbox"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/combobox-autocomplete/SKILL.md"
+}

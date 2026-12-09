@@ -1,0 +1,52 @@
+{
+  "id": "vertical-rhythm-line-height",
+  "name": "Line-Height & Vertical Rhythm Pairing",
+  "title": "Line-Height & Vertical Rhythm Pairing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Foundational",
+  "description": "Use tight unitless line-heights (1.05–1.25) for large display headings and generous line-heights (1.5–1.7) for multi-line body copy.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.12",
+    "CSS Typography"
+  ],
+  "tags": [
+    "line-height",
+    "leading",
+    "vertical-rhythm",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height"
+  },
+  "pitfalls": [
+    "Setting pixel line-heights (e.g. `line-height: 20px`) causes text to collide vertically when users zoom font size",
+    "Using `line-height: 1.6` on a 56px hero title leaves huge awkward vertical gaps between wrapped lines"
+  ],
+  "checklist": [
+    "All `line-height` declarations use unitless numbers rather than fixed pixels",
+    "Body paragraphs satisfy WCAG 1.4.12 (>= 1.5 line-height, >= 2x paragraph spacing)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/vertical-rhythm-line-height/SKILL.md"
+}

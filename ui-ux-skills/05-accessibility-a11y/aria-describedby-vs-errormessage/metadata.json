@@ -1,0 +1,52 @@
+{
+  "id": "aria-describedby-vs-errormessage",
+  "name": "Linking Form Hints & Errors (`aria-describedby` & `aria-invalid`)",
+  "title": "Linking Form Hints & Errors (`aria-describedby` & `aria-invalid`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessible Forms",
+  "difficulty": "Foundational",
+  "description": "Connect persistent help text and inline validation errors directly to form controls using space-separated `aria-describedby` IDs plus `aria-invalid=\"true\"` when invalid.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessible Forms"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.3.1",
+    "WAI-ARIA 1.2"
+  ],
+  "tags": [
+    "aria-describedby",
+    "aria-invalid",
+    "forms",
+    "errors"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/forms/validation/"
+  },
+  "pitfalls": [
+    "Relying exclusively on `aria-errormessage` without `aria-describedby` currently has uneven screen reader support—always include the error ID in `aria-describedby`",
+    "Setting `aria-invalid=\"true\"` on untouched empty required fields before user interaction"
+  ],
+  "checklist": [
+    "Every field error ID is referenced in `aria-describedby` (error ID first so screen readers read the error before the hint)",
+    "`aria-invalid=\"true\"` toggles on only when an actual validation error is displayed"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-describedby-vs-errormessage/SKILL.md"
+}

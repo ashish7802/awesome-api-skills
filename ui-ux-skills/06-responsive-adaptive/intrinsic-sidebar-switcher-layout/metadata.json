@@ -1,0 +1,52 @@
+{
+  "id": "intrinsic-sidebar-switcher-layout",
+  "name": "Every-Layout Intrinsic Sidebar & Holy-Albatross Switcher",
+  "title": "Every-Layout Intrinsic Sidebar & Holy-Albatross Switcher",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Intrinsic Layouts",
+  "difficulty": "Intermediate",
+  "description": "Compose self-wrapping flexbox sidebars (`flex-basis` + `min-inline-size`) that automatically switch from horizontal split to vertical stack when content drops below its readable threshold.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Intrinsic Layouts"
+  ],
+  "standards": [
+    "Intrinsic Web Design",
+    "CSS Flexbox"
+  ],
+  "tags": [
+    "with-sidebar",
+    "flexbox",
+    "intrinsic-design",
+    "breakpoint-free"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://every-layout.dev/layouts/sidebar/"
+  },
+  "pitfalls": [
+    "Setting `min-inline-size` > 50% when the sidebar is wider than 45% causes premature stacking on medium viewports",
+    "Omitting `min-width: 0` on nested flex items prevents long `<pre>` blocks from respecting flex wrapping"
+  ],
+  "checklist": [
+    "Stacks gracefully whenever the main pane would dip below 60% width",
+    "Adapts automatically inside resizable panels without viewport media queries"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/intrinsic-sidebar-switcher-layout/SKILL.md"
+}

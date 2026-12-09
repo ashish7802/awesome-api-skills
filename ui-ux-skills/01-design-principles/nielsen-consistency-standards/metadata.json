@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-consistency-standards",
+  "name": "Heuristic #4: Consistency and Standards",
+  "title": "Heuristic #4: Consistency and Standards",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Foundational",
+  "description": "Maintain internal consistency (terminology, button placement, icon meanings) and external web standards across every screen.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "consistency",
+    "standards",
+    "terminology"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/consistency-and-standards/"
+  },
+  "pitfalls": [
+    "Calling the same entity \"Workspace\" in the navbar, \"Team\" in settings, and \"Org\" in billing",
+    "Placing \"Cancel\" on the left in one modal and on the right in another"
+  ],
+  "checklist": [
+    "Button order (Secondary left, Primary right) is uniform across all dialogs",
+    "Shared nouns and action verbs follow one canonical product glossary"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-consistency-standards/SKILL.md"
+}

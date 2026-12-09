@@ -1,0 +1,51 @@
+{
+  "id": "switch-thumb-translation",
+  "name": "Crisp Toggle Switch Thumb & Track Transition",
+  "title": "Crisp Toggle Switch Thumb & Track Transition",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Animate toggle switch thumbs via `translateX` on `aria-checked=\"true\"` with fast 150ms easing so binary settings feel unmistakably physical.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "WAI-ARIA Switch APG"
+  ],
+  "tags": [
+    "switch",
+    "toggle",
+    "translatex",
+    "controls"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/"
+  },
+  "pitfalls": [
+    "Using `left: 2px → 20px` instead of `transform: translateX()` causes unnecessary layout work",
+    "Using toggle switches inside forms that require clicking a separate \"Save\" button—switches imply immediate effect; use checkboxes for deferred submit"
+  ],
+  "checklist": [
+    "Uses `role=\"switch\"` with `aria-checked=\"true|false\"`",
+    "Track contrast clearly differentiates On vs Off even without color"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/switch-thumb-translation/SKILL.md"
+}

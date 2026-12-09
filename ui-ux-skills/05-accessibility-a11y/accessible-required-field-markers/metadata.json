@@ -1,0 +1,51 @@
+{
+  "id": "accessible-required-field-markers",
+  "name": "Unambiguous Required vs Optional Form Field Indicators",
+  "title": "Unambiguous Required vs Optional Form Field Indicators",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Accessible Forms",
+  "difficulty": "Foundational",
+  "description": "Mark optional fields clearly with `(optional)` when most fields are required—or pair `required` / `aria-required=\"true\"` with a clear legend explaining `*` indicators.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Accessible Forms"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.3.2 Labels or Instructions"
+  ],
+  "tags": [
+    "required-fields",
+    "aria-required",
+    "forms",
+    "labels"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html"
+  },
+  "pitfalls": [
+    "Using a bare red `*` with no explanation and no `required` attribute leaves screen readers reading \"star\" with no semantic required state",
+    "Indicating required fields solely via a red label color without text or asterisk"
+  ],
+  "checklist": [
+    "Decorative `*` marks carry `aria-hidden=\"true\"` while `<input>` carries native `required`",
+    "If 80%+ fields are required, mark the few optional ones explicitly as `(optional)`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-required-field-markers/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-figure-ground",
+  "name": "Gestalt Figure-Ground Separation",
+  "title": "Gestalt Figure-Ground Separation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Separate foreground focal content and overlays from background canvas using luminance, elevation shadows, and backdrop scrims.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "CSS"
+  ],
+  "tags": [
+    "figure-ground",
+    "overlays",
+    "scrim",
+    "depth"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.interaction-design.org/literature/topics/gestalt-principles"
+  },
+  "pitfalls": [
+    "Placing white text directly over bright hero photography without a gradient scrim destroys legibility",
+    "Opening a modal without dimming the background leaves users unsure which layer is active"
+  ],
+  "checklist": [
+    "Overlays use a translucent dark scrim and stronger border/shadow to establish clear foreground separation",
+    "Text placed over imagery always sits atop a scrim that guarantees >= 4.5:1 contrast"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-figure-ground/SKILL.md"
+}

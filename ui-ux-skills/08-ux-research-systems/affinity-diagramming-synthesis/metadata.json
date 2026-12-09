@@ -1,0 +1,51 @@
+{
+  "id": "affinity-diagramming-synthesis",
+  "name": "Bottom-Up Research Synthesis via Affinity Diagramming",
+  "title": "Bottom-Up Research Synthesis via Affinity Diagramming",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Foundational",
+  "description": "Cluster atomic research observations (one quote or behavioral note per card, tagged by participant ID) from the bottom up into emergent themes so product insights come from real patterns rather than confirmation bias.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "KJ Method / Affinity Diagramming"
+  ],
+  "tags": [
+    "affinity-diagram",
+    "research-synthesis",
+    "qualitative",
+    "patterns"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/affinity-diagram/"
+  },
+  "pitfalls": [
+    "Pre-creating buckets before sorting forces observations into pre-existing team assumptions",
+    "Giving equal weight to 1 passionate participant’s 8 notes versus 6 separate participants hitting the same blocker"
+  ],
+  "checklist": [
+    "Every observation traces back to a participant ID",
+    "Theme titles capture actionable user pain or insight rather than one-word topics"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/affinity-diagramming-synthesis/SKILL.md"
+}

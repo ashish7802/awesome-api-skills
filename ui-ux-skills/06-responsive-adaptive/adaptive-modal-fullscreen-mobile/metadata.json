@@ -1,0 +1,52 @@
+{
+  "id": "adaptive-modal-fullscreen-mobile",
+  "name": "Adaptive Modal (Centered Dialog on Desktop → Full-Height Sheet on Mobile)",
+  "title": "Adaptive Modal (Centered Dialog on Desktop → Full-Height Sheet on Mobile)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Maximize precious mobile screen space by rendering inspector modals as bottom/full-height sheets on `<640px` screens while keeping centered framed dialogs on desktop.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Material Design 3 Dialogs",
+    "Apple HIG"
+  ],
+  "tags": [
+    "responsive-modal",
+    "mobile-sheet",
+    "adaptive",
+    "dialogs"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/dialogs/guidelines"
+  },
+  "pitfalls": [
+    "Leaving thick `p-8` backdrop margins around a narrow modal on a 375px phone squeezes form inputs into cramped 260px boxes",
+    "Forgetting sticky top Close bar on full-screen mobile modals leaves users scrolling to find the exit"
+  ],
+  "checklist": [
+    "Header with Close button stays pinned at top while body scrolls cleanly inside",
+    "Uses `100dvh` so mobile URL bar does not hide footer actions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/adaptive-modal-fullscreen-mobile/SKILL.md"
+}

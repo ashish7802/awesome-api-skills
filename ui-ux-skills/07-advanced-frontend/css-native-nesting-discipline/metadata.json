@@ -1,0 +1,51 @@
+{
+  "id": "css-native-nesting-discipline",
+  "name": "Maintainable Native CSS Nesting & Shallow Selectors",
+  "title": "Maintainable Native CSS Nesting & Shallow Selectors",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Use native CSS nesting (`&` and nested `@media`/`@container` rules) to co-locate states and media queries cleanly while capping nesting depth at 3 levels to keep selector specificity flat.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Nesting Module Level 1"
+  ],
+  "tags": [
+    "css-nesting",
+    "specificity",
+    "maintainability",
+    "css"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting"
+  },
+  "pitfalls": [
+    "Nesting 5–6 selectors deep mirrors brittle DOM trees and inflates specificity via implicit `:is()`",
+    "Assuming `&` concatenates BEM suffixes like `&-icon` in native CSS—native CSS nesting only wraps full compound selectors, not Sass string concatenation"
+  ],
+  "checklist": [
+    "Nesting depth stays at `<= 3` levels across stylesheets",
+    "Never relies on Sass-only `&__element` token concatenation in native CSS"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-native-nesting-discipline/SKILL.md"
+}

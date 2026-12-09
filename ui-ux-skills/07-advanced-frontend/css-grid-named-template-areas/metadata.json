@@ -1,0 +1,51 @@
+{
+  "id": "css-grid-named-template-areas",
+  "name": "Self-Documenting App Shells with `grid-template-areas`",
+  "title": "Self-Documenting App Shells with `grid-template-areas`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Define multi-region application shells (`header`, `sidebar`, `main`, `inspector`, `footer`) using visual ASCII `grid-template-areas` so responsive layout reorganizations take 4 readable lines instead of fragile column line numbers.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Grid Layout Module Level 1"
+  ],
+  "tags": [
+    "grid-template-areas",
+    "app-shell",
+    "css-grid",
+    "maintainability"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas"
+  },
+  "pitfalls": [
+    "Using `1fr` instead of `minmax(0, 1fr)` on the main grid track allows wide `<pre>` code blocks to force the entire column wider than the viewport",
+    "Creating non-rectangular L-shaped named areas invalidates the entire `grid-template-areas` declaration"
+  ],
+  "checklist": [
+    "Main content column uses `minmax(0, 1fr)` (and `min-width: 0` on children) so wide code blocks scroll internally",
+    "All named areas form valid rectangles across every breakpoint"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-grid-named-template-areas/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "wcag-200-text-resize",
+  "name": "200% Text Resize Resilience (`rem` Typography & Flexible Containers)",
+  "title": "200% Text Resize Resilience (`rem` Typography & Flexible Containers)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Responsive Accessibility",
+  "difficulty": "Foundational",
+  "description": "Author typography in `rem` units and avoid rigid fixed-height text boxes so increasing browser font size to 200% never clips or overlaps labels.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Responsive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.4 Resize Text",
+    "WCAG 2.2 SC 1.4.12 Text Spacing"
+  ],
+  "tags": [
+    "text-resize",
+    "rem",
+    "wcag-1-4-4",
+    "typography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+  },
+  "pitfalls": [
+    "Setting `height: 36px; overflow: hidden;` on buttons or nav items chops text vertically at 200% text size",
+    "Setting `html { font-size: 16px; }` in pixels overrides the user’s OS/browser default font-size preference (keep root unset or percentage)"
+  ],
+  "checklist": [
+    "Font sizes use `rem` rather than hard `px` overrides on root",
+    "Buttons and cards use `min-height` so scaled text expands gracefully"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-200-text-resize/SKILL.md"
+}

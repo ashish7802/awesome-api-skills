@@ -1,0 +1,51 @@
+{
+  "id": "constructable-stylesheets-adoption",
+  "name": "Zero-Duplication Component Styles via Constructable Stylesheets",
+  "title": "Zero-Duplication Component Styles via Constructable Stylesheets",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Web Components",
+  "difficulty": "Advanced",
+  "description": "Share one parsed `CSSStyleSheet` instance across hundreds of Shadow DOM component instances via `shadowRoot.adoptedStyleSheets = [sharedSheet]` to eliminate duplicated `<style>` tag parsing overhead.",
+  "categories": [
+    "Advanced Frontend",
+    "Web Components"
+  ],
+  "standards": [
+    "CSSOM — Constructable StyleSheet Objects"
+  ],
+  "tags": [
+    "adoptedStyleSheets",
+    "CSSStyleSheet",
+    "shadow-dom",
+    "memory"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Document/adoptedStyleSheets"
+  },
+  "pitfalls": [
+    "Injecting an inline `<style>` tag per custom element instance duplicates CSS parsing memory when 500 instances mount",
+    "Using `@import` inside `replaceSync()` throws a NotAllowedError—use async `replace()` or bundle rules cleanly"
+  ],
+  "checklist": [
+    "Constructs `CSSStyleSheet` once at module scope and shares it across all instances",
+    "Avoids `@import` rules inside `replaceSync()`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/constructable-stylesheets-adoption/SKILL.md"
+}

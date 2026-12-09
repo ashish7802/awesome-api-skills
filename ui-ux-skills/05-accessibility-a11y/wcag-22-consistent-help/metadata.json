@@ -1,0 +1,51 @@
+{
+  "id": "wcag-22-consistent-help",
+  "name": "WCAG 2.2 Consistent Help Location",
+  "title": "WCAG 2.2 Consistent Help Location",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Cognitive Accessibility",
+  "difficulty": "Foundational",
+  "description": "Keep Documentation, Support, and Help mechanisms in the same relative order and location across every page so users needing assistance always find them predictably.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Cognitive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.2.6 Consistent Help"
+  ],
+  "tags": [
+    "consistent-help",
+    "wcag-3-2-6",
+    "navigation",
+    "docs"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html"
+  },
+  "pitfalls": [
+    "Moving Docs or Support links to totally different slots in header/footer across sub-views",
+    "Hiding help links on mobile breakpoints where users often need them most"
+  ],
+  "checklist": [
+    "Docs/Help links appear in identical relative order across desktop and mobile navigation",
+    "Accessible from every view including error states"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-consistent-help/SKILL.md"
+}

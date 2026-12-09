@@ -1,0 +1,51 @@
+{
+  "id": "activity-timeline-feed",
+  "name": "Chronological Activity & Audit Timeline Feed",
+  "title": "Chronological Activity & Audit Timeline Feed",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Render audit trails, deployments, and comment streams along a continuous vertical rail with grouped day headers, actor avatars, and concise diffs.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "Semantic HTML Lists"
+  ],
+  "tags": [
+    "timeline",
+    "activity-feed",
+    "audit-log",
+    "history"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time"
+  },
+  "pitfalls": [
+    "Rendering timestamps without `<time datetime=\"...\">` breaks machine readability and exact timestamp inspection",
+    "Flooding activity feeds with noisy low-value micro-events without grouping or event-type filters"
+  ],
+  "checklist": [
+    "Timeline uses an ordered list `<ol>` and semantic `<time>` elements",
+    "Verbose logs support filtering by actor or event category"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/activity-timeline-feed/SKILL.md"
+}

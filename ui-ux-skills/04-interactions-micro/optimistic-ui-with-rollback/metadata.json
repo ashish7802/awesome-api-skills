@@ -1,0 +1,52 @@
+{
+  "id": "optimistic-ui-with-rollback",
+  "name": "Optimistic UI Mutations with Safe Error Rollback",
+  "title": "Optimistic UI Mutations with Safe Error Rollback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "Apply instant local state updates on user actions (likes, bookmarks, status toggles, reorders) and roll back cleanly with an inline error toast if the server request fails.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "React useOptimistic",
+    "Perceived Performance"
+  ],
+  "tags": [
+    "optimistic-ui",
+    "rollback",
+    "latency",
+    "mutations"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/useOptimistic"
+  },
+  "pitfalls": [
+    "Using optimistic UI for irreversible financial charges or permanent deletions where rollback is misleading",
+    "Failing to handle out-of-order responses when users rapidly toggle the same switch 4 times"
+  ],
+  "checklist": [
+    "Rollback restores the exact prior snapshot and explains why the change could not be saved",
+    "In-flight mutations reconcile cleanly against canonical server responses"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/optimistic-ui-with-rollback/SKILL.md"
+}

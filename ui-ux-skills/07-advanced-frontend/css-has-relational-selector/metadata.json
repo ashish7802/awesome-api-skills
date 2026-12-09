@@ -1,0 +1,51 @@
+{
+  "id": "css-has-relational-selector",
+  "name": "Zero-JS Parent & Sibling Styling with `:has()`",
+  "title": "Zero-JS Parent & Sibling Styling with `:has()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Style parent containers conditionally based on child state (checked inputs, invalid fields, present icons, or hovered items) using the `:has()` relational pseudo-class instead of extra React state.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "Selectors Level 4"
+  ],
+  "tags": [
+    "has-selector",
+    "parent-selector",
+    "css-state",
+    "zero-js"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:has"
+  },
+  "pitfalls": [
+    "Putting overly broad `:has(*)` selectors on `html` or `body` forces expensive subtree invalidation on every DOM mutation",
+    "Nesting `:has(:has(...))` is disallowed by the CSS spec and ignored by browsers"
+  ],
+  "checklist": [
+    "Scopes `:has()` to localized component containers rather than `:root` where possible",
+    "Uses `:user-invalid` inside `:has()` so empty untouched forms do not flash red"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-has-relational-selector/SKILL.md"
+}

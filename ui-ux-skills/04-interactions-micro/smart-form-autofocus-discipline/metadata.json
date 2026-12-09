@@ -1,0 +1,52 @@
+{
+  "id": "smart-form-autofocus-discipline",
+  "name": "Contextual `autoFocus` Discipline (Modals vs Page Load)",
+  "title": "Contextual `autoFocus` Discipline (Modals vs Page Load)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Foundational",
+  "description": "Auto-focus search inputs when a user explicitly opens a search modal (`Cmd+K`), but avoid hijacking initial focus on general multi-section landing pages.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "WCAG 2.2",
+    "Mobile Virtual Keyboard UX"
+  ],
+  "tags": [
+    "autofocus",
+    "focus-management",
+    "mobile-keyboard",
+    "modals"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/autofocus"
+  },
+  "pitfalls": [
+    "Putting `autoFocus` on an input halfway down a page scrolls users past the hero header on load",
+    "Auto-focusing inputs on initial mobile page load pops up the OS virtual keyboard, covering half the viewport"
+  ],
+  "checklist": [
+    "Focuses input cleanly inside explicitly user-triggered dialogs (`SearchModal`, `CreateModal`)",
+    "Never pops up a mobile virtual keyboard unexpectedly on initial landing page load"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/smart-form-autofocus-discipline/SKILL.md"
+}

@@ -55,5 +55,19 @@
     "workflows",
     "email",
     "queues"
+  ],
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "integrates_with"
+    },
+    {
+      "target": "trigger-dev",
+      "type": "alternative_to"
+    },
+    {
+      "target": "vercel",
+      "type": "deploys_to"
+    }
   ]
 }

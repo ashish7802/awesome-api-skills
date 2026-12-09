@@ -232,34 +232,55 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
         </div>
 
         {/* Edges Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-[520px] overflow-y-auto p-1">
-          {filteredEdges.map((edge, idx) => (
-            <div
-              key={idx}
-              className="flex items-center justify-between p-3 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-slate-700 text-xs font-mono"
+        {filteredEdges.length === 0 ? (
+          <div className="p-10 text-center rounded-xl bg-[#0f172a] border border-[#1e293b] space-y-3">
+            <p className="text-sm font-semibold text-white">No matching relationships found</p>
+            <p className="text-xs text-slate-400">
+              Try a different skill name or switch back to all relationship types.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setEdgeSearch('');
+                setSelectedEdgeType('All');
+              }}
+              className="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-white transition-colors"
             >
-              <button
-                onClick={() => onSelectSkillById(edge.source)}
-                className="font-bold text-white hover:text-sky-400 transition-colors truncate max-w-[110px]"
-                title={edge.source}
+              Reset Edge Filters
+            </button>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-[520px] overflow-y-auto p-1">
+            {filteredEdges.map((edge, idx) => (
+              <div
+                key={`${edge.source}-${edge.target}-${edge.type}-${idx}`}
+                className="flex items-center justify-between p-3 rounded-xl bg-[#0f172a] border border-[#1e293b] hover:border-slate-700 text-xs font-mono"
               >
-                {edge.source}
-              </button>
+                <button
+                  type="button"
+                  onClick={() => onSelectSkillById(edge.source)}
+                  className="font-bold text-white hover:text-sky-400 transition-colors truncate max-w-[110px]"
+                  title={edge.source}
+                >
+                  {edge.source}
+                </button>
 
-              <span className={`px-2 py-0.5 rounded border text-[10px] shrink-0 ${edgeBadgeColor(edge.type)}`}>
-                {edge.type.replace(/_/g, ' ')} →
-              </span>
+                <span className={`px-2 py-0.5 rounded border text-[10px] shrink-0 ${edgeBadgeColor(edge.type)}`}>
+                  {edge.type.replace(/_/g, ' ')} →
+                </span>
 
-              <button
-                onClick={() => onSelectSkillById(edge.target)}
-                className="font-bold text-sky-400 hover:underline transition-colors truncate max-w-[110px] text-right"
-                title={edge.target}
-              >
-                {edge.target}
-              </button>
-            </div>
-          ))}
-        </div>
+                <button
+                  type="button"
+                  onClick={() => onSelectSkillById(edge.target)}
+                  className="font-bold text-sky-400 hover:underline transition-colors truncate max-w-[110px] text-right"
+                  title={edge.target}
+                >
+                  {edge.target}
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Edge Semantics Legend Table */}

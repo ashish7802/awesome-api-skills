@@ -1,0 +1,51 @@
+{
+  "id": "cognitive-walkthrough-learnability",
+  "name": "New-User Learnability Audits via Cognitive Walkthroughs",
+  "title": "New-User Learnability Audits via Cognitive Walkthroughs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Evaluation",
+  "difficulty": "Intermediate",
+  "description": "Evaluate first-time learnability step-by-step by asking 4 structured questions at every click: Will the user try to achieve this effect? Notice the control? Associate the control with the effect? Understand the feedback after acting?",
+  "categories": [
+    "UX Research & Systems",
+    "UX Evaluation"
+  ],
+  "standards": [
+    "Cognitive Walkthrough (Wharton, Rieman, Lewis, Polson)"
+  ],
+  "tags": [
+    "cognitive-walkthrough",
+    "learnability",
+    "onboarding",
+    "ux-evaluation"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/cognitive-walkthroughs/"
+  },
+  "pitfalls": [
+    "Evaluating flows with the mindset of a power user who built the app instead of a zero-context first-time visitor",
+    "Skipping Step 4 (Feedback)—many flows have visible buttons that give zero confirmation after clicking"
+  ],
+  "checklist": [
+    "Walks through the top 3 first-time user journeys click by click",
+    "Fixes any step where Question 2 (Visibility) or Question 4 (Feedback) fails"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/cognitive-walkthrough-learnability/SKILL.md"
+}

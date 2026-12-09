@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-aesthetic-minimalist-design",
+  "name": "Heuristic #8: Aesthetic and Minimalist Design",
+  "title": "Heuristic #8: Aesthetic and Minimalist Design",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Foundational",
+  "description": "Maximize signal-to-noise ratio by eliminating irrelevant chrome, redundant labels, and decorative widgets that dilute key tasks.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "signal-to-noise",
+    "minimalism",
+    "clarity"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/aesthetic-minimalist-design/"
+  },
+  "pitfalls": [
+    "Confusing minimalism with hiding essential labels, icons, or navigation controls",
+    "Cramming 6 status badges onto every list row so nothing stands out"
+  ],
+  "checklist": [
+    "Each card displays at most 3-4 high-signal data points",
+    "Whitespace is used actively to separate hierarchy instead of decorative boxes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-aesthetic-minimalist-design/SKILL.md"
+}

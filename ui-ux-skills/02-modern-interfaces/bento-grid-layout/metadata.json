@@ -1,0 +1,51 @@
+{
+  "id": "bento-grid-layout",
+  "name": "Bento Grid Modular Feature Layout",
+  "title": "Bento Grid Modular Feature Layout",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Layout Patterns",
+  "difficulty": "Intermediate",
+  "description": "Compose asymmetric multi-span CSS Grid tiles (`col-span`, `row-span`) with uniform gutter and corner-radius harmony for feature showcases and overview dashboards.",
+  "categories": [
+    "Modern Interfaces",
+    "Layout Patterns"
+  ],
+  "standards": [
+    "CSS Grid Level 2"
+  ],
+  "tags": [
+    "bento",
+    "css-grid",
+    "dashboard",
+    "modular"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout"
+  },
+  "pitfalls": [
+    "Using `grid-auto-flow: dense` can diverge visual order from DOM tab order—only reorder non-sequential showcase cards",
+    "Packing 12 dense paragraphs into bento tiles defeats their scannable visual rhythm"
+  ],
+  "checklist": [
+    "All bento tiles collapse into a logical single-column stack on mobile viewports",
+    "Visual tab order remains coherent for keyboard navigation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/bento-grid-layout/SKILL.md"
+}

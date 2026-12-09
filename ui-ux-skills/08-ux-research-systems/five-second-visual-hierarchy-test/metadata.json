@@ -1,0 +1,51 @@
+{
+  "id": "five-second-visual-hierarchy-test",
+  "name": "Above-the-Fold Clarity Check with 5-Second Testing",
+  "title": "Above-the-Fold Clarity Check with 5-Second Testing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Evaluation",
+  "difficulty": "Foundational",
+  "description": "Display a landing page or dashboard for exactly 5 seconds, hide it, and ask participants what the product does, who it is for, and what action stood out—verifying unmistakable instant value proposition and visual hierarchy.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Evaluation"
+  ],
+  "standards": [
+    "NN/g First Impressions & 5-Second Testing"
+  ],
+  "tags": [
+    "five-second-test",
+    "visual-hierarchy",
+    "first-impression",
+    "hero"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/testing-visual-design/"
+  },
+  "pitfalls": [
+    "Showing a dense settings table in a 5-second test—5-second tests are built for comprehension & hierarchy of landing pages, heroes, and primary views",
+    "Using clever poetic taglines instead of concrete plain-English headlines causes participants to guess the wrong product category"
+  ],
+  "checklist": [
+    "At least 80% of respondents accurately describe the core product offering after 5 seconds",
+    "Primary CTA and headline dominate recalled elements"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/five-second-visual-hierarchy-test/SKILL.md"
+}

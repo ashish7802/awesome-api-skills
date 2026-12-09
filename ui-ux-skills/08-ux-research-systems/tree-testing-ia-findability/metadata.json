@@ -1,0 +1,51 @@
+{
+  "id": "tree-testing-ia-findability",
+  "name": "Navigation Findability Testing via Tree Testing",
+  "title": "Navigation Findability Testing via Tree Testing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Intermediate",
+  "description": "Test pure navigation hierarchy labels on a stripped-down text tree (no visual design or search bar) to measure Directness, First-Click Accuracy, and Success Rate before building final navbars.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "NN/g Tree Testing Methodology"
+  ],
+  "tags": [
+    "tree-testing",
+    "ia",
+    "findability",
+    "navigation"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/tree-testing/"
+  },
+  "pitfalls": [
+    "Including a search bar inside a tree test masks broken browseable category hierarchies",
+    "Testing only 1–2 top-level links instead of full realistic 3-level menus"
+  ],
+  "checklist": [
+    "Flags any top-level category with `< 70%` first-click accuracy for relabeling",
+    "Identifies backtracking loops (\"pietree\" branches) where sibling labels overlap"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/tree-testing-ia-findability/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "diary-studies-longitudinal-ux",
+  "name": "Longitudinal Habit & Context Research via Diary Studies",
+  "title": "Longitudinal Habit & Context Research via Diary Studies",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Research",
+  "difficulty": "Advanced",
+  "description": "Capture multi-day or multi-week behaviors—such as onboarding ramp-up, notification fatigue, or recurring workflows—using lightweight 2-minute daily prompts plus a wrap-up interview.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Research"
+  ],
+  "standards": [
+    "NN/g Diary Studies Methodology"
+  ],
+  "tags": [
+    "diary-studies",
+    "longitudinal",
+    "onboarding",
+    "retention"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/diary-studies/"
+  },
+  "pitfalls": [
+    "Sending 15-question daily surveys causes 70%+ participant dropout by Day 3",
+    "Omitting a debrief interview misses rich explanations behind terse mobile diary entries"
+  ],
+  "checklist": [
+    "Caps daily entry effort under 2 minutes with mobile photo/screenshot upload",
+    "Sends gentle reminders and conducts a brief debrief interview on completion"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/diary-studies-longitudinal-ux/SKILL.md"
+}

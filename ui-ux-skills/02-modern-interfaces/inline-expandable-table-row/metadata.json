@@ -1,0 +1,52 @@
+{
+  "id": "inline-expandable-table-row",
+  "name": "Expandable Detail Table Rows (Master-Detail in Table)",
+  "title": "Expandable Detail Table Rows (Master-Detail in Table)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Intermediate",
+  "description": "Reveal secondary metadata, stack traces, or line items directly beneath a table row via an explicit chevron `<button aria-expanded>` without navigating away.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "HTML Tables",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "expandable-rows",
+    "tables",
+    "drilldown",
+    "data-display"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr"
+  },
+  "pitfalls": [
+    "Hardcoding `colSpan={4}` when a 5th column is later added breaks table border alignment",
+    "Opening expanded content inside a non-`<tr>` `<div>` inside `<tbody>` produces invalid DOM nesting"
+  ],
+  "checklist": [
+    "Detail row is a valid `<tr><td colSpan={columns.length}>`",
+    "Toggle button uses `aria-expanded` and descriptive `aria-label`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-expandable-table-row/SKILL.md"
+}

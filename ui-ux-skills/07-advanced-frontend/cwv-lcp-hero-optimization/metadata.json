@@ -1,0 +1,51 @@
+{
+  "id": "cwv-lcp-hero-optimization",
+  "name": "Largest Contentful Paint (LCP <= 2.5s) Asset Prioritization",
+  "title": "Largest Contentful Paint (LCP <= 2.5s) Asset Prioritization",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Core Web Vitals",
+  "difficulty": "Intermediate",
+  "description": "Ensure the hero image or headline paints immediately by removing `loading=\"lazy\"` from above-the-fold images, setting `fetchpriority=\"high\"`, preloading critical hero assets, and avoiding JS-blocked initial renders.",
+  "categories": [
+    "Advanced Frontend",
+    "Core Web Vitals"
+  ],
+  "standards": [
+    "Web Vitals — LCP Specification"
+  ],
+  "tags": [
+    "lcp",
+    "core-web-vitals",
+    "fetchpriority",
+    "preload"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/optimize-lcp"
+  },
+  "pitfalls": [
+    "Putting `loading=\"lazy\"` on the hero banner image delays LCP by waiting for layout intersection after hydration",
+    "Hiding the hero behind an initial `opacity: 0` JavaScript animation stalls the LCP timestamp until animation completion"
+  ],
+  "checklist": [
+    "LCP image uses `fetchpriority=\"high\"` and never `loading=\"lazy\"`",
+    "Hero content renders immediately on first paint with explicit `width` and `height`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/cwv-lcp-hero-optimization/SKILL.md"
+}

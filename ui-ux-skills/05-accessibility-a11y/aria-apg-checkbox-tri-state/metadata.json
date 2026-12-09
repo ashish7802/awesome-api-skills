@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-checkbox-tri-state",
+  "name": "Accessible Group Select-All (`aria-checked=\"mixed\"`)",
+  "title": "Accessible Group Select-All (`aria-checked=\"mixed\"`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Intermediate",
+  "description": "Expose partial child selection accurately on parent checkboxes using DOM `.indeterminate = true` (native) or `aria-checked=\"mixed\"` (custom) with clear group labeling.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Checkbox (Mixed-State)"
+  ],
+  "tags": [
+    "mixed-checkbox",
+    "aria-checked",
+    "select-all",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/"
+  },
+  "pitfalls": [
+    "Forgetting `aria-label` on header-row table checkboxes leaves them completely unlabeled",
+    "Showing a solid checkmark instead of a dash icon for partial selection"
+  ],
+  "checklist": [
+    "Every table row checkbox has a unique `aria-label=\"Select <item name>\"`",
+    "Parent checkbox visually renders dash (`—`) and sets `.indeterminate = true` for partial state"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-checkbox-tri-state/SKILL.md"
+}

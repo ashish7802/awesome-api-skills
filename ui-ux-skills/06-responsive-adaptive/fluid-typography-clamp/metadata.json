@@ -1,0 +1,52 @@
+{
+  "id": "fluid-typography-clamp",
+  "name": "Zoom-Safe Fluid Typography with CSS `clamp()`",
+  "title": "Zoom-Safe Fluid Typography with CSS `clamp()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Fluid Scales",
+  "difficulty": "Foundational",
+  "description": "Interpolate heading sizes smoothly across viewport widths using `clamp(min, rem + vw, max)`—always including a `rem` term in the middle slope so 200% browser zoom still scales text.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Fluid Scales"
+  ],
+  "standards": [
+    "CSS Values Level 4",
+    "WCAG 2.2 SC 1.4.4"
+  ],
+  "tags": [
+    "clamp",
+    "fluid-type",
+    "typography",
+    "zoom-safe"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/min-max-clamp"
+  },
+  "pitfalls": [
+    "Writing `clamp(1.5rem, 5vw, 3rem)` with a pure `vw` middle term breaks WCAG 2.2 SC 1.4.4 text zoom because `vw` ignores user font scaling",
+    "Making `max` more than 2.5x larger than `min` can prevent 200% zoom from doubling size at certain desktop widths"
+  ],
+  "checklist": [
+    "Preferred middle parameter always combines `rem + vw`",
+    "Verified that 200% browser zoom increases rendered heading size clearly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/fluid-typography-clamp/SKILL.md"
+}

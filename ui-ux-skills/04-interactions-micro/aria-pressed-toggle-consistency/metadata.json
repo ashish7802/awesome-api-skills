@@ -1,0 +1,51 @@
+{
+  "id": "aria-pressed-toggle-consistency",
+  "name": "Stateful Filter & Toolbar Toggle Semantics (`aria-pressed`)",
+  "title": "Stateful Filter & Toolbar Toggle Semantics (`aria-pressed`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Foundational",
+  "description": "Communicate pressed/active state on filter chips, sort buttons, bold/italic toolbar buttons, and bookmark buttons via native `aria-pressed=\"true|false\"` alongside visual contrast.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WAI-ARIA Button APG"
+  ],
+  "tags": [
+    "aria-pressed",
+    "toggle-buttons",
+    "filters",
+    "a11y"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/button/"
+  },
+  "pitfalls": [
+    "Changing BOTH the button label (\"Mute\" ↔ \"Unmute\") AND setting `aria-pressed=\"true\"` creates confusing double negatives (\"Unmute, pressed\")—pick one: static label + `aria-pressed`, OR dynamic label without `aria-pressed`",
+    "Relying only on a color fill change without `aria-pressed` hides state from assistive tech"
+  ],
+  "checklist": [
+    "Static-label toggle buttons (e.g., \"Bold\", \"Enhanced Pitfalls\") always set `aria-pressed`",
+    "Dynamic-verb buttons (e.g., \"Play\" / \"Pause\") swap label cleanly without confusing `aria-pressed`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/aria-pressed-toggle-consistency/SKILL.md"
+}

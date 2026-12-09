@@ -1,0 +1,52 @@
+{
+  "id": "baseline-grid-alignment",
+  "name": "Baseline Alignment for Mixed Typography & Controls",
+  "title": "Baseline Alignment for Mixed Typography & Controls",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Intermediate",
+  "description": "Align mixed-size text (e.g., KPI numbers with units, form labels with inline hints) on their typographic baseline rather than bounding-box center.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "CSS Flexbox",
+    "Typography"
+  ],
+  "tags": [
+    "baseline",
+    "alignment",
+    "typography",
+    "kpis"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/align-items"
+  },
+  "pitfalls": [
+    "Using `align-items: center` on \"$49 / month\" makes \"/ month\" float awkwardly in the middle of the digits",
+    "Misaligned inline icon + text rows create subtle jaggedness across navigation menus"
+  ],
+  "checklist": [
+    "Value + unit lockups (\"141 skills\", \"$29/mo\") use `align-items: baseline`",
+    "Icon + label lockups use `align-items: center` with explicit icon sizing"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/baseline-grid-alignment/SKILL.md"
+}

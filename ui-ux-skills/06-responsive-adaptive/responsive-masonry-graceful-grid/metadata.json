@@ -1,0 +1,51 @@
+{
+  "id": "responsive-masonry-graceful-grid",
+  "name": "Responsive Variable-Height Card Grid with Graceful Masonry Fallback",
+  "title": "Responsive Variable-Height Card Grid with Graceful Masonry Fallback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Fluid Layouts",
+  "difficulty": "Intermediate",
+  "description": "Align cards of varying content heights using balanced CSS Grid `align-items: start` or multi-column distribution with keyboard-friendly horizontal DOM order rather than brittle absolute-positioned JS masonry.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Fluid Layouts"
+  ],
+  "standards": [
+    "CSS Grid Layout Module Level 3 Draft"
+  ],
+  "tags": [
+    "masonry",
+    "variable-height",
+    "grid",
+    "reading-order"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout"
+  },
+  "pitfalls": [
+    "Using CSS `columns` for interactive card grids sorts items top-to-bottom per column, breaking chronological and keyboard Tab reading order",
+    "Running `ResizeObserver` JavaScript masonry reflows on every image load causes severe layout thrashing and CLS"
+  ],
+  "checklist": [
+    "Preserves left-to-right, top-to-bottom DOM and keyboard Tab order",
+    "Uses `minmax(min(100%, 19rem), 1fr)` so cards never overflow viewports narrower than `19rem`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-masonry-graceful-grid/SKILL.md"
+}

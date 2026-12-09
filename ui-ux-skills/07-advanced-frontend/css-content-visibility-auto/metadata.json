@@ -1,0 +1,51 @@
+{
+  "id": "css-content-visibility-auto",
+  "name": "Off-Screen Render Skipping with `content-visibility: auto`",
+  "title": "Off-Screen Render Skipping with `content-visibility: auto`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Advanced",
+  "description": "Skip layout and paint work for off-screen cards, long documentation sections, and feed rows using `content-visibility: auto` paired with `contain-intrinsic-size` to cut initial render times dramatically.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "CSS Containment Module Level 2"
+  ],
+  "tags": [
+    "content-visibility",
+    "rendering-performance",
+    "contain-intrinsic-size",
+    "perf"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/content-visibility"
+  },
+  "pitfalls": [
+    "Omitting `contain-intrinsic-size` collapses off-screen items to `0px`, causing the browser scrollbar thumb to jump wildly as the user scrolls",
+    "Applying `content-visibility: auto` to above-the-fold hero elements adds containment overhead without saving work"
+  ],
+  "checklist": [
+    "Always pairs `content-visibility: auto` with realistic `contain-intrinsic-size: auto <height>`",
+    "Confirms Ctrl+F in-page find still locates text inside off-screen sections"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-content-visibility-auto/SKILL.md"
+}

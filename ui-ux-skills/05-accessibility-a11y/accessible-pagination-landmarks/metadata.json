@@ -1,0 +1,51 @@
+{
+  "id": "accessible-pagination-landmarks",
+  "name": "Accessible Pagination Landmark (`<nav aria-label=\"Pagination\">`)",
+  "title": "Accessible Pagination Landmark (`<nav aria-label=\"Pagination\">`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Semantic HTML",
+  "difficulty": "Foundational",
+  "description": "Wrap pagination controls in `<nav aria-label=\"Pagination\">`, mark the active page with `aria-current=\"page\"`, and give Prev/Next buttons explicit text or `aria-label`.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Semantic HTML"
+  ],
+  "standards": [
+    "WAI-ARIA Landmarks",
+    "a11y-style-guide"
+  ],
+  "tags": [
+    "pagination-a11y",
+    "aria-current",
+    "navigation"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.a11ymatters.com/pattern/pagination/"
+  },
+  "pitfalls": [
+    "Rendering bare `‹` and `›` chevron buttons with no `aria-label` makes them read as \"single left-pointing angle quotation mark\"",
+    "Using `aria-label=\"1\"` instead of `\"Page 1\"` gives ambiguous context in screen reader button lists"
+  ],
+  "checklist": [
+    "Active page button sets `aria-current=\"page\"`",
+    "Disabled Prev/Next controls cleanly indicate boundary state"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-pagination-landmarks/SKILL.md"
+}

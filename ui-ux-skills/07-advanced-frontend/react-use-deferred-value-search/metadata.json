@@ -1,0 +1,51 @@
+{
+  "id": "react-use-deferred-value-search",
+  "name": "Non-Blocking Filter & Search UI with React `useDeferredValue`",
+  "title": "Non-Blocking Filter & Search UI with React `useDeferredValue`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "React Concurrent UI",
+  "difficulty": "Intermediate",
+  "description": "Keep search inputs at 60fps when filtering hundreds or thousands of catalog items by passing `useDeferredValue(query)` to the heavy filter/list memo while dimming stale results subtly during re-computation.",
+  "categories": [
+    "Advanced Frontend",
+    "React Concurrent UI"
+  ],
+  "standards": [
+    "React 18/19 Concurrent Rendering"
+  ],
+  "tags": [
+    "useDeferredValue",
+    "react",
+    "search-perf",
+    "inp"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/useDeferredValue"
+  },
+  "pitfalls": [
+    "Using `useDeferredValue` without memoizing the filtered list (`useMemo` or `React.memo`) still re-runs the heavy render synchronously on every keystroke",
+    "Replacing `useDeferredValue` with a 400ms debounce timer makes fast local filtering feel sluggish"
+  ],
+  "checklist": [
+    "Typing in the search input never drops keystrokes even across 500+ rendered items",
+    "Provides a subtle opacity hint (`isStale`) while deferred results catch up"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/react-use-deferred-value-search/SKILL.md"
+}

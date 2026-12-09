@@ -116,7 +116,7 @@ const recommendedStacks = [
   },
   {
     name: 'Edge Serverless',
-    stack: ['hono', 'cloudflare-workers', 'cloudflare-r2', 'upstash-redis'],
+    stack: ['hono', 'cloudflare-workers', 'cloudflare-r2', 'upstash'],
   },
   {
     name: 'Voice AI Pipeline',

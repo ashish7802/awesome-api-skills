@@ -1,0 +1,51 @@
+{
+  "id": "color-60-30-10-balance",
+  "name": "60-30-10 Color Proportion Rule",
+  "title": "60-30-10 Color Proportion Rule",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Color Theory",
+  "difficulty": "Foundational",
+  "description": "Allocate ~60% to calm neutral canvas, ~30% to elevated surfaces/secondary ink, and ~10% to focused brand/semantic accents.",
+  "categories": [
+    "Design Principles",
+    "Color Theory"
+  ],
+  "standards": [
+    "Visual Design Systems"
+  ],
+  "tags": [
+    "color-balance",
+    "60-30-10",
+    "neutrals",
+    "accents"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/color/roles"
+  },
+  "pitfalls": [
+    "Applying saturated brand colors to large backgrounds causes visual fatigue and destroys CTA emphasis",
+    "Using 4+ competing saturated accent hues across cards turns dashboards into unreadable confetti"
+  ],
+  "checklist": [
+    "Over 85% of viewport area uses neutral surfaces and balanced ink tones",
+    "Primary accent color is reserved for active states, links, and primary actions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/color-60-30-10-balance/SKILL.md"
+}

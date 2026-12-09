@@ -1,0 +1,52 @@
+{
+  "id": "responsive-dialog-viewport-padding",
+  "name": "Safe Scrollable Modal Sizing Across Short Laptop Viewports",
+  "title": "Safe Scrollable Modal Sizing Across Short Laptop Viewports",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Foundational",
+  "description": "Constrain centered modals with `max-h-[90dvh] flex flex-col overflow-hidden` and an inner `flex-1 min-h-0 overflow-y-auto` body so short 720px laptops never clip headers or footers.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "CSS Flexbox",
+    "Responsive Overlays"
+  ],
+  "tags": [
+    "modal-height",
+    "min-h-0",
+    "short-viewport",
+    "responsive"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/min-height"
+  },
+  "pitfalls": [
+    "Setting a fixed `height: 750px` on a modal chops off the bottom Close button on 13-inch MacBook Air screens (`1280×720` viewport)",
+    "Omitting `min-h-0` on flex scroll children can prevent inner vertical scrolling in Safari/Firefox"
+  ],
+  "checklist": [
+    "Modal header and footer stay pinned (`shrink-0`) while middle content scrolls smoothly",
+    "Verified cleanly on short (`1280×680`) and phone (`390×844`) viewports"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-dialog-viewport-padding/SKILL.md"
+}

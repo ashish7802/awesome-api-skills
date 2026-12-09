@@ -1,0 +1,52 @@
+{
+  "id": "colorblind-safe-encoding",
+  "name": "Color-Blind Safe Data & Status Encoding",
+  "title": "Color-Blind Safe Data & Status Encoding",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Color Theory",
+  "difficulty": "Intermediate",
+  "description": "Never communicate status, errors, or chart series by hue alone; always pair color with icons, labels, or line/pattern styles.",
+  "categories": [
+    "Design Principles",
+    "Color Theory"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.1",
+    "Okabe-Ito Palette"
+  ],
+  "tags": [
+    "colorblind",
+    "deuteranopia",
+    "charts",
+    "non-color-cues"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  },
+  "pitfalls": [
+    "Using only red vs green dots for status badges leaves ~8% of male users unable to distinguish states",
+    "Highlighting invalid form inputs with only a red border and no error icon or text"
+  ],
+  "checklist": [
+    "Every status indicator combines distinct icon/shape + text label + color",
+    "Charts remain readable when simulated in grayscale and deuteranopia/protanopia modes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/colorblind-safe-encoding/SKILL.md"
+}

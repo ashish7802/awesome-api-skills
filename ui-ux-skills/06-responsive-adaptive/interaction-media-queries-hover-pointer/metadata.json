@@ -1,0 +1,51 @@
+{
+  "id": "interaction-media-queries-hover-pointer",
+  "name": "Adapting UI to Input Precision (`hover` & `pointer` Media Queries)",
+  "title": "Adapting UI to Input Precision (`hover` & `pointer` Media Queries)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Touch Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Detect true hover capability (`@media (hover: hover)`) and coarse touch pointers (`@media (pointer: coarse)`) instead of fragile user-agent sniffing or screen-width guesses.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Touch Ergonomics"
+  ],
+  "standards": [
+    "CSS Media Queries Level 4"
+  ],
+  "tags": [
+    "hover-media",
+    "pointer-coarse",
+    "touch",
+    "hybrid-devices"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer"
+  },
+  "pitfalls": [
+    "Assuming `< 768px` means touch and `>= 1024px` means mouse fails completely on 13-inch iPads and touch-screen Windows laptops",
+    "Hiding action buttons until `:hover` without a `@media (hover: none)` override makes them invisible on phones and tablets"
+  ],
+  "checklist": [
+    "Touch target padding expands automatically under `@media (pointer: coarse)`",
+    "Hover-only affordances always appear visibly under `@media (hover: none)`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/interaction-media-queries-hover-pointer/SKILL.md"
+}

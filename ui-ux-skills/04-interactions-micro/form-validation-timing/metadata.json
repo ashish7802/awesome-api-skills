@@ -1,0 +1,52 @@
+{
+  "id": "form-validation-timing",
+  "name": "Reward Early, Punish Late Form Validation Timing",
+  "title": "Reward Early, Punish Late Form Validation Timing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Wait until field blur or form submit before showing an error on a pristine input, then validate live on every keystroke so the error clears the moment the user fixes it.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Form UX Best Practices",
+    "WCAG 2.2 SC 3.3.1"
+  ],
+  "tags": [
+    "form-validation",
+    "blur",
+    "inline-errors",
+    "ergonomics"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.smashingmagazine.com/2022/09/inline-validation-web-forms-ux/"
+  },
+  "pitfalls": [
+    "Screaming \"Invalid email address!\" in bright red the instant the user types the first letter `a`",
+    "Keeping a red error banner stuck on screen after the user has corrected the field until they click Submit again"
+  ],
+  "checklist": [
+    "Errors appear only after blur or submit; errors vanish immediately on valid input",
+    "On submit failure, focus jumps smoothly to the first invalid field"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/form-validation-timing/SKILL.md"
+}

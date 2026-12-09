@@ -1,0 +1,51 @@
+{
+  "id": "intl-formatters-locale-aware-ui",
+  "name": "Zero-Bundle-Cost Locale Formatting with `Intl` APIs",
+  "title": "Zero-Bundle-Cost Locale Formatting with `Intl` APIs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Internationalization",
+  "difficulty": "Foundational",
+  "description": "Format currency, compact KPIs (`1.2K`), dates, relative timestamps (`3 hours ago`), and comma-separated lists natively with `Intl.NumberFormat`, `Intl.DateTimeFormat`, `Intl.RelativeTimeFormat`, and `Intl.ListFormat`.",
+  "categories": [
+    "Advanced Frontend",
+    "Internationalization"
+  ],
+  "standards": [
+    "ECMA-402 Internationalization API"
+  ],
+  "tags": [
+    "intl",
+    "i18n",
+    "formatting",
+    "zero-dependency"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl"
+  },
+  "pitfalls": [
+    "Instantiating `new Intl.NumberFormat()` inside a `.map()` loop over 500 rows wastes CPU—hoist or memoize formatter instances outside render loops",
+    "Hardcoding `\"$\" + amount.toFixed(2)` breaks non-USD currencies, negative sign placement, and locale decimal separators"
+  ],
+  "checklist": [
+    "Reuses hoisted or cached `Intl.*` formatter instances for high-frequency lists",
+    "Avoids shipping heavy 50KB+ date/number formatting libraries when native `Intl` suffices"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/intl-formatters-locale-aware-ui/SKILL.md"
+}

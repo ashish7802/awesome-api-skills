@@ -1,0 +1,51 @@
+{
+  "id": "ux-heuristics-error-prevention-constraints",
+  "name": "Poka-Yoke Error Prevention via Smart Constraints & Defaults",
+  "title": "Poka-Yoke Error Prevention via Smart Constraints & Defaults",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Foundational",
+  "description": "Prevent user mistakes before validation ever fires using input constraints (date pickers disallowing return-before-departure, disabling invalid transitions with clear hints, live character counters, and safe defaults).",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "Nielsen Heuristic #5 — Error Prevention"
+  ],
+  "tags": [
+    "error-prevention",
+    "poka-yoke",
+    "constraints",
+    "smart-defaults"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/slips/"
+  },
+  "pitfalls": [
+    "Letting users pick an end date 3 weeks before the start date and only telling them \"Invalid date range\" after they click Submit",
+    "Silently disabling a Submit button with zero explanation of which required field is still missing"
+  ],
+  "checklist": [
+    "Constrains invalid ranges proactively (`min`/`max`, contextual sub-filters)",
+    "When a control is disabled, nearby helper text clearly states why"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/ux-heuristics-error-prevention-constraints/SKILL.md"
+}

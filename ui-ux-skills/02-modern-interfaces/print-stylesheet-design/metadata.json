@@ -1,0 +1,51 @@
+{
+  "id": "print-stylesheet-design",
+  "name": "Clean Print Stylesheet (`@media print`) UI",
+  "title": "Clean Print Stylesheet (`@media print`) UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Document & Export UI",
+  "difficulty": "Intermediate",
+  "description": "Strip interactive chrome (navbars, sidebars, filter controls), force high-contrast ink on white paper, and prevent awkward mid-card page splits.",
+  "categories": [
+    "Modern Interfaces",
+    "Document & Export UI"
+  ],
+  "standards": [
+    "CSS Paged Media Module"
+  ],
+  "tags": [
+    "print",
+    "media-print",
+    "invoices",
+    "reports"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Printing"
+  },
+  "pitfalls": [
+    "Printing dark-mode apps with white text on suppressed backgrounds produces blank invisible pages",
+    "Allowing invoice summary rows or code cards to slice cleanly in half across page breaks"
+  ],
+  "checklist": [
+    "Nav bars, drawers, and interactive action toolbars hide cleanly in print preview",
+    "Cards and table rows use `break-inside: avoid` and high-contrast dark ink"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/print-stylesheet-design/SKILL.md"
+}

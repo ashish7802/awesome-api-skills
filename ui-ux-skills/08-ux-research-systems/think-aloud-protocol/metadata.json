@@ -1,0 +1,51 @@
+{
+  "id": "think-aloud-protocol",
+  "name": "Concurrent Think-Aloud Protocol for Mental Model Discovery",
+  "title": "Concurrent Think-Aloud Protocol for Mental Model Discovery",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Usability Testing",
+  "difficulty": "Foundational",
+  "description": "Coach usability participants to verbalize expectations, confusion, and mental models continuously while completing tasks—capturing *why* users hesitate or misinterpret icons before memory rationalizes the mistake.",
+  "categories": [
+    "UX Research & Systems",
+    "Usability Testing"
+  ],
+  "standards": [
+    "NN/g Thinking Aloud Methodology"
+  ],
+  "tags": [
+    "think-aloud",
+    "mental-models",
+    "qualitative-research",
+    "usability"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/"
+  },
+  "pitfalls": [
+    "Measuring exact Time-on-Task during a Concurrent Think-Aloud session skews timing data because speaking slows users down—measure quantitative timing separately without narration",
+    "Interrupting participants constantly breaks natural flow"
+  ],
+  "checklist": [
+    "Runs a 30-second warm-up practice task before starting core scenarios",
+    "Separates qualitative think-aloud sessions from strict quantitative speed benchmarks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/think-aloud-protocol/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "keyboard-shortcut-help-modal",
+  "name": "Discoverable `?` Keyboard Shortcuts Reference Sheet",
+  "title": "Discoverable `?` Keyboard Shortcuts Reference Sheet",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Foundational",
+  "description": "Expose a scannable keyboard shortcuts modal on `?` (Shift+/) grouped by workflow context with semantic `<kbd>` keycaps so power features stay discoverable.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "HTML kbd Element",
+    "Nielsen Heuristic #7"
+  ],
+  "tags": [
+    "kbd",
+    "shortcuts-modal",
+    "discoverability",
+    "power-users"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd"
+  },
+  "pitfalls": [
+    "Hardcoding macOS `⌘` glyph on Windows/Linux without detecting platform (`Ctrl`)",
+    "Documenting outdated shortcuts that no longer match active listeners"
+  ],
+  "checklist": [
+    "Generates shortcut cheat sheet from the same single source-of-truth registry as the event handlers",
+    "Formats modifier labels accurately for macOS vs Windows/Linux"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/keyboard-shortcut-help-modal/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "keyboard-shortcut-architecture",
+  "name": "Safe Global Keyboard Shortcut Architecture",
+  "title": "Safe Global Keyboard Shortcut Architecture",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Intermediate",
+  "description": "Design ergonomic keyboard shortcuts that ignore editable targets (`input`, `textarea`, `select`, `contentEditable`), respect OS modifier conventions, and expose a discoverable `?` legend.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.1.4 Character Key Shortcuts"
+  ],
+  "tags": [
+    "shortcuts",
+    "keyboard",
+    "hotkeys",
+    "wcag-2-1-4"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html"
+  },
+  "pitfalls": [
+    "Triggering single-letter shortcuts while the user is typing inside a search box or form field",
+    "Shipping single-character shortcuts without a way to disable or remap them violates WCAG 2.2 SC 2.1.4"
+  ],
+  "checklist": [
+    "Global shortcut listener exits immediately when `isEditableTarget(e.target)` is true",
+    "Mod+K uses `e.metaKey || e.ctrlKey` so both macOS and Windows/Linux work naturally"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/keyboard-shortcut-architecture/SKILL.md"
+}

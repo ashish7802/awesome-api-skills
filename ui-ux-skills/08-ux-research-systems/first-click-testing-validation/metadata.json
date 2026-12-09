@@ -1,0 +1,51 @@
+{
+  "id": "first-click-testing-validation",
+  "name": "Navigation Confidence Validation with First-Click Testing",
+  "title": "Navigation Confidence Validation with First-Click Testing",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Usability Testing",
+  "difficulty": "Foundational",
+  "description": "Measure where users click first when given a real task on a wireframe or live UI—research shows users who get the first click right succeed ~87% of the time versus ~46% when the first click is wrong.",
+  "categories": [
+    "UX Research & Systems",
+    "Usability Testing"
+  ],
+  "standards": [
+    "Usability.gov First-Click Testing Research (Bob Bailey)"
+  ],
+  "tags": [
+    "first-click",
+    "findability",
+    "heatmaps",
+    "validation"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/first-click-testing/"
+  },
+  "pitfalls": [
+    "Evaluating first-click accuracy without also tracking time-to-click hides hesitant lucky guesses",
+    "Running first-click tests on cropped components stripped of surrounding navigation context"
+  ],
+  "checklist": [
+    "Tests full viewport layouts including header navigation and hero CTAs",
+    "Investigates secondary click clusters as clear signals of competing visual hierarchy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/first-click-testing-validation/SKILL.md"
+}

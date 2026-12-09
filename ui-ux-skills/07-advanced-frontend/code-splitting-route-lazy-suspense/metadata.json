@@ -1,0 +1,52 @@
+{
+  "id": "code-splitting-route-lazy-suspense",
+  "name": "Route & Heavy-Widget Code Splitting (`React.lazy` + `Suspense`)",
+  "title": "Route & Heavy-Widget Code Splitting (`React.lazy` + `Suspense`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Intermediate",
+  "description": "Keep the initial JavaScript bundle lean by lazy-loading heavy secondary views (interactive graphs, code editors, markdown previewers) with `React.lazy()` wrapped in a layout-matched `<Suspense>` skeleton.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "ECMAScript Dynamic import()",
+    "React Suspense"
+  ],
+  "tags": [
+    "code-splitting",
+    "react-lazy",
+    "suspense",
+    "bundle-size"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/lazy"
+  },
+  "pitfalls": [
+    "Calling `React.lazy()` inside a component body instead of at module top-level recreates the lazy component on every render and unmounts state",
+    "Splitting tiny 2KB components adds extra HTTP waterfalls that make navigation slower than bundling them"
+  ],
+  "checklist": [
+    "Declares `React.lazy()` imports strictly at top-level module scope",
+    "Matches `<Suspense fallback>` dimensions to the loaded view to prevent CLS"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/code-splitting-route-lazy-suspense/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "webgl-context-loss-resilience",
+  "name": "WebGL Context-Loss Recovery & Graceful 2D/Static Fallback",
+  "title": "WebGL Context-Loss Recovery & Graceful 2D/Static Fallback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Graphics & Spatial UI",
+  "difficulty": "Advanced",
+  "description": "Handle `webglcontextlost` and `webglcontextrestored` events on 3D/WebGL canvases, dispose geometries/textures on unmount, and render a crisp static fallback when GPU acceleration is unavailable.",
+  "categories": [
+    "Advanced Frontend",
+    "Graphics & Spatial UI"
+  ],
+  "standards": [
+    "Khronos WebGL Specification"
+  ],
+  "tags": [
+    "webgl",
+    "context-lost",
+    "threejs",
+    "gpu-memory"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/webglcontextlost_event"
+  },
+  "pitfalls": [
+    "Omitting `e.preventDefault()` inside `webglcontextlost` tells the browser never to attempt context restoration",
+    "Leaking WebGL contexts across SPA navigation hits the browser ~16-context limit and blanks older canvases"
+  ],
+  "checklist": [
+    "Disposes geometries, materials, textures, and renderers on component unmount",
+    "Pauses animation loop when `document.hidden` is true to save battery"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/webgl-context-loss-resilience/SKILL.md"
+}

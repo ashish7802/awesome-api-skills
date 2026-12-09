@@ -1,0 +1,51 @@
+{
+  "id": "optimistic-tab-prefetch-hover",
+  "name": "Intentional Data Prefetch on Hover/Focus Intent",
+  "title": "Intentional Data Prefetch on Hover/Focus Intent",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Search & Navigation",
+  "difficulty": "Intermediate",
+  "description": "Warm detail payloads or route chunks cleanly on `pointerenter` (after ~80ms intent) or `focus` so clicking feels instantaneous without wasting bandwidth on drive-by hovers.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Search & Navigation"
+  ],
+  "standards": [
+    "Perceived Performance"
+  ],
+  "tags": [
+    "prefetch",
+    "hover-intent",
+    "perceived-speed",
+    "navigation"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/speculative-loading"
+  },
+  "pitfalls": [
+    "Prefetching heavy endpoints unconditionally on every card mouseover during fast scrolling floods the server with 40 wasted requests",
+    "Prefetching on `navigator.connection?.saveData === true` wastes metered mobile user bandwidth"
+  ],
+  "checklist": [
+    "Respects `navigator.connection?.saveData` and deduplicates already-cached keys",
+    "Uses a short 60–100ms dwell delay before firing network prefetch"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/optimistic-tab-prefetch-hover/SKILL.md"
+}

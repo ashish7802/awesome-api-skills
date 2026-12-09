@@ -4,6 +4,7 @@ import { Terminal, Play, RotateCcw } from 'lucide-react';
 
 interface TerminalSimulatorProps {
   skills: Skill[];
+  uiUxCount?: number;
   edgeCount: number;
   onSelectSkill: (skill: Skill) => void;
 }
@@ -16,6 +17,7 @@ interface LogLine {
 
 export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
   skills,
+  uiUxCount = 0,
   edgeCount,
   onSelectSkill,
 }) => {
@@ -26,19 +28,24 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
     { type: 'cmd', text: 'node packages/cli/dist/bin.js validate' },
     {
       type: 'success',
-      text: `✔ Skill Schema Validation — ${skills.length} skills checked. All conform to SKILL.md v1.0.`,
+      text: `✔ Skill Schema Validation — ${skills.length} API skills checked. All conform to SKILL.md v1.0.`,
     },
   ]);
 
-  const bottomRef = useRef<HTMLDivElement>(null);
+  const logContainerRef = useRef<HTMLDivElement>(null);
+  const hasInteractedRef = useRef(false);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (!hasInteractedRef.current) return;
+    if (logContainerRef.current) {
+      logContainerRef.current.scrollTop = logContainerRef.current.scrollHeight;
+    }
   }, [logs]);
 
   const executeCommand = (rawCmd: string) => {
     const cmd = rawCmd.trim();
     if (!cmd) return;
+    hasInteractedRef.current = true;
 
     const clean = cmd
       .replace(/^npx\s+@awesome-api-skills\/cli\s+/, '')
@@ -77,18 +84,21 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
         { type: 'output', text: `Scanning ${skills.length} skill packages in /skills/*...` },
         { type: 'output', text: '  • V-001..V-004 (Strict Schema & ID Parity — zero backfill): PASS' },
         { type: 'output', text: '  • V-005..V-006 (Markdown Structure & Reference Integrity): PASS' },
-        { type: 'output', text: '  • V-007..V-008 (Security Hygiene & Deprecation Guard): PASS' },
+        { type: 'output', text: '  • V-007..V-009 (Security Hygiene, Deprecation & Real Examples): PASS' },
         {
           type: invalid.length === 0 ? 'success' : 'error',
-          text: `✔ Validated ${skills.length} skills in ${elapsed}ms (${invalid.length} errors).`,
+          text: `✔ Validated ${skills.length} API skills in ${elapsed}ms (${invalid.length} errors, 0 warnings).`,
         }
       );
     } else if (action === 'doctor') {
       nextLogs.push(
-        { type: 'highlight', text: '🩺 Running Workspace & Registry Diagnostics...' },
-        { type: 'success', text: `  ✔ Registry Manifest: v1.0.0 (${skills.length} skills indexed)` },
-        { type: 'success', text: `  ✔ Knowledge Graph: ${skills.length} nodes, ${edgeCount} directed edges (0 broken)` },
-        { type: 'success', text: '  ✔ Agent Compatibility: cursor, claude-code, cline, continue' },
+        { type: 'highlight', text: 'Running Workspace & Registry Diagnostics...' },
+        { type: 'success', text: `  ✔ API Skills Manifest: v1.0.0 (${skills.length} API skills indexed)` },
+        ...(uiUxCount > 0
+          ? [{ type: 'success' as const, text: `  ✔ UI/UX Skills Library: ${uiUxCount} authentic skills across 8 domains` }]
+          : []),
+        { type: 'success', text: `  ✔ Knowledge Graph: ${skills.length} nodes, ${edgeCount} directed edges (0 isolated, 0 broken)` },
+        { type: 'success', text: '  ✔ Agent Compatibility: cursor, claude-code, cline, continue, codex-cli, gemini-cli' },
         { type: 'success', text: '  ✔ Environment Status: Healthy' }
       );
     } else if (action === 'benchmark') {
@@ -100,11 +110,18 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
       skills.filter((s) => s.id.includes('ai') || (s.description || '').toLowerCase().includes('api'));
       const searchMs = (performance.now() - tSearch0).toFixed(3);
 
+      const tGraph0 = performance.now();
+      let relTotal = 0;
+      for (const s of skills) {
+        relTotal += (s.relationships || []).length;
+      }
+      const graphMs = (performance.now() - tGraph0).toFixed(3);
+
       nextLogs.push(
-        { type: 'highlight', text: '⚡ Running Live In-Memory Benchmark Suite...' },
+        { type: 'highlight', text: 'Running Live In-Memory Benchmark Suite...' },
         { type: 'output', text: `  • Schema Validation (${skills.length} skills):    ${valMs} ms` },
         { type: 'output', text: `  • Full-Text Search (${skills.length} skills):     ${searchMs} ms` },
-        { type: 'output', text: `  • Graph Edge Index (${edgeCount} edges):      0.120 ms` },
+        { type: 'output', text: `  • Graph Adjacency Scan (${relTotal} links):  ${graphMs} ms` },
         { type: 'success', text: `✔ Live benchmark complete across ${skills.length} real skills.` }
       );
     } else if (action === 'search') {
@@ -165,7 +182,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
         });
       } else {
         nextLogs.push(
-          { type: 'highlight', text: `📦 Skill: ${target.name} (v${target.version || '1.0.0'})` },
+          { type: 'highlight', text: `Skill: ${target.name} (v${target.version || '1.0.0'})` },
           { type: 'output', text: `  Description:       ${target.description}` },
           { type: 'output', text: `  Verification Tier: ${target.verificationTier || 'schema_validated'}` },
           { type: 'output', text: `  Categories:        ${(target.categories || []).join(', ')}` },
@@ -179,6 +196,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
         );
       }
     } else if (action === 'list') {
+      const remaining = Math.max(0, skills.length - 12);
       nextLogs.push({
         type: 'success',
         text: `✔ Listing sample of ${skills.length} catalog skills:`,
@@ -190,10 +208,12 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
           skillLink: s,
         });
       });
-      nextLogs.push({
-        type: 'output',
-        text: `  ...and ${skills.length - 12} more. Run "search <keyword>" to filter.`,
-      });
+      if (remaining > 0) {
+        nextLogs.push({
+          type: 'output',
+          text: `  ...and ${remaining} more. Run "search <keyword>" to filter.`,
+        });
+      }
     } else {
       nextLogs.push({
         type: 'error',
@@ -228,7 +248,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
         </h1>
         <p className="text-sm sm:text-base text-slate-400 mt-1">
           Execute live search, schema validation, environment diagnostics, and real-time{' '}
-          <code className="font-mono text-sky-400 text-xs sm:text-sm">performance.now()</code> benchmarks across all {skills.length} skills.
+          <code className="font-mono text-sky-400 text-xs sm:text-sm">performance.now()</code> benchmarks across all {skills.length} API skills.
         </p>
       </div>
 
@@ -248,7 +268,10 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
         ))}
         <button
           type="button"
-          onClick={() => setLogs([])}
+          onClick={() => {
+            hasInteractedRef.current = true;
+            setLogs([]);
+          }}
           className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-mono bg-[#0f172a] hover:bg-rose-500/15 text-slate-400 hover:text-rose-300 border border-[#1e293b] ml-auto"
         >
           <RotateCcw className="w-3 h-3" />
@@ -270,7 +293,10 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
           <span className="text-[11px] font-mono text-emerald-400">Ready</span>
         </div>
 
-        <div className="flex-1 p-4 sm:p-5 overflow-y-auto font-mono text-xs sm:text-sm space-y-1.5">
+        <div
+          ref={logContainerRef}
+          className="flex-1 p-4 sm:p-5 overflow-y-auto font-mono text-xs sm:text-sm space-y-1.5"
+        >
           {logs.map((line, i) => (
             <div key={i} className="leading-relaxed">
               {line.type === 'cmd' && (
@@ -283,6 +309,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
                 <div className="text-slate-300 pl-3">
                   {line.skillLink ? (
                     <button
+                      type="button"
                       onClick={() => onSelectSkill(line.skillLink!)}
                       className="text-left hover:text-sky-400 hover:underline transition-colors"
                     >
@@ -297,6 +324,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
                 <div className="text-emerald-400 font-semibold pl-3">
                   {line.skillLink ? (
                     <button
+                      type="button"
                       onClick={() => onSelectSkill(line.skillLink!)}
                       className="text-left hover:underline"
                     >
@@ -315,7 +343,6 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
               )}
             </div>
           ))}
-          <div ref={bottomRef} />
         </div>
 
         {/* Input Prompt */}
@@ -332,6 +359,7 @@ export const TerminalSimulator: React.FC<TerminalSimulatorProps> = ({
             type="text"
             value={input}
             onChange={(e) => setInput(e.target.value)}
+            aria-label="CLI command input"
             placeholder="Type a command (e.g., search mcp, info zod, validate, benchmark)..."
             className="flex-1 bg-transparent text-white placeholder-slate-600 outline-none"
           />

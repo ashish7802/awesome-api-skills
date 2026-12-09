@@ -1,0 +1,52 @@
+{
+  "id": "accessible-external-links-cue",
+  "name": "Clear New-Tab External Link Security & Screen-Reader Cues",
+  "title": "Clear New-Tab External Link Security & Screen-Reader Cues",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Semantic HTML",
+  "difficulty": "Foundational",
+  "description": "Always pair `target=\"_blank\"` with `rel=\"noopener noreferrer\"` and include a subtle external-link icon plus `(opens in a new tab)` screen-reader context.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Semantic HTML"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.2.5",
+    "Web Security"
+  ],
+  "tags": [
+    "external-links",
+    "noopener",
+    "target-blank",
+    "a11y"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Techniques/general/G200"
+  },
+  "pitfalls": [
+    "Opening internal navigation links in new tabs unexpectedly breaks the browser Back button",
+    "Using `target=\"_blank\"` without notifying screen reader users that context is switching to a new tab"
+  ],
+  "checklist": [
+    "External `target=\"_blank\"` links include `rel=\"noopener noreferrer\"`",
+    "Provides both visual external-arrow icon and `.sr-only` new-tab hint"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-external-links-cue/SKILL.md"
+}

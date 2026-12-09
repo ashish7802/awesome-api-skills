@@ -1,0 +1,51 @@
+{
+  "id": "collapsible-sidebar-rail",
+  "name": "Collapsible Navigation Sidebar & Icon Rail",
+  "title": "Collapsible Navigation Sidebar & Icon Rail",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Offer an expandable desktop sidebar with persisted collapsed rail preference, tooltip labels in collapsed mode, and an off-canvas drawer on mobile.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA Navigation Landmark"
+  ],
+  "tags": [
+    "sidebar",
+    "navigation",
+    "rail",
+    "drawer"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/navigation.html"
+  },
+  "pitfalls": [
+    "Hiding sidebar text without adding tooltips and accessible names leaves collapsed icons indecipherable",
+    "Forgetting `aria-expanded` on the collapse toggle breaks screen reader state announcements"
+  ],
+  "checklist": [
+    "Collapsed icons retain `aria-label` and visible hover/focus tooltip labels",
+    "Sidebar state persists across page reloads via `localStorage`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/collapsible-sidebar-rail/SKILL.md"
+}

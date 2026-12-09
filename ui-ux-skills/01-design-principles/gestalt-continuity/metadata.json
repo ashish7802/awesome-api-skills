@@ -1,0 +1,52 @@
+{
+  "id": "gestalt-continuity",
+  "name": "Gestalt Law of Continuity",
+  "title": "Gestalt Law of Continuity",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Gestalt Psychology",
+  "difficulty": "Foundational",
+  "description": "Align elements along strong vertical and horizontal axes so the eye glides smoothly across tables, forms, timelines, and navigation.",
+  "categories": [
+    "Design Principles",
+    "Gestalt Psychology"
+  ],
+  "standards": [
+    "Gestalt Principles",
+    "CSS Grid"
+  ],
+  "tags": [
+    "gestalt",
+    "alignment",
+    "continuity",
+    "timelines"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/gestalt-principles/"
+  },
+  "pitfalls": [
+    "Mixing centered headings with left-aligned body text in narrow columns breaks the left reading rail",
+    "Misaligned icon baselines disrupt vertical scanning down sidebar navigation lists"
+  ],
+  "checklist": [
+    "All primary column items share a single crisp left alignment rail",
+    "Horizontal carousels intentionally peek the next card to visually imply continuation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/gestalt-continuity/SKILL.md"
+}

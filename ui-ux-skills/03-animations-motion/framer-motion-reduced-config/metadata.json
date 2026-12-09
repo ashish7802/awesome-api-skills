@@ -1,0 +1,52 @@
+{
+  "id": "framer-motion-reduced-config",
+  "name": "Global `<MotionConfig reducedMotion=\"user\">` Guard",
+  "title": "Global `<MotionConfig reducedMotion=\"user\">` Guard",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Libraries",
+  "difficulty": "Foundational",
+  "description": "Wrap React motion applications in `<MotionConfig reducedMotion=\"user\">` so every transform/layout motion automatically honors OS accessibility settings.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Libraries"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.3.3",
+    "Motion for React"
+  ],
+  "tags": [
+    "framer-motion",
+    "motion-config",
+    "reduced-motion",
+    "react"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://motion.dev/docs/react-motion-config"
+  },
+  "pitfalls": [
+    "Leaving `reducedMotion` unconfigured forces manual `useReducedMotion()` boilerplate inside every single animated component",
+    "Relying on `reducedMotion=\"user\"` alone without verifying infinite looping canvas/SVG keyframes"
+  ],
+  "checklist": [
+    "Root app shell enforces global OS reduced-motion policy",
+    "Opacity/color feedback remains intact while positional motion disables"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/framer-motion-reduced-config/SKILL.md"
+}

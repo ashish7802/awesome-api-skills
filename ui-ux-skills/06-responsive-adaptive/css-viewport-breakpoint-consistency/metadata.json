@@ -1,0 +1,51 @@
+{
+  "id": "css-viewport-breakpoint-consistency",
+  "name": "Single Source-of-Truth Responsive Breakpoint Tokens",
+  "title": "Single Source-of-Truth Responsive Breakpoint Tokens",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Foundational",
+  "description": "Standardize media query widths across CSS and JS (`sm: 640px`, `md: 768px`, `lg: 1024px`, `xl: 1280px`) and use `window.matchMedia` instead of polling `window.innerWidth` on resize.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "CSSOM View matchMedia"
+  ],
+  "tags": [
+    "matchmedia",
+    "breakpoints",
+    "tokens",
+    "react-hooks"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia"
+  },
+  "pitfalls": [
+    "Running `window.addEventListener(\"resize\", () => setWidth(window.innerWidth))` triggers hundreds of wasted React re-renders during window drag",
+    "Using mismatched `767px` vs `768px` boundaries causes a 1px \"dead zone\" where neither desktop nor mobile nav renders"
+  ],
+  "checklist": [
+    "Uses `matchMedia` listeners so React re-renders ONLY when a breakpoint actually crosses",
+    "Prefer pure CSS responsive layout over JS conditionals whenever possible to prevent SSR hydration mismatch"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-viewport-breakpoint-consistency/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sticky-column-data-table",
+  "name": "Data Table with Sticky Header & Frozen Lead Column",
+  "title": "Data Table with Sticky Header & Frozen Lead Column",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Intermediate",
+  "description": "Keep column headers and the identifying lead column visible while scrolling wide financial or analytics tables horizontally and vertically.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "HTML Tables",
+    "CSS Position Sticky"
+  ],
+  "tags": [
+    "data-table",
+    "sticky-header",
+    "frozen-column",
+    "scroll"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+  },
+  "pitfalls": [
+    "Using transparent backgrounds on sticky cells makes scrolling rows bleed visibly underneath headers",
+    "Applying `overflow: hidden` to an ancestor breaks `position: sticky` completely"
+  ],
+  "checklist": [
+    "Top-left corner header uses higher z-index than both sticky header row and sticky first column",
+    "Horizontal scroll wrapper has `tabindex=\"0\"` and an accessible region label for keyboard scrolling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/sticky-column-data-table/SKILL.md"
+}

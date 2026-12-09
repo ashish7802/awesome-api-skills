@@ -1,0 +1,52 @@
+{
+  "id": "modal-focus-trap-restoration",
+  "name": "Modal Focus Trap & Trigger Focus Restoration",
+  "title": "Modal Focus Trap & Trigger Focus Restoration",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Keyboard UX",
+  "difficulty": "Intermediate",
+  "description": "Move focus into newly opened dialogs, cycle Tab/Shift+Tab strictly within modal controls, and restore focus to the invoking trigger button upon close.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Keyboard UX"
+  ],
+  "standards": [
+    "WAI-ARIA APG Dialog Modal",
+    "HTML Dialog"
+  ],
+  "tags": [
+    "focus-trap",
+    "focus-restoration",
+    "modal",
+    "keyboard"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+  },
+  "pitfalls": [
+    "Closing a modal without restoring focus drops keyboard users all the way back to `<body>` at the top of the document",
+    "Allowing Tab to escape behind a dark modal backdrop into hidden page links"
+  ],
+  "checklist": [
+    "Prefer native `<dialog>.showModal()` or mark sibling app root `inert` while modal is open",
+    "Closing via Escape, Close button, or backdrop click restores focus to the opener"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/modal-focus-trap-restoration/SKILL.md"
+}

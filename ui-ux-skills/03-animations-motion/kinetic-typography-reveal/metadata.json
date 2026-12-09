@@ -1,0 +1,52 @@
+{
+  "id": "kinetic-typography-reveal",
+  "name": "Clipped Line-Reveal Kinetic Headline",
+  "title": "Clipped Line-Reveal Kinetic Headline",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Intermediate",
+  "description": "Reveal display headlines cleanly upward out of `overflow: clip` line masks while keeping the semantic heading intact for screen readers.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "CSS Overflow Clip",
+    "WCAG Accessibility"
+  ],
+  "tags": [
+    "kinetic-type",
+    "text-reveal",
+    "hero-motion",
+    "clip"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow"
+  },
+  "pitfalls": [
+    "Splitting a headline into 40 individual `<span>` character nodes without `aria-label` on the parent causes VoiceOver to spell words letter-by-letter",
+    "Omitting subtle bottom padding inside `overflow: clip` chops off descenders (`g`, `p`, `y`)"
+  ],
+  "checklist": [
+    "Adds descender clearance (`padding-bottom: 0.08em`) inside masked lines",
+    "Preserves a single clean readable text string for assistive technology"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/kinetic-typography-reveal/SKILL.md"
+}

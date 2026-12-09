@@ -1,0 +1,52 @@
+{
+  "id": "long-press-touch-ergonomics",
+  "name": "Cancelable Touch Long-Press with Movement Tolerance",
+  "title": "Cancelable Touch Long-Press with Movement Tolerance",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Trigger touch long-press actions only if the finger remains stationary within a 10px radius for ~450ms, canceling immediately if the user begins scrolling.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "Touch Ergonomics",
+    "Pointer Events"
+  ],
+  "tags": [
+    "long-press",
+    "touch",
+    "mobile-gestures",
+    "threshold"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events"
+  },
+  "pitfalls": [
+    "Firing long-press during slow reading scroll interrupts the user constantly",
+    "Putting essential functionality exclusively behind hidden long-press gestures with no visible button"
+  ],
+  "checklist": [
+    "Cancels timer immediately on >10px pointer drift or `pointercancel`",
+    "Always has an explicit visible tap/click equivalent"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/long-press-touch-ergonomics/SKILL.md"
+}

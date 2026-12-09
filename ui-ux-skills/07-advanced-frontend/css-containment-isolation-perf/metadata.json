@@ -1,0 +1,51 @@
+{
+  "id": "css-containment-isolation-perf",
+  "name": "Scoped Layout & Paint Recalculation with CSS `contain`",
+  "title": "Scoped Layout & Paint Recalculation with CSS `contain`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Advanced",
+  "description": "Isolate frequently mutating widgets (live tickers, streaming logs, charts) using `contain: layout paint` so DOM updates inside the widget never trigger full-document reflows.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "CSS Containment Module Level 2"
+  ],
+  "tags": [
+    "css-contain",
+    "reflow",
+    "layout-thrashing",
+    "performance"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/contain"
+  },
+  "pitfalls": [
+    "Adding `contain: paint` clips positioned dropdown menus or tooltips that intentionally overflow the widget bounds",
+    "Using `contain: size` on fluid text boxes collapses them to zero height"
+  ],
+  "checklist": [
+    "Applies `contain: layout style` (or `paint` when clipping is desired) to high-frequency live panes",
+    "Verified that popovers/tooltips inside contained regions use Top Layer or portals"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-containment-isolation-perf/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "optimistic-checkmark-celebration",
+  "name": "Restrained Task Completion Motion (Strike + Tick)",
+  "title": "Restrained Task Completion Motion (Strike + Tick)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Reward checklist or todo completion with an instant SVG tick draw and subtle muted text transition so repeated completions feel gratifying without slowing rapid batch checking.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "Micro-Interaction Craft"
+  ],
+  "tags": [
+    "checklist",
+    "completion",
+    "micro-interaction",
+    "delight"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/transition"
+  },
+  "pitfalls": [
+    "Launching a 3-second full-screen confetti explosion on every single routine checklist tick annoys power users",
+    "Removing completed items instantaneously before the user sees their checkmark confirm the click"
+  ],
+  "checklist": [
+    "Visual check confirmation fires immediately (<150ms) and stays calm for high-frequency tasks",
+    "Uses `aria-pressed` or native `<input type=\"checkbox\">` semantics"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/optimistic-checkmark-celebration/SKILL.md"
+}

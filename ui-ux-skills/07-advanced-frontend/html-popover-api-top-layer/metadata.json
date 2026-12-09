@@ -1,0 +1,51 @@
+{
+  "id": "html-popover-api-top-layer",
+  "name": "Zero-Z-Index Popovers with the Native HTML Popover API",
+  "title": "Zero-Z-Index Popovers with the Native HTML Popover API",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Render dropdowns, hint cards, and menus in the browser Top Layer using `popover=\"auto\"` and `popovertarget`, gaining built-in light-dismiss, Escape handling, and zero `z-index` stacking bugs.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "HTML Living Standard — Popover API"
+  ],
+  "tags": [
+    "popover-api",
+    "top-layer",
+    "light-dismiss",
+    "z-index"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API"
+  },
+  "pitfalls": [
+    "Using `popover=\"auto\"` for blocking confirmations instead of `<dialog>.showModal()`—popovers are non-modal and do not trap focus",
+    "Forgetting that `:popover-open` animates nicely only when paired with `@starting-style` and `transition-behavior: allow-discrete`"
+  ],
+  "checklist": [
+    "Uses `popover=\"auto\"` for light-dismiss menus and `<dialog>` for true modal workflows",
+    "Renders cleanly above `overflow: hidden` ancestors without `z-index: 9999` hacks"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/html-popover-api-top-layer/SKILL.md"
+}

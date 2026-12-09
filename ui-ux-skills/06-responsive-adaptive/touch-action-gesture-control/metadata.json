@@ -1,0 +1,51 @@
+{
+  "id": "touch-action-gesture-control",
+  "name": "Explicit `touch-action` for Tap Responsiveness & Custom Gestures",
+  "title": "Explicit `touch-action` for Tap Responsiveness & Custom Gestures",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Touch Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Use `touch-action: manipulation` on buttons to eliminate legacy double-tap-zoom lag and `touch-action: pan-y` on horizontal sliders/carousels so vertical page scroll stays native.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Touch Ergonomics"
+  ],
+  "standards": [
+    "Pointer Events Level 3"
+  ],
+  "tags": [
+    "touch-action",
+    "manipulation",
+    "pan-y",
+    "mobile-performance"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/touch-action"
+  },
+  "pitfalls": [
+    "Setting `touch-action: none` on a full-width card carousel traps mobile users unable to scroll vertically past the carousel!",
+    "Trying to prevent touch scroll inside JS listeners without `touch-action` triggers console warnings and main-thread scroll delay"
+  ],
+  "checklist": [
+    "Buttons use `touch-action: manipulation` for snappy taps",
+    "Horizontal interactive widgets preserve vertical page scrolling via `touch-action: pan-y`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/touch-action-gesture-control/SKILL.md"
+}

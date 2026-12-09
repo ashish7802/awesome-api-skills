@@ -1,0 +1,51 @@
+{
+  "id": "click-outside-dismiss-hook",
+  "name": "Reliable Outside-Click & Escape Dismissal Hook",
+  "title": "Reliable Outside-Click & Escape Dismissal Hook",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Foundational",
+  "description": "Dismiss non-modal dropdowns and popovers reliably on `pointerdown` outside the container or Escape key while ignoring clicks inside trigger and portaled content.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "DOM Events"
+  ],
+  "tags": [
+    "click-outside",
+    "escape",
+    "dropdown",
+    "hooks"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Node/contains"
+  },
+  "pitfalls": [
+    "Listening to `click` instead of `pointerdown` allows a click on the trigger button that unmounts itself to misbehave or reopen immediately",
+    "Leaving listeners attached even while `open === false`"
+  ],
+  "checklist": [
+    "Attaches listeners strictly when `open === true` and cleans up on unmount",
+    "Escape key stops propagation when closing a nested popover inside a modal"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/click-outside-dismiss-hook/SKILL.md"
+}

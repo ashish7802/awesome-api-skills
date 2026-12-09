@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-disclosure-button",
+  "name": "Simple Accessible Disclosure (`aria-expanded` & `aria-controls`)",
+  "title": "Simple Accessible Disclosure (`aria-expanded` & `aria-controls`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Foundational",
+  "description": "Prefer the lightweight Disclosure pattern (`<button aria-expanded=\"false\" aria-controls=\"id\">`) for dropdown navs, filter drawers, and expandable help over heavy ARIA menus.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Disclosure"
+  ],
+  "tags": [
+    "disclosure",
+    "aria-expanded",
+    "aria-controls",
+    "simple-a11y"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/"
+  },
+  "pitfalls": [
+    "Applying complex `role=\"menu\"` semantics to a filter popover containing checkboxes and search inputs",
+    "Changing `aria-expanded` on an outer `<div>` instead of the `<button>` itself"
+  ],
+  "checklist": [
+    "`aria-expanded` sits directly on the `<button>` and matches visible panel state",
+    "Closed panel uses `hidden` so Tab skips smoothly past hidden controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-disclosure-button/SKILL.md"
+}

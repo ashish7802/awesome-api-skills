@@ -1,0 +1,52 @@
+{
+  "id": "skeleton-loading-screens",
+  "name": "Content-Shaped Skeleton Loading Placeholders",
+  "title": "Content-Shaped Skeleton Loading Placeholders",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Loading & Empty States",
+  "difficulty": "Foundational",
+  "description": "Render layout-matched skeleton wireframes that mirror the exact dimensions of incoming cards or rows to eliminate CLS and reduce wait anxiety.",
+  "categories": [
+    "Modern Interfaces",
+    "Loading & Empty States"
+  ],
+  "standards": [
+    "Core Web Vitals CLS",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "skeleton",
+    "loading",
+    "cls",
+    "perceived-speed"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/cls"
+  },
+  "pitfalls": [
+    "Animating background gradients with expensive `background-position` repaints on 30 cards at once instead of subtle opacity pulse",
+    "Using arbitrary skeleton heights that cause massive layout jumps when real content arrives"
+  ],
+  "checklist": [
+    "Skeleton blocks mirror real component height and aspect ratios closely",
+    "Animation respects `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/skeleton-loading-screens/SKILL.md"
+}

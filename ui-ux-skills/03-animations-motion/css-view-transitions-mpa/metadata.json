@@ -1,0 +1,51 @@
+{
+  "id": "css-view-transitions-mpa",
+  "name": "Cross-Document View Transitions (`@view-transition`)",
+  "title": "Cross-Document View Transitions (`@view-transition`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Enable seamless multi-page HTML navigation transitions with pure CSS `@view-transition { navigation: auto; }` and named hero element pairs.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "CSS View Transitions Level 2"
+  ],
+  "tags": [
+    "mpa",
+    "view-transitions",
+    "navigation",
+    "css"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@view-transition"
+  },
+  "pitfalls": [
+    "Forgetting to put `@view-transition { navigation: auto; }` on BOTH the source and destination documents prevents activation",
+    "Overly long cross-document transitions (>400ms) make multi-page navigation feel slower than instant loads"
+  ],
+  "checklist": [
+    "Both source and target same-origin documents opt in via `@view-transition`",
+    "Wrapped inside `@media (prefers-reduced-motion: no-preference)`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-view-transitions-mpa/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "context-menu-viewport-clamping",
+  "name": "Custom Context Menu with Viewport Boundary Clamping",
+  "title": "Custom Context Menu with Viewport Boundary Clamping",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Intermediate",
+  "description": "Clamp right-click context menu coordinates inside viewport bounds, close on Escape/scroll/outside-click, and always preserve an accessible non-right-click trigger button.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "WAI-ARIA Menu Pattern"
+  ],
+  "tags": [
+    "context-menu",
+    "right-click",
+    "clamping",
+    "positioning"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"
+  },
+  "pitfalls": [
+    "Hiding critical actions exclusively behind right-click makes them invisible on touch devices and undiscoverable for keyboard users",
+    "Overriding the browser’s native right-click menu globally blocks Inspect, Copy, and Spellcheck"
+  ],
+  "checklist": [
+    "Every custom context menu action is also reachable via a visible `⋯` button",
+    "Clamps cleanly within viewport edges near bottom-right corners"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/context-menu-viewport-clamping/SKILL.md"
+}

@@ -1,6 +1,6 @@
 {
   "totalNodes": 141,
-  "totalEdges": 288,
+  "totalEdges": 323,
   "edgeTypes": [
     "alternative_to",
     "authenticates_with",
@@ -17,12 +17,12 @@
     "replaces",
     "works_well_with"
   ],
-  "averageRelationshipsPerNode": "2.04",
-  "graphDensity": "0.0146",
-  "largestConnectedComponentSize": 124,
-  "connectedComponentsCount": 15,
-  "isolatedNodesCount": 12,
+  "averageRelationshipsPerNode": "2.29",
+  "graphDensity": "0.0164",
+  "largestConnectedComponentSize": 136,
+  "connectedComponentsCount": 3,
+  "isolatedNodesCount": 0,
   "learningPathsCount": 4,
   "recommendationCount": 5,
-  "generatedAt": "2026-11-18T22:30:29.395Z"
+  "generatedAt": "2026-12-09T02:41:10.499Z"
 }

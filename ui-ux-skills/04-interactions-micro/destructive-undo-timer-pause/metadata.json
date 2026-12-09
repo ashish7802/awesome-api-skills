@@ -1,0 +1,51 @@
+{
+  "id": "destructive-undo-timer-pause",
+  "name": "Hover & Focus-Pausing Undo Toast Timer",
+  "title": "Hover & Focus-Pausing Undo Toast Timer",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "Give users at least 5–7 seconds to click Undo on soft deletions and pause the countdown timer whenever the pointer hovers or keyboard focus enters the toast.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.2.1 Timing Adjustable"
+  ],
+  "tags": [
+    "undo-toast",
+    "timer-pause",
+    "wcag-2-2-1",
+    "safety"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html"
+  },
+  "pitfalls": [
+    "Vanishing an Undo button after 2 seconds while the user’s cursor is moving toward it causes permanent data loss",
+    "Forgetting `onFocus` / `onBlur` pause leaves keyboard users racing against a clock"
+  ],
+  "checklist": [
+    "Pauses on both `onMouseEnter`/`onFocus` and resumes cleanly on `onMouseLeave`/`onBlur`",
+    "Commits final server delete only after timeout expires or user dismisses"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/destructive-undo-timer-pause/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kanban-board-columns",
+  "name": "Kanban Workflow Board & WIP Column Caps",
+  "title": "Kanban Workflow Board & WIP Column Caps",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Workspace Patterns",
+  "difficulty": "Intermediate",
+  "description": "Organize multi-stage tasks in horizontally scrollable fixed-width columns with card counts, WIP limit warnings, and keyboard move menus alongside drag-and-drop.",
+  "categories": [
+    "Modern Interfaces",
+    "Workspace Patterns"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.5.7 Dragging Movements"
+  ],
+  "tags": [
+    "kanban",
+    "board",
+    "columns",
+    "workflow"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  "pitfalls": [
+    "Requiring drag-and-drop as the ONLY way to move a card across columns violates WCAG 2.2 SC 2.5.7",
+    "Letting 40 cards stretch one column vertically off screen without independent column scroll containers"
+  ],
+  "checklist": [
+    "Every card offers a keyboard-accessible \"Move to column\" action menu in addition to dragging",
+    "Columns display item count and snap cleanly during horizontal scroll on touch devices"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/kanban-board-columns/SKILL.md"
+}

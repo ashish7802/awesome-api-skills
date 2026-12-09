@@ -1,0 +1,52 @@
+{
+  "id": "web-components-shadow-dom-parts",
+  "name": "Themeable Web Components with Shadow DOM `::part()` & CSS Custom Properties",
+  "title": "Themeable Web Components with Shadow DOM `::part()` & CSS Custom Properties",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Web Components",
+  "difficulty": "Advanced",
+  "description": "Expose explicit, contract-safe styling hooks on Shadow DOM custom elements using `part=\"trigger\"` and CSS custom properties while keeping internal DOM structure encapsulated and upgrade-safe.",
+  "categories": [
+    "Advanced Frontend",
+    "Web Components"
+  ],
+  "standards": [
+    "CSS Shadow Parts Module Level 1",
+    "WHATWG Custom Elements"
+  ],
+  "tags": [
+    "web-components",
+    "shadow-dom",
+    "part",
+    "design-systems"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/::part"
+  },
+  "pitfalls": [
+    "Using `::part(a) .internal-child` is intentionally forbidden by the CSS spec—every styleable element must declare its own `part` attribute or `exportparts`",
+    "Forgetting `:host { display: block; }` leaves custom elements defaulting to `display: inline`, breaking width/margin expectations"
+  ],
+  "checklist": [
+    "Declares `:host { display: ... }` explicitly inside Shadow DOM stylesheets",
+    "Documents public `part` names and CSS custom properties as a versioned API"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/web-components-shadow-dom-parts/SKILL.md"
+}

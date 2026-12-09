@@ -1,0 +1,52 @@
+{
+  "id": "pricing-comparison-matrix",
+  "name": "Pricing Tier Cards & Feature Comparison Matrix",
+  "title": "Pricing Tier Cards & Feature Comparison Matrix",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Marketing & Conversion UI",
+  "difficulty": "Intermediate",
+  "description": "Structure 3–4 clear plans with a monthly/annual billing toggle, one highlighted recommended tier, aligned CTA baselines, and collapsible detailed comparison rows.",
+  "categories": [
+    "Modern Interfaces",
+    "Marketing & Conversion UI"
+  ],
+  "standards": [
+    "Conversion UX",
+    "HTML Tables"
+  ],
+  "tags": [
+    "pricing",
+    "comparison-table",
+    "saas",
+    "cards"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/comparison-tables/"
+  },
+  "pitfalls": [
+    "Misaligned CTA buttons across pricing cards because one plan has 2 more bullet points than its neighbor",
+    "Hiding billing frequency switches so users mistakenly think annual monthly-equivalent pricing is billed monthly"
+  ],
+  "checklist": [
+    "Billing toggle clearly updates both price and billing cadence copy simultaneously",
+    "Feature comparison table uses sticky column headers and real `✓`/`—` with screen-reader text (\"Included\"/\"Not included\")"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/pricing-comparison-matrix/SKILL.md"
+}

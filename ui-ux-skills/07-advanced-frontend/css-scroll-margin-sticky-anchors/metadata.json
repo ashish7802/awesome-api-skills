@@ -1,0 +1,51 @@
+{
+  "id": "css-scroll-margin-sticky-anchors",
+  "name": "Sticky-Header-Aware Hash & Focus Scrolling (`scroll-margin-top`)",
+  "title": "Sticky-Header-Aware Hash & Focus Scrolling (`scroll-margin-top`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Ensure in-page `#anchor` jumps and keyboard `Tab` focus scrolls never tuck headings or inputs behind a fixed sticky navbar by setting `scroll-padding-top` on `html` and `scroll-margin-top` on targets.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Scroll Snap Module Level 1"
+  ],
+  "tags": [
+    "scroll-margin-top",
+    "scroll-padding-top",
+    "sticky-header",
+    "focus"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-padding-top"
+  },
+  "pitfalls": [
+    "Clicking a Table of Contents anchor lands with the section heading hidden behind the 64px sticky navbar",
+    "Failing WCAG 2.2 SC 2.4.11 (Focus Not Obscured) when tabbing upward into inputs tucked under a sticky header"
+  ],
+  "checklist": [
+    "`scroll-padding-top` exceeds the sticky navbar height by at least `16px`",
+    "Verified both hash-link jumps and Shift+Tab reverse keyboard focus reveal elements cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-scroll-margin-sticky-anchors/SKILL.md"
+}

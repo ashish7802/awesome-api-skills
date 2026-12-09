@@ -1,0 +1,51 @@
+{
+  "id": "resize-observer-responsive-widgets",
+  "name": "Zero-Reflow Element Measurement with `ResizeObserver`",
+  "title": "Zero-Reflow Element Measurement with `ResizeObserver`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Browser Observer APIs",
+  "difficulty": "Intermediate",
+  "description": "Observe real element box changes for Canvas charts, virtualized grids, and split panes with `ResizeObserver` (`borderBoxSize` / `contentBoxSize`) instead of polling `window.resize` or `getBoundingClientRect()`.",
+  "categories": [
+    "Advanced Frontend",
+    "Browser Observer APIs"
+  ],
+  "standards": [
+    "W3C Resize Observer Specification"
+  ],
+  "tags": [
+    "ResizeObserver",
+    "canvas",
+    "charts",
+    "observers"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver"
+  },
+  "pitfalls": [
+    "Mutating the observed element’s own size synchronously inside the callback triggers `ResizeObserver loop completed with undelivered notifications`",
+    "Forgetting `observer.disconnect()` inside `useEffect` cleanup leaks memory across route changes"
+  ],
+  "checklist": [
+    "Always disconnects the observer in cleanup",
+    "Reads `entry.contentBoxSize` rather than triggering forced synchronous reflow via `offsetWidth`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/resize-observer-responsive-widgets/SKILL.md"
+}

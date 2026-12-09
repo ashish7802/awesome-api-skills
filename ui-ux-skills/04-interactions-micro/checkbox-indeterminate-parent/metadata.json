@@ -1,0 +1,52 @@
+{
+  "id": "checkbox-indeterminate-parent",
+  "name": "Parent Tri-State Indeterminate Checkbox Synchronization",
+  "title": "Parent Tri-State Indeterminate Checkbox Synchronization",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Set the DOM `input.indeterminate = true` property when some—but not all—child rows are checked so partial selection states are visually and semantically accurate.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "HTML Checkbox API",
+    "WAI-ARIA Mixed"
+  ],
+  "tags": [
+    "indeterminate",
+    "checkbox",
+    "tri-state",
+    "selection"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox#indeterminate_state_checkboxes"
+  },
+  "pitfalls": [
+    "Trying to set `indeterminate=\"true\"` as an HTML attribute does nothing—it is a DOM property set via ref",
+    "Showing a full checkmark when only 2 of 50 items are selected misleads users about bulk actions"
+  ],
+  "checklist": [
+    "Clicking an indeterminate parent selects all (or clears all consistently) across the current scope",
+    "Exposes `aria-checked=\"mixed\"` on custom checkbox implementations"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/checkbox-indeterminate-parent/SKILL.md"
+}

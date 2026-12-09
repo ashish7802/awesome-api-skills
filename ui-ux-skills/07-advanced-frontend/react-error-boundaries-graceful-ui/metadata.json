@@ -1,0 +1,51 @@
+{
+  "id": "react-error-boundaries-graceful-ui",
+  "name": "Isolated Widget Recovery with React Error Boundaries",
+  "title": "Isolated Widget Recovery with React Error Boundaries",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "React Concurrent UI",
+  "difficulty": "Intermediate",
+  "description": "Wrap independent dashboard panels (charts, code playgrounds, interactive graphs) in scoped Error Boundaries with a local \"Try again\" reset button so a single data anomaly never white-screens the whole app.",
+  "categories": [
+    "Advanced Frontend",
+    "React Concurrent UI"
+  ],
+  "standards": [
+    "React Error Handling Patterns"
+  ],
+  "tags": [
+    "error-boundary",
+    "resilience",
+    "react",
+    "fallback-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary"
+  },
+  "pitfalls": [
+    "Placing only one global Error Boundary at `<App>` still wipes out navigation and unsaved form state on minor widget crashes",
+    "Expecting Error Boundaries to catch async `fetch()` rejections or event-handler throws (those require local `try/catch`)"
+  ],
+  "checklist": [
+    "High-complexity panels (graphs, editors, third-party embeds) have isolated boundaries",
+    "Fallback UI offers an explicit recovery action without requiring a full browser reload"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/react-error-boundaries-graceful-ui/SKILL.md"
+}

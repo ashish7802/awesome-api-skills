@@ -1,0 +1,52 @@
+{
+  "id": "doherty-threshold-latency",
+  "name": "Doherty Threshold (<400ms Perceived Responsiveness)",
+  "title": "Doherty Threshold (<400ms Perceived Responsiveness)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Keep interaction feedback under 400ms using optimistic updates, instant pressed states, and skeleton placeholders for slower I/O.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "Core Web Vitals INP"
+  ],
+  "tags": [
+    "doherty-threshold",
+    "latency",
+    "perceived-performance",
+    "feedback"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/doherty-threshold/"
+  },
+  "pitfalls": [
+    "Flashing loading spinners on sub-100ms responses makes fast apps feel jittery and slow",
+    "Blocking UI feedback until a 2-second server roundtrip finishes makes clicks feel broken"
+  ],
+  "checklist": [
+    "Interactive controls provide immediate visual acknowledgment (<100ms)",
+    "Operations exceeding 400ms display deterministic progress or content-shaped skeletons"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/doherty-threshold-latency/SKILL.md"
+}

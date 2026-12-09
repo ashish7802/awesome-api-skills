@@ -1,0 +1,51 @@
+{
+  "id": "css-overscroll-pull-to-refresh-control",
+  "name": "Preventing Scroll Chaining in Modals & Drawers (`overscroll-behavior`)",
+  "title": "Preventing Scroll Chaining in Modals & Drawers (`overscroll-behavior`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Stop scroll momentum inside modals, dropdown menus, and sidebars from leaking out to scroll the background document by applying `overscroll-behavior: contain` on every internal scrollable pane.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Overscroll Behavior Module Level 1"
+  ],
+  "tags": [
+    "overscroll-behavior",
+    "scroll-chaining",
+    "modals",
+    "drawers"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior"
+  },
+  "pitfalls": [
+    "Setting `overscroll-behavior-y: none` on `html` disables mobile browser pull-to-refresh everywhere, frustrating mobile users expecting refresh",
+    "Using JS `touchmove` `preventDefault()` listeners to stop scroll chaining blocks compositor scrolling and hurts INP"
+  ],
+  "checklist": [
+    "Every scrollable modal body, drawer, and popover list sets `overscroll-behavior: contain`",
+    "Never blocks native pull-to-refresh on standard scrolling pages unnecessarily"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-overscroll-pull-to-refresh-control/SKILL.md"
+}

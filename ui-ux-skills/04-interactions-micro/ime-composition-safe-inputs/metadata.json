@@ -1,0 +1,51 @@
+{
+  "id": "ime-composition-safe-inputs",
+  "name": "IME Composition-Safe Keyboard Handling (CJK Support)",
+  "title": "IME Composition-Safe Keyboard Handling (CJK Support)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "Guard Enter, Escape, and shortcut handlers with `e.isComposing` so users typing Chinese, Japanese, or Korean via Input Method Editors never trigger premature submissions.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "UI Events Specification"
+  ],
+  "tags": [
+    "ime",
+    "is-composing",
+    "i18n",
+    "keyboard"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing"
+  },
+  "pitfalls": [
+    "Pressing Enter to confirm a Japanese kanji candidate accidentally submits the entire chat message or closes the tag input",
+    "Running regex character stripping mid-composition destroys active phonetic buffers"
+  ],
+  "checklist": [
+    "Every `Enter`/`Escape`/`Backspace` handler checks `e.isComposing`",
+    "Avoids mutating input value synchronously during `compositionstart`..`compositionend`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/ime-composition-safe-inputs/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "search-results-highlighting",
+  "name": "Safe Substring Match Highlighting (`<mark>`)",
+  "title": "Safe Substring Match Highlighting (`<mark>`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Search & Filtering",
+  "difficulty": "Foundational",
+  "description": "Highlight matching query fragments inside search results using semantic `<mark>` tags split safely in JSX without `dangerouslySetInnerHTML`.",
+  "categories": [
+    "Modern Interfaces",
+    "Search & Filtering"
+  ],
+  "standards": [
+    "HTML Living Standard",
+    "XSS Prevention"
+  ],
+  "tags": [
+    "search-highlight",
+    "mark",
+    "security",
+    "search-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark"
+  },
+  "pitfalls": [
+    "Passing unescaped user regex characters (like `(` or `[`) into `new RegExp(query)` crashes the search UI",
+    "Injecting `<mark>` via `innerHTML` opens XSS vulnerabilities when highlighting untrusted text"
+  ],
+  "checklist": [
+    "Query strings are regex-escaped before splitting",
+    "Rendered purely via React/DOM nodes with zero raw HTML injection"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/search-results-highlighting/SKILL.md"
+}

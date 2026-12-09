@@ -1,0 +1,51 @@
+{
+  "id": "ab-testing-ux-guardrail-metrics",
+  "name": "Rigorous UX A/B Experimentation & Guardrail Metrics",
+  "title": "Rigorous UX A/B Experimentation & Guardrail Metrics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Metrics",
+  "difficulty": "Advanced",
+  "description": "Pair every primary conversion metric in an A/B UI experiment with statistical power pre-registration and explicit UX Guardrail Metrics (error rate, undo rate, page latency, support tickets, 30-day churn) so short-term click tricks never degrade trust.",
+  "categories": [
+    "UX Research & Systems",
+    "UX Metrics"
+  ],
+  "standards": [
+    "Controlled Online Experiments (Kohavi, Tang, Xu)"
+  ],
+  "tags": [
+    "ab-testing",
+    "experimentation",
+    "guardrails",
+    "statistics"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/ab-testing-usability-engineering/"
+  },
+  "pitfalls": [
+    "Peeking at p-values daily and stopping the test the first morning `p < 0.05` inflates false-positive rates above 25%",
+    "Celebrating a +8% click increase caused by a confusing button label that immediately spikes Back-button bounces"
+  ],
+  "checklist": [
+    "Pre-commits sample size, minimum 1–2 full weekly cycles, and guardrail metrics before launch",
+    "Never ships a variant that regresses Core Web Vitals, accessibility, or user retention"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/ab-testing-ux-guardrail-metrics/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "offline-reconnect-resilience-ux",
+  "name": "Offline Detection & Graceful Reconnection Banner",
+  "title": "Offline Detection & Graceful Reconnection Banner",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "Listen to `online`/`offline` events and failed fetches to show a calm non-blocking banner, pause background retries cleanly, and offer one-click retry on reconnect.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "Navigator.onLine",
+    "Offline-First UX"
+  ],
+  "tags": [
+    "offline",
+    "network-status",
+    "resilience",
+    "retry"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/onLine"
+  },
+  "pitfalls": [
+    "Trusting `navigator.onLine === true` as proof of server reachability (captive portals and local server outages still fail fetches)",
+    "Wiping unsaved form text when the network momentarily drops on a train or tunnel"
+  ],
+  "checklist": [
+    "Preserves user drafts locally when offline",
+    "Automatically clears offline notice and refreshes stale data upon reconnect"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/offline-reconnect-resilience-ux/SKILL.md"
+}

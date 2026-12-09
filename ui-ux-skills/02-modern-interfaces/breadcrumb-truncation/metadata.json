@@ -1,0 +1,51 @@
+{
+  "id": "breadcrumb-truncation",
+  "name": "Accessible Breadcrumb Trail with Middle Truncation",
+  "title": "Accessible Breadcrumb Trail with Middle Truncation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Foundational",
+  "description": "Show hierarchical location inside deep trees using `<nav aria-label=\"Breadcrumb\">` and `<ol>`, collapsing deep middle ancestors cleanly on narrow screens.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA APG Breadcrumb"
+  ],
+  "tags": [
+    "breadcrumbs",
+    "navigation",
+    "hierarchy",
+    "truncation"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/"
+  },
+  "pitfalls": [
+    "Leaving `/` separators exposed to screen readers so they announce \"slash\" between every item—always mark separators `aria-hidden=\"true\"`",
+    "Making the current page item a clickable link that reloads the same screen"
+  ],
+  "checklist": [
+    "Wrapped in `<nav aria-label=\"Breadcrumb\">` with an `<ol>` list",
+    "Current page carries `aria-current=\"page\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/breadcrumb-truncation/SKILL.md"
+}

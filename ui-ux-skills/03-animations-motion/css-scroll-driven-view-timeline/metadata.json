@@ -1,0 +1,50 @@
+{
+  "id": "css-scroll-driven-view-timeline",
+  "name": "CSS Viewport-Entry Animations (`animation-timeline: view()`)",
+  "title": "CSS Viewport-Entry Animations (`animation-timeline: view()`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Intermediate",
+  "description": "Reveal sections and imagery smoothly as they cross the viewport using `animation-timeline: view()` and `animation-range: entry 0% cover 30%`.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "Scroll-Driven Animations Spec"
+  ],
+  "tags": [
+    "view-timeline",
+    "scroll-reveal",
+    "css-motion"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline/view"
+  },
+  "pitfalls": [
+    "Setting `opacity: 0` outside `@supports` leaves content permanently invisible in browsers without `view()` support",
+    "Revealing content only at `cover 60%` leaves fast scrollers staring at blank voids"
+  ],
+  "checklist": [
+    "Elements default to fully visible (`opacity: 1`) when scroll-driven animations are unsupported",
+    "Completion finishes early (`cover 25%-35%`) so text is sharp before reaching eye level"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-scroll-driven-view-timeline/SKILL.md"
+}

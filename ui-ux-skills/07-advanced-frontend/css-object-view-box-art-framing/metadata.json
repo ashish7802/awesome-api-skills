@@ -1,0 +1,51 @@
+{
+  "id": "css-object-view-box-art-framing",
+  "name": "Non-Destructive Image Pan & Zoom Framing (`object-view-box`)",
+  "title": "Non-Destructive Image Pan & Zoom Framing (`object-view-box`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Visual Effects Engineering",
+  "difficulty": "Advanced",
+  "description": "Crop or zoom into specific regions of a single high-res diagram or screenshot purely in CSS via `object-view-box: inset(10% 20% 15% 5%)` without generating duplicate server-side image crops.",
+  "categories": [
+    "Advanced Frontend",
+    "Visual Effects Engineering"
+  ],
+  "standards": [
+    "CSS Images Module Level 5"
+  ],
+  "tags": [
+    "object-view-box",
+    "image-cropping",
+    "css-images",
+    "art-direction"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-view-box"
+  },
+  "pitfalls": [
+    "Relying on `object-view-box` alone without `object-fit: cover` and `object-position` fallback produces mismatched crops in unsupported browsers",
+    "Sending a massive 4MB uncompressed image just to crop a tiny 200px corner wastes bandwidth"
+  ],
+  "checklist": [
+    "Pairs with `object-fit` and `object-position` fallback for broad browser compatibility",
+    "Uses appropriately sized source images rather than shipping multi-megabyte assets"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-object-view-box-art-framing/SKILL.md"
+}

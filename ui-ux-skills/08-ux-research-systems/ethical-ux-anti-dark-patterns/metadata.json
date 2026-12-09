@@ -1,0 +1,52 @@
+{
+  "id": "ethical-ux-anti-dark-patterns",
+  "name": "Ethical Design Audit & Anti-Dark-Pattern Verification",
+  "title": "Ethical Design Audit & Anti-Dark-Pattern Verification",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Ethical & Inclusive UX",
+  "difficulty": "Foundational",
+  "description": "Eliminate deceptive UX patterns—confirmshaming (\"No, I hate saving money\"), hidden unsubscribe/cancel labyrinths (Roach Motel), pre-checked marketing opt-ins, drip pricing, and fake urgency timers—to build durable user trust and legal compliance.",
+  "categories": [
+    "UX Research & Systems",
+    "Ethical & Inclusive UX"
+  ],
+  "standards": [
+    "Deceptive Design Taxonomy (Harry Brignull)",
+    "EU DSA / FTC Click-to-Cancel"
+  ],
+  "tags": [
+    "ethical-design",
+    "anti-dark-patterns",
+    "trust",
+    "compliance"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.deceptive.design/"
+  },
+  "pitfalls": [
+    "Making the \"Accept All Cookies\" button bright solid primary while hiding \"Reject Non-Essential\" inside 3 nested toggles violates regulatory guidelines and erodes trust",
+    "Pre-checking add-on insurance or newsletter boxes during checkout"
+  ],
+  "checklist": [
+    "Symmetrical visual weight and click depth between opt-in and opt-out choices",
+    "Zero fake countdown timers, fabricated scarcity badges, or confirmshaming copy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/ethical-ux-anti-dark-patterns/SKILL.md"
+}

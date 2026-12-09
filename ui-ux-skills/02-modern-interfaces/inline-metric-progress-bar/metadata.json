@@ -1,0 +1,52 @@
+{
+  "id": "inline-metric-progress-bar",
+  "name": "Quota & Usage Meter Bar (`<meter>` / Progressbar)",
+  "title": "Quota & Usage Meter Bar (`<meter>` / Progressbar)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Data Display",
+  "difficulty": "Foundational",
+  "description": "Visualize bounded resource usage (storage, API quota, seats) using clear numerator/denominator labels, threshold color shifts (normal/warning/critical), and accessible value semantics.",
+  "categories": [
+    "Modern Interfaces",
+    "Data Display"
+  ],
+  "standards": [
+    "HTML Meter Element",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "quota",
+    "meter",
+    "usage-bar",
+    "billing-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter"
+  },
+  "pitfalls": [
+    "Rendering a progress bar with zero exact numeric text forces users to guess how close they are to quota",
+    "Allowing `width > 100%` when overage occurs breaks container clipping"
+  ],
+  "checklist": [
+    "Bar width is clamped between 0% and 100% while text displays exact overage if exceeded",
+    "Threshold warnings (>75%, >90%) pair color shift with explicit warning copy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/inline-metric-progress-bar/SKILL.md"
+}

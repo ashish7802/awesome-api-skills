@@ -1,0 +1,52 @@
+{
+  "id": "iconography-grid-stroke-consistency",
+  "name": "Iconography Optical Grid & Stroke Consistency",
+  "title": "Iconography Optical Grid & Stroke Consistency",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Foundational",
+  "description": "Standardize icons on one keyline grid (e.g., 24x24 viewBox), uniform stroke width (1.5px or 2px), and consistent cap/join geometry.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "Lucide / Material Icons",
+    "SVG"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "stroke-width",
+    "consistency"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/icons/designing-icons"
+  },
+  "pitfalls": [
+    "Mixing thin 1px outline icons from one pack with heavy filled solid icons from another in the same toolbar",
+    "Scaling stroke-based SVGs non-uniformly without `vector-effect: non-scaling-stroke` makes lines look blurry"
+  ],
+  "checklist": [
+    "All interface icons come from one cohesive family with uniform stroke weight",
+    "Icons paired with text labels sit vertically centered via flexbox and have `aria-hidden=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/iconography-grid-stroke-consistency/SKILL.md"
+}

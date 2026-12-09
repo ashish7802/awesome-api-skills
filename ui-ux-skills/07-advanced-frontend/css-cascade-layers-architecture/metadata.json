@@ -1,0 +1,51 @@
+{
+  "id": "css-cascade-layers-architecture",
+  "name": "Predictable Specificity Management with CSS `@layer`",
+  "title": "Predictable Specificity Management with CSS `@layer`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Declare an explicit cascade layer order (`@layer reset, tokens, base, components, utilities;`) so utility overrides always beat component defaults without resorting to `!important` wars.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Cascading and Inheritance Level 5"
+  ],
+  "tags": [
+    "at-layer",
+    "cascade",
+    "specificity",
+    "css-architecture"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@layer"
+  },
+  "pitfalls": [
+    "Unlayered styles always beat layered styles regardless of selector specificity, which surprises developers mixing legacy stylesheets with `@layer`",
+    "Declaring layer order late in the file instead of at the top lets import order scramble cascade precedence"
+  ],
+  "checklist": [
+    "Layer order statement sits at the very top of the global CSS entry point",
+    "Zero `!important` hacks needed for utility overrides"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-cascade-layers-architecture/SKILL.md"
+}

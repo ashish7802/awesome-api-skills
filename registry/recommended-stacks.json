@@ -34,7 +34,7 @@
       "hono",
       "cloudflare-workers",
       "cloudflare-r2",
-      "upstash-redis"
+      "upstash"
     ]
   },
   {

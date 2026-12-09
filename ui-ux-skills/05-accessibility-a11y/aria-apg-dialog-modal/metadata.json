@@ -1,0 +1,52 @@
+{
+  "id": "aria-apg-dialog-modal",
+  "name": "WAI-ARIA APG Accessible Modal Dialog Pattern",
+  "title": "WAI-ARIA APG Accessible Modal Dialog Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Intermediate",
+  "description": "Implement dialogs with `role=\"dialog\"`, `aria-modal=\"true\"`, `aria-labelledby`, focus containment, Escape dismissal, and trigger focus restoration—or native `<dialog>`.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Dialog Modal",
+    "HTML Dialog"
+  ],
+  "tags": [
+    "aria-dialog",
+    "modal",
+    "aria-modal",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+  },
+  "pitfalls": [
+    "Omitting `aria-labelledby` causes screen readers to announce simply \"dialog\" with no title context",
+    "Leaving background content reachable via screen reader virtual cursor (apply `inert` to app root or use native `<dialog>.showModal()`)"
+  ],
+  "checklist": [
+    "Has `role=\"dialog\"`, `aria-modal=\"true\"`, and `aria-labelledby` pointing to visible heading",
+    "Escape closes modal and returns focus to invoking trigger"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-dialog-modal/SKILL.md"
+}

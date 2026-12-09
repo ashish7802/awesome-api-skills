@@ -1,0 +1,51 @@
+{
+  "id": "serial-position-effect",
+  "name": "Serial Position Effect (Primacy & Recency)",
+  "title": "Serial Position Effect (Primacy & Recency)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Place the most critical navigation destinations at the far start and far end of navigation bars where recall is strongest.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX"
+  ],
+  "tags": [
+    "serial-position",
+    "navigation",
+    "primacy",
+    "recency"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/serial-position-effect/"
+  },
+  "pitfalls": [
+    "Burying the primary workspace action or account/settings trigger in the middle of a 7-item bar",
+    "Reordering navigation items dynamically between screens destroys spatial memory"
+  ],
+  "checklist": [
+    "Primary entry item occupies the first slot and utility/profile occupies the last slot",
+    "Navigation ordering stays strictly consistent across all views"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/serial-position-effect/SKILL.md"
+}

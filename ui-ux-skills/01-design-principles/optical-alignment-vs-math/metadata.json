@@ -1,0 +1,51 @@
+{
+  "id": "optical-alignment-vs-math",
+  "name": "Optical Alignment vs Mathematical Centering",
+  "title": "Optical Alignment vs Mathematical Centering",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Intermediate",
+  "description": "Nudge asymmetrical shapes (play triangles, circular badges, overhanging typography) by 1–2px so they appear centered to the human eye.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "Visual Design Craft"
+  ],
+  "tags": [
+    "optical-alignment",
+    "icons",
+    "centering",
+    "craft"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.smashingmagazine.com/2020/02/optical-effects-user-interfaces/"
+  },
+  "pitfalls": [
+    "Putting identical border-radius on a padded inner panel and its outer wrapper creates pinched uneven corners",
+    "Mathematically centering a play icon inside a circle makes it look shifted left"
+  ],
+  "checklist": [
+    "Concentric rounded containers satisfy `innerRadius = outerRadius - padding`",
+    "Asymmetrical directional icons are optically balanced inside circular buttons"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/optical-alignment-vs-math/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "onboarding-checklist-widget",
+  "name": "Dismissible Interactive Onboarding Checklist",
+  "title": "Dismissible Interactive Onboarding Checklist",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Onboarding UI",
+  "difficulty": "Intermediate",
+  "description": "Guide new users through 3–5 high-leverage activation steps with deep links, live completion checks, and an explicit collapse/dismiss option.",
+  "categories": [
+    "Modern Interfaces",
+    "Onboarding UI"
+  ],
+  "standards": [
+    "Product Onboarding UX"
+  ],
+  "tags": [
+    "onboarding",
+    "checklist",
+    "activation",
+    "progress"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/mobile-app-onboarding/"
+  },
+  "pitfalls": [
+    "Forcing an unskippable 9-step tooltip product tour that blocks users from exploring the actual app",
+    "Failing to auto-complete steps when the user performs the action outside the checklist"
+  ],
+  "checklist": [
+    "Checklist tracks real application state automatically",
+    "Can be minimized or permanently dismissed at any time"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/onboarding-checklist-widget/SKILL.md"
+}

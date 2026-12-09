@@ -1,0 +1,52 @@
+{
+  "id": "semantic-color-roles",
+  "name": "Semantic Color Role Taxonomy",
+  "title": "Semantic Color Role Taxonomy",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Color Theory",
+  "difficulty": "Foundational",
+  "description": "Map UI elements to intent-based semantic tokens (surface, ink, border, accent, success, danger) instead of raw palette hex codes.",
+  "categories": [
+    "Design Principles",
+    "Color Theory"
+  ],
+  "standards": [
+    "W3C Design Tokens",
+    "Material Design 3"
+  ],
+  "tags": [
+    "semantic-tokens",
+    "theming",
+    "color-roles",
+    "maintainability"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/color/roles"
+  },
+  "pitfalls": [
+    "Hardcoding `text-gray-600` or `#334155` directly inside components breaks dark mode and high-contrast themes",
+    "Naming tokens `--blue-bg` instead of `--surface-interactive` couples styling to a single brand hue"
+  ],
+  "checklist": [
+    "Components reference only semantic roles (fg, bg, border, status)",
+    "Switching themes requires zero component-level CSS overrides"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/semantic-color-roles/SKILL.md"
+}

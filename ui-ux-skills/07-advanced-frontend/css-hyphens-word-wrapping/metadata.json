@@ -1,0 +1,51 @@
+{
+  "id": "css-hyphens-word-wrapping",
+  "name": "Clean Narrow-Column Text Wrapping (`overflow-wrap` & `hyphens`)",
+  "title": "Clean Narrow-Column Text Wrapping (`overflow-wrap` & `hyphens`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Foundational",
+  "description": "Prevent long URLs, UUIDs, and compound identifiers from blowing out card widths using `overflow-wrap: anywhere` on technical strings and `lang`-aware `hyphens: auto` on narrow prose columns.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Text Module Level 3"
+  ],
+  "tags": [
+    "overflow-wrap",
+    "hyphens",
+    "word-break",
+    "long-strings"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap"
+  },
+  "pitfalls": [
+    "Using `word-break: break-all` on English prose chops ordinary words mid-syllable (`trans-` becomes `tr` / `ans`)",
+    "Setting `hyphens: auto` without a valid `lang=\"en\"` attribute on `<html>` silently disables browser hyphenation dictionaries"
+  ],
+  "checklist": [
+    "Declares `<html lang=\"...\">` so hyphenation and screen-reader pronunciation work accurately",
+    "Uses `overflow-wrap: anywhere` on URLs/hashes/keys instead of `break-all` on prose"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-hyphens-word-wrapping/SKILL.md"
+}

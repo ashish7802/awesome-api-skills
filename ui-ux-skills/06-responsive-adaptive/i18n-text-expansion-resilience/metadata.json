@@ -1,0 +1,51 @@
+{
+  "id": "i18n-text-expansion-resilience",
+  "name": "Localization Text Expansion Buffer (+35% Button/Nav Resilience)",
+  "title": "Localization Text Expansion Buffer (+35% Button/Nav Resilience)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Internationalization & RTL",
+  "difficulty": "Intermediate",
+  "description": "Design buttons, tabs, and KPI labels to absorb 30–40% longer translated strings (e.g., German, Finnish, French) without overflowing fixed widths or colliding with adjacent icons.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Internationalization & RTL"
+  ],
+  "standards": [
+    "W3C Internationalization (i18n)"
+  ],
+  "tags": [
+    "i18n",
+    "localization",
+    "text-expansion",
+    "resilience"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/International/articles/article-text-size"
+  },
+  "pitfalls": [
+    "Hardcoding `width: 96px` on an English `\"Save\"` button breaks immediately when translated to German `\"Speichern\"` or French `\"Enregistrer\"`",
+    "Concatenating localized sentences in JS (`\"Showing \" + n + \" items\"`) breaks word-order grammar in other languages—use `Intl` / ICU message templates"
+  ],
+  "checklist": [
+    "Buttons size intrinsically via padding + `fit-content` rather than fixed pixel widths",
+    "Numbers, currencies, and dates format via `Intl.NumberFormat` and `Intl.DateTimeFormat`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/i18n-text-expansion-resilience/SKILL.md"
+}

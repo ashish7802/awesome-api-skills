@@ -1,0 +1,52 @@
+{
+  "id": "fluid-breakpoint-text-truncation",
+  "name": "Graceful Multi-Line Clamping & Flex `min-w-0` Overflow Guard",
+  "title": "Graceful Multi-Line Clamping & Flex `min-w-0` Overflow Guard",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Architecture",
+  "difficulty": "Foundational",
+  "description": "Pair `min-width: 0` on flex/grid children with `line-clamp` and `overflow-wrap: anywhere` so long technical identifiers, URLs, and German/Finnish compound words never break mobile widths.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Architecture"
+  ],
+  "standards": [
+    "CSS Overflow Module Level 4",
+    "Defensive CSS"
+  ],
+  "tags": [
+    "min-w-0",
+    "line-clamp",
+    "overflow-wrap",
+    "truncation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap"
+  },
+  "pitfalls": [
+    "Forgetting `min-w-0` on a flex child prevents `text-overflow: ellipsis` from truncating and forces horizontal page scroll",
+    "Truncating critical error messages or warning copy with `line-clamp-1` hides the actual fix"
+  ],
+  "checklist": [
+    "Every truncated flex/grid child includes `min-w-0`",
+    "Error messages and headings wrap naturally instead of clipping critical meaning"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/fluid-breakpoint-text-truncation/SKILL.md"
+}

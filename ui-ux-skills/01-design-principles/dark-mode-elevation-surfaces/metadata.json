@@ -1,0 +1,52 @@
+{
+  "id": "dark-mode-elevation-surfaces",
+  "name": "Dark Mode Elevation & Desaturated Accents",
+  "title": "Dark Mode Elevation & Desaturated Accents",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Color Theory",
+  "difficulty": "Intermediate",
+  "description": "Express depth in dark themes by stepping surface lightness upward (rather than heavy black shadows) and slightly desaturating bright accents.",
+  "categories": [
+    "Design Principles",
+    "Color Theory"
+  ],
+  "standards": [
+    "Material Design 3",
+    "Apple HIG"
+  ],
+  "tags": [
+    "dark-mode",
+    "elevation",
+    "surfaces",
+    "halation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/styles/elevation/overview"
+  },
+  "pitfalls": [
+    "Using pure #FFFFFF text on pure #000000 causes astigmatic halation and eye fatigue",
+    "Keeping pure saturated neon colors on dark backgrounds makes text vibrate visually"
+  ],
+  "checklist": [
+    "Higher z-index layers (modals, menus) use noticeably lighter surface tones plus subtle hairline borders",
+    "Body and muted text both pass WCAG 4.5:1 against their specific surface step"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/dark-mode-elevation-surfaces/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "progressive-disclosure-complexity-budgeting",
+  "name": "Progressive Disclosure & Complexity Budgeting (80/20 Rule)",
+  "title": "Progressive Disclosure & Complexity Budgeting (80/20 Rule)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Foundational",
+  "description": "Keep primary screens focused on the 20% of controls used 80% of the time, moving secondary filters, advanced config flags, and raw JSON inspectors cleanly into expandable disclosures, secondary tabs, or detail modals.",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "NN/g Progressive Disclosure"
+  ],
+  "tags": [
+    "progressive-disclosure",
+    "cognitive-load",
+    "simplicity",
+    "information-hierarchy"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/progressive-disclosure/"
+  },
+  "pitfalls": [
+    "Hiding primary actions inside overflow `...` menus just to make a screenshot look \"minimalist\" increases interaction cost and hides core features",
+    "Creating 4–5 nested accordion/modal layers disorients users"
+  ],
+  "checklist": [
+    "Primary tasks stay visible at Level 1; power/secondary details sit cleanly at Level 2",
+    "Never exceeds 2 disclosure levels for core workflows"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/progressive-disclosure-complexity-budgeting/SKILL.md"
+}

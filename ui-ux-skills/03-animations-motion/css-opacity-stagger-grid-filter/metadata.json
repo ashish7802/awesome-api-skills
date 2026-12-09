@@ -1,0 +1,51 @@
+{
+  "id": "css-opacity-stagger-grid-filter",
+  "name": "Calm Zero-Jank Filter Transition for Large Catalogs",
+  "title": "Calm Zero-Jank Filter Transition for Large Catalogs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Foundational",
+  "description": "Keep large catalog filtering (100–500+ items) instantaneous without running 400 simultaneous layout morphs that lock the main thread.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "Core Web Vitals INP"
+  ],
+  "tags": [
+    "filtering",
+    "inp",
+    "catalog",
+    "restraint"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/inp"
+  },
+  "pitfalls": [
+    "Wrapping 450 catalog cards in animated layout-morph wrappers causes multi-second typing lag on every keystroke",
+    "Debouncing local in-memory search by 500ms makes instant client-side catalogs feel broken"
+  ],
+  "checklist": [
+    "Typing in catalog search keeps INP < 50ms even with 450+ records",
+    "Paginates/slices visible DOM nodes cleanly (e.g., 24–36 cards per page)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-opacity-stagger-grid-filter/SKILL.md"
+}

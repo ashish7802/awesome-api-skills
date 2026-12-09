@@ -1,0 +1,52 @@
+{
+  "id": "css-interpolate-size-auto-height",
+  "name": "Animating to `height: auto` (`interpolate-size` & Grid `0fr→1fr`)",
+  "title": "Animating to `height: auto` (`interpolate-size` & Grid `0fr→1fr`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Layout Motion",
+  "difficulty": "Intermediate",
+  "description": "Smoothly expand accordions and disclosures to intrinsic `auto` height using CSS Grid `grid-template-rows: 0fr → 1fr` or modern `interpolate-size: allow-keywords`.",
+  "categories": [
+    "Animations & Motion",
+    "Layout Motion"
+  ],
+  "standards": [
+    "CSS Values Level 5",
+    "CSS Grid"
+  ],
+  "tags": [
+    "height-auto",
+    "interpolate-size",
+    "accordion",
+    "grid-0fr"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/interpolate-size"
+  },
+  "pitfalls": [
+    "Using the legacy `max-height: 0 → 9999px` hack ruins easing timing and clips panels taller than the arbitrary cap",
+    "Forgetting `min-height: 0` and `overflow: hidden` on the inner grid child prevents collapsing to 0px"
+  ],
+  "checklist": [
+    "Inner panel sets `overflow: hidden; min-height: 0;` and avoids vertical padding directly on the collapsing wrapper",
+    "Hidden focusable links inside collapsed panels receive `inert` or `visibility: hidden`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-interpolate-size-auto-height/SKILL.md"
+}

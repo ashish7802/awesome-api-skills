@@ -1,0 +1,52 @@
+{
+  "id": "prefers-reduced-data-adaptive-assets",
+  "name": "Data-Saver & Low-Bandwidth Adaptive Media (`saveData`)",
+  "title": "Data-Saver & Low-Bandwidth Adaptive Media (`saveData`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Respect metered mobile connections by checking `navigator.connection?.saveData` to disable autoplay background video, skip speculative prefetches, and load lighter thumbnails.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Network Information API",
+    "Adaptive Loading"
+  ],
+  "tags": [
+    "save-data",
+    "adaptive-loading",
+    "bandwidth",
+    "performance"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/adaptive-serving-based-on-network-quality"
+  },
+  "pitfalls": [
+    "Auto-downloading 12MB looping MP4 hero backgrounds on slow 3G/data-saver mobile connections",
+    "Assuming `navigator.connection` exists in all browsers without optional chaining (undefined in Safari/Firefox)"
+  ],
+  "checklist": [
+    "Uses optional chaining cleanly so Safari/Firefox never throw",
+    "Swaps heavy hero videos for crisp static WebP poster when `saveData` is enabled"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/prefers-reduced-data-adaptive-assets/SKILL.md"
+}

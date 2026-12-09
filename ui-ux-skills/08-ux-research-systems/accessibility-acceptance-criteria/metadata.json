@@ -1,0 +1,52 @@
+{
+  "id": "accessibility-acceptance-criteria",
+  "name": "Shift-Left Accessibility Acceptance Criteria (A11y-AC) in Specs",
+  "title": "Shift-Left Accessibility Acceptance Criteria (A11y-AC) in Specs",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Systems Governance",
+  "difficulty": "Intermediate",
+  "description": "Embed explicit keyboard mappings, heading levels, landmark roles, focus-return targets, and live-region announcements directly into design annotations and PR tickets before a single line of code is written.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Systems Governance"
+  ],
+  "standards": [
+    "WCAG 2.2 AA",
+    "W3C Accessibility Annotation Kit"
+  ],
+  "tags": [
+    "a11y-specs",
+    "shift-left",
+    "annotations",
+    "acceptance-criteria"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/planning-and-managing/"
+  },
+  "pitfalls": [
+    "Treating accessibility as a post-launch QA audit catches structural semantic flaws when they are 10x more expensive to fix",
+    "Annotating only colors while ignoring focus order and heading hierarchy"
+  ],
+  "checklist": [
+    "Design specs annotate heading levels (`H1`–`H3`), focus order, and modal focus return",
+    "PR checklist verifies keyboard-only navigation before merge"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/accessibility-acceptance-criteria/SKILL.md"
+}

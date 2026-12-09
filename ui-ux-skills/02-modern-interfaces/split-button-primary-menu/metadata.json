@@ -1,0 +1,51 @@
+{
+  "id": "split-button-primary-menu",
+  "name": "Split Action Button (Primary Default + Secondary Menu)",
+  "title": "Split Action Button (Primary Default + Secondary Menu)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Unite a frequent primary action (\"Merge pull request\") with an adjacent caret menu trigger for alternative modes (\"Squash and merge\", \"Rebase\") without cluttering the toolbar.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "WAI-ARIA Menu Button APG"
+  ],
+  "tags": [
+    "split-button",
+    "menu-button",
+    "actions",
+    "toolbar"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"
+  },
+  "pitfalls": [
+    "Making the caret trigger narrower than 32px causes accidental clicks on the primary submit half",
+    "Forgetting `aria-label` on the caret half makes the second button nameless"
+  ],
+  "checklist": [
+    "Clear hairline divider separates primary button from secondary menu trigger",
+    "Menu supports ArrowUp/ArrowDown/Escape keyboard navigation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/split-button-primary-menu/SKILL.md"
+}

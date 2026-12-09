@@ -1,0 +1,51 @@
+{
+  "id": "pinch-zoom-viewport-respect",
+  "name": "Preserving Native Pinch-to-Zoom & Canvas Zoom Controls",
+  "title": "Preserving Native Pinch-to-Zoom & Canvas Zoom Controls",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Pointer Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Never disable page pinch-to-zoom (`user-scalable=no`); for interactive maps/graphs, pair `ctrlKey` wheel/pinch zoom with explicit `+`, `−`, and `Reset` buttons.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Pointer Ergonomics"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.4 Resize Text"
+  ],
+  "tags": [
+    "pinch-zoom",
+    "viewport",
+    "canvas-zoom",
+    "wcag-1-4-4"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+  },
+  "pitfalls": [
+    "Adding `maximum-scale=1, user-scalable=no` in `<meta name=\"viewport\">` violates WCAG 2.2 AA and locks out low-vision mobile users",
+    "Hijacking normal page wheel scrolling over an embedded map/graph traps users mid-page"
+  ],
+  "checklist": [
+    "Viewport meta tag never restricts scaling",
+    "Interactive zoomable canvases require Cmd/Ctrl+Wheel or explicit zoom buttons so normal page scrolling works unobstructed"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/pinch-zoom-viewport-respect/SKILL.md"
+}

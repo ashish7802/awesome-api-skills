@@ -1,0 +1,51 @@
+{
+  "id": "css-grid-auto-fit-minmax",
+  "name": "Breakpoint-Free Intrinsic Grid (`auto-fit` / `auto-fill` + `minmax`)",
+  "title": "Breakpoint-Free Intrinsic Grid (`auto-fit` / `auto-fill` + `minmax`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Intrinsic Layouts",
+  "difficulty": "Foundational",
+  "description": "Build self-adapting card grids without writing a single media query using `repeat(auto-fill, minmax(min(260px, 100%), 1fr))`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Intrinsic Layouts"
+  ],
+  "standards": [
+    "CSS Grid Layout Level 1"
+  ],
+  "tags": [
+    "auto-fit",
+    "auto-fill",
+    "minmax",
+    "intrinsic-grid"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/learn/css/grid"
+  },
+  "pitfalls": [
+    "Using `auto-fit` on filtered search results stretches a single matching card awkwardly across 100% of a 1440px screen—use `auto-fill` for catalog grids so 1 result keeps normal card width!",
+    "Writing `minmax(280px, 1fr)` without `min(280px, 100%)` causes horizontal overflow on narrow 260px containers"
+  ],
+  "checklist": [
+    "Catalog grids use `auto-fill` so single search results maintain natural card proportions",
+    "Always wraps minimum width in `min(Xpx, 100%)`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-grid-auto-fit-minmax/SKILL.md"
+}

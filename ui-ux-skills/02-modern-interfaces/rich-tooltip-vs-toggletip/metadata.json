@@ -1,0 +1,52 @@
+{
+  "id": "rich-tooltip-vs-toggletip",
+  "name": "Tooltip vs Interactive Popover (Toggletip) Discipline",
+  "title": "Tooltip vs Interactive Popover (Toggletip) Discipline",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Intermediate",
+  "description": "Use hover/focus tooltips strictly for brief plain-text supplementary labels; use click-activated popovers whenever content contains links, buttons, or paragraphs.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.4.13",
+    "WAI-ARIA APG Tooltip"
+  ],
+  "tags": [
+    "tooltip",
+    "toggletip",
+    "popover",
+    "wcag-1-4-13"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html"
+  },
+  "pitfalls": [
+    "Putting clickable links inside hover-only tooltips makes them vanish as soon as the pointer moves toward the link (fails WCAG 1.4.13)",
+    "Hiding critical instructions inside hover tooltips locks out touch-screen mobile users"
+  ],
+  "checklist": [
+    "Hover tooltips are dismissible with Escape, hoverable without closing, and persistent until blur/mouseout",
+    "Any tip containing interactive elements or essential info uses a click-toggled popover"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/rich-tooltip-vs-toggletip/SKILL.md"
+}

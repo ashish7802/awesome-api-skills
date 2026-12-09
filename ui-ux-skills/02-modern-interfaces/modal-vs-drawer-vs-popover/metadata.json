@@ -1,0 +1,52 @@
+{
+  "id": "modal-vs-drawer-vs-popover",
+  "name": "Overlay Selection: Modal Dialog vs Side Drawer vs Popover",
+  "title": "Overlay Selection: Modal Dialog vs Side Drawer vs Popover",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Intermediate",
+  "description": "Use modal dialogs for focused blocking decisions, slide-over drawers for contextual secondary editing/inspection, and light-dismiss popovers for quick menus.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "WAI-ARIA Dialog APG",
+    "HTML Popover API"
+  ],
+  "tags": [
+    "modal",
+    "drawer",
+    "popover",
+    "overlays"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+  },
+  "pitfalls": [
+    "Stacking a modal on top of another modal traps users in disorienting nested backdrop layers",
+    "Putting long multi-section forms inside tiny centered modals instead of a dedicated route or spacious drawer"
+  ],
+  "checklist": [
+    "Only one modal overlay is open at any moment",
+    "All overlays dismiss cleanly via Escape key, backdrop click, and an explicit Close button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/modal-vs-drawer-vs-popover/SKILL.md"
+}

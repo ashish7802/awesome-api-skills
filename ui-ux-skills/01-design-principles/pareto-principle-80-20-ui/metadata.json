@@ -1,0 +1,51 @@
+{
+  "id": "pareto-principle-80-20-ui",
+  "name": "Pareto Principle (80/20 Interface Prioritization)",
+  "title": "Pareto Principle (80/20 Interface Prioritization)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Surface the 20% of actions used 80% of the time directly in the primary workspace while moving rare operations into secondary menus.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX"
+  ],
+  "tags": [
+    "pareto",
+    "prioritization",
+    "toolbars",
+    "progressive-disclosure"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/pareto-principle/"
+  },
+  "pitfalls": [
+    "Treating Export, Archive, Settings, and Primary Create buttons with identical visual weight in the header",
+    "Hiding the single most frequent user action inside a kebab menu"
+  ],
+  "checklist": [
+    "Top 2-3 daily actions are accessible in 1 click directly from the main view",
+    "Infrequent administrative actions live in a clearly labeled secondary menu"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/pareto-principle-80-20-ui/SKILL.md"
+}

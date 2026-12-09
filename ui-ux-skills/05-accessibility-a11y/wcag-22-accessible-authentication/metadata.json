@@ -1,0 +1,51 @@
+{
+  "id": "wcag-22-accessible-authentication",
+  "name": "WCAG 2.2 Accessible Authentication (Password Managers & Passkeys)",
+  "title": "WCAG 2.2 Accessible Authentication (Password Managers & Passkeys)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Cognitive Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Allow password manager autofill, paste into credential/OTP fields, and passkey/magic-link sign-in without cognitive puzzle CAPTCHAs or character-slot memory tests.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Cognitive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.3.8 Accessible Authentication (Minimum)"
+  ],
+  "tags": [
+    "accessible-auth",
+    "wcag-3-3-8",
+    "passkeys",
+    "paste"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html"
+  },
+  "pitfalls": [
+    "Adding `onPaste={(e) => e.preventDefault()}` on password or 2FA code inputs directly violates WCAG 2.2 SC 3.3.8",
+    "Using distorted-text or math-puzzle CAPTCHAs without an accessible alternative"
+  ],
+  "checklist": [
+    "Paste and password manager autofill work across email, password, and OTP inputs",
+    "Supports standard `autocomplete=\"username\"` and `current-password` attributes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-accessible-authentication/SKILL.md"
+}

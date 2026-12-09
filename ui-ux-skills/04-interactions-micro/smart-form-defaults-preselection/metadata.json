@@ -1,0 +1,52 @@
+{
+  "id": "smart-form-defaults-preselection",
+  "name": "Smart Context-Aware Defaults & Last-Used Memory",
+  "title": "Smart Context-Aware Defaults & Last-Used Memory",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Pre-populate obvious choices (current locale, common currency, recent workspace, sensible date) so 80% of submissions require minimal edits.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Tesler Law",
+    "Form UX"
+  ],
+  "tags": [
+    "smart-defaults",
+    "forms",
+    "friction",
+    "preselect"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/the-power-of-defaults/"
+  },
+  "pitfalls": [
+    "Pre-checking marketing newsletter opt-ins or paid add-ons violates user trust and GDPR consent rules",
+    "Defaulting a required radio group to an irreversible high-risk choice"
+  ],
+  "checklist": [
+    "Defaults always benefit the user (never dark-pattern opt-ins)",
+    "Users can override any pre-filled default in one click"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/smart-form-defaults-preselection/SKILL.md"
+}

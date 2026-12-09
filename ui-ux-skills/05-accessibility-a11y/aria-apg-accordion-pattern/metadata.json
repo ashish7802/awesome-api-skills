@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-accordion-pattern",
+  "name": "WAI-ARIA APG Accordion Pattern",
+  "title": "WAI-ARIA APG Accordion Pattern",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Foundational",
+  "description": "Wrap accordion toggle `<button aria-expanded aria-controls>` inside appropriate heading levels (`<h3><button>...</button></h3>`) so screen readers discover sections in heading lists.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Accordion"
+  ],
+  "tags": [
+    "aria-accordion",
+    "aria-expanded",
+    "headings",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"
+  },
+  "pitfalls": [
+    "Nesting `<h3>` inside `<button>` is invalid HTML—ALWAYS put `<button>` inside `<h3>`",
+    "Forgetting `hidden` on collapsed panels leaves hidden links tabbable"
+  ],
+  "checklist": [
+    "Heading wraps `<button type=\"button\" aria-expanded=... aria-controls=...>`",
+    "Collapsed panels use `hidden` or `inert` so focus never enters hidden content"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-accordion-pattern/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "css-details-content-transition",
+  "name": "Modern `::details-content` Native Disclosure Animation",
+  "title": "Modern `::details-content` Native Disclosure Animation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Advanced",
+  "description": "Animate native HTML `<details>` open/close height smoothly using `interpolate-size: allow-keywords` and the `::details-content` pseudo-element with zero JS.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "CSS Pseudo-Elements Level 4",
+    "CSS Values Level 5"
+  ],
+  "tags": [
+    "details-content",
+    "interpolate-size",
+    "zero-js",
+    "disclosure"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/::details-content"
+  },
+  "pitfalls": [
+    "Omitting `content-visibility 220ms allow-discrete` causes closing `<details>` panels to snap shut instantly instead of animating",
+    "Applying styles that break `<details>` readability in browsers not yet supporting `::details-content`"
+  ],
+  "checklist": [
+    "Progressively enhances native `<details>`—older browsers still toggle open/closed cleanly",
+    "Wrapped gracefully with reduced-motion respect"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-details-content-transition/SKILL.md"
+}

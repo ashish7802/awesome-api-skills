@@ -1,0 +1,51 @@
+{
+  "id": "accessible-svg-icons-graphics",
+  "name": "Accessible SVG Discipline (`aria-hidden` vs `role=\"img\"`)",
+  "title": "Accessible SVG Discipline (`aria-hidden` vs `role=\"img\"`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Media & Graphics",
+  "difficulty": "Foundational",
+  "description": "Mark decorative or label-accompanied SVG icons `aria-hidden=\"true\" focusable=\"false\"`, and give standalone meaningful SVGs `role=\"img\"` + `aria-label` (or `<title>`).",
+  "categories": [
+    "Accessibility (a11y)",
+    "Media & Graphics"
+  ],
+  "standards": [
+    "SVG Accessibility API Mappings"
+  ],
+  "tags": [
+    "svg-a11y",
+    "aria-hidden",
+    "role-img",
+    "icons"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/img_role"
+  },
+  "pitfalls": [
+    "Leaving decorative SVGs without `aria-hidden=\"true\"` causes some screen readers to announce \"graphic\" or inner `<title>` clutter alongside button text",
+    "Putting `aria-label` on an `<svg>` without `role=\"img\"` is ignored by several browser/screen-reader combinations"
+  ],
+  "checklist": [
+    "All decorative icons carry `aria-hidden=\"true\"`",
+    "Standalone semantic icons/logos declare `role=\"img\"` and concise `aria-label`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-svg-icons-graphics/SKILL.md"
+}

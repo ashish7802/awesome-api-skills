@@ -1,0 +1,51 @@
+{
+  "id": "browser-terminal-emulator-ui",
+  "name": "Interactive Browser CLI Terminal & Preset Runner UI",
+  "title": "Interactive Browser CLI Terminal & Preset Runner UI",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Intermediate",
+  "description": "Build an authentic developer CLI simulator with quick-run command chips, clickable entity links in output, container-scoped auto-scroll, and live `performance.now()` metrics.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "Developer Experience UI"
+  ],
+  "tags": [
+    "terminal",
+    "cli-ui",
+    "developer-tools",
+    "interactive"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Performance/now"
+  },
+  "pitfalls": [
+    "Calling `scrollIntoView()` on initial component mount yanks the user’s viewport abruptly to the bottom of the page",
+    "Hardcoding fake millisecond timings destroys trust with technical users inspecting source code"
+  ],
+  "checklist": [
+    "Auto-scroll stays strictly inside the terminal log pane and never runs on initial mount",
+    "Benchmark timings reflect genuine `performance.now()` execution measurements"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/browser-terminal-emulator-ui/SKILL.md"
+}

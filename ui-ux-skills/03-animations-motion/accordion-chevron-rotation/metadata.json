@@ -1,0 +1,52 @@
+{
+  "id": "accordion-chevron-rotation",
+  "name": "Synchronized Disclosure Chevron Rotation",
+  "title": "Synchronized Disclosure Chevron Rotation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Rotate disclosure chevrons cleanly 180deg (or 90deg for tree nodes) tied directly to `[aria-expanded=\"true\"]` or `details[open]` for clear spatial orientation.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "CSS Transforms",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "chevron",
+    "accordion",
+    "disclosure",
+    "rotation"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"
+  },
+  "pitfalls": [
+    "Pointing a chevron upward when closed and downward when open inverts standard spatial expectation",
+    "Animating chevron rotation out of sync with panel open state"
+  ],
+  "checklist": [
+    "Rotation binds declaratively to `aria-expanded=\"true\"` or `details[open]`",
+    "Icon is marked `aria-hidden=\"true\"`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/accordion-chevron-rotation/SKILL.md"
+}

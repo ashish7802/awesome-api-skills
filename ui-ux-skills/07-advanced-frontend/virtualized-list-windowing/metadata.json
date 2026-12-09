@@ -1,0 +1,51 @@
+{
+  "id": "virtualized-list-windowing",
+  "name": "DOM-Budgeted List & Grid Virtualization for Large Datasets",
+  "title": "DOM-Budgeted List & Grid Virtualization for Large Datasets",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Advanced",
+  "description": "Keep DOM node counts under ~1,500 elements for 1,000–100,000 row tables or logs by rendering only the visible viewport window plus overscan buffer, or using progressive pagination slices for searchable catalogs.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "Chrome DevTools — Avoid Excessive DOM Size"
+  ],
+  "tags": [
+    "virtualization",
+    "windowing",
+    "dom-size",
+    "large-lists"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.chrome.com/docs/lighthouse/performance/dom-size"
+  },
+  "pitfalls": [
+    "Mounting 2,000 rich cards simultaneously into the DOM freezes tab switching and bloats layout recalculations to 300ms+",
+    "Virtualizing a short list of 20 items breaks browser `Ctrl+F` find-in-page unnecessarily"
+  ],
+  "checklist": [
+    "Sets `aria-rowcount` and `aria-rowindex` when virtualizing ARIA grids/tables",
+    "Uses progressive pagination or virtualization whenever lists exceed ~100 rich cards"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/virtualized-list-windowing/SKILL.md"
+}

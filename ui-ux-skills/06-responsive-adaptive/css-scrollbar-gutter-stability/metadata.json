@@ -1,0 +1,51 @@
+{
+  "id": "css-scrollbar-gutter-stability",
+  "name": "Zero Layout Shift Across Scrollbar Appearance (`scrollbar-gutter`)",
+  "title": "Zero Layout Shift Across Scrollbar Appearance (`scrollbar-gutter`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Layout Stability",
+  "difficulty": "Foundational",
+  "description": "Reserve consistent scrollbar space on classic desktop scrollbars with `scrollbar-gutter: stable` so switching between short and long routes or opening a body-locked modal never causes a horizontal layout jolt.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Layout Stability"
+  ],
+  "standards": [
+    "CSS Overflow Module Level 3"
+  ],
+  "tags": [
+    "scrollbar-gutter",
+    "cls",
+    "layout-shift",
+    "overflow"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter"
+  },
+  "pitfalls": [
+    "Using `overflow-y: scroll` permanently shows an empty disabled scrollbar track on Windows even when content does not scroll",
+    "Applying `scrollbar-gutter: stable both-edges` to full-bleed sections adds unexpected empty side gutters on desktop"
+  ],
+  "checklist": [
+    "Applies `scrollbar-gutter: stable` on root scrolling containers to eliminate modal/route jolt",
+    "Tested on Windows/Linux classic scrollbars as well as macOS overlay scrollbars"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-scrollbar-gutter-stability/SKILL.md"
+}

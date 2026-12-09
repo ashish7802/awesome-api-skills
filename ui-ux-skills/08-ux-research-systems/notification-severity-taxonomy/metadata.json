@@ -1,0 +1,51 @@
+{
+  "id": "notification-severity-taxonomy",
+  "name": "Notification & Alert Tier Taxonomy (Inline, Banner, Toast, Modal)",
+  "title": "Notification & Alert Tier Taxonomy (Inline, Banner, Toast, Modal)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Intermediate",
+  "description": "Match message urgency to the exact UI surface: field-specific issues go inline next to the input, persistent system notices go in a top banner, transient non-critical confirmations use a 4s toast, and blocking destructive choices use a modal.",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "Carbon & Material Notification Patterns"
+  ],
+  "tags": [
+    "notifications",
+    "toasts",
+    "banners",
+    "alert-taxonomy"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://carbondesignsystem.com/patterns/notification-pattern/"
+  },
+  "pitfalls": [
+    "Putting a complex 3-sentence API error inside a toast that vanishes after 3 seconds prevents users from reading or copying the error",
+    "Interrupting routine save confirmations with a blocking modal dialog"
+  ],
+  "checklist": [
+    "Critical errors persist until fixed or explicitly dismissed by the user",
+    "Auto-dismissing toasts pause timer on hover/focus and never hold essential actions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/notification-severity-taxonomy/SKILL.md"
+}

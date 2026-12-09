@@ -1,0 +1,51 @@
+{
+  "id": "usability-research-repository-atomic",
+  "name": "Searchable Atomic UX Research Repository (Evidence → Insight → Decision)",
+  "title": "Searchable Atomic UX Research Repository (Evidence → Insight → Decision)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Ops",
+  "difficulty": "Intermediate",
+  "description": "Organize usability findings into tagged, searchable atomic insights linking raw video/quote Evidence → synthesized Insight → product Decision so new engineers and designers never repeat forgotten research.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Ops"
+  ],
+  "standards": [
+    "Atomic UX Research (Daniel Pidcock)"
+  ],
+  "tags": [
+    "research-ops",
+    "atomic-research",
+    "insights",
+    "knowledge-management"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/research-repositories/"
+  },
+  "pitfalls": [
+    "Burying usability findings inside 60-slide PDF decks in private folders guarantees nobody reads them 2 weeks later",
+    "Recording insights without timestamps so teams keep citing findings from an interface redesigned 2 years ago"
+  ],
+  "checklist": [
+    "Tags insights by feature area, user segment, and date",
+    "Links every insight to the product decision or follow-up check it drove"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/usability-research-repository-atomic/SKILL.md"
+}

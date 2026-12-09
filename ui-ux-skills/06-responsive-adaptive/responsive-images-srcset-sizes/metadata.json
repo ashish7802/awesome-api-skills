@@ -1,0 +1,52 @@
+{
+  "id": "responsive-images-srcset-sizes",
+  "name": "Responsive Resolution Switching (`srcset` & `sizes`)",
+  "title": "Responsive Resolution Switching (`srcset` & `sizes`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Intermediate",
+  "description": "Serve right-sized AVIF/WebP image widths via `srcset` width descriptors (`400w`, `800w`, `1600w`) and accurate `sizes` hints so phones never download 4MB desktop hero banners.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "HTML Living Standard Responsive Images",
+    "Core Web Vitals LCP"
+  ],
+  "tags": [
+    "srcset",
+    "sizes",
+    "responsive-images",
+    "lcp"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images"
+  },
+  "pitfalls": [
+    "Omitting `sizes` when using `w` descriptors causes browsers to default to `100vw` and over-download huge images for small 300px cards",
+    "Omitting intrinsic `width` and `height` attributes causes CLS layout jumps while images download"
+  ],
+  "checklist": [
+    "Every responsive `<img>` declares accurate `sizes`, `width`, and `height`",
+    "Uses modern formats (`avif`, `webp`) via `<picture>` when photo-heavy"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-images-srcset-sizes/SKILL.md"
+}

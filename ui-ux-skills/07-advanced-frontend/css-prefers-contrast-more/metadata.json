@@ -1,0 +1,52 @@
+{
+  "id": "css-prefers-contrast-more",
+  "name": "Enhanced Contrast Theme Support (`prefers-contrast: more`)",
+  "title": "Enhanced Contrast Theme Support (`prefers-contrast: more`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Intermediate",
+  "description": "Respond automatically to macOS/iOS/Windows \"Increase Contrast\" OS settings via `@media (prefers-contrast: more)` by raising subtle border opacity, darkening muted backgrounds, and bumping secondary text toward AAA 7:1 contrast.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Media Queries Level 5",
+    "WCAG 2.2 AAA SC 1.4.6"
+  ],
+  "tags": [
+    "prefers-contrast",
+    "aaa-contrast",
+    "accessibility",
+    "tokens"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-contrast"
+  },
+  "pitfalls": [
+    "Relying on whisper-thin `border-white/5` dividers leaves cards visually indistinguishable for users with low vision or bright glare",
+    "Hardcoding hex values directly on every component instead of semantic CSS variables prevents global contrast escalation"
+  ],
+  "checklist": [
+    "Border and muted-text tokens escalate cleanly under `@media (prefers-contrast: more)`",
+    "Removes translucent glass blur in `prefers-contrast: more` mode in favor of crisp opaque surfaces"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-prefers-contrast-more/SKILL.md"
+}

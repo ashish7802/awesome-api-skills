@@ -1,0 +1,51 @@
+{
+  "id": "css-focus-within-composite-controls",
+  "name": "Unified Composite Focus Rings with `:focus-within`",
+  "title": "Unified Composite Focus Rings with `:focus-within`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Style multi-part controls (search bars with icon + input + clear button + shortcut hint) as one cohesive focused frame via `.search-bar:focus-within` while suppressing redundant inner input outlines cleanly.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "Selectors Level 4"
+  ],
+  "tags": [
+    "focus-within",
+    "search-bar",
+    "composite-controls",
+    "focus-ring"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-within"
+  },
+  "pitfalls": [
+    "Removing `outline: none` on the inner input without a high-contrast `:focus-within` ring on the wrapper leaves keyboard users blind",
+    "Applying `:focus-within` on a huge `<form>` lights up the whole page instead of the active field group"
+  ],
+  "checklist": [
+    "Composite focus ring satisfies WCAG 2.2 SC 2.4.11 (`>= 3:1` contrast against adjacent surface)",
+    "Inner interactive buttons (like Clear) still retain distinct keyboard focus styling"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-focus-within-composite-controls/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "destructive-confirmation-dialog",
+  "name": "Friction-Scaled Destructive Confirmation Dialog",
+  "title": "Friction-Scaled Destructive Confirmation Dialog",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Foundational",
+  "description": "Scale confirmation friction to blast radius: Undo toast for soft deletes, explicit named button (\"Delete API Key\") for hard deletes, and typed resource name for irreversible workspace wipes.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "NN/g Confirmation Dialogs",
+    "WAI-ARIA Alertdialog"
+  ],
+  "tags": [
+    "confirmation",
+    "destructive",
+    "alertdialog",
+    "safety"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/"
+  },
+  "pitfalls": [
+    "Labeling dialog buttons \"OK\" / \"Cancel\" or \"Yes\" / \"No\" forces users to re-read the prompt carefully",
+    "Auto-focusing the red \"Delete\" button so an accidental Enter press destroys data"
+  ],
+  "checklist": [
+    "Initial focus lands on Cancel (safe default) or the confirmation text input",
+    "Confirm CTA names the exact destructive verb and target (\"Delete API Key\")"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/destructive-confirmation-dialog/SKILL.md"
+}

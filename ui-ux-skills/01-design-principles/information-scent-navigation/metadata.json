@@ -1,0 +1,52 @@
+{
+  "id": "information-scent-navigation",
+  "name": "Information Scent in Links & Navigation",
+  "title": "Information Scent in Links & Navigation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Information Architecture",
+  "difficulty": "Foundational",
+  "description": "Give links, tabs, and buttons explicit, predictive labels that tell users exactly what destination or outcome awaits before clicking.",
+  "categories": [
+    "Design Principles",
+    "Information Architecture"
+  ],
+  "standards": [
+    "NN/g",
+    "WCAG 2.2 SC 2.4.4"
+  ],
+  "tags": [
+    "information-scent",
+    "links",
+    "navigation",
+    "ia"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/information-scent/"
+  },
+  "pitfalls": [
+    "Repeating generic \"Learn more\" links across 6 cards forces screen-reader and sighted users to guess destinations",
+    "Using clever brand-invented jargon for primary navigation labels instead of familiar terms"
+  ],
+  "checklist": [
+    "Every link label makes sense even when read out of context in a screen reader link list",
+    "Tab and navigation labels accurately preview the view they open"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/information-scent-navigation/SKILL.md"
+}

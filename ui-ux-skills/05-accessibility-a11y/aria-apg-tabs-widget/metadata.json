@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-tabs-widget",
+  "name": "WAI-ARIA APG Tabs Pattern (`tablist`, `tab`, `tabpanel`)",
+  "title": "WAI-ARIA APG Tabs Pattern (`tablist`, `tab`, `tabpanel`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Intermediate",
+  "description": "Wire tab bars with `role=\"tablist\"`, `role=\"tab\"`, `aria-selected`, `aria-controls`, and matching `role=\"tabpanel\"` with `aria-labelledby` plus ArrowLeft/ArrowRight navigation.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Tabs"
+  ],
+  "tags": [
+    "aria-tabs",
+    "tablist",
+    "tabpanel",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"
+  },
+  "pitfalls": [
+    "Using `role=\"tab\"` for primary site navigation links instead of `<nav><a href>`—tabs switch views within the same panel, links navigate routes",
+    "Forgetting `aria-selected` or leaving inactive tabs in the main Tab order"
+  ],
+  "checklist": [
+    "Each `tab` links to its `tabpanel` via `aria-controls` / `aria-labelledby`",
+    "ArrowLeft, ArrowRight, Home, and End switch tabs cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-tabs-widget/SKILL.md"
+}

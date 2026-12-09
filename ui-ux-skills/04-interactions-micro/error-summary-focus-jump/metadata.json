@@ -1,0 +1,52 @@
+{
+  "id": "error-summary-focus-jump",
+  "name": "Accessible Form Error Summary with Jump Links",
+  "title": "Accessible Form Error Summary with Jump Links",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Intermediate",
+  "description": "On failed multi-field form submission, render a focused alert summary listing every invalid field as a click/Enter link that focuses that exact input.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "GOV.UK Error Summary",
+    "WCAG 2.2 SC 3.3.1"
+  ],
+  "tags": [
+    "error-summary",
+    "forms",
+    "focus",
+    "wcag"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://design-system.service.gov.uk/components/error-summary/"
+  },
+  "pitfalls": [
+    "Displaying an error on field #1 at the top of a long page while the user is scrolled down at the bottom Submit button leaves them thinking the button is broken",
+    "Forgetting `tabIndex={-1}` on the error summary prevents programmatic `.focus()`"
+  ],
+  "checklist": [
+    "Summary receives programmatic focus on failed submit",
+    "Every item links directly to its corresponding input `id`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/error-summary-focus-jump/SKILL.md"
+}

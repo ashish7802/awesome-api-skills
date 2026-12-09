@@ -1,0 +1,52 @@
+{
+  "id": "sticky-scroll-storytelling",
+  "name": "Sticky-Media Scroll Storytelling Layout",
+  "title": "Sticky-Media Scroll Storytelling Layout",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Marketing & Conversion UI",
+  "difficulty": "Intermediate",
+  "description": "Pin an illustrative diagram or interactive preview in one column via `position: sticky` while narrative chapters scroll smoothly beside it.",
+  "categories": [
+    "Modern Interfaces",
+    "Marketing & Conversion UI"
+  ],
+  "standards": [
+    "CSS Position Sticky",
+    "IntersectionObserver"
+  ],
+  "tags": [
+    "sticky-scroll",
+    "storytelling",
+    "editorial",
+    "landing-page"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+  },
+  "pitfalls": [
+    "Forgetting `align-items: start` on the grid stretches the sticky column to full row height, silently disabling stickiness",
+    "Keeping sticky overlays on mobile screens steals half the tiny viewport"
+  ],
+  "checklist": [
+    "Grid container sets `align-items: start` and avoids `overflow: hidden` on ancestors",
+    "Collapses cleanly to linear stacked cards below 900px"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/sticky-scroll-storytelling/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "css-popover-backdrop-fade",
+  "name": "Smooth Native `::backdrop` Transition for `<dialog>`",
+  "title": "Smooth Native `::backdrop` Transition for `<dialog>`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Animate the native top-layer `dialog::backdrop` opacity cleanly alongside the modal panel using `@starting-style` and `allow-discrete`.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "HTML Dialog Element",
+    "CSS Transitions Level 2"
+  ],
+  "tags": [
+    "backdrop",
+    "dialog",
+    "starting-style",
+    "top-layer"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/::backdrop"
+  },
+  "pitfalls": [
+    "Forgetting that `::backdrop` does NOT inherit CSS custom properties from `:root` in older browsers—declare tokens directly or use explicit color values",
+    "Animating `backdrop-filter: blur(0px → 12px)` per frame is GPU-heavy; prefer static blur + fading opacity/alpha"
+  ],
+  "checklist": [
+    "Backdrop opacity animates cleanly in and out with zero jarring pop",
+    "Respects `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-popover-backdrop-fade/SKILL.md"
+}

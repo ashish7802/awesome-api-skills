@@ -1,0 +1,52 @@
+{
+  "id": "file-dropzone-upload-queue",
+  "name": "Drag-and-Drop File Upload Zone with Progress Queue",
+  "title": "Drag-and-Drop File Upload Zone with Progress Queue",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Combine a keyboard-accessible native file input with drag-over highlight state, client-side MIME/size validation, and per-file cancelable progress bars.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "HTML File API",
+    "Drag and Drop API"
+  ],
+  "tags": [
+    "file-upload",
+    "dropzone",
+    "drag-and-drop",
+    "progress"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop"
+  },
+  "pitfalls": [
+    "Hiding `<input type=\"file\">` with `display: none` removes keyboard focusability—use `.sr-only` with `:focus-within` ring on the label",
+    "Skipping client-side file size checks wastes user bandwidth before server rejection"
+  ],
+  "checklist": [
+    "Dropzone clearly communicates allowed extensions and max file size before upload",
+    "Each queued file shows progress, status, and a Remove/Cancel button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/file-dropzone-upload-queue/SKILL.md"
+}

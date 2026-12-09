@@ -1,0 +1,52 @@
+{
+  "id": "empty-state-content-strategy",
+  "name": "Productive Empty States (First-Run, Cleared, & Zero-Search)",
+  "title": "Productive Empty States (First-Run, Cleared, & Zero-Search)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Foundational",
+  "description": "Tailor empty states to their exact cause: First-Run inspires with a template or quick-start CTA, Zero-Search echoes the query and offers one-click \"Reset Filters\", and Inbox-Zero celebrates completion without clutter.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "Material 3 Empty States",
+    "NN/g Empty States"
+  ],
+  "tags": [
+    "empty-states",
+    "zero-results",
+    "onboarding",
+    "ux-writing"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/empty-state-interface-design/"
+  },
+  "pitfalls": [
+    "Showing a blank table header with nothing underneath makes users think the page is still loading or broken",
+    "Displaying a \"Reset Filters\" empty state without wiring an actual one-click clear button"
+  ],
+  "checklist": [
+    "Distinguishes First-Run empty states from Zero-Filter-Match empty states",
+    "Always includes a clear primary next action (Create, Import, or Reset Filters)"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/empty-state-content-strategy/SKILL.md"
+}

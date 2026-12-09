@@ -1,0 +1,51 @@
+{
+  "id": "feedback-loops-state-clarity",
+  "name": "Immediate, Clear Micro-Feedback Loops",
+  "title": "Immediate, Clear Micro-Feedback Loops",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Interaction Principles",
+  "difficulty": "Foundational",
+  "description": "Close every user gesture with unmistakable visual confirmation—copy confirmation, filter counts, toggle transitions, and focus rings.",
+  "categories": [
+    "Design Principles",
+    "Interaction Principles"
+  ],
+  "standards": [
+    "Don Norman Design Principles"
+  ],
+  "tags": [
+    "feedback",
+    "states",
+    "confirmation",
+    "usability"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/response-times-3-important-limits/"
+  },
+  "pitfalls": [
+    "Silent Copy buttons leave users wondering whether clipboard write actually succeeded",
+    "Updating filtered list contents without displaying the live result count hides filter effects"
+  ],
+  "checklist": [
+    "Every action button (Copy, Save, Filter, Delete) provides immediate visible state feedback",
+    "Transient confirmations revert cleanly after 2 seconds without shifting layout width"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/feedback-loops-state-clarity/SKILL.md"
+}

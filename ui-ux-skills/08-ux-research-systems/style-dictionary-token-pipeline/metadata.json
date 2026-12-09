@@ -1,0 +1,52 @@
+{
+  "id": "style-dictionary-token-pipeline",
+  "name": "Automated Multi-Platform Token Builds with Style Dictionary",
+  "title": "Automated Multi-Platform Token Builds with Style Dictionary",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Tokens",
+  "difficulty": "Advanced",
+  "description": "Compile W3C token JSON into CSS custom properties, TypeScript constants, Tailwind `@theme` variables, and mobile token files automatically in CI so design edits never drift from production code.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Tokens"
+  ],
+  "standards": [
+    "Style Dictionary v4",
+    "W3C DTCG"
+  ],
+  "tags": [
+    "style-dictionary",
+    "ci-pipeline",
+    "design-tokens",
+    "automation"
+  ],
+  "languages": [
+    "js"
+  ],
+  "links": {
+    "docs": "https://styledictionary.com/"
+  },
+  "pitfalls": [
+    "Setting `outputReferences: false` flattens semantic CSS variable chains into static hex literals, breaking runtime dark-mode overrides",
+    "Hand-editing generated CSS files instead of the source token JSON gets wiped out on the next build"
+  ],
+  "checklist": [
+    "Enables `outputReferences: true` so runtime CSS custom property inheritance stays intact",
+    "CI checks that generated token outputs match committed source tokens"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/style-dictionary-token-pipeline/SKILL.md"
+}

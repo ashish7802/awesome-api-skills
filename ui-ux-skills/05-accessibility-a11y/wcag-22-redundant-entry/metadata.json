@@ -1,0 +1,51 @@
+{
+  "id": "wcag-22-redundant-entry",
+  "name": "WCAG 2.2 Redundant Entry Prevention",
+  "title": "WCAG 2.2 Redundant Entry Prevention",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Cognitive Accessibility",
+  "difficulty": "Foundational",
+  "description": "Auto-populate or allow one-click reuse of data already entered earlier in the same workflow (e.g., \"Billing address same as shipping\") instead of asking twice.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Cognitive Accessibility"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.3.7 Redundant Entry"
+  ],
+  "tags": [
+    "redundant-entry",
+    "wcag-3-3-7",
+    "forms",
+    "checkout"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html"
+  },
+  "pitfalls": [
+    "Forcing users to re-type their email, name, or address across step 1 and step 3 of the same checkout",
+    "Wiping form fields when a validation error returns from the server"
+  ],
+  "checklist": [
+    "Previously entered session fields auto-populate or offer single-click selection",
+    "Server validation failures never clear already-filled valid fields"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-redundant-entry/SKILL.md"
+}

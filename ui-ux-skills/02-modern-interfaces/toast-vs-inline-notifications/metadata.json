@@ -1,0 +1,52 @@
+{
+  "id": "toast-vs-inline-notifications",
+  "name": "Toast Notifications vs Inline Feedback Architecture",
+  "title": "Toast Notifications vs Inline Feedback Architecture",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Feedback & Overlays",
+  "difficulty": "Intermediate",
+  "description": "Reserve auto-dismissing toasts for brief non-critical confirmations (with Undo when destructive) and keep validation/critical errors inline.",
+  "categories": [
+    "Modern Interfaces",
+    "Feedback & Overlays"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.2.1",
+    "WAI-ARIA Live Regions"
+  ],
+  "tags": [
+    "toast",
+    "notifications",
+    "inline-feedback",
+    "aria-live"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/"
+  },
+  "pitfalls": [
+    "Putting critical multi-line form errors into a 3-second disappearing toast forces users to scramble to read before it vanishes",
+    "Auto-dismissing toasts that contain interactive Undo buttons without pausing timer on hover/focus"
+  ],
+  "checklist": [
+    "Toasts pause auto-dismiss while hovered or keyboard-focused",
+    "Critical failures and field validation errors always persist inline near the source"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/toast-vs-inline-notifications/SKILL.md"
+}

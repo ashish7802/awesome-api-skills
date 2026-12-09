@@ -1,0 +1,52 @@
+{
+  "id": "flip-layout-animation-technique",
+  "name": "FLIP Technique (First, Last, Invert, Play)",
+  "title": "FLIP Technique (First, Last, Invert, Play)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Layout Motion",
+  "difficulty": "Advanced",
+  "description": "Animate expensive layout changes (reordering lists, expanding cards, moving active tabs) at 60fps by measuring start/end rects, inverting via `transform`, and playing back to identity.",
+  "categories": [
+    "Animations & Motion",
+    "Layout Motion"
+  ],
+  "standards": [
+    "Web Animations API",
+    "Rendering Performance"
+  ],
+  "tags": [
+    "flip",
+    "layout-animation",
+    "reorder",
+    "60fps"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://aerotwist.com/blog/flip-your-animations/"
+  },
+  "pitfalls": [
+    "Forgetting to read `getBoundingClientRect()` for ALL moving siblings before mutating the DOM triggers interleaved layout thrashing",
+    "Applying non-uniform `scaleX`/`scaleY` FLIP to text containers squishes typography visibly unless counter-scaled"
+  ],
+  "checklist": [
+    "Batches all `First` reads before DOM mutation and all `Last` reads before starting animations",
+    "Skips FLIP motion when `prefers-reduced-motion: reduce` is active"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/flip-layout-animation-technique/SKILL.md"
+}

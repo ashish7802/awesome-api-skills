@@ -1,0 +1,51 @@
+{
+  "id": "w3c-design-tokens-dtcg-format",
+  "name": "W3C Design Tokens Community Group (DTCG) JSON Specification",
+  "title": "W3C Design Tokens Community Group (DTCG) JSON Specification",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Design Tokens",
+  "difficulty": "Intermediate",
+  "description": "Author platform-agnostic design tokens using the W3C DTCG JSON schema (`$value`, `$type`, `$description`, `{alias.path}` references) so Figma, Web CSS, iOS SwiftUI, and Android Compose share one single source of truth.",
+  "categories": [
+    "UX Research & Systems",
+    "Design Tokens"
+  ],
+  "standards": [
+    "W3C Design Tokens Format Module"
+  ],
+  "tags": [
+    "design-tokens",
+    "dtcg",
+    "json-schema",
+    "multi-platform"
+  ],
+  "languages": [
+    "json"
+  ],
+  "links": {
+    "docs": "https://tr.designtokens.org/format/"
+  },
+  "pitfalls": [
+    "Mixing raw hex values and semantic aliases inconsistently across token files breaks automated theme switching",
+    "Omitting `$type` forces token transformers to guess whether `16px` is a dimension, fontSize, or borderRadius"
+  ],
+  "checklist": [
+    "Every leaf token defines explicit `$type`, `$value`, and clear `$description`",
+    "Semantic tokens reference primitive tokens via `{alias}` syntax rather than duplicating hex literals"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/w3c-design-tokens-dtcg-format/SKILL.md"
+}

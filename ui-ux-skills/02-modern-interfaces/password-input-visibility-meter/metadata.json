@@ -1,0 +1,52 @@
+{
+  "id": "password-input-visibility-meter",
+  "name": "Password Input with Visibility Toggle & Live Requirements",
+  "title": "Password Input with Visibility Toggle & Live Requirements",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Foundational",
+  "description": "Let users toggle password visibility, never block pasting from password managers, and validate concrete rules live as users type.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 3.3.8",
+    "NIST SP 800-63B"
+  ],
+  "tags": [
+    "password",
+    "authentication",
+    "forms",
+    "usability"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html"
+  },
+  "pitfalls": [
+    "Blocking `onPaste` on password fields breaks password managers and violates WCAG 2.2 Accessible Authentication",
+    "Hiding password requirements until after the user submits and fails"
+  ],
+  "checklist": [
+    "Paste and password manager autofill (`current-password` / `new-password`) work unobstructed",
+    "Show/Hide toggle has explicit `aria-label` and `type=\"button\"` so it never accidentally submits the form"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/password-input-visibility-meter/SKILL.md"
+}

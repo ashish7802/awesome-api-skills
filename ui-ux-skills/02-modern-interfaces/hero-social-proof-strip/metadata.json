@@ -1,0 +1,51 @@
+{
+  "id": "hero-social-proof-strip",
+  "name": "Restrained Proof & Metrics Strip Below Hero",
+  "title": "Restrained Proof & Metrics Strip Below Hero",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Marketing & Conversion UI",
+  "difficulty": "Foundational",
+  "description": "Anchor hero claims with a crisp, scannable 3–4 metric or partner strip using monospace tabular numbers and calm neutral dividers.",
+  "categories": [
+    "Modern Interfaces",
+    "Marketing & Conversion UI"
+  ],
+  "standards": [
+    "Editorial Landing UX"
+  ],
+  "tags": [
+    "social-proof",
+    "stats-strip",
+    "hero",
+    "trust"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/trustworthy-design/"
+  },
+  "pitfalls": [
+    "Displaying full-color clashing third-party logos at wildly different visual weights steals focus from the hero CTA",
+    "Inflating fake vanity counters undermines developer credibility"
+  ],
+  "checklist": [
+    "Every displayed number is real, verifiable, and formatted cleanly with `tabular-nums`",
+    "Grid adapts cleanly from 2 columns on mobile to 4 columns on desktop without orphan cells"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/hero-social-proof-strip/SKILL.md"
+}

@@ -56,5 +56,19 @@
     "developer-tools",
     "serverless",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "upstash-ratelimit",
+      "type": "alternative_to"
+    },
+    {
+      "target": "cloudflare-workers",
+      "type": "works_well_with"
+    },
+    {
+      "target": "hono",
+      "type": "integrates_with"
+    }
   ]
 }

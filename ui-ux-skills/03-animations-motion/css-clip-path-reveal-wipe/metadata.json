@@ -1,0 +1,51 @@
+{
+  "id": "css-clip-path-reveal-wipe",
+  "name": "Compositor `clip-path: inset()` Wipe Reveal",
+  "title": "Compositor `clip-path: inset()` Wipe Reveal",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Intermediate",
+  "description": "Reveal images, comparison sliders, and banners smoothly using GPU-accelerated `clip-path: inset(...)` without reflowing inner child geometry.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "CSS Masking Module Level 1"
+  ],
+  "tags": [
+    "clip-path",
+    "reveal",
+    "wipe",
+    "compositor"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path"
+  },
+  "pitfalls": [
+    "Animating `height` on an image wrapper crops or squishes the image while triggering layout every frame",
+    "Mixing incompatible `clip-path` shapes (e.g. `circle()` to `polygon()`) fails to interpolate smoothly"
+  ],
+  "checklist": [
+    "Start and end `clip-path` frames share the exact same function type and vertex count",
+    "Degrades to unclipped `inset(0)` under reduced motion"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-clip-path-reveal-wipe/SKILL.md"
+}

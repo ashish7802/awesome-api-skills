@@ -1,0 +1,52 @@
+{
+  "id": "prefers-reduced-transparency",
+  "name": "Honoring `prefers-reduced-transparency` in Layered Overlays",
+  "title": "Honoring `prefers-reduced-transparency` in Layered Overlays",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Switch frosted glass overlays (`backdrop-filter`) to solid high-contrast surfaces when users enable OS Reduce Transparency for visual clarity.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Accessibility"
+  ],
+  "standards": [
+    "CSS Media Queries Level 5",
+    "Apple HIG Accessibility"
+  ],
+  "tags": [
+    "reduced-transparency",
+    "backdrop-filter",
+    "a11y",
+    "contrast"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-transparency"
+  },
+  "pitfalls": [
+    "Ignoring OS transparency preferences leaves visually sensitive users struggling with blurred patterns behind text",
+    "Using translucent borders that disappear when solid surface overrides kick in"
+  ],
+  "checklist": [
+    "All `backdrop-filter` surfaces provide crisp opaque overrides under `prefers-reduced-transparency: reduce`",
+    "Text and border contrast remain strong in both translucent and opaque modes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/prefers-reduced-transparency/SKILL.md"
+}

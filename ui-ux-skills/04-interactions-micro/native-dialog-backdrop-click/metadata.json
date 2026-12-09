@@ -1,0 +1,51 @@
+{
+  "id": "native-dialog-backdrop-click",
+  "name": "Clean Backdrop Click Dismissal (Without Accidental Drag Close)",
+  "title": "Clean Backdrop Click Dismissal (Without Accidental Drag Close)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Overlays & Focus",
+  "difficulty": "Intermediate",
+  "description": "Close modals on backdrop click only when BOTH `pointerdown` and `click` originate on the backdrop so dragging to highlight text inside the modal never accidentally closes it.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Overlays & Focus"
+  ],
+  "standards": [
+    "Dialog Interaction Ergonomics"
+  ],
+  "tags": [
+    "backdrop-click",
+    "modal",
+    "drag-bug",
+    "pointerdown"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog"
+  },
+  "pitfalls": [
+    "Checking only `onClick` closes the modal abruptly whenever a user drags to select text inside an input and releases outside the modal box",
+    "Blocking Escape or backdrop dismissal on non-destructive inspector modals frustrates users"
+  ],
+  "checklist": [
+    "Dragging text selection outward from inside a modal never dismisses the modal",
+    "Genuine single clicks directly on the backdrop close the modal smoothly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/native-dialog-backdrop-click/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "skeleton-shimmer-gpu-transform",
+  "name": "Zero-Paint Skeleton Shimmer via Pseudo-Element Transform",
+  "title": "Zero-Paint Skeleton Shimmer via Pseudo-Element Transform",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Intermediate",
+  "description": "Animate skeleton shimmer sweeps using a `translateX(-100% → 100%)` pseudo-element instead of repainting `background-position` across every frame.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "CSS Transforms",
+    "Core Web Vitals"
+  ],
+  "tags": [
+    "shimmer",
+    "skeleton",
+    "gpu",
+    "loading"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/animations-guide"
+  },
+  "pitfalls": [
+    "Using `background-position` keyframes triggers main-thread paint work on every single frame",
+    "Keeping fast bright flashing shimmers running under `prefers-reduced-motion: reduce`"
+  ],
+  "checklist": [
+    "Shimmer sweeps exclusively via `transform: translateX()`",
+    "Falls back to calm static surface tone when reduced motion is enabled"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/skeleton-shimmer-gpu-transform/SKILL.md"
+}

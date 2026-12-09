@@ -1,0 +1,52 @@
+{
+  "id": "surface-contrast-border-hairlines",
+  "name": "Subtle Hairline Borders & Surface Separation",
+  "title": "Subtle Hairline Borders & Surface Separation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Foundational",
+  "description": "Use translucent or low-contrast 1px borders (`color-mix` / rgba) so containers adapt gracefully across light, dark, and tinted surfaces.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "CSS Color 5",
+    "Visual Design Systems"
+  ],
+  "tags": [
+    "borders",
+    "hairlines",
+    "surfaces",
+    "polish"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/color-mix"
+  },
+  "pitfalls": [
+    "Using opaque harsh gray borders (#64748b) creates a heavy wireframe look that overpowers text",
+    "Zero border and zero lightness separation leaves cards bleeding invisibly into the page background"
+  ],
+  "checklist": [
+    "Container borders are subtle enough to frame structure without competing with typography",
+    "Interactive cards strengthen border contrast cleanly on hover and focus-visible"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/surface-contrast-border-hairlines/SKILL.md"
+}

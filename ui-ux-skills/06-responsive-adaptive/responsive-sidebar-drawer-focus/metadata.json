@@ -1,0 +1,52 @@
+{
+  "id": "responsive-sidebar-drawer-focus",
+  "name": "Responsive Navigation Drawer with Inert Background & Focus Return",
+  "title": "Responsive Navigation Drawer with Inert Background & Focus Return",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Collapse desktop sidebars into an accessible slide-over navigation drawer below `1024px` that marks background content `inert`, closes on route navigation and `Escape`, and returns focus to the hamburger button.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "WAI-ARIA APG Dialog",
+    "HTML inert attribute"
+  ],
+  "tags": [
+    "sidebar-drawer",
+    "mobile-nav",
+    "inert",
+    "focus-return"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert"
+  },
+  "pitfalls": [
+    "Leaving the mobile drawer open after the user taps a navigation link forces an extra manual dismiss tap",
+    "Allowing Tab focus to wander behind the open drawer into obscured page links"
+  ],
+  "checklist": [
+    "Closes automatically on route change, backdrop click, and `Escape` key",
+    "Caps drawer width with `max-w-[85vw]` so a clear tap-to-dismiss scrim stays visible"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-sidebar-drawer-focus/SKILL.md"
+}

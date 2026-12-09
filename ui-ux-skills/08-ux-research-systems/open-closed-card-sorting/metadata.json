@@ -1,0 +1,51 @@
+{
+  "id": "open-closed-card-sorting",
+  "name": "Information Architecture Validation via Open & Closed Card Sorting",
+  "title": "Information Architecture Validation via Open & Closed Card Sorting",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Information Architecture",
+  "difficulty": "Intermediate",
+  "description": "Run Open Card Sorting (participants group topics and invent labels) to discover natural mental categories, followed by Closed Card Sorting (participants place items into proposed domain names) to validate navigation taxonomies.",
+  "categories": [
+    "UX Research & Systems",
+    "Information Architecture"
+  ],
+  "standards": [
+    "NN/g Card Sorting Methodology"
+  ],
+  "tags": [
+    "card-sorting",
+    "information-architecture",
+    "taxonomy",
+    "navigation"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/card-sorting-definition/"
+  },
+  "pitfalls": [
+    "Giving cards identical keyword prefixes (\"API Auth\", \"API Billing\", \"API Search\") causes participants to sort mechanically by wording rather than meaning",
+    "Stopping after card sorting without validating findability via Tree Testing"
+  ],
+  "checklist": [
+    "Uses Open Sort to generate categories and Closed Sort to validate fixed navigation buckets",
+    "Reviews low-agreement (< 60%) items for ambiguous terminology"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/open-closed-card-sorting/SKILL.md"
+}

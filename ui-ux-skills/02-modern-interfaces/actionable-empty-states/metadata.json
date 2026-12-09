@@ -1,0 +1,52 @@
+{
+  "id": "actionable-empty-states",
+  "name": "Actionable Empty States (First-Use, Zero-Search, Error)",
+  "title": "Actionable Empty States (First-Use, Zero-Search, Error)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Loading & Empty States",
+  "difficulty": "Foundational",
+  "description": "Differentiate first-time onboarding empty states from zero-search-results states and always provide a concrete next action.",
+  "categories": [
+    "Modern Interfaces",
+    "Loading & Empty States"
+  ],
+  "standards": [
+    "Material Design 3",
+    "NN/g"
+  ],
+  "tags": [
+    "empty-state",
+    "zero-results",
+    "onboarding",
+    "ux-writing"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/empty-state-interface-design/"
+  },
+  "pitfalls": [
+    "Rendering a blank white void when an array is empty makes the app look crashed",
+    "Showing a \"Create first item\" CTA when the list is only empty because of an active search filter"
+  ],
+  "checklist": [
+    "First-use empty state explains value and provides a primary creation or import CTA",
+    "Zero-filter-results empty state names the active query and offers a one-click Reset button"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/actionable-empty-states/SKILL.md"
+}

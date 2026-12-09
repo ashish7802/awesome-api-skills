@@ -1,0 +1,51 @@
+{
+  "id": "react-use-optimistic-mutations",
+  "name": "Instant Mutation Feedback with React `useOptimistic`",
+  "title": "Instant Mutation Feedback with React `useOptimistic`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "React Concurrent UI",
+  "difficulty": "Advanced",
+  "description": "Display immediate optimistic UI updates for bookmarks, checklist toggles, and comment submissions via `useOptimistic`, automatically reverting cleanly if the async server action fails.",
+  "categories": [
+    "Advanced Frontend",
+    "React Concurrent UI"
+  ],
+  "standards": [
+    "React 19 Actions & Optimistic UI"
+  ],
+  "tags": [
+    "useOptimistic",
+    "optimistic-ui",
+    "react",
+    "mutations"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://react.dev/reference/react/useOptimistic"
+  },
+  "pitfalls": [
+    "Showing an optimistic success toast without handling rollback errors silently drops user data on network failure",
+    "Firing duplicate mutations when users double-click rapidly instead of disabling or coalescing in-flight requests"
+  ],
+  "checklist": [
+    "UI responds in `< 16ms` and automatically reconciles or displays an actionable retry on error",
+    "Distinguishes pending optimistic items cleanly when needed"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/react-use-optimistic-mutations/SKILL.md"
+}

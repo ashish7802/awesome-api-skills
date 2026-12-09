@@ -1,0 +1,51 @@
+{
+  "id": "toast-stack-entrance-choreography",
+  "name": "Stacked Notification Entrance & Collapse Motion",
+  "title": "Stacked Notification Entrance & Collapse Motion",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Intermediate",
+  "description": "Slide new notifications into a viewport corner with gentle scale+translateY while collapsing dismissed slots smoothly so remaining toasts glide into place.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "WAI-ARIA Live Regions"
+  ],
+  "tags": [
+    "toast-motion",
+    "stacking",
+    "notifications",
+    "choreography"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/"
+  },
+  "pitfalls": [
+    "Stacking 8 simultaneous toasts covers the entire right half of the screen—cap visible stack at 3 and collapse older entries",
+    "Animating toasts from outside the viewport width (`translateX(100vw)`) triggers horizontal scrollbars unless the container clips overflow"
+  ],
+  "checklist": [
+    "Visible toast queue caps cleanly at 3 items with safe viewport margin",
+    "Toast container never creates horizontal page overflow"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/toast-stack-entrance-choreography/SKILL.md"
+}

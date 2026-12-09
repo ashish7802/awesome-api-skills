@@ -1,0 +1,52 @@
+{
+  "id": "plain-language-scannable-formatting",
+  "name": "Inverted-Pyramid Scannable Content & Plain-Language Discipline",
+  "title": "Inverted-Pyramid Scannable Content & Plain-Language Discipline",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Foundational",
+  "description": "Front-load the key takeaway in the first sentence of every paragraph and section heading (Inverted Pyramid), keep paragraphs to 2–3 lines, and prefer short concrete words so scanning users absorb meaning in seconds.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "PlainLanguage.gov Guidelines",
+    "NN/g How Users Read on the Web"
+  ],
+  "tags": [
+    "plain-language",
+    "scannability",
+    "inverted-pyramid",
+    "content-design"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/how-users-read-on-the-web/"
+  },
+  "pitfalls": [
+    "Burying a critical warning (\"This action permanently revokes keys\") at the end of a 6-line paragraph ensures 80% of skimmers miss it",
+    "Starting 5 consecutive bullet items with the same filler phrase (\"Allows you to...\") slows scanning"
+  ],
+  "checklist": [
+    "First 2–3 words of headings and links carry the core distinguishing topic",
+    "Bold highlights scannable lead-ins selectively rather than emphasizing whole paragraphs"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/plain-language-scannable-formatting/SKILL.md"
+}

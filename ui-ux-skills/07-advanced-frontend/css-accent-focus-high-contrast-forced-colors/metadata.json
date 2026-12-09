@@ -1,0 +1,52 @@
+{
+  "id": "css-accent-focus-high-contrast-forced-colors",
+  "name": "Windows High Contrast & Forced Colors Resilience (`forced-colors`)",
+  "title": "Windows High Contrast & Forced Colors Resilience (`forced-colors`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Ensure custom buttons, focus rings, toggle switches, and SVG icons remain unmistakably visible when OS `forced-colors: active` strips background fills and box-shadows by using transparent `1px solid transparent` borders and system keywords.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Color Adjustment Module Level 1",
+    "WCAG 2.2 SC 1.4.11"
+  ],
+  "tags": [
+    "forced-colors",
+    "high-contrast",
+    "system-colors",
+    "accessibility"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors"
+  },
+  "pitfalls": [
+    "Relying solely on `box-shadow` for focus outlines or button boundaries makes controls disappear completely in Windows High Contrast Mode because forced colors strips `box-shadow`",
+    "Applying `forced-color-adjust: none` globally defeats the user’s accessibility preference"
+  ],
+  "checklist": [
+    "Every interactive button/card uses a real `border` (even `transparent`) and native `outline` for focus",
+    "Tested in Chrome DevTools Rendering panel with `Emulate CSS media feature forced-colors: active`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-accent-focus-high-contrast-forced-colors/SKILL.md"
+}

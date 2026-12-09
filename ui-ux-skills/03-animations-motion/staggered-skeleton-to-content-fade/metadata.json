@@ -1,0 +1,51 @@
+{
+  "id": "staggered-skeleton-to-content-fade",
+  "name": "Smooth Skeleton-to-Content Crossfade",
+  "title": "Smooth Skeleton-to-Content Crossfade",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Foundational",
+  "description": "Fade resolved real content cleanly in over 160ms once data loads so transitioning from skeleton placeholders to live cards feels seamless rather than flickering.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "Perceived Performance"
+  ],
+  "tags": [
+    "skeleton",
+    "crossfade",
+    "loading-transition",
+    "polish"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/cls"
+  },
+  "pitfalls": [
+    "Adding vertical `translateY(24px)` movement when swapping skeletons for live data makes the layout look like it shifted",
+    "Running fade-in on already-cached instant renders causes unnecessary flash"
+  ],
+  "checklist": [
+    "Uses subtle pure opacity settle (`0 → 1`) with zero positional shift",
+    "Skips fade when data is already hydrated synchronously"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/staggered-skeleton-to-content-fade/SKILL.md"
+}

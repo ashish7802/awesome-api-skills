@@ -54,5 +54,19 @@
     "email",
     "queues",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "resend",
+      "type": "integrates_with"
+    },
+    {
+      "target": "twilio",
+      "type": "integrates_with"
+    },
+    {
+      "target": "slack",
+      "type": "integrates_with"
+    }
   ]
 }

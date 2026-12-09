@@ -1,0 +1,51 @@
+{
+  "id": "responsive-svg-viewbox-scaling",
+  "name": "Crisp Responsive SVG Diagrams (`viewBox` + `preserveAspectRatio`)",
+  "title": "Crisp Responsive SVG Diagrams (`viewBox` + `preserveAspectRatio`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Foundational",
+  "description": "Always define explicit `viewBox`, avoid fixed pixel widths on fluid diagrams, and use `vector-effect=\"non-scaling-stroke\"` when preserving crisp 1px hairlines across scales.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "SVG 2 Specification"
+  ],
+  "tags": [
+    "svg",
+    "viewbox",
+    "responsive-svg",
+    "diagrams"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/viewBox"
+  },
+  "pitfalls": [
+    "Setting `width=\"600\" height=\"240\"` without `viewBox` crops the right half of the SVG on mobile screens",
+    "Scaling an architecture diagram containing 10px text down by 50% on mobile makes labels completely unreadable—simplify or stack diagram vertically on phones"
+  ],
+  "checklist": [
+    "Every fluid SVG defines `viewBox` and `max-width: 100%; height: auto;`",
+    "Diagram text remains legible on 390px viewports"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-svg-viewbox-scaling/SKILL.md"
+}

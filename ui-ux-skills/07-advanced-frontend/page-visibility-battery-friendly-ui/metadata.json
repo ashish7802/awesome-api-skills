@@ -1,0 +1,51 @@
+{
+  "id": "page-visibility-battery-friendly-ui",
+  "name": "Battery-Friendly Polling & Animations via Page Visibility API",
+  "title": "Battery-Friendly Polling & Animations via Page Visibility API",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Rendering Performance",
+  "difficulty": "Intermediate",
+  "description": "Pause background intervals, live metric tickers, and `requestAnimationFrame` canvas loops when `document.hidden` becomes `true` via the `visibilitychange` event, resuming cleanly when the user returns.",
+  "categories": [
+    "Advanced Frontend",
+    "Rendering Performance"
+  ],
+  "standards": [
+    "W3C Page Visibility Level 2"
+  ],
+  "tags": [
+    "visibilitychange",
+    "battery",
+    "polling",
+    "performance"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API"
+  },
+  "pitfalls": [
+    "Leaving 1-second `setInterval` polling running in 15 background browser tabs drains laptop batteries and triggers API rate limits",
+    "Using `window.onblur` instead of `visibilitychange` pauses dashboards whenever the user clicks a second monitor while still watching the chart"
+  ],
+  "checklist": [
+    "Pauses expensive polling and WebGL/Canvas loops when `document.hidden === true`",
+    "Triggers an immediate fresh sync when returning to a stale tab"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/page-visibility-battery-friendly-ui/SKILL.md"
+}

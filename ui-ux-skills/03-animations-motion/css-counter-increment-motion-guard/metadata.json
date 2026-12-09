@@ -1,0 +1,52 @@
+{
+  "id": "css-counter-increment-motion-guard",
+  "name": "Zero-Jank Sticky Progress & Scroll-Padding Coordination",
+  "title": "Zero-Jank Sticky Progress & Scroll-Padding Coordination",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Intermediate",
+  "description": "Coordinate `scroll-padding-top`, sticky headers, and scroll-driven indicators so smooth scrolling and keyboard focus sweeps never hide active elements.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "CSS Scroll Snap",
+    "WCAG 2.2 SC 2.4.11"
+  ],
+  "tags": [
+    "scroll-padding",
+    "sticky",
+    "focus-not-obscured",
+    "scroll"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-padding-top"
+  },
+  "pitfalls": [
+    "Setting `scroll-margin-top` on headings only while forgetting `scroll-padding-top` on `:root` still allows Tab-focused inputs to scroll underneath sticky navbars",
+    "Forgetting to update `--header-height` on mobile when a secondary mobile tab bar adds 40px to header height"
+  ],
+  "checklist": [
+    "Sets `:root { scroll-padding-top: ... }` dynamically matching responsive header height",
+    "Verified by Tabbing backward through an entire long page with zero obscured focus rings"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-counter-increment-motion-guard/SKILL.md"
+}

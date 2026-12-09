@@ -1,0 +1,52 @@
+{
+  "id": "moderated-usability-testing-script",
+  "name": "Non-Leading Moderated Usability Testing & Task Scenarios",
+  "title": "Non-Leading Moderated Usability Testing & Task Scenarios",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Usability Testing",
+  "difficulty": "Foundational",
+  "description": "Write realistic, goal-oriented usability test scenarios (\"Find an authentication skill supporting Claude Code and copy its prompt\") without embedding UI label hints (\"Click the Filter pill\"), observing behavior over opinions.",
+  "categories": [
+    "UX Research & Systems",
+    "Usability Testing"
+  ],
+  "standards": [
+    "ISO 9241-11 Usability",
+    "NN/g Usability Testing 101"
+  ],
+  "tags": [
+    "usability-testing",
+    "task-scenarios",
+    "research",
+    "moderation"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/usability-testing-101/"
+  },
+  "pitfalls": [
+    "Using exact button labels from the interface inside the task prompt tests reading comprehension instead of real discoverability",
+    "Explaining how the UI works mid-task or defending design decisions biases participant behavior"
+  ],
+  "checklist": [
+    "Tests 5 representative users per iteration to uncover ~85% of major usability barriers",
+    "Uses open-ended neutral probes (\"What did you expect to happen there?\") instead of leading questions"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/moderated-usability-testing-script/SKILL.md"
+}

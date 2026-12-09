@@ -1,0 +1,51 @@
+{
+  "id": "css-overflow-clip-vs-hidden",
+  "name": "Sticky-Safe Clipping with `overflow: clip`",
+  "title": "Sticky-Safe Clipping with `overflow: clip`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Intermediate",
+  "description": "Replace `overflow-x: hidden` on page wrappers with `overflow-x: clip` so decorative glows or off-canvas graphics are clipped cleanly without creating a scroll container that breaks `position: sticky` descendants.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Overflow Module Level 3"
+  ],
+  "tags": [
+    "overflow-clip",
+    "position-sticky",
+    "overflow",
+    "layout"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow#clip"
+  },
+  "pitfalls": [
+    "Setting `overflow-x: hidden` on `main` or `body` silently coerces `overflow-y` to `auto`, breaking every nested `position: sticky` element",
+    "Assuming `overflow: clip` allows programmatic `element.scrollTo()`—clipped boxes cannot scroll programmatically"
+  ],
+  "checklist": [
+    "Never puts `overflow: hidden` on ancestors of `position: sticky` navbars or TOCs",
+    "Uses `overflow-x: clip` for bleed containment on layout wrappers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-overflow-clip-vs-hidden/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "exit-animations-unmount-lifecycle",
+  "name": "Clean Exit Animations Before DOM Unmount",
+  "title": "Clean Exit Animations Before DOM Unmount",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Choreography",
+  "difficulty": "Intermediate",
+  "description": "Keep departing toasts, modals, and list rows mounted until their brief exit transition finishes (via `onAnimationEnd`, `@starting-style`, or `AnimatePresence`) without blocking re-entry.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Choreography"
+  ],
+  "standards": [
+    "React / CSS Transitions"
+  ],
+  "tags": [
+    "exit-animation",
+    "unmount",
+    "animate-presence",
+    "lifecycle"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://motion.dev/docs/react-animate-presence"
+  },
+  "pitfalls": [
+    "Relying purely on `onTransitionEnd` without a timeout fallback leaves elements stuck forever when `prefers-reduced-motion` disables transitions",
+    "Leaving pointer events enabled on a fading-out modal blocks clicks on underlying UI during exit"
+  ],
+  "checklist": [
+    "Exiting overlays immediately apply `pointer-events: none` and `inert`",
+    "Safety timeout matches or skips cleanly when reduced motion is enabled"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/exit-animations-unmount-lifecycle/SKILL.md"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "parallax-compositor-safe",
+  "name": "Jank-Free Subtle Parallax Depth (Without Scroll-Jacking)",
+  "title": "Jank-Free Subtle Parallax Depth (Without Scroll-Jacking)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Intermediate",
+  "description": "Create subtle foreground/background parallax strictly with compositor `translateY` tied to CSS `view()` timeline, keeping offsets subtle (<= 40px) and disabling on mobile/reduced-motion.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "Scroll-Driven Animations",
+    "WCAG 2.2 SC 2.3.3"
+  ],
+  "tags": [
+    "parallax",
+    "scroll-motion",
+    "depth",
+    "compositor"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline/view"
+  },
+  "pitfalls": [
+    "Overriding native wheel/trackpad scrolling with custom smooth-scroll JS breaks inertia, touchpads, and accessibility tools",
+    "Applying aggressive 300px parallax offsets causes severe motion sickness and clips content boundaries"
+  ],
+  "checklist": [
+    "Never hijacks native browser scroll physics",
+    "Automatically disabled under `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/parallax-compositor-safe/SKILL.md"
+}

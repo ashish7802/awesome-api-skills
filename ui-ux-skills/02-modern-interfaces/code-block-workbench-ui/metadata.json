@@ -1,0 +1,51 @@
+{
+  "id": "code-block-workbench-ui",
+  "name": "Developer Code Block with Language Header & Copy Feedback",
+  "title": "Developer Code Block with Language Header & Copy Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Developer Interfaces",
+  "difficulty": "Foundational",
+  "description": "Render syntax blocks inside a crisp headered frame showing filename/language, horizontal scroll containment, and accessible Copy button with 2-second confirmation.",
+  "categories": [
+    "Modern Interfaces",
+    "Developer Interfaces"
+  ],
+  "standards": [
+    "Developer Documentation UX"
+  ],
+  "tags": [
+    "code-block",
+    "copy-button",
+    "syntax",
+    "docs"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre"
+  },
+  "pitfalls": [
+    "Omitting `overflow-x-auto` on `<pre>` causes long code lines to break page width on mobile",
+    "Including shell prompt `$ ` characters inside the copied text forces developers to manually delete `$ ` after pasting"
+  ],
+  "checklist": [
+    "Copy button copies clean executable code without shell prompts or line numbers",
+    "Copy button announces or displays clear \"Copied!\" confirmation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/code-block-workbench-ui/SKILL.md"
+}

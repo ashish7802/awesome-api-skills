@@ -1,0 +1,51 @@
+{
+  "id": "aria-apg-switch-vs-checkbox",
+  "name": "WAI-ARIA Switch (`role=\"switch\"`) vs Checkbox Semantics",
+  "title": "WAI-ARIA Switch (`role=\"switch\"`) vs Checkbox Semantics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "WAI-ARIA Widgets",
+  "difficulty": "Foundational",
+  "description": "Use `role=\"switch\"` with `aria-checked=\"true|false\"` for immediate on/off binary settings, and reserve `<input type=\"checkbox\">` for multi-selection or form-submitted options.",
+  "categories": [
+    "Accessibility (a11y)",
+    "WAI-ARIA Widgets"
+  ],
+  "standards": [
+    "WAI-ARIA APG Switch"
+  ],
+  "tags": [
+    "aria-switch",
+    "checkbox",
+    "aria-checked",
+    "apg"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/"
+  },
+  "pitfalls": [
+    "Never include `aria-checked=\"mixed\"` on `role=\"switch\"` (switches are strictly binary `true`/`false`)",
+    "Using `<div>` without Space/Enter keydown support instead of native `<button role=\"switch\">`"
+  ],
+  "checklist": [
+    "Toggle operates via both Space and Enter keys",
+    "State is clearly conveyed via `aria-checked` and visual track/thumb contrast"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/aria-apg-switch-vs-checkbox/SKILL.md"
+}

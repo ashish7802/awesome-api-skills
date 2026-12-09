@@ -1,0 +1,51 @@
+{
+  "id": "smart-clipboard-copy-fallback",
+  "name": "Resilient Clipboard Copy with Iframe Fallback & Feedback",
+  "title": "Resilient Clipboard Copy with Iframe Fallback & Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Foundational",
+  "description": "Wrap `navigator.clipboard.writeText()` in async try/catch with a fallback copy path and clear 2-second visual confirmation so copy buttons never fail silently in sandboxed iframes.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "Clipboard API"
+  ],
+  "tags": [
+    "clipboard",
+    "copy",
+    "iframe",
+    "feedback"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText"
+  },
+  "pitfalls": [
+    "Calling `navigator.clipboard.writeText()` without `.catch()` throws unhandled rejections in restricted iframe or HTTP contexts",
+    "Failing to reset \"Copied!\" feedback state if the user switches tabs or inspects another item"
+  ],
+  "checklist": [
+    "Never throws unhandled promise rejections on permission denial",
+    "Provides visible and accessible confirmation (\"Copied!\") for ~2 seconds"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/smart-clipboard-copy-fallback/SKILL.md"
+}

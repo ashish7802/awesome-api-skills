@@ -1,0 +1,51 @@
+{
+  "id": "gsap-scrolltrigger-timeline",
+  "name": "GSAP ScrollTrigger Cleanup with `gsap.context()` & `matchMedia()`",
+  "title": "GSAP ScrollTrigger Cleanup with `gsap.context()` & `matchMedia()`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Libraries",
+  "difficulty": "Advanced",
+  "description": "Scope GSAP timelines cleanly inside `gsap.context()` / `gsap.matchMedia()` so React StrictMode double-mounts and reduced-motion preferences revert cleanly with zero leaks.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Libraries"
+  ],
+  "standards": [
+    "GSAP 3 Best Practices"
+  ],
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "react-cleanup",
+    "timelines"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://gsap.com/resources/React/"
+  },
+  "pitfalls": [
+    "Calling `gsap.from(..., { opacity: 0 })` without reverting in React 18 StrictMode leaves elements permanently stuck at `opacity: 0`",
+    "Forgetting `ScrollTrigger.refresh()` after dynamic accordion or image height changes misaligns trigger markers"
+  ],
+  "checklist": [
+    "All GSAP animations live inside `gsap.matchMedia()` or `useGSAP()` with automatic cleanup",
+    "ScrollTrigger timelines gracefully skip under `prefers-reduced-motion: reduce`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/gsap-scrolltrigger-timeline/SKILL.md"
+}

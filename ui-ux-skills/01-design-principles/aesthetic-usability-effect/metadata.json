@@ -1,0 +1,52 @@
+{
+  "id": "aesthetic-usability-effect",
+  "name": "Aesthetic-Usability Effect",
+  "title": "Aesthetic-Usability Effect",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Invest in typographic rhythm, surface alignment, and calm color harmony because users perceive refined interfaces as more trustworthy and usable.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "NN/g"
+  ],
+  "tags": [
+    "aesthetics",
+    "trust",
+    "polish",
+    "craft"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/aesthetic-usability-effect/"
+  },
+  "pitfalls": [
+    "Using aesthetics to mask broken usability, low contrast, or missing keyboard support",
+    "Mixing incompatible corner radii (e.g., 24px pills next to sharp 2px inputs) undermines cohesion"
+  ],
+  "checklist": [
+    "Nested corner radii follow R_outer = R_inner + padding for optical harmony",
+    "Visual polish never sacrifices text contrast, tap target size, or functional clarity"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/aesthetic-usability-effect/SKILL.md"
+}

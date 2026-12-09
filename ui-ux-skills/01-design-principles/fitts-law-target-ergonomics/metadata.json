@@ -1,0 +1,53 @@
+{
+  "id": "fitts-law-target-ergonomics",
+  "name": "Fitts's Law & Interactive Target Ergonomics",
+  "title": "Fitts's Law & Interactive Target Ergonomics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Foundational",
+  "description": "Size primary actions generously and position them close to the user’s cursor or thumb trajectory to minimize acquisition time and mis-taps.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "WCAG 2.2 SC 2.5.8",
+    "Apple HIG"
+  ],
+  "tags": [
+    "fitts-law",
+    "hit-targets",
+    "ergonomics",
+    "buttons"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/fittss-law/"
+  },
+  "pitfalls": [
+    "Making only an 14px icon clickable while leaving the surrounding button padding inert causes missed taps",
+    "Placing destructive \"Delete\" actions directly adjacent to \"Save\" increases accidental error rates"
+  ],
+  "checklist": [
+    "Touch targets meet >= 44x44px (Apple HIG) or >= 24x24px minimum with spacing (WCAG 2.2 AA)",
+    "Primary submit actions sit close to the last interacted form field or sticky footer"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/fitts-law-target-ergonomics/SKILL.md"
+}

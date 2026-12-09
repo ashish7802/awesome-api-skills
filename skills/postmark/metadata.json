@@ -53,5 +53,15 @@
     "communications",
     "webhooks",
     "auth"
+  ],
+  "relationships": [
+    {
+      "target": "resend",
+      "type": "alternative_to"
+    },
+    {
+      "target": "sendgrid",
+      "type": "alternative_to"
+    }
   ]
 }

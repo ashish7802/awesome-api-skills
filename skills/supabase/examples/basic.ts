@@ -1,1 +1,0 @@
-console.log('Initialize Supabase API');\n

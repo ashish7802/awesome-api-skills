@@ -1,0 +1,51 @@
+{
+  "id": "css-accent-outline-offset-focus",
+  "name": "Two-Tone Accessible Focus Halos (`outline-offset` + `box-shadow`)",
+  "title": "Two-Tone Accessible Focus Halos (`outline-offset` + `box-shadow`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Foundational",
+  "description": "Guarantee focus rings remain unmistakably visible on BOTH dark and light surfaces—including photographic cards and colored buttons—by pairing a dark inner gap with a bright outer `outline` via `outline-offset: 2px`.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.13 Focus Appearance"
+  ],
+  "tags": [
+    "outline-offset",
+    "focus-ring",
+    "wcag-2-2",
+    "dual-contrast"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html"
+  },
+  "pitfalls": [
+    "Drawing a blue focus outline flush (`outline-offset: 0`) against a blue primary button makes focus nearly invisible",
+    "Using `overflow: hidden` on a button’s tight parent container clips outer `outline-offset` rings"
+  ],
+  "checklist": [
+    "Focus ring stays clearly visible over both dark slate cards and bright sky-blue CTA buttons",
+    "Parent containers leave `>= 4px` breathing room so focus rings are never clipped"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-accent-outline-offset-focus/SKILL.md"
+}

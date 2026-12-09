@@ -1,0 +1,51 @@
+{
+  "id": "canvas-2d-hidpi-dpr-scaling",
+  "name": "Razor-Sharp HiDPI Canvas 2D Scaling (`devicePixelRatio`)",
+  "title": "Razor-Sharp HiDPI Canvas 2D Scaling (`devicePixelRatio`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Graphics & Spatial UI",
+  "difficulty": "Intermediate",
+  "description": "Multiply the `<canvas>` backing buffer (`width`/`height`) by `window.devicePixelRatio` while keeping CSS layout size in logical pixels and applying `ctx.setTransform(dpr, 0, 0, dpr, 0, 0)` so Retina displays render razor-sharp strokes and labels.",
+  "categories": [
+    "Advanced Frontend",
+    "Graphics & Spatial UI"
+  ],
+  "standards": [
+    "HTML Living Standard — Canvas 2D Context"
+  ],
+  "tags": [
+    "canvas",
+    "hidpi",
+    "devicePixelRatio",
+    "retina"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio"
+  },
+  "pitfalls": [
+    "Drawing to a canvas without DPR scaling produces blurry, smeared text on every MacBook, iPhone, and modern Android screen",
+    "Using `ctx.scale(dpr, dpr)` repeatedly on every resize instead of `ctx.setTransform(dpr, 0, 0, dpr, 0, 0)` compounds the scale exponentially"
+  ],
+  "checklist": [
+    "Caps DPR at `2` on huge canvases to avoid excessive GPU fill-rate memory usage on 3x phones",
+    "Uses `setTransform` (not cumulative `scale`) whenever resizing the canvas"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/canvas-2d-hidpi-dpr-scaling/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mutation-observer-dom-sync",
+  "name": "Scoped DOM Attribute & Subtree Observation (`MutationObserver`)",
+  "title": "Scoped DOM Attribute & Subtree Observation (`MutationObserver`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Browser Observer APIs",
+  "difficulty": "Advanced",
+  "description": "React cleanly to third-party DOM attribute changes (e.g., `data-theme` flips on `<html>` or injected embedded nodes) using a narrowly scoped `MutationObserver` with explicit `attributeFilter`.",
+  "categories": [
+    "Advanced Frontend",
+    "Browser Observer APIs"
+  ],
+  "standards": [
+    "WHATWG DOM Standard — MutationObserver"
+  ],
+  "tags": [
+    "MutationObserver",
+    "dom",
+    "theme-sync",
+    "observers"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver"
+  },
+  "pitfalls": [
+    "Observing `document.body` with `{ subtree: true, childList: true, attributes: true }` fires thousands of microtask callbacks per second during React renders",
+    "Mutating observed attributes inside the observer callback without a guard causes infinite feedback loops"
+  ],
+  "checklist": [
+    "Always narrows observation with `attributeFilter` and avoids full-document `subtree: true`",
+    "Calls `mo.disconnect()` cleanly on component teardown"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/mutation-observer-dom-sync/SKILL.md"
+}

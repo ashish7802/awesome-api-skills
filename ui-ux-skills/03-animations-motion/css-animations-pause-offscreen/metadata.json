@@ -1,0 +1,52 @@
+{
+  "id": "css-animations-pause-offscreen",
+  "name": "Pausing Off-Screen Infinite CSS Animations",
+  "title": "Pausing Off-Screen Infinite CSS Animations",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Intermediate",
+  "description": "Toggle `animation-play-state: paused` on decorative looping loaders, gradients, or charts whenever they leave the viewport to save battery and GPU cycles.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "IntersectionObserver",
+    "CSS Animations"
+  ],
+  "tags": [
+    "animation-play-state",
+    "battery",
+    "performance",
+    "offscreen"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state"
+  },
+  "pitfalls": [
+    "Running 15 infinite CSS pulse/orbit animations down a long landing page wastes continuous GPU compositing even while scrolled away",
+    "Forgetting to disconnect the `IntersectionObserver` on component unmount"
+  ],
+  "checklist": [
+    "Every off-screen looping decoration pauses automatically",
+    "Observer cleans up cleanly on unmount"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-animations-pause-offscreen/SKILL.md"
+}

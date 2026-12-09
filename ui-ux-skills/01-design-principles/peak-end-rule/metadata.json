@@ -1,0 +1,52 @@
+{
+  "id": "peak-end-rule",
+  "name": "Peak-End Rule in User Journeys",
+  "title": "Peak-End Rule in User Journeys",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Laws of UX",
+  "difficulty": "Intermediate",
+  "description": "Design memorable high-craft confirmation moments and empathetic error recovery at the emotional peak and end of key workflows.",
+  "categories": [
+    "Design Principles",
+    "Laws of UX"
+  ],
+  "standards": [
+    "Laws of UX",
+    "NN/g"
+  ],
+  "tags": [
+    "peak-end",
+    "delight",
+    "confirmation",
+    "journey"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://lawsofux.com/peak-end-rule/"
+  },
+  "pitfalls": [
+    "Ending a checkout or deployment with a bare generic \"Success\" toast and a dead-end screen",
+    "Leaving unhandled raw HTTP 500 stack traces as the final impression of a failed action"
+  ],
+  "checklist": [
+    "Completion screens summarize what happened and offer the logical next action",
+    "Error states clearly explain recovery steps without blaming the user"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/peak-end-rule/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "first-rule-of-aria",
+  "name": "First Rule of ARIA: Native HTML Before Custom Roles",
+  "title": "First Rule of ARIA: Native HTML Before Custom Roles",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Semantic HTML",
+  "difficulty": "Foundational",
+  "description": "Always use native `<button>`, `<a href>`, `<input>`, `<select>`, and `<dialog>` instead of `<div role=\"button\">`—native elements provide free keyboard, focus, form, and accessibility semantics.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Semantic HTML"
+  ],
+  "standards": [
+    "W3C Using ARIA — Rule 1"
+  ],
+  "tags": [
+    "first-rule-aria",
+    "native-html",
+    "buttons",
+    "semantics"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/TR/using-aria/#rule1"
+  },
+  "pitfalls": [
+    "Using `<a href=\"#\">` or `<div onClick>` for in-page actions instead of `<button type=\"button\">`",
+    "Putting redundant roles like `<button role=\"button\">` or `<nav role=\"navigation\">` clutters markup unnecessarily"
+  ],
+  "checklist": [
+    "Zero clickable `<div>` or `<span>` controls exist in interactive components",
+    "Links (`<a href>`) navigate URLs; buttons (`<button>`) trigger actions or open overlays"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/first-rule-of-aria/SKILL.md"
+}

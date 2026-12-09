@@ -1,0 +1,51 @@
+{
+  "id": "inclusive-persona-spectrums",
+  "name": "Inclusive Design Using Ability Spectrums (Permanent, Temporary, Situational)",
+  "title": "Inclusive Design Using Ability Spectrums (Permanent, Temporary, Situational)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Ethical & Inclusive UX",
+  "difficulty": "Foundational",
+  "description": "Design for situational and temporary constraints alongside permanent disabilities (e.g., one-handed parent holding a baby + arm injury + one-arm amputee; bright sunlight glare + low vision) following Microsoft’s Inclusive Design methodology.",
+  "categories": [
+    "UX Research & Systems",
+    "Ethical & Inclusive UX"
+  ],
+  "standards": [
+    "Microsoft Inclusive Design Toolkit"
+  ],
+  "tags": [
+    "inclusive-design",
+    "persona-spectrum",
+    "accessibility",
+    "empathy"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://inclusive.microsoft.design/"
+  },
+  "pitfalls": [
+    "Treating accessibility as an edge case for \"1% of users\" ignores that 100% of users experience situational glare, noisy spaces, or one-handed mobile use daily",
+    "Building static marketing personas focused on age/hobbies instead of real environmental & ability constraints"
+  ],
+  "checklist": [
+    "Verifies legibility in high glare, one-handed mobile reach, and mute/captioned playback",
+    "Designs captions, keyboard shortcuts, and high-contrast tokens as core product features"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/inclusive-persona-spectrums/SKILL.md"
+}

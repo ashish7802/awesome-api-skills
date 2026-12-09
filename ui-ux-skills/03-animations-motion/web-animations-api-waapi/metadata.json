@@ -1,0 +1,51 @@
+{
+  "id": "web-animations-api-waapi",
+  "name": "Web Animations API (`element.animate()`) Control & Playback",
+  "title": "Web Animations API (`element.animate()`) Control & Playback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Browser Native Motion",
+  "difficulty": "Intermediate",
+  "description": "Orchestrate cancelable, reversible, promise-awaited compositor animations directly in TypeScript via `element.animate()` with `.finished`, `.reverse()`, and `.cancel()`.",
+  "categories": [
+    "Animations & Motion",
+    "Browser Native Motion"
+  ],
+  "standards": [
+    "W3C Web Animations API"
+  ],
+  "tags": [
+    "waapi",
+    "element-animate",
+    "javascript-motion",
+    "promises"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API"
+  },
+  "pitfalls": [
+    "Leaving `fill: \"forwards\"` animations lingering on permanent elements locks properties at higher cascade priority than CSS hover rules—call `anim.commitStyles(); anim.cancel()` instead",
+    "Forgetting to catch rejected `.finished` promises when an animation is canceled mid-flight causes unhandled promise rejections"
+  ],
+  "checklist": [
+    "Handles `.finished.catch(() => {})` gracefully on interruption",
+    "Cleans up `fill: \"forwards\"` or commits styles cleanly after completion"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/web-animations-api-waapi/SKILL.md"
+}

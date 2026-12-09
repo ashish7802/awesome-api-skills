@@ -1,0 +1,52 @@
+{
+  "id": "spring-physics-dynamics",
+  "name": "Interruptible Spring Physics (Stiffness, Damping, Mass)",
+  "title": "Interruptible Spring Physics (Stiffness, Damping, Mass)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Physics Motion",
+  "difficulty": "Intermediate",
+  "description": "Configure velocity-preserving springs so rapid user interruptions (canceling a drag or toggling a menu mid-flight) redirect smoothly without teleporting.",
+  "categories": [
+    "Animations & Motion",
+    "Physics Motion"
+  ],
+  "standards": [
+    "Apple HIG Motion",
+    "Framer Motion / React Spring"
+  ],
+  "tags": [
+    "spring-physics",
+    "interruptible",
+    "velocity",
+    "damping"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.apple.com/design/human-interface-guidelines/motion"
+  },
+  "pitfalls": [
+    "Setting low damping (<15) makes panels wobble endlessly and delays pointer targeting after settle",
+    "Duration-based timelines reset velocity to zero on mid-flight reversal instead of preserving momentum"
+  ],
+  "checklist": [
+    "Interactive gestures (drag, swipe, toggle) preserve release velocity into spring settle",
+    "Critically damped or slightly under-damped springs settle cleanly in <= 350ms"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/spring-physics-dynamics/SKILL.md"
+}

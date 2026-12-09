@@ -1,0 +1,52 @@
+{
+  "id": "affordances-and-signifiers",
+  "name": "Affordances & Perceptible Signifiers",
+  "title": "Affordances & Perceptible Signifiers",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Interaction Principles",
+  "difficulty": "Foundational",
+  "description": "Communicate exactly how every element can be interacted with using unmistakable visual signifiers (hover, cursor, handles, underlines).",
+  "categories": [
+    "Design Principles",
+    "Interaction Principles"
+  ],
+  "standards": [
+    "Don Norman Design Principles",
+    "NN/g"
+  ],
+  "tags": [
+    "affordance",
+    "signifiers",
+    "norman",
+    "usability"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/signifiers-not-affordances/"
+  },
+  "pitfalls": [
+    "Removing link underlines in body copy so users cannot tell links from colored emphasis text",
+    "Hiding drag-and-drop reorder capability without a visible grip handle signifier"
+  ],
+  "checklist": [
+    "Inline text links are underlined or unmistakably differentiated without relying on hover alone",
+    "Draggable, resizable, and expandable controls expose clear visual handles"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/affordances-and-signifiers/SKILL.md"
+}

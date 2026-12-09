@@ -1,0 +1,51 @@
+{
+  "id": "css-accent-color-native-inputs",
+  "name": "Branded Native Form Controls with `accent-color`",
+  "title": "Branded Native Form Controls with `accent-color`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Foundational",
+  "description": "Brand native `<input type=\"checkbox\">`, radio buttons, range sliders, and `<progress>` bars in one CSS line (`accent-color: #0ea5e9;`) while preserving native accessibility, keyboard focus, and contrast.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Basic User Interface Module Level 4"
+  ],
+  "tags": [
+    "accent-color",
+    "checkbox",
+    "radio",
+    "forms"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/accent-color"
+  },
+  "pitfalls": [
+    "Replacing native checkboxes with custom `<div>` controls often breaks Spacebar toggling, indeterminate states, and Windows High Contrast mode",
+    "Picking a very low-contrast accent color reduces checkbox checkmark visibility in browsers that compute foreground contrast automatically"
+  ],
+  "checklist": [
+    "Uses `accent-color` before building custom form control replacements",
+    "Verifies checkmark legibility in both light and dark color schemes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-accent-color-native-inputs/SKILL.md"
+}

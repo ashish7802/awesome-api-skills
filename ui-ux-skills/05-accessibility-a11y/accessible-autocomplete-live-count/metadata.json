@@ -1,0 +1,52 @@
+{
+  "id": "accessible-autocomplete-live-count",
+  "name": "Announcing Filtered Search & Autocomplete Result Counts",
+  "title": "Announcing Filtered Search & Autocomplete Result Counts",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Screen Readers",
+  "difficulty": "Intermediate",
+  "description": "Pair live filter bars and comboboxes with a debounced polite status announcement (\"14 skills found\" / \"No matching skills\") so blind users hear filter feedback immediately.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Screen Readers"
+  ],
+  "standards": [
+    "WAI-ARIA Combobox APG",
+    "WCAG 2.2 SC 4.1.3 Status Messages"
+  ],
+  "tags": [
+    "status-messages",
+    "wcag-4-1-3",
+    "search-a11y",
+    "aria-live"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  },
+  "pitfalls": [
+    "Updating search result grids silently without a live `<output>` leaves blind users thinking typing did nothing",
+    "Announcing every character immediately while the user is still typing fast—debounce announcements slightly (~300ms) for remote searches"
+  ],
+  "checklist": [
+    "Visible result count lives inside `<output aria-live=\"polite\">`",
+    "Zero-result states clearly announce that 0 items matched"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/accessible-autocomplete-live-count/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "trust-signifiers-transparency",
+  "name": "Trust Signifiers & Transparent Proof Cues",
+  "title": "Trust Signifiers & Transparent Proof Cues",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Intermediate",
+  "description": "Build immediate credibility with verifiable signals—exact timestamps, clear verification tiers, official source links, and honest empty/error states.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "NN/g Credibility Guidelines"
+  ],
+  "tags": [
+    "trust",
+    "credibility",
+    "transparency",
+    "verification"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/trustworthy-design/"
+  },
+  "pitfalls": [
+    "Displaying fabricated metrics, fake testimonials, or hardcoded \"99.99%\" badges erodes developer trust instantly",
+    "Hiding pricing, limits, or error causes behind vague marketing copy"
+  ],
+  "checklist": [
+    "All displayed metrics reflect real measured data or cite official published documentation",
+    "Verification dates and authoritative references are directly inspectable"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/trust-signifiers-transparency/SKILL.md"
+}

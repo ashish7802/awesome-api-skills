@@ -1,0 +1,52 @@
+{
+  "id": "data-table-ux-design-standards",
+  "name": "Enterprise Data Table UX Standards (Alignment, Sorting, Density)",
+  "title": "Enterprise Data Table UX Standards (Alignment, Sorting, Density)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Interaction Architecture",
+  "difficulty": "Intermediate",
+  "description": "Left-align text columns, right-align numeric/currency columns with `tabular-nums`, keep headers sticky on scroll, display clear `aria-sort` indicators, and preserve row scannability with subtle hover highlights rather than heavy grid cages.",
+  "categories": [
+    "UX Research & Systems",
+    "Interaction Architecture"
+  ],
+  "standards": [
+    "NN/g Data Tables Design Guidelines",
+    "WAI-ARIA Table Pattern"
+  ],
+  "tags": [
+    "data-tables",
+    "alignment",
+    "sorting",
+    "enterprise-ux"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/data-tables/"
+  },
+  "pitfalls": [
+    "Center-aligning every column in a data table destroys vertical eye-scanning lines for both text and numbers",
+    "Putting clickable sort handlers directly on `<th>` without an inner `<button>` makes column sorting unreachable via keyboard"
+  ],
+  "checklist": [
+    "Text left-aligned, numbers right-aligned with `tabular-nums`, headers matched to column alignment",
+    "Sortable column headers use `<button>` inside `<th>` and announce `aria-sort`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/data-table-ux-design-standards/SKILL.md"
+}

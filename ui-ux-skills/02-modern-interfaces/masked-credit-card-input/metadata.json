@@ -1,0 +1,52 @@
+{
+  "id": "masked-credit-card-input",
+  "name": "Formatted Payment & Masked Input Ergonomics",
+  "title": "Formatted Payment & Masked Input Ergonomics",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Auto-format card groups, expiration (`MM / YY`), and currency inputs while preserving caret position and native browser payment autofill.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "HTML Autofill Spec",
+    "Baymard Checkout UX"
+  ],
+  "tags": [
+    "checkout",
+    "payment-input",
+    "masking",
+    "autofill"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/payment-and-address-form-best-practices"
+  },
+  "pitfalls": [
+    "Jumping the text cursor to the end of the field when a user edits a digit in the middle of a masked input",
+    "Splitting expiration date into two non-standard dropdowns instead of one `autocomplete=\"cc-exp\"` field"
+  ],
+  "checklist": [
+    "All payment fields include exact `autocomplete` tokens (`cc-number`, `cc-exp`, `cc-csc`)",
+    "Accepts pasted card numbers containing spaces or hyphens cleanly"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/masked-credit-card-input/SKILL.md"
+}

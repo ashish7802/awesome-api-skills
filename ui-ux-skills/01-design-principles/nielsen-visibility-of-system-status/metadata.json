@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-visibility-of-system-status",
+  "name": "Heuristic #1: Visibility of System Status",
+  "title": "Heuristic #1: Visibility of System Status",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Foundational",
+  "description": "Keep users informed of current state, pending background work, save status, and network sync through timely, non-intrusive feedback.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "nielsen",
+    "system-status",
+    "feedback"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/visibility-system-status/"
+  },
+  "pitfalls": [
+    "Submitting a form with no disabled loading state causes users to double-click and trigger duplicate charges",
+    "Using vague spinners for multi-minute uploads instead of determinate byte/percentage progress"
+  ],
+  "checklist": [
+    "Every asynchronous mutation renders an explicit pending, success, or error state",
+    "Status updates use aria-live=\"polite\" so assistive tech hears state changes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-visibility-of-system-status/SKILL.md"
+}

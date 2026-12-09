@@ -1,0 +1,51 @@
+{
+  "id": "guerrilla-usability-testing",
+  "name": "Rapid 15-Minute Guerrilla Usability Validation",
+  "title": "Rapid 15-Minute Guerrilla Usability Validation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Usability Testing",
+  "difficulty": "Foundational",
+  "description": "Validate early flow assumptions and copy clarity in 1 day by running 5 brief, 10–15 minute intercept sessions on clickable prototypes with 2–3 core tasks—fixing glaring issues before writing production code.",
+  "categories": [
+    "UX Research & Systems",
+    "Usability Testing"
+  ],
+  "standards": [
+    "Steve Krug — Rocket Surgery Made Easy"
+  ],
+  "tags": [
+    "guerrilla-testing",
+    "rapid-validation",
+    "prototypes",
+    "lean-ux"
+  ],
+  "languages": [
+    "markdown"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+  },
+  "pitfalls": [
+    "Using random general-public coffee-shop testers to evaluate specialized developer tools or medical dashboards requiring domain knowledge",
+    "Waiting until a 3-month feature is fully built before showing it to a single user"
+  ],
+  "checklist": [
+    "Matches participant domain literacy when testing specialized technical workflows",
+    "Converts top 3 observed blockers into immediate follow-up fixes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/guerrilla-usability-testing/SKILL.md"
+}

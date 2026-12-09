@@ -1,0 +1,52 @@
+{
+  "id": "font-loading-display-swap-metrics",
+  "name": "Flash-Free Web Font Loading with `font-display` & `size-adjust`",
+  "title": "Flash-Free Web Font Loading with `font-display` & `size-adjust`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Intermediate",
+  "description": "Prevent invisible text (FOIT) and font-swap layout jumps (FOUT CLS) by pairing `font-display: swap` (or `optional`), preloading subset WOFF2 files, and tuning a metric-matched `@font-face` fallback via `size-adjust` and `ascent-override`.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Fonts Module Level 4/5"
+  ],
+  "tags": [
+    "web-fonts",
+    "font-display",
+    "size-adjust",
+    "woff2",
+    "cls"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.chrome.com/blog/font-fallbacks"
+  },
+  "pitfalls": [
+    "Preloading 6 weights and italic styles blocks critical CSS/JS bandwidth—only preload the 1–2 weights visible above the fold",
+    "Omitting `crossorigin` on `<link rel=\"preload\" as=\"font\">` causes browsers to download the exact same font file twice"
+  ],
+  "checklist": [
+    "Uses WOFF2 subsets with `font-display: swap` and `crossorigin` on font preloads",
+    "Fallback font metrics closely match the web font x-height and line-box height"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/font-loading-display-swap-metrics/SKILL.md"
+}

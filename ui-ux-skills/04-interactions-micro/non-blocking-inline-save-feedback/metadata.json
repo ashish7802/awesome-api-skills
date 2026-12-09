@@ -1,0 +1,52 @@
+{
+  "id": "non-blocking-inline-save-feedback",
+  "name": "Non-Blocking Inline Save Feedback for Settings Toggles",
+  "title": "Non-Blocking Inline Save Feedback for Settings Toggles",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Foundational",
+  "description": "Confirm instant preference toggles (dark mode, email alerts, density) right beside the control or via a subtle status indicator without popping modal alerts.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "Material Design 3",
+    "Calm UI"
+  ],
+  "tags": [
+    "settings",
+    "toggles",
+    "inline-feedback",
+    "calm-ui"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/toggle-switch-guidelines/"
+  },
+  "pitfalls": [
+    "Using `window.alert(\"Saved!\")` interrupts user flow and breaks embedded iframe environments",
+    "Failing to show any confirmation on network-backed switches leaves users wondering whether the toggle persisted"
+  ],
+  "checklist": [
+    "Never uses `window.alert` or `window.confirm`",
+    "Rolls back toggle state and displays inline error if persistence fails"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/non-blocking-inline-save-feedback/SKILL.md"
+}

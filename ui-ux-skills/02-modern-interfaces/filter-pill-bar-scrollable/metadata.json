@@ -1,0 +1,51 @@
+{
+  "id": "filter-pill-bar-scrollable",
+  "name": "Single-Line Scrollable Category Filter Rail",
+  "title": "Single-Line Scrollable Category Filter Rail",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Search & Filtering",
+  "difficulty": "Foundational",
+  "description": "Present category filters with live counts in a clean horizontal scroll rail on mobile and balanced wrap on desktop, marking active items with `aria-pressed`.",
+  "categories": [
+    "Modern Interfaces",
+    "Search & Filtering"
+  ],
+  "standards": [
+    "WAI-ARIA Button"
+  ],
+  "tags": [
+    "category-filters",
+    "chips",
+    "aria-pressed",
+    "catalog"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-pressed"
+  },
+  "pitfalls": [
+    "Forgetting `shrink-0 whitespace-nowrap` squashes filter labels into ugly 2-line slivers on mobile",
+    "Omitting `aria-pressed` hides which filter is currently selected from screen readers"
+  ],
+  "checklist": [
+    "Every filter toggle exposes `aria-pressed` and live item count",
+    "Active filter contrasts cleanly against inactive peers"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/filter-pill-bar-scrollable/SKILL.md"
+}

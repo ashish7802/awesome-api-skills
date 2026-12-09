@@ -1,0 +1,52 @@
+{
+  "id": "cognitive-load-management",
+  "name": "Intrinsic vs Extraneous Cognitive Load Reduction",
+  "title": "Intrinsic vs Extraneous Cognitive Load Reduction",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Cognitive Psychology",
+  "difficulty": "Intermediate",
+  "description": "Eliminate extraneous UI noise (competing styles, redundant explanations, unpredictable layouts) so mental energy goes strictly to the user’s task.",
+  "categories": [
+    "Design Principles",
+    "Cognitive Psychology"
+  ],
+  "standards": [
+    "Cognitive Load Theory",
+    "NN/g"
+  ],
+  "tags": [
+    "cognitive-load",
+    "usability",
+    "focus",
+    "clarity"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/minimize-cognitive-load/"
+  },
+  "pitfalls": [
+    "Asking users to do mental math (e.g., unit conversion or annual savings) that the UI can compute instantly",
+    "Displaying 5 simultaneous floating banners, chat launchers, and cookie modals on first load"
+  ],
+  "checklist": [
+    "The interface performs all routine calculations, formatting, and lookups automatically",
+    "Only one focal overlay or announcement demands attention at a time"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/cognitive-load-management/SKILL.md"
+}

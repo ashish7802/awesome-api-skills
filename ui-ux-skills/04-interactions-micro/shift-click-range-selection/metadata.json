@@ -1,0 +1,51 @@
+{
+  "id": "shift-click-range-selection",
+  "name": "Multi-Selection with Shift+Click Range & Ctrl/Cmd Toggle",
+  "title": "Multi-Selection with Shift+Click Range & Ctrl/Cmd Toggle",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Productivity UX",
+  "difficulty": "Intermediate",
+  "description": "Support desktop productivity selection patterns: anchor last clicked row index so Shift+Click selects the contiguous range cleanly without highlighting accidental DOM text.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Productivity UX"
+  ],
+  "standards": [
+    "Desktop & Enterprise UX"
+  ],
+  "tags": [
+    "shift-click",
+    "range-select",
+    "multi-select",
+    "tables"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent/shiftKey"
+  },
+  "pitfalls": [
+    "Shift+Click triggers jarring blue browser text selection across 15 table rows unless checkbox labels suppress selection on shift-click",
+    "Forgetting to update the anchor index on normal clicks causes unexpected range jumps"
+  ],
+  "checklist": [
+    "Shift+Click selects inclusive range between last interacted row and current row",
+    "Accessible individual checkboxes remain operable without modifier keys"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/shift-click-range-selection/SKILL.md"
+}

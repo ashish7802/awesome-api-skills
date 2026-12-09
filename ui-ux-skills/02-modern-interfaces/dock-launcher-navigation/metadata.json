@@ -1,0 +1,51 @@
+{
+  "id": "dock-launcher-navigation",
+  "name": "Floating Bottom Dock & Quick Switcher",
+  "title": "Floating Bottom Dock & Quick Switcher",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Navigation Patterns",
+  "difficulty": "Intermediate",
+  "description": "Anchor a compact floating tool dock for canvas/creative workspaces with crisp active state dots, keyboard shortcuts, and non-blocking viewport clearance.",
+  "categories": [
+    "Modern Interfaces",
+    "Navigation Patterns"
+  ],
+  "standards": [
+    "Spatial Workspace UI"
+  ],
+  "tags": [
+    "dock",
+    "canvas-ui",
+    "toolbar",
+    "floating-nav"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.apple.com/design/human-interface-guidelines/toolbars"
+  },
+  "pitfalls": [
+    "Letting a floating dock overlap bottom pagination controls or form submit buttons on short viewports",
+    "Adding exaggerated macOS-style magnification scaling on hover that shifts neighboring icon targets away from the cursor"
+  ],
+  "checklist": [
+    "Main content adds sufficient bottom padding so nothing scrolls hidden behind the dock",
+    "Each tool button shows active state, tooltip, and single-key shortcut hint"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/dock-launcher-navigation/SKILL.md"
+}

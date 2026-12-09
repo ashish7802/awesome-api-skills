@@ -1,0 +1,51 @@
+{
+  "id": "scroll-linked-parallax-fade-header",
+  "name": "Hero Content Gentle Fade-Out on Scroll",
+  "title": "Hero Content Gentle Fade-Out on Scroll",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Intermediate",
+  "description": "Gently attenuate hero ambient backdrops as users scroll into core content using `animation-timeline: scroll()` so reading focus shifts cleanly to dense sections.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "Scroll-Driven Animations"
+  ],
+  "tags": [
+    "hero-fade",
+    "scroll-timeline",
+    "focus",
+    "editorial"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-range"
+  },
+  "pitfalls": [
+    "Fading primary interactive navigation or hero text completely to 0 before the user finishes reading it",
+    "Animating blur radius `filter: blur(0 → 20px)` on scroll causes severe GPU stalls on integrated graphics"
+  ],
+  "checklist": [
+    "Only decorative backgrounds/glows fade on scroll; readable text stays sharp",
+    "Uses compositor-only `opacity` changes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/scroll-linked-parallax-fade-header/SKILL.md"
+}

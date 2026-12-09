@@ -1,25 +1,12 @@
 {
   "status": "healthy",
   "totalNodes": 141,
-  "totalEdges": 288,
+  "totalEdges": 323,
   "duplicateEdgesCount": 0,
   "brokenEdgesCount": 0,
-  "isolatedNodesCount": 12,
-  "isolatedNodes": [
-    "braintree",
-    "cohere",
-    "deepseek",
-    "groq",
-    "inngest",
-    "mistral",
-    "novu",
-    "postmark",
-    "replicate",
-    "trigger-dev",
-    "unkey",
-    "weaviate"
-  ],
-  "largestConnectedComponentSize": 124,
-  "connectedComponentsCount": 15,
-  "generatedAt": "2026-11-18T22:30:29.395Z"
+  "isolatedNodesCount": 0,
+  "isolatedNodes": [],
+  "largestConnectedComponentSize": 136,
+  "connectedComponentsCount": 3,
+  "generatedAt": "2026-12-09T02:41:10.499Z"
 }

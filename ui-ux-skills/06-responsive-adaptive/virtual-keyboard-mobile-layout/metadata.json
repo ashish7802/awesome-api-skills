@@ -1,0 +1,52 @@
+{
+  "id": "virtual-keyboard-mobile-layout",
+  "name": "Mobile Virtual Keyboard & `visualViewport` Form Adaptation",
+  "title": "Mobile Virtual Keyboard & `visualViewport` Form Adaptation",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Mobile Viewports",
+  "difficulty": "Advanced",
+  "description": "Keep active form inputs, chat composers, and sticky bottom submit bars visible above soft mobile keyboards via `window.visualViewport` and `interactive-widget=resizes-content`.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Mobile Viewports"
+  ],
+  "standards": [
+    "Visual Viewport API",
+    "VirtualKeyboard API"
+  ],
+  "tags": [
+    "virtual-keyboard",
+    "visual-viewport",
+    "mobile-forms",
+    "chat-ui"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Visual_Viewport_API"
+  },
+  "pitfalls": [
+    "Using `position: fixed; bottom: 0;` for a mobile modal footer lets the iOS software keyboard cover the Submit button completely",
+    "Listening only to `window.resize` misses iOS Safari keyboard open/close events that only fire on `window.visualViewport`"
+  ],
+  "checklist": [
+    "Focused form fields remain scrolled comfortably above the software keyboard",
+    "Cleans up `visualViewport` event listeners on unmount"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/virtual-keyboard-mobile-layout/SKILL.md"
+}

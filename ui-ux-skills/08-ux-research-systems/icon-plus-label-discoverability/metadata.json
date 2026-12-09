@@ -1,0 +1,51 @@
+{
+  "id": "icon-plus-label-discoverability",
+  "name": "Icon + Text Label Pairing for Navigation & Primary Actions",
+  "title": "Icon + Text Label Pairing for Navigation & Primary Actions",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "Content Design",
+  "difficulty": "Foundational",
+  "description": "Pair UI icons with concise visible text labels for navigation tabs, filter controls, and domain-specific tools—reserving icon-only buttons strictly for universally recognized symbols (`X` Close, Magnifying Glass Search, Copy) with explicit `aria-label` and tooltips.",
+  "categories": [
+    "UX Research & Systems",
+    "Content Design"
+  ],
+  "standards": [
+    "NN/g Icon Usability Research"
+  ],
+  "tags": [
+    "icons",
+    "labels",
+    "discoverability",
+    "usability"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/icon-usability/"
+  },
+  "pitfalls": [
+    "Using abstract custom icons alone (sparkles, hexagons, gears, sliders) in top toolbars forces users to hover every icon to guess what it does—and fails completely on touchscreens",
+    "Omitting `aria-label` on icon-only close/copy buttons leaves screen readers announcing an empty \"button\""
+  ],
+  "checklist": [
+    "All primary navigation and domain actions display visible text alongside icons",
+    "Every icon-only button has an explicit `aria-label` and `aria-hidden=\"true\"` on the inner SVG"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/icon-plus-label-discoverability/SKILL.md"
+}

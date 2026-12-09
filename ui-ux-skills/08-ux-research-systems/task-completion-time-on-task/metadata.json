@@ -1,0 +1,51 @@
+{
+  "id": "task-completion-time-on-task",
+  "name": "Quantitative Usability KPIs (Task Success, Error Rate & Time-on-Task)",
+  "title": "Quantitative Usability KPIs (Task Success, Error Rate & Time-on-Task)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "08-ux-research-systems",
+  "domainLabel": "UX Research & Systems",
+  "subdomain": "UX Metrics",
+  "difficulty": "Foundational",
+  "description": "Quantify workflow efficiency using Binary/Partial Task Completion Rate, Critical vs Non-Critical Error Counts, and Geometric Mean Time-on-Task (which resists distortion from single outlier pauses).",
+  "categories": [
+    "UX Research & Systems",
+    "UX Metrics"
+  ],
+  "standards": [
+    "ISO 9241-11 Effectiveness & Efficiency"
+  ],
+  "tags": [
+    "task-success",
+    "time-on-task",
+    "quantitative-ux",
+    "benchmarks"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/usability-metrics/"
+  },
+  "pitfalls": [
+    "Averaging Time-on-Task with arithmetic mean when one participant paused for 3 minutes skews the benchmark dramatically—use Geometric Mean or Median",
+    "Including failed task durations inside successful Time-on-Task averages distorts efficiency numbers"
+  ],
+  "checklist": [
+    "Reports Task Success Rate alongside confidence intervals or sample size `n`",
+    "Separates time-on-task for successful attempts from failed/abandoned attempts"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/08-ux-research-systems/task-completion-time-on-task/SKILL.md"
+}

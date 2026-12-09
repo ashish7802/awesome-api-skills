@@ -1,0 +1,51 @@
+{
+  "id": "destructive-hold-or-type-confirm",
+  "name": "Typed Resource Name Confirmation for Irreversible Actions",
+  "title": "Typed Resource Name Confirmation for Irreversible Actions",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "Form Ergonomics",
+  "difficulty": "Foundational",
+  "description": "Require users to type the exact workspace/project slug before enabling final irreversible deletion—never rely on habit-clicked generic \"Yes\" buttons.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "Form Ergonomics"
+  ],
+  "standards": [
+    "Error Prevention UX"
+  ],
+  "tags": [
+    "confirmation",
+    "destructive",
+    "safety",
+    "forms"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/confirmation-dialog/"
+  },
+  "pitfalls": [
+    "Making the project slug un-copyable or forcing case-sensitive punctuation traps without displaying the exact target string right above the box",
+    "Using typed confirmation for trivial reversible actions like archiving a note"
+  ],
+  "checklist": [
+    "Displays exact target slug in monospace right above the confirmation field",
+    "Reserved strictly for high-blast-radius irreversible operations"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/destructive-hold-or-type-confirm/SKILL.md"
+}

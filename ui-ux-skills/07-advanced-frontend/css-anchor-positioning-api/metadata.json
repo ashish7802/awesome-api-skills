@@ -1,0 +1,51 @@
+{
+  "id": "css-anchor-positioning-api",
+  "name": "Declarative Floating UI with CSS Anchor Positioning",
+  "title": "Declarative Floating UI with CSS Anchor Positioning",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Advanced",
+  "description": "Pin tooltips, popovers, and menus directly to trigger elements in pure CSS using `anchor-name`, `position-anchor`, `position-area`, and `@position-try` flip fallbacks without JS scroll listeners.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "CSS Anchor Positioning Module Level 1"
+  ],
+  "tags": [
+    "anchor-positioning",
+    "popover",
+    "floating-ui",
+    "position-try"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning"
+  },
+  "pitfalls": [
+    "Using the same `anchor-name` on multiple rendered triggers without `anchor-scope` causes every popover to snap to the last DOM element",
+    "Omitting `position-try-fallbacks` lets anchored menus clip off the bottom of the viewport"
+  ],
+  "checklist": [
+    "Includes `position-try-fallbacks` so menus flip automatically near viewport edges",
+    "Provides graceful fallback or feature detection for browsers without Anchor Positioning"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-anchor-positioning-api/SKILL.md"
+}

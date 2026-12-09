@@ -1,0 +1,52 @@
+{
+  "id": "micro-shake-error-feedback",
+  "name": "Subtle Horizontal Error Shake Micro-Feedback",
+  "title": "Subtle Horizontal Error Shake Micro-Feedback",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Micro-Animations",
+  "difficulty": "Foundational",
+  "description": "Reinforce an invalid submit or wrong passcode with a brief, subtle 240ms horizontal oscillation paired with an explicit inline error message and `aria-invalid=\"true\"`.",
+  "categories": [
+    "Animations & Motion",
+    "Micro-Animations"
+  ],
+  "standards": [
+    "CSS Animations",
+    "WCAG 2.2 SC 3.3.1"
+  ],
+  "tags": [
+    "error-shake",
+    "validation",
+    "micro-interaction",
+    "feedback"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes"
+  },
+  "pitfalls": [
+    "Using only a shake animation with no textual explanation leaves users baffled as to why submission failed",
+    "Shaking an entire full-screen modal violently causes severe discomfort for vestibular-sensitive users"
+  ],
+  "checklist": [
+    "Shake amplitude stays small (<= 6px) and is scoped strictly to the specific input or compact control",
+    "Always paired with an explicit inline error message linked via `aria-describedby`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/micro-shake-error-feedback/SKILL.md"
+}

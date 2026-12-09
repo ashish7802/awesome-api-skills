@@ -1,0 +1,51 @@
+{
+  "id": "broadcast-channel-multi-tab-sync",
+  "name": "Real-Time Multi-Tab UI State Sync with `BroadcastChannel`",
+  "title": "Real-Time Multi-Tab UI State Sync with `BroadcastChannel`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Synchronize theme toggles, sign-out events, and saved favorites instantaneously across all open browser tabs of the same origin using the lightweight native `BroadcastChannel` API.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "HTML Living Standard — BroadcastChannel"
+  ],
+  "tags": [
+    "BroadcastChannel",
+    "multi-tab",
+    "state-sync",
+    "web-api"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API"
+  },
+  "pitfalls": [
+    "Re-broadcasting inside `onmessage` creates an infinite message ping-pong storm between open tabs",
+    "Forgetting `channel.close()` on unmount leaks open message ports"
+  ],
+  "checklist": [
+    "Never re-emits messages received from `BroadcastChannel` back onto the channel",
+    "Validates message payload shape before updating local React state"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/broadcast-channel-multi-tab-sync/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "css-inert-attribute-focus-blocking",
+  "name": "Native Background Locking with the HTML `inert` Attribute",
+  "title": "Native Background Locking with the HTML `inert` Attribute",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern Web Platform",
+  "difficulty": "Intermediate",
+  "description": "Block pointer clicks, keyboard Tab traversal, text selection, and assistive-technology browsing on obscured background content behind drawers or modals with a single standard `inert` attribute instead of custom focus-trap libraries.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern Web Platform"
+  ],
+  "standards": [
+    "HTML Living Standard — inert attribute"
+  ],
+  "tags": [
+    "inert",
+    "focus-trap",
+    "modals",
+    "accessibility"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert"
+  },
+  "pitfalls": [
+    "Setting `inert` on an ancestor that ALSO contains the open modal locks the modal itself out of focus and clicks—always mount modals as siblings via Portal or `<dialog>`",
+    "Passing `inert={false}` in older React 18 builds can render `inert=\"false\"` as a truthy HTML boolean attribute—pass `inert={open || undefined}`"
+  ],
+  "checklist": [
+    "Keeps active modal/drawer outside the `inert` background container",
+    "Verifies Tab key cannot escape into obscured page chrome while dialog is open"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-inert-attribute-focus-blocking/SKILL.md"
+}

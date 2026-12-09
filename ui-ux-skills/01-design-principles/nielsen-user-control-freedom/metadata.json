@@ -1,0 +1,51 @@
+{
+  "id": "nielsen-user-control-freedom",
+  "name": "Heuristic #3: User Control and Freedom",
+  "title": "Heuristic #3: User Control and Freedom",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Usability Heuristics",
+  "difficulty": "Foundational",
+  "description": "Provide clearly marked emergency exits—Cancel, Back, Undo, and Reset—so users explore confidently without fear of getting trapped.",
+  "categories": [
+    "Design Principles",
+    "Usability Heuristics"
+  ],
+  "standards": [
+    "Nielsen 10 Heuristics"
+  ],
+  "tags": [
+    "heuristics",
+    "undo",
+    "cancel",
+    "navigation"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/user-control-and-freedom/"
+  },
+  "pitfalls": [
+    "Opening multi-step modals or drawers without a clear Close/Cancel exit or Escape support",
+    "Permanently deleting user work on a single click without Undo or confirmation"
+  ],
+  "checklist": [
+    "Reversible destructive actions prefer Undo toasts over annoying confirmation dialogs",
+    "Irreversible destructive actions require explicit typed or named confirmation"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/nielsen-user-control-freedom/SKILL.md"
+}

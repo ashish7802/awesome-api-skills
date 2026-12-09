@@ -1,0 +1,51 @@
+{
+  "id": "css-scope-donut-scoping",
+  "name": "Style Encapsulation & Donut Scoping with `@scope`",
+  "title": "Style Encapsulation & Donut Scoping with `@scope`",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Architecture",
+  "difficulty": "Advanced",
+  "description": "Restrict CSS rules to a component root while explicitly excluding nested sub-components using `@scope (.card) to (.nested-widget)` so container styles never bleed into embedded children.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Architecture"
+  ],
+  "standards": [
+    "CSS Cascading and Inheritance Level 6"
+  ],
+  "tags": [
+    "at-scope",
+    "donut-scope",
+    "encapsulation",
+    "css"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@scope"
+  },
+  "pitfalls": [
+    "Using `@scope` for critical layout without verifying fallback behavior in older browser targets",
+    "Forgetting `:scope` pseudo-class when styling the scoping root element itself"
+  ],
+  "checklist": [
+    "Excludes embedded interactive widgets via the `to (...)` donut boundary",
+    "Checks progressive enhancement behavior via `@supports` where required"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-scope-donut-scoping/SKILL.md"
+}

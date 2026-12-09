@@ -1,0 +1,51 @@
+{
+  "id": "css-scroll-driven-scroll-timeline",
+  "name": "CSS Scroll-Driven Animations (`animation-timeline: scroll()`)",
+  "title": "CSS Scroll-Driven Animations (`animation-timeline: scroll()`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Scroll Motion",
+  "difficulty": "Intermediate",
+  "description": "Drive progress bars, header compaction, and parallax offsets directly on the compositor thread using native CSS `scroll()` timelines with zero JS scroll listeners.",
+  "categories": [
+    "Animations & Motion",
+    "Scroll Motion"
+  ],
+  "standards": [
+    "Scroll-Driven Animations Spec"
+  ],
+  "tags": [
+    "scroll-driven",
+    "animation-timeline",
+    "scroll",
+    "compositor"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline/scroll"
+  },
+  "pitfalls": [
+    "Declaring `animation-timeline` BEFORE the `animation` shorthand resets `animation-timeline` back to `auto`",
+    "Forgetting `@supports (animation-timeline: scroll())` leaves fallback browsers stuck at final or initial keyframe"
+  ],
+  "checklist": [
+    "Always place `animation-timeline` and `animation-range` AFTER `animation` shorthand",
+    "Guard scroll-driven animations behind `@supports` and `prefers-reduced-motion: no-preference`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/css-scroll-driven-scroll-timeline/SKILL.md"
+}

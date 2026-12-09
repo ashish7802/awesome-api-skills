@@ -1,0 +1,52 @@
+{
+  "id": "progressive-visual-degradation",
+  "name": "Graceful Visual Fallback & Content Resilience",
+  "title": "Graceful Visual Fallback & Content Resilience",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Visual Craft",
+  "difficulty": "Intermediate",
+  "description": "Ensure layouts survive missing images, ultra-long titles, zero-item arrays, and 200% zoom without broken geometry or clipped buttons.",
+  "categories": [
+    "Design Principles",
+    "Visual Craft"
+  ],
+  "standards": [
+    "Defensive CSS",
+    "WCAG 2.2"
+  ],
+  "tags": [
+    "defensive-css",
+    "truncation",
+    "resilience",
+    "edge-cases"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://ishadeed.com/article/defensive-css/"
+  },
+  "pitfalls": [
+    "Designing cards exclusively around short 2-word placeholder titles that explode when real 60-character names arrive",
+    "Omitting `min-w-0` on flex children prevents `truncate` / `text-overflow: ellipsis` from working"
+  ],
+  "checklist": [
+    "Flex children with truncation include `min-w-0`",
+    "Long unbroken strings (URLs, tokens) wrap cleanly via `overflow-wrap: anywhere` or horizontal code scroll"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/progressive-visual-degradation/SKILL.md"
+}

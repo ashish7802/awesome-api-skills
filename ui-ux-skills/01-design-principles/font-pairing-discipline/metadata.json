@@ -1,0 +1,52 @@
+{
+  "id": "font-pairing-discipline",
+  "name": "Functional Font Pairing (Display, UI, Mono)",
+  "title": "Functional Font Pairing (Display, UI, Mono)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "01-design-principles",
+  "domainLabel": "Design Principles",
+  "subdomain": "Typography",
+  "difficulty": "Foundational",
+  "description": "Limit interfaces to 2–3 purposeful font roles—a readable sans/serif UI face, optional display voice, and a crisp monospace face for code/metrics.",
+  "categories": [
+    "Design Principles",
+    "Typography"
+  ],
+  "standards": [
+    "Typography",
+    "Web Performance"
+  ],
+  "tags": [
+    "font-pairing",
+    "monospace",
+    "editorial",
+    "performance"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/font-best-practices"
+  },
+  "pitfalls": [
+    "Loading 5 different web font families bloats LCP and creates visual incoherence",
+    "Pairing two nearly identical sans-serif fonts looks accidental rather than intentional"
+  ],
+  "checklist": [
+    "No more than 2-3 font families are loaded per application",
+    "Every web font specifies a tuned system fallback stack"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/01-design-principles/font-pairing-discipline/SKILL.md"
+}

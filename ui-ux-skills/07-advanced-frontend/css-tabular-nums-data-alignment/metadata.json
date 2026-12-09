@@ -1,0 +1,51 @@
+{
+  "id": "css-tabular-nums-data-alignment",
+  "name": "Jitter-Free Live Counters & Price Columns (`font-variant-numeric: tabular-nums`)",
+  "title": "Jitter-Free Live Counters & Price Columns (`font-variant-numeric: tabular-nums`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Typography Engineering",
+  "difficulty": "Foundational",
+  "description": "Lock numeric glyphs to uniform character widths using `font-variant-numeric: tabular-nums` on timers, KPI counters, table numbers, and pagination badges so digits never wobble horizontally when updating.",
+  "categories": [
+    "Advanced Frontend",
+    "Typography Engineering"
+  ],
+  "standards": [
+    "CSS Fonts Module Level 4"
+  ],
+  "tags": [
+    "tabular-nums",
+    "typography",
+    "kpi",
+    "tables"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric"
+  },
+  "pitfalls": [
+    "Using proportional digits inside ticking benchmarks or right-aligned financial tables makes columns zigzag unevenly",
+    "Switching entire tables to monospace font instead of `tabular-nums` degrades prose readability in adjacent text columns"
+  ],
+  "checklist": [
+    "Every right-aligned numeric table column, countdown, and metric uses `tabular-nums`",
+    "Decimal points align vertically down financial and latency tables"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-tabular-nums-data-alignment/SKILL.md"
+}

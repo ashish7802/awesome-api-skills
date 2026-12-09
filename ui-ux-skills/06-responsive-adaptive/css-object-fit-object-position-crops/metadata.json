@@ -1,0 +1,51 @@
+{
+  "id": "css-object-fit-object-position-crops",
+  "name": "Focal-Point Safe Media Cropping (`object-fit` & `object-position`)",
+  "title": "Focal-Point Safe Media Cropping (`object-fit` & `object-position`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Responsive Media",
+  "difficulty": "Foundational",
+  "description": "Preserve natural image proportions across responsive aspect-ratio slots using `object-fit: cover` paired with explicit `object-position` focal coordinates so faces and subjects are never cropped off.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Responsive Media"
+  ],
+  "standards": [
+    "CSS Images Module Level 3"
+  ],
+  "tags": [
+    "object-fit",
+    "object-position",
+    "focal-point",
+    "responsive-images"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit"
+  },
+  "pitfalls": [
+    "Setting explicit width and height on an `<img>` without `object-fit: cover` stretches and distorts photos",
+    "Defaulting to `object-position: center` frequently slices off the tops of heads in human portraits"
+  ],
+  "checklist": [
+    "Zero stretched or squashed raster images across mobile and desktop viewports",
+    "Portrait and editorial thumbnails define deliberate `object-position` focal points"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/css-object-fit-object-position-crops/SKILL.md"
+}

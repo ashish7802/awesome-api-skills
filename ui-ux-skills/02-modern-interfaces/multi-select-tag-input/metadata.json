@@ -1,0 +1,52 @@
+{
+  "id": "multi-select-tag-input",
+  "name": "Multi-Select Chip / Token Input",
+  "title": "Multi-Select Chip / Token Input",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "02-modern-interfaces",
+  "domainLabel": "Modern Interfaces",
+  "subdomain": "Forms & Workflows",
+  "difficulty": "Intermediate",
+  "description": "Let users pick or enter multiple tags/recipients inside one composite field with removable chips, Backspace deletion, and duplicate prevention.",
+  "categories": [
+    "Modern Interfaces",
+    "Forms & Workflows"
+  ],
+  "standards": [
+    "Form UX",
+    "WAI-ARIA"
+  ],
+  "tags": [
+    "tag-input",
+    "multi-select",
+    "chips",
+    "tokens"
+  ],
+  "languages": [
+    "tsx"
+  ],
+  "links": {
+    "docs": "https://m3.material.io/components/chips/overview"
+  },
+  "pitfalls": [
+    "Allowing 20 tags to overflow horizontally out of the input box instead of wrapping cleanly",
+    "Leaving chip remove `×` buttons without `aria-label=\"Remove <tag>\"`"
+  ],
+  "checklist": [
+    "Selected chips wrap gracefully within the input border container",
+    "Every chip remove button has a descriptive `aria-label` and keyboard reachability"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/02-modern-interfaces/multi-select-tag-input/SKILL.md"
+}

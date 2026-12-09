@@ -1,0 +1,51 @@
+{
+  "id": "responsive-data-tables-patterns",
+  "name": "Responsive Data Tables (Scroll Shadows, Priority Columns & Card Stack)",
+  "title": "Responsive Data Tables (Scroll Shadows, Priority Columns & Card Stack)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "06-responsive-adaptive",
+  "domainLabel": "Responsive & Adaptive",
+  "subdomain": "Adaptive Patterns",
+  "difficulty": "Intermediate",
+  "description": "Adapt wide multi-column tables gracefully on phones using edge scroll-fade indicators for comparison tables or stacked key-value cards for action-heavy entity lists.",
+  "categories": [
+    "Responsive & Adaptive",
+    "Adaptive Patterns"
+  ],
+  "standards": [
+    "Responsive Web Design"
+  ],
+  "tags": [
+    "responsive-tables",
+    "scroll-shadows",
+    "mobile-tables",
+    "cards"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://adrianroselli.com/2020/11/under-engineered-responsive-tables.html"
+  },
+  "pitfalls": [
+    "Hiding 6 columns silently on mobile with `hidden md:table-cell` strips critical data with zero way for mobile users to inspect it",
+    "Converting `<table>` display to `block` without preserving ARIA table roles strips table navigation in Safari/VoiceOver"
+  ],
+  "checklist": [
+    "Horizontal scroll tables expose clear visual scroll shadows and keyboard focusability",
+    "Never silently drops essential data on mobile viewports"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/06-responsive-adaptive/responsive-data-tables-patterns/SKILL.md"
+}

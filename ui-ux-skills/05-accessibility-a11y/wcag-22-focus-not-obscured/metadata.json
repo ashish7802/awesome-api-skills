@@ -1,0 +1,51 @@
+{
+  "id": "wcag-22-focus-not-obscured",
+  "name": "WCAG 2.2 Focus Not Obscured (`scroll-padding` & Sticky Layers)",
+  "title": "WCAG 2.2 Focus Not Obscured (`scroll-padding` & Sticky Layers)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Keyboard & Focus",
+  "difficulty": "Intermediate",
+  "description": "Guarantee keyboard-focused elements are never hidden behind sticky headers, floating cookie banners, or fixed chat/action bars.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Keyboard & Focus"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 2.4.11 Focus Not Obscured (Minimum)"
+  ],
+  "tags": [
+    "focus-not-obscured",
+    "wcag-2-4-11",
+    "sticky-header",
+    "scroll-padding"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+  },
+  "pitfalls": [
+    "Tabbing backward (`Shift+Tab`) scrolls the focused link right underneath a fixed 64px top navbar",
+    "Floating bottom-right help bubbles covering the final Save button in forms"
+  ],
+  "checklist": [
+    "Tabbing forward and backward across the entire page keeps every focus ring 100% visible",
+    "Sticky bars and floating docks reserve matching `scroll-padding` clearance"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/wcag-22-focus-not-obscured/SKILL.md"
+}

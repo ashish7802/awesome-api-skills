@@ -1,0 +1,51 @@
+{
+  "id": "alt-text-decision-tree",
+  "name": "Image `alt` Text Decision Tree (Informative, Functional, Decorative)",
+  "title": "Image `alt` Text Decision Tree (Informative, Functional, Decorative)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Media & Graphics",
+  "difficulty": "Foundational",
+  "description": "Write concise content-describing `alt` for informative images, destination-describing `alt` for linked images, and empty `alt=\"\"` for purely decorative imagery.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Media & Graphics"
+  ],
+  "standards": [
+    "WCAG 2.2 SC 1.1.1 Non-text Content"
+  ],
+  "tags": [
+    "alt-text",
+    "images",
+    "wcag-1-1-1",
+    "decorative"
+  ],
+  "languages": [
+    "html"
+  ],
+  "links": {
+    "docs": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+  },
+  "pitfalls": [
+    "Omitting the `alt` attribute completely causes screen readers to read raw ugly filenames like `\"hero_banner_v3_final.png\"`",
+    "Starting alt text with redundant phrases like `\"Image of...\"` or `\"Picture of...\"`"
+  ],
+  "checklist": [
+    "Every `<img>` has an explicit `alt` attribute (never missing)",
+    "Purely decorative images use `alt=\"\"` while informative graphics describe the essential meaning"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/alt-text-decision-tree/SKILL.md"
+}

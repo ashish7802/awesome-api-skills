@@ -1,0 +1,51 @@
+{
+  "id": "devtools-animation-audit-workflow",
+  "name": "DevTools 6x CPU Throttle & Layers Motion Audit",
+  "title": "DevTools 6x CPU Throttle & Layers Motion Audit",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Intermediate",
+  "description": "Verify every animation under Chrome DevTools 4x–6x CPU throttling with Paint Flashing and Layout Shift Regions enabled to guarantee smooth real-world mobile frame pacing.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "Chrome DevTools Performance"
+  ],
+  "tags": [
+    "devtools",
+    "paint-flashing",
+    "frame-pacing",
+    "profiling"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://developer.chrome.com/docs/devtools/rendering/performance"
+  },
+  "pitfalls": [
+    "Testing animations exclusively on an M3/M4 desktop hides 20fps jank suffered by mid-tier Android phones",
+    "Ignoring \"Recalculate Style\" spikes caused by animating CSS variables on `document.documentElement`"
+  ],
+  "checklist": [
+    "Zero green paint flashes appear during idle/hover/drawer animations on GPU-composited elements",
+    "Frame times remain under 16.6ms even under 4x CPU slowdown"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/devtools-animation-audit-workflow/SKILL.md"
+}

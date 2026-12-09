@@ -1,0 +1,52 @@
+{
+  "id": "gpu-compositor-only-animations",
+  "name": "Compositor-Only GPU Animations (`transform`, `opacity`)",
+  "title": "Compositor-Only GPU Animations (`transform`, `opacity`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "03-animations-motion",
+  "domainLabel": "Animations & Motion",
+  "subdomain": "Motion Performance",
+  "difficulty": "Foundational",
+  "description": "Restrict continuous UI animations to `transform`, `opacity`, `clip-path`, and `filter` so the browser compositor runs smoothly at 60–120fps without layout or paint thrashing.",
+  "categories": [
+    "Animations & Motion",
+    "Motion Performance"
+  ],
+  "standards": [
+    "CSS Transforms Level 2",
+    "web.dev RenderingNG"
+  ],
+  "tags": [
+    "gpu",
+    "compositor",
+    "60fps",
+    "transform"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://web.dev/articles/animations-guide"
+  },
+  "pitfalls": [
+    "Animating `top`, `left`, `width`, `height`, or `margin` triggers full layout recalculation every frame",
+    "Animating `box-shadow` directly on 20 cards repaints layers continuously—animate opacity on a pseudo-element shadow instead"
+  ],
+  "checklist": [
+    "Chrome DevTools Performance shows zero Layout Shift or Paint flashes during transitions",
+    "Transitions remain strictly below 350ms for routine UI controls"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/03-animations-motion/gpu-compositor-only-animations/SKILL.md"
+}

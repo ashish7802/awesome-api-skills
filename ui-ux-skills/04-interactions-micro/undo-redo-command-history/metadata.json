@@ -1,0 +1,52 @@
+{
+  "id": "undo-redo-command-history",
+  "name": "Undo/Redo Stack (`Cmd+Z` / `Cmd+Shift+Z`) & Soft-Delete Undo",
+  "title": "Undo/Redo Stack (`Cmd+Z` / `Cmd+Shift+Z`) & Soft-Delete Undo",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "04-interactions-micro",
+  "domainLabel": "Interactions & Micro-UX",
+  "subdomain": "State & Feedback",
+  "difficulty": "Intermediate",
+  "description": "Empower fearless editing by maintaining bounded immutable past/future history stacks in editors and timed Undo toasts for list item deletions.",
+  "categories": [
+    "Interactions & Micro-UX",
+    "State & Feedback"
+  ],
+  "standards": [
+    "Nielsen Heuristic #3",
+    "HCI"
+  ],
+  "tags": [
+    "undo",
+    "redo",
+    "history-stack",
+    "editing"
+  ],
+  "languages": [
+    "ts"
+  ],
+  "links": {
+    "docs": "https://www.nngroup.com/articles/user-control-and-freedom/"
+  },
+  "pitfalls": [
+    "Storing unbounded full-document clones on every single keystroke leaks gigabytes of RAM—coalesce rapid typing bursts and cap history length (e.g. 50–100 states)",
+    "Intercepting `Cmd+Z` globally while a native `<input>` has focus breaks standard browser text undo"
+  ],
+  "checklist": [
+    "Supports both `Cmd+Z` / `Ctrl+Z` (Undo) and `Cmd+Shift+Z` / `Ctrl+Y` (Redo)",
+    "Shows disabled state clearly when past or future stack is empty"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/04-interactions-micro/undo-redo-command-history/SKILL.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "forced-colors-high-contrast-mode",
+  "name": "Windows High Contrast & `forced-colors: active` Support",
+  "title": "Windows High Contrast & `forced-colors: active` Support",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "05-accessibility-a11y",
+  "domainLabel": "Accessibility (a11y)",
+  "subdomain": "Visual Accessibility",
+  "difficulty": "Intermediate",
+  "description": "Preserve borders, focus outlines, active states, and icons when OS Forced Colors Mode strips background fills and box shadows by using transparent borders and `currentColor`.",
+  "categories": [
+    "Accessibility (a11y)",
+    "Visual Accessibility"
+  ],
+  "standards": [
+    "CSS Color Adjustment Module Level 1"
+  ],
+  "tags": [
+    "forced-colors",
+    "high-contrast",
+    "whcm",
+    "system-colors"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors"
+  },
+  "pitfalls": [
+    "Building buttons and focus indicators purely with `box-shadow` and `background-color` (no `border` or `outline`) makes them completely invisible in Windows High Contrast Mode",
+    "Hardcoding `fill=\"#ffffff\"` on SVG icons instead of `currentColor` makes icons disappear on light high-contrast themes"
+  ],
+  "checklist": [
+    "Buttons, cards, and focus rings use real CSS `border`/`outline` rather than shadow-only styling",
+    "Icons inherit `currentColor` so they adapt automatically in `forced-colors: active`"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/05-accessibility-a11y/forced-colors-high-contrast-mode/SKILL.md"
+}

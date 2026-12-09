@@ -1,0 +1,52 @@
+{
+  "id": "css-caret-color-selection-branding",
+  "name": "High-Contrast Custom Caret & Text Selection Styling (`caret-color`, `::selection`)",
+  "title": "High-Contrast Custom Caret & Text Selection Styling (`caret-color`, `::selection`)",
+  "version": "1.0.0",
+  "sourceKind": "ui-ux",
+  "domain": "07-advanced-frontend",
+  "domainLabel": "Advanced Frontend",
+  "subdomain": "Modern CSS Color",
+  "difficulty": "Foundational",
+  "description": "Ensure typing cursors and highlighted text ranges remain crisp and accessible against dark surfaces by styling `caret-color` and `::selection` with verified `>= 4.5:1` foreground contrast.",
+  "categories": [
+    "Advanced Frontend",
+    "Modern CSS Color"
+  ],
+  "standards": [
+    "CSS Pseudo-Elements Module Level 4",
+    "CSS Basic UI Level 4"
+  ],
+  "tags": [
+    "caret-color",
+    "selection",
+    "dark-mode",
+    "contrast"
+  ],
+  "languages": [
+    "css"
+  ],
+  "links": {
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/::selection"
+  },
+  "pitfalls": [
+    "Setting a bright yellow or neon cyan `::selection` background while keeping white text makes highlighted code completely illegible",
+    "Forgetting `caret-color` on dark inputs in some browsers leaves a near-black blinking cursor invisible against `#0f172a`"
+  ],
+  "checklist": [
+    "`::selection` foreground and background pass `>= 4.5:1` contrast",
+    "Input carets are immediately visible in both dark and light themes"
+  ],
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "verified": true,
+  "validationStatus": "verified",
+  "lastVerified": "2026-12-08",
+  "relativePath": "ui-ux-skills/07-advanced-frontend/css-caret-color-selection-branding/SKILL.md"
+}
