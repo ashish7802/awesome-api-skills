@@ -482,6 +482,17 @@
       "verificationTier": "schema_validated"
     },
     {
+      "id": "health-vietnam",
+      "label": "Health Vietnam",
+      "categories": [
+        "AI",
+        "Search",
+        "Developer Tools"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
+    },
+    {
       "id": "helm",
       "label": "helm",
       "categories": [
@@ -1934,6 +1945,11 @@
     {
       "source": "groq",
       "target": "vercel-ai-sdk",
+      "type": "integrates_with"
+    },
+    {
+      "source": "health-vietnam",
+      "target": "anthropic-mcp",
       "type": "integrates_with"
     },
     {

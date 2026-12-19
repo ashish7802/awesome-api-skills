@@ -1,12 +1,12 @@
 {
   "status": "healthy",
-  "totalNodes": 141,
-  "totalEdges": 323,
+  "totalNodes": 142,
+  "totalEdges": 324,
   "duplicateEdgesCount": 0,
   "brokenEdgesCount": 0,
   "isolatedNodesCount": 0,
   "isolatedNodes": [],
-  "largestConnectedComponentSize": 136,
+  "largestConnectedComponentSize": 137,
   "connectedComponentsCount": 3,
-  "generatedAt": "2026-12-09T02:41:10.499Z"
+  "generatedAt": "2026-12-19T16:05:23.748Z"
 }

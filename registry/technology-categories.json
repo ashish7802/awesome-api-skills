@@ -2,6 +2,7 @@
   "Search": [
     "algolia",
     "cohere",
+    "health-vietnam",
     "meilisearch",
     "qdrant",
     "typesense",
@@ -19,6 +20,7 @@
     "elevenlabs",
     "gemini",
     "groq",
+    "health-vietnam",
     "langchain",
     "langfuse",
     "langgraph",
@@ -48,6 +50,7 @@
     "git",
     "github",
     "github-actions",
+    "health-vietnam",
     "helm",
     "inngest",
     "kubernetes",

@@ -794,6 +794,24 @@
     ]
   },
   {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "tags": [
+      "health-vietnam",
+      "mcp",
+      "clinical-calculators",
+      "medical-search",
+      "vietnam",
+      "openapi",
+      "zero-auth"
+    ],
+    "categories": [
+      "AI",
+      "Search",
+      "Developer Tools"
+    ]
+  },
+  {
     "id": "helm",
     "name": "helm",
     "tags": [

@@ -1,0 +1,70 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "description": "Zero-auth remote MCP server and OpenAPI clinical calculator, medical guide, and healthcare directory skill for Vietnam and Asia-Pacific workflows.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Health Vietnam",
+  "maintainer": "Health Vietnam",
+  "repository": "https://github.com/healthvietnam/healthvietnam.com",
+  "documentation": "https://healthvietnam.com/.well-known/mcp.json",
+  "officialDocs": "https://healthvietnam.com/openapi.json",
+  "documentationSource": "https://healthvietnam.com/openapi.json",
+  "official": false,
+  "verified": false,
+  "verificationTier": "documentation_checked",
+  "lastVerified": "2026-12-19",
+  "lastUpdated": "2026-12-19",
+  "schemaVersion": "1.0.0",
+  "compatibility": "SKILL.md v1.0",
+  "categories": [
+    "AI",
+    "Search",
+    "Developer Tools"
+  ],
+  "tags": [
+    "health-vietnam",
+    "mcp",
+    "clinical-calculators",
+    "medical-search",
+    "vietnam",
+    "openapi",
+    "zero-auth"
+  ],
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "none",
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "codex-cli",
+    "gemini-cli"
+  ],
+  "links": {
+    "MCP Endpoint": "https://healthvietnam.com/mcp",
+    "OpenAPI Spec": "https://healthvietnam.com/openapi.json",
+    "Repository": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "relationships": [
+    {
+      "target": "anthropic-mcp",
+      "type": "integrates_with"
+    }
+  ],
+  "pitfalls": [
+    "Sending PHI or patient names to public endpoints; keep all calculator inputs de-identified",
+    "Assuming Western BMI cutoffs instead of WHO Asia-Pacific thresholds supported by calculate_health_metric",
+    "Passing an API key or Authorization header when https://healthvietnam.com/mcp is zero-auth read-only JSON-RPC"
+  ],
+  "checklist": [
+    "Point MCP clients directly to https://healthvietnam.com/mcp with zero authentication headers",
+    "Inspect https://healthvietnam.com/openapi.json and https://healthvietnam.com/.well-known/mcp.json for schemas",
+    "Strip any personally identifiable or protected health information before calling clinical tools"
+  ]
+}

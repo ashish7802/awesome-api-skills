@@ -35,6 +35,7 @@
     "google-cloud-storage",
     "google-maps-platform",
     "groq",
+    "health-vietnam",
     "inngest",
     "langfuse",
     "langgraph",
