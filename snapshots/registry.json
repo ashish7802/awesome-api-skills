@@ -7106,6 +7106,48 @@
       ]
     },
     {
+      "id": "seedance-task-retrieval",
+      "name": "Seedance Task Retrieval",
+      "description": "Retrieve an existing Seedance video job by its original task ID and confirm whether its video is ready.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "official": false,
+      "verified": false,
+      "verificationTier": "documentation_checked",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "seedance",
+        "video",
+        "task-retrieval",
+        "api"
+      ],
+      "sdkLanguages": [
+        "python"
+      ],
+      "languages": [
+        "python"
+      ],
+      "authType": "api_key",
+      "supportedAgents": [
+        "claude-code",
+        "cursor",
+        "codex-cli",
+        "gemini-cli"
+      ],
+      "lastVerified": "2026-12-21",
+      "officialDocs": "https://docs.acedata.cloud/en/guides/seedance/seedance_tasks",
+      "documentationSource": "https://docs.acedata.cloud/en/guides/seedance/seedance_tasks",
+      "relationships": [
+        {
+          "target": "langgraph",
+          "type": "works_well_with",
+          "reason": "Use a polling node with a persisted Seedance task ID to recover an interrupted video workflow."
+        }
+      ]
+    },
+    {
       "name": "sendgrid",
       "version": "1.0.0",
       "description": "Cloud-based email delivery and management.",

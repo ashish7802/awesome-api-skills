@@ -31,6 +31,7 @@
     "pinecone",
     "qdrant",
     "replicate",
+    "seedance-task-retrieval",
     "vercel-ai-sdk",
     "vllm",
     "weaviate",
