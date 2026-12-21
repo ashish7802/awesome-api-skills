@@ -1746,6 +1746,19 @@
     ]
   },
   {
+    "id": "seedance-task-retrieval",
+    "name": "Seedance Task Retrieval",
+    "tags": [
+      "seedance",
+      "video",
+      "task-retrieval",
+      "api"
+    ],
+    "categories": [
+      "AI"
+    ]
+  },
+  {
     "id": "sendgrid",
     "name": "sendgrid",
     "tags": [

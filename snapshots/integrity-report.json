@@ -440,6 +440,10 @@
     "checksum": "f423da106598fa7dbe3ed78f1ee7e6c75fe4b53646c8b405882d01133a878fba"
   },
   {
+    "id": "seedance-task-retrieval",
+    "checksum": "fa68180482c36219ce4b555510c751ee6c846116fa291d61d2430b33e38b1e32"
+  },
+  {
     "id": "sendgrid",
     "checksum": "f8e54cc3bb895f0a49461e00b6a30484d1dc754f4924cff57e68718103d1e1fb"
   },

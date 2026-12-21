@@ -1077,6 +1077,15 @@
       "verificationTier": "schema_validated"
     },
     {
+      "id": "seedance-task-retrieval",
+      "label": "Seedance Task Retrieval",
+      "categories": [
+        "AI"
+      ],
+      "ecosystem": "various",
+      "verificationTier": "documentation_checked"
+    },
+    {
       "id": "sendgrid",
       "label": "sendgrid",
       "categories": [
@@ -2665,6 +2674,11 @@
       "source": "revenuecat",
       "target": "paddle",
       "type": "related_to"
+    },
+    {
+      "source": "seedance-task-retrieval",
+      "target": "langgraph",
+      "type": "works_well_with"
     },
     {
       "source": "sendgrid",
